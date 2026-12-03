@@ -291,16 +291,16 @@ against the characters of that chapter in the PDF.
 | 2 | 8,119 | 12 | 2,695 | 33.2% |
 | 3 | 16,125 | 14 | 3,296 | 20.4% |
 | 4 | 5,905 | 9 | 1,997 | 33.8% |
-| 5 | 3,997 | 8 | 1,663 | 41.6% |
+| 5 | 3,997 | 8 | 2,234 | 55.9% |
 | 6 | 4,849 | 7 | 1,783 | 36.8% |
 | 7 | 4,286 | 8 | 1,727 | 40.3% |
-| 8 | 2,663 | 6 | 1,134 | 42.6% |
+| 8 | 2,663 | 11 | 2,221 | 83.4% |
 | 9 | 9,677 | 10 | 2,381 | 24.6% |
-| 10 | 10,083 | 8 | 1,684 | 16.7% |
-| 11 | 5,624 | 6 | 1,274 | 22.7% |
-| 12 | 7,698 | 7 | 1,320 | 17.1% |
-| 13 | 5,110 | 7 | 1,540 | 30.1% |
-| 14 | 3,890 | 6 | 1,208 | 31.1% |
+| 10 | 10,083 | 26 | 6,440 | 63.9% |
+| 11 | 5,624 | 11 | 2,740 | 48.7% |
+| 12 | 7,698 | 17 | 4,020 | 52.2% |
+| 13 | 5,110 | 14 | 3,283 | 64.2% |
+| 14 | 3,890 | 15 | 3,663 | 94.2% |
 | 15 | 17,646 | 7 | 1,310 | 7.4% |
 | 16 | 20,891 | 6 | 1,271 | 6.1% |
 | 17 | 22,785 | 10 | 2,877 | 12.6% |
@@ -321,8 +321,8 @@ against the characters of that chapter in the PDF.
 | 32 | 37,583 | 7 | 1,381 | 3.7% |
 | 33 | 21,331 | 7 | 1,366 | 6.4% |
 | 34 | 110,893 | 7 | 1,222 | 1.1% — thin |
-| 35 | 4,638 | 4 | 659 | 14.2% |
-| 36 | 3,857 | 4 | 689 | 17.9% |
+| 35 | 4,638 | 14 | 3,469 | 74.8% |
+| 36 | 3,857 | 13 | 3,043 | 78.9% |
 | 37 | 52,501 | 5 | 783 | 1.5% — thin |
 | 38 | 84,173 | 7 | 1,382 | 1.6% — thin |
 | 39 | 116,257 | 14 | 3,333 | 2.9% — thin |
@@ -336,8 +336,8 @@ against the characters of that chapter in the PDF.
 | 47 | 18,431 | 6 | 1,220 | 6.6% |
 | 48 | 95,634 | 7 | 1,383 | 1.4% — thin |
 
-**Totals: the book is 2,065,361 characters; the Tales guides carry 83,121 —
-about 4%.** The app is a structured study aid, not a representation of the
+**Totals: the book is 2,065,361 characters; the Tales guides carry 103,063 —
+about 5%**, in 448 cards (up from 375). The app is a structured study aid, not a representation of the
 text. Chapters flagged *thin* above are the ones where the gap between what
 the chapter contains and what the guide says is largest; they are the
 candidates for expansion.
@@ -347,6 +347,88 @@ going to at this size: 48 chapters at 6–8 cards each cannot carry a
 two-million-character book. What the audit can and does guarantee is that
 what *is* there is accurate.
 
+## Round 2 — the whole of `tales2.ts`, and chapters 5, 35, 36
+
+After the first round the guides were triaged mechanically: for every card,
+what fraction of its distinctive words (6+ letters, stop-words removed)
+actually occurs in that chapter of the PDF. Median per chapter, then sorted.
+The chapters rewritten in round 1 scored 80–88%; the untouched ones clustered
+at 13–42%. Six chapters scored under 30% and were read in full against the
+source. All six were wrong in the same way: **written from the chapter title
+plus general Fourth-Way doctrine, not from the chapter.**
+
+| Ch. | Old guide said | The chapter actually contains |
+| --- | --- | --- |
+| 5 | the captain's account is cut short by a sound; passengers called away to eat | nothing of the kind — the chapter ends with the captain's comparison of contemporary ships with the earlier ones. Also corrected "nearest centre" → "nearest stability", added the "amber" detail and the Saint Venoma comparison |
+| 8 | "do not judge by the form"; a slug has no share in the cosmic purpose | Hassein asks about the "slugs"; Beelzebub establishes that he lived among the beings and made friends with many, and that the Earth had not even cooled when they settled on Mars |
+| 10 | "most people have no single I but a crowd of small ones" | that sentence is **nowhere in the Tales**. The chapter is the second descent, the fear that Objective Reason would make the beings destroy themselves on principle, Angel Looisos, the third descent under Sevohtartra, the teskooano on Mars, "dianosk"/"ornakra", and the raven-beings of Saturn and Harharkh |
+| 11 | "the belief that everything is material" | a comic digression: the solemn council, the "old fossils", the Holy Synod, and the anathema (coffin nails, soap pastry, a wife's tongue three times its length) |
+| 12 | "the pattern that was set"; periodic destruction as a law | the writer who decides to write his own gospel because of the rate of exchange of pounds and dollars, and the anathema that made him famous — "just roses, roses" |
+| 13 | being-duty = "conscious labour and intentional suffering" | the chapter's being-duty is **"being-partkdolgduty"**. Also: Smith and Brown are not "learned men"; "self-calming" is called their inner evil god; the blame is placed *nowhere near* the Kundabuffer |
+| 14 | dark perspectives; nature shortens lives | the beings began with the same presence and duration as all other keschapmartnian beings; changes began when Atlantis entered within the planet; radiations went from bad to worse; the crystallized properties are egoism, self-love, vanity, pride, conceit, credulity, **suggestibility** — "the most terrible"; and Beelzebub announces his six descents |
+| 35 | "the change of course / why it happens / the lesson" | a scene: the captain asks about diverting to Purgatory before passing through **Khalmiani**; Beelzebub adds a stop on **Deskaldino** to see the great **Saroonoorishan**; the route lies through **Salzmanino**, transforming **zilnotrago** for the trogoautoegocratic process |
+| 36 | a character sketch of Germans | Beelzebub sets Hassein a **problem** instead of lecturing: deduce why these beings always sing the same self-composed, untranslatable song on a spree. Plus the "thousand-tongued hydra" of languages and the grammatical rule that puts the negation after the affirmation — "I want this *nicht*" |
+
+After the rewrite the triage reports **no chapter below 30%**. The rewritten
+ones now score 87–97%.
+
+### The triage method, and its limits
+
+The word-overlap score is a *detector of wrongness*, not a proof of
+rightness. A card can score well and still be an inference rather than a
+report of the text; a good interpretive card can score badly. Every chapter
+flagged below 30% was therefore read in full against the PDF before being
+touched. Chapters scoring 45% and above have **not** been read in full — they
+are listed as open below.
+
+## `Meetings with Remarkable Men` — verified against the user's PDF
+
+The user also supplied `Gurdjieff-Meetings-with-Remarkable-Men.pdf` (305
+pages, ~655,000 characters). Checked:
+
+- **Structure matches.** The PDF's section headings are Introduction, My
+  Father, My First Tutor, Bogachevsky, Mr. X or Captain Pogossian, Abram
+  Yelov, Prince Yuri Lubovedsky, Ekim Bey, Piotr Karpenko, Professor
+  Skridlov, The Material Question — the same eleven the app carries, in the
+  same order.
+- **Every name the app relies on occurs in the text**: Sarmoung (5×), Borsh
+  (11×), Kars (49×), Bogachevsky (28×), Evlissi (4×), Yelov (39×), Pogossian
+  (77×), Skridlov (35×), Karpenko (34×), Lubovedsky (21×), Ekim Bey (28×),
+  Adash (1×), kastonsilia (1×).
+- **The Sarmoung claim is confirmed in Gurdjieff's own words**: Sarmoung is
+  "the name of a famous esoteric school which, according to tradition, was
+  founded in Babylon as far back as 2500 B.C." The app's glossary and book
+  blurb said this on no independent evidence; it is now sourced.
+- **New material not yet in the app**: the book called **Merkhavat**; Father
+  **Telvant**; the Sarmoung **ernoi** near the town of **Siranoush**, which
+  migrated to the valley of **Izrumin**, three days' journey from **Nivssi**.
+
+## `Life Is Real Only Then, When "I Am"` — verified without a PDF
+
+No PDF of this book exists in the user's Drive, so this one was checked
+against published sources rather than a text.
+
+- **Structure matches**: Prologue, Introduction, First–Fifth Talk, and the
+  unfinished essay *The Outer and Inner World of Man* — eight sections, the
+  eight the app carries.
+- **"Thirteen conditions" is correct.** Gurdjieff proposed thirteen conditions
+  for membership of the new group, "divided into objective and subjective
+  categories", and invited members to commit under oath. The app's
+  `life.ts` says exactly this.
+- **"Three totalities" is correct**, and the app's summary of them is right.
+  The manuscript describes the psyche of mature individuals as three
+  functioning totalities, each formed at a different stage: the first develops
+  in childhood through external impressions and reflex reactions (to about
+  eleven for boys, seven for girls); the second forms from more intentional
+  external influences and develops to maturity; the third emerges after
+  maturity and, in those who evolve consciously, may persist for centuries.
+- **Also available and not yet used**: the three impulses (Can, Wish, and the
+  whole sensing of oneself); the three categories of initiates (Saints,
+  Learners, Sages); the three groups (Exoteric, Mesoteric, Esoteric); and the
+  claim, made in the book's own foreword, that the last page of *Beelzebub's
+  Tales* states the Third Series is for those selected as capable of
+  understanding it.
+
 ## Known open items
 
 1. ~~**Book division.**~~ **RESOLVED — no change needed.** The user's PDF
@@ -355,14 +437,18 @@ what *is* there is accurate.
    before ch. 40. The app's `part:` values (1–28 / 29–39 / 40–48) are correct.
    The earlier note about a 1–30 / 31–41 / 42–48 split was wrong and is
    withdrawn.
-2. **Unverified specifics** (not flagged as errors, but not confirmable from
-   the sources available in this session): the ch. 20 cards' details about the
-   doctrine ("God lived on a far island"); the ch. 19 "three groups … Tikliamish,
-   Maralpleicie and Gemchania"; the ch. 23 Beltzultassi/Belcultassi and
-   Teleoghinaras material (present in the chapter, not yet in the app); the
-   ch. 26–31 and 34–37 cards; the prose of `meetings.ts` and `life.ts`
-   ("thirteen conditions", "fourth exercise", the three totalities of the
-   psyche).
+2. **Chapters not yet read in full against the PDF.** The triage score clears
+   them of obvious fabrication but is not a reading. Still open:
+   **4, 6, 7, 15, 16, 19, 20, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 37, 38,
+   42, 43, 44, 45, 46, 47, 48.** Of these, 25, 28 and 33 score 33–36% and are
+   the most likely to be wrong in the way chapters 8, 11, 12, 13, 14, 35 and
+   36 were. The thinnest relative to their length — the biggest gaps in
+   coverage rather than accuracy — are **19, 24, 29, 30, 31, 34, 37, 38, 39,
+   40, 42, 43 and 48**.
+   Resolved since this list was first written: `meetings.ts` structure and
+   names, and the `life.ts` "thirteen conditions" and "three totalities"
+   claims (see the two sections above). The "fourth exercise" note was
+   mistaken — that phrase does not occur in `life.ts`.
 3. **Terms deliberately not added** for lack of a verified definition:
    Elekilpomagtistzen, Etzikolnianakhnian, Lav-Merz-Nokh, Mdnel-In,
    Harnel-Aoot, Alla-attapan, Ashhark, Gulgulian, Tchaftantouri, Heechtvori,
