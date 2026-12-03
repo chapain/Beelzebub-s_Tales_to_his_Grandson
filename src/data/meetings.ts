@@ -58,6 +58,50 @@ export const meetings: Chapter[] = [
         title: 'The two sparrows',
         summary: 'An anecdote in which the old sparrow compares the noise of the old vehicles with the smell of the new ones.',
       },
+      {
+        title: 'Asia and Europe',
+        summary: 'The comparison of the degree of development of feeling, and the difference in how an object is grasped.',
+      },
+      {
+        title: 'Journalism',
+        summary: 'A form of literature that offers nothing for the development of the mind and has become the fundamental evil.',
+      },
+      {
+        title: 'The sausages',
+        summary: 'A family poisoned by sausages recommended for days in the newspapers, and the firm that paid the reporters.',
+      },
+      {
+        title: 'The actress',
+        summary: 'Half a newspaper of ecstasies about a famous actress, and nothing corresponding to it in the slightest.',
+      },
+      {
+        title: 'The painter',
+        summary: 'Lofty panegyrics in a German newspaper, and a wedding postponed while simple Persian artisans put things right.',
+      },
+      {
+        title: 'The critic and the wife',
+        summary: 'A literary critic refused, dismissed, and then avenged by destroying a book — and a marriage lost.',
+      },
+      {
+        title: 'The music critic',
+        summary: 'A music critic who had never once in his life touched a musical instrument.',
+      },
+      {
+        title: 'Baku, the New Society',
+        summary: 'Three or four months attending the meetings of the New Society of Literati and Journalists, and the platform ritual.',
+      },
+      {
+        title: 'The conclusion, and the plan',
+        summary: 'The counsel to attain what is useful for others and pleasant for oneself, and the questions people always ask.',
+      },
+      {
+        title: 'A remarkable man',
+        summary: 'The definition offered, in place of the relative and subjective sense in which the phrase is usually understood.',
+      },
+      {
+        title: 'The end',
+        summary: 'The last line of the introduction, and the reason the chapter begins with the father.',
+      },
     ],
     cards: [
       {
@@ -239,6 +283,141 @@ export const meetings: Chapter[] = [
         theme: 11,
         idea: 'The meaning: “This tale, as is surely evident to you, refers to the old horse-drawn vehicles and to the present-day automobiles; and although these latter, as the old sparrow said, produce even more noise, rumblings, rattlings, and smell than the former, in spite of all this they have no significance whatever for the feeding of sparrows. ‘And without food, as you yourself will understand, it is difficult even for sparrows to bring forth a healthy posterity. ‘This anecdote seems to me an ideal illustration of what I wished to point out about the difference between contemporary civilization and the civilization of past epochs. ‘In the present civilization, as in former civilizations, literature exists for the purpose of the perfecting of humanity in general, but in this field also—as in everything else contemporary—there is nothing substantial for our essential aim. It is all exterior: all only, as in the tale of the old sparrow, noise, rattling, and a nauseous smell”',
         plain: 'The tale refers to the old horse-drawn vehicles and the present-day automobiles, which produce more noise and smell but have no significance whatever for the feeding of sparrows.',
+      },
+      {
+        theme: 12,
+        idea: 'The fact: “For any impartial man this viewpoint of mine can be conclusively confirmed by observing the difference between the degree of development of feeling in people who are born and spend their whole lives on the continent of Asia, and in people born and educated in the conditions of contemporary civilization on the continent of Europe. ‘It is a fact, noted by a great many people, that among all the present­ day inhabitants of the continent of Asia who, owing to geographical and other conditions, are isolated from the effects of modern civilization, feeling has reached a much higher level of development than among any of the inhabitants of Europe”',
+        plain: 'A fact noted by a great many people: among the inhabitants of Asia isolated from modern civilization, feeling has reached a much higher level of development than in Europe.',
+      },
+      {
+        theme: 12,
+        idea: 'The grasping: “A European’s understanding of an object observed by him is formed exclusively by means of an all-round, so to say, “mathematical informedness” about it, whereas most of the people of Asia grasp the essence of the object observed by them sometimes with their feelings alone and sometimes even solely by instinct”',
+        plain: 'A European’s understanding is formed exclusively by mathematical informedness, whereas most people of Asia grasp the essence sometimes with their feelings alone and sometimes solely by instinct.',
+      },
+      {
+        theme: 13,
+        idea: 'The new form: “The requirements of contemporary civilization have engendered yet another quite specific form of literature called journalism. ‘I cannot pass by in silence this new form of literature, since, aside from the fact that it offers nothing whatsoever for the development of the mind, it has, from my point of view, become the fundamental evil in the life of people today because of the poisonous influence it exerts on their mutual relations”',
+        plain: 'Journalism, which offers nothing whatsoever for the development of the mind and has become the fundamental evil in the life of people today because of its poisonous influence on mutual relations.',
+      },
+      {
+        theme: 13,
+        idea: 'The atrophy: “This form of literature has become very widespread in recent times because, according to my unshakeable conviction, it answers more completely than anything else to the weaknesses and demands which lead to the ever-increasing will-lessness of man. It thus accelerates in people the atrophy of even their last possibilities for acquiring those data which formerly still gave them a certain relative cognizance of their own individuality, which alone leads to what we call “remembering oneself”—that absolutely necessary factor in the process of self-perfecting”',
+        plain: 'It answers more completely than anything else to the weaknesses that lead to will-lessness, accelerating the atrophy of even the last possibilities for acquiring data about one’s own individuality.',
+      },
+      {
+        theme: 13,
+        idea: 'The separation: “Besides, owing to this unprincipled daily literature, the thinking function of people has come to be even further separated from their individuality; and thereby conscience, which was occasionally awakened in them, has now ceased to participate in this thinking of theirs. They are thus deprived of those factors which formerly gave people a more or less tolerable life”',
+        plain: 'The thinking function has come to be further separated from individuality, and conscience, which was occasionally awakened, has ceased to participate in the thinking.',
+      },
+      {
+        theme: 13,
+        idea: 'The unworthy properties: “To our common misfortune, this journalistic literature, which is becoming more widespread in the life of people year by year, weakens the already weakened mind of man still more by laying it open without resistance to all kinds of deceit and delusion, and leads it astray from relatively well-founded thinking, thus stimulating in people, instead of sane judgement, various unworthy properties, such as incredulity, indignation, fear, false shame, hypocrisy, pride and so on and so forth”',
+        plain: 'It weakens the already weakened mind by laying it open to deceit and delusion, stimulating incredulity, indignation, fear, false shame, hypocrisy and pride instead of sane judgement.',
+      },
+      {
+        theme: 14,
+        idea: 'The family: “In Teheran I had a certain close friend, an Armenian, who some time before his death had made me his executor. ‘He had a son, no longer young, who on account of his business lived with his numerous family in a large European city. ‘One sad evening after having eaten their supper, he and the members of his family all fell ill, and died before morning. As executor for the family, I was obliged to go to the place where this tragic event had occurred”',
+        plain: 'A close friend’s son, no longer young, and his whole family falling ill after supper and dying before morning.',
+      },
+      {
+        theme: 14,
+        idea: 'The articles: “I found out that just before this event the father of this unfortunate family had read long articles for several days in succession, in one of the various newspapers he received, about a butcher shop where, according to these articles, special sausages were made from genuine products in some particular way. ‘At the same time he kept coming across large advertisements of this new butcher shop in all the newspapers. ‘Finally all this so tempted him that, although neither he nor his family cared for sausages very much, as all of them had been raised in Armenia where sausages are not eaten, he went and bought some”',
+        plain: 'The father had read long articles for several days about a butcher shop where special sausages were made, kept meeting its advertisements, and finally bought some.',
+      },
+      {
+        theme: 15,
+        idea: 'The articles: “During one of my stays in Baku I myself, for several days in succession, read in the local newspapers obtained by my nephew lengthy articles, taking up nearly half the entire paper, which went into ecstasies about the marvels performed by some famous actress. ‘So much was written about her and in such a handsome way that even I, an old man, was, as is said, fired by it all, and one evening, putting off everything I had to do and changing my established evening regime, I went to the theatre to see this wonder”',
+        plain: 'Lengthy articles taking up nearly half the entire paper, going into ecstasies about the marvels performed by some famous actress, enough to fire an old man.',
+      },
+      {
+        theme: 15,
+        idea: 'The verdict: “And what do you think I saw? Something corresponding, even in the slightest, to what had been written about her in these articles which filled up half the paper? . . . Nothing of the sort. ‘I had seen, in my day, many representatives of this art, both the good and the bad, and without exaggeration I can say that for some time I had been considered a great authority on these matters. But even without taking into consideration my personal views on art in general, and speaking merely from an ordinary standpoint, I must confess that in all my life I had never seen anybody to compare with this celebrity for lack of talent and absence of even the most elementary notions of the principles of playing a role”',
+        plain: 'Nothing of the sort; in all his life he had never seen anybody to compare with this celebrity for lack of talent and absence of even the most elementary notions.',
+      },
+      {
+        theme: 16,
+        idea: 'The opinion: “In a widely circulated German newspaper I read, from time to time, lofty panegyrics glorifying a certain painter, and owing to these articles I formed the opinion that in contemporary art this painter was simply a phenomenon”',
+        plain: 'Lofty panegyrics glorifying a certain painter, enough to form the opinion that in contemporary art he was simply a phenomenon.',
+      },
+      {
+        theme: 16,
+        idea: 'The result: “The result of the work of this celebrity was that, firstly, the day of the wedding had to be postponed and, secondly, no little money had to be spent to bring everything back to its original state, so that simple Persian artisans might decorate, paint and embellish everything in a way more corresponding to genuine artistry”',
+        plain: 'The day of the wedding had to be postponed, and money had to be spent to bring everything back so that simple Persian artisans could decorate it.',
+      },
+      {
+        theme: 17,
+        idea: 'The couple: “One day, when I was living in the town of Khorasan, I met at the house of mutual acquaintances a young European couple and soon got to know them rather well. ‘They came to Khorasan several times, but each time only for a short stay”',
+        plain: 'A young European couple met at the house of mutual acquaintances, the husband collecting data on the effects of nicotine in various kinds of tobacco.',
+      },
+      {
+        theme: 17,
+        idea: 'The wife: “But since his young wife, obviously owing to her youth and inexperience as regards the necessity of preparing for what are called rainy days, had spent all their resources during these travels of theirs, she was compelled, in order to give her husband the possibility of finishing his book, to take employment as a typist in the office of a large publishing house”',
+        plain: 'Having spent all their resources during the travels, she was compelled to take employment as a typist in a large publishing house so that her husband could finish his book.',
+      },
+      {
+        theme: 17,
+        idea: 'The vengeance: “morality continued to triumph, there was nourished in this loathsome contemporary type, in proportion to the non-satisfaction of his lust, the desire for vengeance usual in such people; and by all sorts of intrigues he succeeded in getting her dismissed from her employment for no reason whatsoever”',
+        plain: 'Morality triumphing, the desire for vengeance was nourished in proportion to the non-satisfaction of his lust, and by intrigues he got her dismissed for no reason whatsoever.',
+      },
+      {
+        theme: 17,
+        idea: 'The end: “And so, thanks to one of these unconscionable representatives of this unprincipled literature, things came to such a pass that this honest worker and his beloved wife, having spent their last resources and not having even the wherewithal to buy bread, by mutual pact, hanged themselves”',
+        plain: 'A whole series of articles discredited the book so completely that it was a total failure, and the honest worker and his wife, having spent their last resources, hanged themselves.',
+      },
+      {
+        theme: 18,
+        idea: 'The critic: “I myself knew a music critic who had never once in his life touched a musical instrument, and therefore had no practical understanding of music: he did not even know what sound was in general, or the difference between the notes “do” and “re”',
+        plain: 'A music critic who had never once in his life touched a musical instrument, did not even know what sound was in general, or the difference between the notes ‘do’ and ‘re’.',
+      },
+      {
+        theme: 19,
+        idea: 'The society: “Once, when I had gone to Baku with the intention of staying all winter with my nephew, several young persons came to him and asked his permission for their “New Society of Literati and Journalists” to hold meetings in one of the large rooms on the ground floor of his house, in which he had originally intended to establish a restaurant. My nephew at once gave his consent, and from the next day on these young people assembled, chiefly in the evenings, for their, as they called them, general meetings and learned debates”',
+        plain: 'Several young persons asking permission for their ‘New Society of Literati and Journalists’ to hold meetings in a large room on the ground floor of his house.',
+      },
+      {
+        theme: 19,
+        idea: 'The types: “Most of them were still quite young, weak and effeminate, and the faces of some showed clearly that their parents must have been drunkards or had suffered from other passions through will-lessness, or that the possessors themselves of these faces had various bad habits concealed from others”',
+        plain: 'Most still quite young, weak and effeminate, with faces showing that their parents must have been drunkards or that they themselves had bad habits concealed from others.',
+      },
+      {
+        theme: 19,
+        idea: 'The poets: “Many of them, for some reason or other, are called poets. At the present time anywhere in Europe anyone who writes even a short piece of nonsense—of the order of Green roses Purple mimosas Divine are her poses Like hanging memories and so on—is awarded the appellation of poet by those around him; and some of them even engrave this title on their visiting-cards”',
+        plain: 'Anyone who writes even a short piece of nonsense anywhere in Europe is awarded the appellation of poet, and some even engrave this title on their visiting-cards.',
+      },
+      {
+        theme: 19,
+        idea: 'The esprit de corps: “Among these contemporary journalists and writers, esprit de corps is somehow highly developed, and they strongly support and immoderately extol one another on all occasions. ‘It seems to me that this feature of theirs is the chief cause of their spreading sphere of influence and of their false authority over the masses, and also of the unconscious and servile adulation with which the crowd bows down before these nullities, as with a clear conscience one can call them”',
+        plain: 'Esprit de corps highly developed, strongly supporting and immoderately extolling one another, and the chief cause of their false authority over the masses.',
+      },
+      {
+        theme: 20,
+        idea: 'The two halves: “As regards carrying out the first half of this very sensible counsel of our wise teacher, I have nothing to be concerned about, since the ideas I intend to introduce in this series will themselves abundantly fulfil it. But as regards what is pleasant for myself, this I wish to attain by giving to the pre-designated material a form of exposition which, from now on, will make my existence in some respects more bearable among the people who meet me”',
+        plain: 'The first half needs no concern since the ideas will themselves fulfil it; the second he wishes to attain by giving the material a form that makes his existence more bearable.',
+      },
+      {
+        theme: 20,
+        idea: 'The reputation: “In order that you may understand what I wish to convey by the expression ‘bearable existence’, it must be said that, after all my travels in those countries of the continents of Asia and Africa which for some reason or other in the last fifty years have come to interest many people, I have long been reputed to be a sorcerer and an expert in ‘questions of the beyond’. And in consequence of this, everyone who met me considered that he had the right to disturb me for the satisfaction of his idle curiosity concerning these questions of the beyond, or to compel me to relate something or other of my personal life or some incident of my travels. And no matter how tired I might be, I was obliged to answer something, as otherwise people became offended, and feeling ill­ disposed towards me, would always, whenever my name was mentioned, say something to harm my activities and belittle my significance”',
+        plain: 'Long reputed to be a sorcerer and an expert in ‘questions of the beyond’, so that everyone who met him felt entitled to disturb him for the satisfaction of idle curiosity.',
+      },
+      {
+        theme: 20,
+        idea: 'The plan: “That is why, in revising the material destined for this series, I have decided to present it in the form of separate independent tales, and to insert in them various ideas which can serve as answers to all the questions often put to me, so that if I should again have to deal with these shameless idlers, I may simply refer them to this or that chapter, whereby they can satisfy their automatic curiosity. And this, at the same time, will give me the possibility of conversing with some of them merely by the now of associations, as is habitual to them, and will also sometimes provide a necessary breathing-space for my active thinking which is inevitably required”',
+        plain: 'Deciding to present the material in the form of separate independent tales, so that he may simply refer idlers to this or that chapter.',
+      },
+      {
+        theme: 20,
+        idea: 'The questions: “Of the questions often put to me by people of various classes and different degrees of informedness’, the following, as I recall, recurred most frequently: What remarkable men have I met? What marvels have I seen in the East? Has man a soul and is it immortal? Is the will of man free? What is life, and why does suffering exist? Do I believe in the occult and spiritualistic sciences? What are hypnotism, magnetism, and telepathy? How did I become interested in these questions? What led me to my system, practised in the Institute bearing my name”',
+        plain: 'What remarkable men have I met, what marvels have I seen in the East, has man a soul and is it immortal, is the will of man free, what is life, and why does suffering exist.',
+      },
+      {
+        theme: 21,
+        idea: 'The definition: “From my point of view, he can be called a remarkable man who stands out from those around him by the resourcefulness of his mind, and who knows how to be restrained in the manifestations which proceed from his nature, at the same time conducting himself justly and tolerantly towards the weaknesses of others”',
+        plain: 'He can be called a remarkable man who stands out from those around him by the resourcefulness of his mind, knows how to be restrained, and conducts himself justly and tolerantly towards the weaknesses of others.',
+      },
+      {
+        theme: 22,
+        idea: 'The father: “Since the first such man I knew—whose influence left its trace on the whole of my life—was my father, I shall begin with him”',
+        plain: 'Since the first such man he knew, whose influence left its trace on the whole of his life, was his father, the chapter begins with him.',
       },
     ],
   },
