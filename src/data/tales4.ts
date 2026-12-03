@@ -3766,7 +3766,7 @@ export const tales4: Chapter[] = [
     ],
     cards: [
       {
-        theme: 0, idea: 'The chapter does not open with Beelzebub. It opens with Ahoon, who is listening “as attentively as his grandson Hassein.”', plain: 'Beelzebub notices, and teases him: “What’s this, old man! Are you really listening to me with as much interest as our Hassein?” Ahoon has been on the planet Earth; he saw everything Beelzebub is describing. Beelzebub tells him that sitting open-mouthed is not enough — “There is no getting out of it.”',
+        theme: 0, idea: 'The chapter does not open with Beelzebub. It opens with Ahoon, who is listening “as attentively as his grandson Hassein.”', plain: 'Ahoon has been on the planet Earth; he saw everything Beelzebub is describing. Beelzebub tells him that sitting open-mouthed is not enough.',
       },
       {
         theme: 0, idea: 'Ahoon’s own answer is modest, and funny: “After your subtly psychological tales about all these muddle-heads, what can I add with my stories?”', plain: 'Then he borrows Beelzebub’s style wholesale, down to “entire expressions,” and admits that their “foolish capers nearly always evoked the being-impulse of amazement in one or another of my spiritualized parts.”',
@@ -6975,7 +6975,7 @@ export const tales4: Chapter[] = [
         theme: 0, idea: 'The invention consisted in inducing a rapid change in what he calls the “extent of the filling of the blood vessels”, by a particular way of hindering the circulation in certain blood vessels.', plain: 'By this hindering he was able, even while the mechanized tempo of the blood circulation of their “waking state” was maintained, to bring about at the same time the functioning of their real consciousness — the one they call their “subconscious”.',
       },
       {
-        theme: 1, idea: 'The method still used on his planet — making the person they hypnotize gaze at a shining object — “does not work with all beings there. Far from it.”', plain: 'The reason is that even though fixing their gaze on a shining object may bring about a change in the “extent of the filling of the blood vessels”, the chief factor for this change must be their own intentional or automatic concentration of thought and feeling.',
+        theme: 1, idea: 'The method still used on his planet — making the person they hypnotize gaze at a shining object — “does not work with all beings there. Far from it.”', plain: 'The chief factor for this change must be their own intentional or automatic concentration of thought and feeling.',
       },
       {
         theme: 1, idea: 'And that concentration can only be obtained from an intense expectation, or from “faith”, or from the emotion of “fear of something about to happen”, or finally from the passions already inherent in their presence — “hate”, “love”, “sensuality”, “curiosity”.', plain: 'So in beings called “hysterical”, who have lost for a time if not forever the ability to concentrate their “thought” and “feeling”, it is impossible to bring about the change by this means, and hence impossible to induce the hypnotic state in them.',

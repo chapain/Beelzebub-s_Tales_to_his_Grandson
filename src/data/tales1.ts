@@ -4024,94 +4024,43 @@ export const tales1: Chapter[] = [
     ],
     cards: [
       {
-        theme: 0,
-        idea:
-          'When the captain had gone, Beelzebub glanced at his grandson and, noticing his unusual state, asked with concern and a shade of anxiety: “What is the matter, my dear boy? What are you thinking about so deeply?”',
-        plain:
-          'Looking up with eyes full of sorrow, Hassein answers: “I don’t know what is the matter with me, dear Grandfather, but your talk with the captain has brought me to some exceedingly melancholy thoughts. Things I never thought of before are now a-thinking in me.”',
+        theme: 0, idea: 'When the captain had gone, Beelzebub glanced at his grandson and, noticing his unusual state, asked with concern and a shade of anxiety: “What is the matter, my dear boy? What are you thinking about so deeply?”', plain: 'Looking up with eyes full of sorrow, Hassein answers: “I don’t know what is the matter with me, dear Grandfather, but your talk with the captain has brought me to some exceedingly melancholy thoughts. Things I never thought of before are now a-thinking in me.”',
       },
       {
-        theme: 0,
-        idea:
-          '“Thanks to your talk, it has gradually become clear to my consciousness that in the Universe of our Endlessness things have not always been as I now see and understand them.”',
-        plain:
-          '“Formerly I should never have allowed myself to imagine, even if the thought had come to me by association, that this ship we are flying on, for instance, has not always been just as it is now.”',
+        theme: 0, idea: '“Thanks to your talk, it has gradually become clear to my consciousness that in the Universe of our Endlessness things have not always been as I now see and understand them.”', plain: '“Formerly I should never have allowed myself to imagine, even if the thought had come to me by association, that this ship we are flying on, for instance, has not always been just as it is now.”',
       },
       {
-        theme: 1,
-        idea:
-          '“Only now have I come to understand clearly that everything we have and use today, all the contemporary amenities and everything necessary for our comfort and welfare, did not always exist, nor did they make their appearance so easily.”',
-        plain:
-          '“It seems that in the past certain beings must have labored hard and suffered very much for all this, and endured a great deal that perhaps they could have spared themselves. They labored and suffered solely that we might have these advantages today.”',
+        theme: 1, idea: '“Only now have I come to understand clearly that everything we have and use today, all the contemporary amenities and everything necessary for our comfort and welfare, did not always exist, nor did they make their appearance so easily.”', plain: '“It seems that in the past certain beings must have labored hard and suffered very much for all this, and endured a great deal that perhaps they could have spared themselves. They labored and suffered solely that we might have these advantages today.”',
       },
       {
-        theme: 1,
-        idea:
-          '“And all this, consciously or unconsciously, they did for us — beings quite unknown and entirely indifferent to them.”',
-        plain:
-          'This is the sharpest sentence in the chapter. The beings who suffered did not know who they were suffering for, and the ones benefiting are entirely indifferent. It happens constantly and nowhere is it acknowledged.',
+        theme: 1, idea: '“And all this, consciously or unconsciously, they did for us — beings quite unknown and entirely indifferent to them.”', plain: 'This is the sharpest sentence in the chapter. The beings who suffered did not know who they were suffering for, and the ones benefiting are entirely indifferent. It happens constantly and nowhere is it acknowledged.',
       },
       {
-        theme: 1,
-        idea:
-          '“And now not only do we not thank them, but we do not even know anything about them, and take it all as a matter of course, and neither ponder this question nor trouble ourselves in the slightest about it.”',
-        plain:
-          'Not gratitude that is missing. Knowledge. You cannot be grateful to people you do not know exist.',
+        theme: 1, idea: '“And now not only do we not thank them, but we do not even know anything about them, and take it all as a matter of course, and neither ponder this question nor trouble ourselves in the slightest about it.”', plain: 'Not gratitude that is missing. Knowledge. You cannot be grateful to people you do not know exist.',
       },
       {
-        theme: 1,
-        idea:
-          '“I, for instance, have already existed so many years in the Universe, yet the thought has never entered my head that perhaps there was a time when everything I see and have did not exist, and that everything was not born with me like my nose.”',
-        plain:
-          'That last comparison is the whole chapter in miniature. A nose you never think about. Everything else you were also never taught to think about.',
+        theme: 1, idea: '“I, for instance, have already existed so many years in the Universe, yet the thought has never entered my head that perhaps there was a time when everything I see and have did not exist, and that everything was not born with me like my nose.”', plain: 'That last comparison is the whole chapter in miniature. A nose you never think about. Everything else you were also never taught to think about.',
       },
       {
-        theme: 2,
-        idea:
-          '“The need has arisen in me to make clear to my Reason why I personally have these advantages, and what obligations I am under on their account. It is just because of this that there now arises in me a ‘process of remorse.’”',
-        plain:
-          'Having said this, Hassein bowed his head and became silent. He has named the feeling himself, in the book’s own term.',
+        theme: 2, idea: '“The need has arisen in me to make clear to my Reason why I personally have these advantages, and what obligations I am under on their account. It is just because of this that there now arises in me a ‘process of remorse.’”', plain: 'Having said this, Hassein bowed his head and became silent. He has named the feeling himself, in the book’s own term.',
       },
       {
-        theme: 3,
-        idea:
-          'Looking at him affectionately, Beelzebub advises him not to put such questions to himself yet. “Be patient. Only when you reach the corresponding period of your existence for becoming aware of such essence-questions, and reflect actively upon them, will you understand what you must do in return.”',
-        plain:
-          '“At your age, you are not yet obliged to pay for your existence.” The debt is real; the timing is not.',
+        theme: 3, idea: 'Looking at him affectionately, Beelzebub advises him not to put such questions to himself yet. “Be patient. Only when you reach the corresponding period of your existence for becoming aware of such essence-questions, and reflect actively upon them, will you understand what you must do in return.”', plain: '“At your age, you are not yet obliged to pay for your existence.” The debt is real; the timing is not.',
       },
       {
-        theme: 3,
-        idea:
-          '“This present period of your life is not given you for paying for your existence, but for preparing yourself for the future — for the obligations becoming to a responsible three-brained being.”',
-        plain:
-          '“So in the meantime, exist as you exist.” Preparation is not evasion. It is the only way the debt could ever be paid.',
+        theme: 3, idea: '“This present period of your life is not given you for paying for your existence, but for preparing yourself for the future — for the obligations becoming to a responsible three-brained being.”', plain: 'Preparation is not evasion. It is the only way the debt could ever be paid.',
       },
       {
-        theme: 4,
-        idea:
-          '“Only do not forget one thing: at your age, it is indispensable that every day when the sun rises, while watching the reflection of its splendor, you bring about a contact between your consciousness and the various unconscious parts of your common presence.”',
-        plain:
-          'This is the practice, and it is given precisely because he is too young for the question. A fixed time, a fixed object, and a contact to be made.',
+        theme: 4, idea: '“Only do not forget one thing: at your age, it is indispensable that every day when the sun rises, while watching the reflection of its splendor, you bring about a contact between your consciousness and the various unconscious parts of your common presence.”', plain: 'This is the practice, and it is given precisely because he is too young for the question. A fixed time, a fixed object, and a contact to be made.',
       },
       {
-        theme: 4,
-        idea:
-          '“Trying to make this state last, think and convince the unconscious parts — as if they were conscious — that if they hinder your general functioning in the process of ordinary existence, then in the period of your responsible age they will not only be unable to enjoy the good that is proper to them…”',
-        plain:
-          '“…but also your whole presence, of which they are a part, will not be capable of becoming a good servant of our Common Endless Creator, and will thus be unable to pay honorably for your arising and existence.”',
+        theme: 4, idea: '“Trying to make this state last, think and convince the unconscious parts — as if they were conscious — that if they hinder your general functioning in the process of ordinary existence, then in the period of your responsible age they will not only be unable to enjoy the good that is proper to them…”', plain: '“…but also your whole presence, of which they are a part, will not be capable of becoming a good servant of our Common Endless Creator, and will thus be unable to pay honorably for your arising and existence.”',
       },
       {
-        theme: 4,
-        idea:
-          'Note the phrase “as if they were conscious”. The unconscious parts are addressed as though they could understand — because the point is to make them capable of it.',
-        plain:
-          'And note what is at stake in the argument he is given: not virtue, but capacity. A part of you that hinders the whole cannot serve, and therefore cannot pay.',
+        theme: 4, idea: 'Note the phrase “as if they were conscious”. The unconscious parts are addressed as though they could understand — because the point is to make them capable of it.', plain: 'And note what is at stake in the argument he is given: not virtue, but capacity. A part of you that hinders the whole cannot serve, and therefore cannot pay.',
       },
       {
-        theme: 4,
-        idea: '“I repeat once more, dear boy, try in the meantime not to think of these questions: at your age it is still too early to think about them. Everything in its proper time!”',
-        plain:
-          'Then, because the captain is not coming back for quite a while: “Now ask me whatever you wish, and I will tell you.” The chapter ends with an open invitation — and the next chapters are what Hassein asks.',
+        theme: 4, idea: '“I repeat once more, dear boy, try in the meantime not to think of these questions: at your age it is still too early to think about them. Everything in its proper time!”', plain: 'The chapter ends with an open invitation and the next chapters are what Hassein asks.',
       },
     ],
   },

@@ -2058,7 +2058,7 @@ export const tales2: Chapter[] = [
     ],
     cards: [
       {
-        theme: 0, idea: 'Beelzebub’s stated purpose: “in order for you to have a more exact idea of the strange psyche of those three-brained beings who have taken your fancy … it is very necessary for you to have an accurate conception of how they calculate Time.”', plain: '“And of how the being-sensation in their presence of what is called the ‘process of the flow of Time’ has gradually changed and what it has become today.” Only then, he says, will Hassein be able to understand the events he has already described.',
+        theme: 0, idea: 'Beelzebub’s stated purpose: “in order for you to have a more exact idea of the strange psyche of those three-brained beings who have taken your fancy … it is very necessary for you to have an accurate conception of how they calculate Time.”', plain: 'Only then, he says, will Hassein be able to understand the events he has already described.',
       },
       {
         theme: 0, idea: 'In calculating Time the three-brained beings of that: “krentonalnian revolution”', plain: 'In calculating Time the three-brained beings of that planet take the “year” as the basic unit, just as we do.',
@@ -2151,7 +2151,7 @@ export const tales2: Chapter[] = [
         theme: 6, idea: 'Although in the beginning the reasons for the dwindling of the duration of their existence were not dependent on them, yet later the main grounds for all the sad results were — and are even more so today — the abnormal conditions of external ordinary being-existence established by them themselves.', plain: 'Owing to these conditions the duration of their existence has become shorter and shorter, so that now, compared with three-brained beings of other planets in the whole Universe, the difference is as great as between their own duration of existence and that of the infinitesimal beings in the drop of water.',
       },
       {
-        theme: 7, idea: '“Do you understand now, my boy, that even the Most Great Heropass, that is, Time, has been compelled to actualize an obvious absurdity in the presence of those unfortunate three-brained beings who arise and exist on the planet Earth?”', plain: '“In any case, thanks to all I have explained to you, you will be able to put yourself in the position and understand the although merciless yet always, and in everything, just Heropass.” Having uttered these words, Beelzebub became silent.',
+        theme: 7, idea: '“Do you understand now, my boy, that even the Most Great Heropass, that is, Time, has been compelled to actualize an obvious absurdity in the presence of those unfortunate three-brained beings who arise and exist on the planet Earth?”', plain: 'Having uttered these words, Beelzebub became silent.',
       },
       {
         theme: 7, idea: 'When he spoke again to his grandson it was with a deep sigh: “Ekh … my dear boy! Later, when I have told you more about the three-brained beings of that ill-fated planet Earth, you will understand it all for yourself and form your own opinion about everything.”', plain: 'Although the primary cause of the general chaos reigning on that ill-fated planet was certain “unforeseeingnesses” from Above on the part of various Sacred Individuals, nevertheless the chief cause of all the evils that followed is to be found in the abnormal conditions of ordinary being-existence they themselves gradually established, and continue to establish, down to the present time.',
