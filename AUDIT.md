@@ -1986,3 +1986,89 @@ reports no misplaced proper nouns, no non-verbatim quoted phrases and no numbers
 foreign to the chapter; `npm test` ALL PASS.
 
 Deck: **6,694 cards / 48 chapters**.
+
+## Round 17 — chapter 1, "The arousing of thought" (the last thin chapter)
+
+Chapter 1 was the final chapter still below the density floor (80,791 source
+characters against 23 cards). It is rebuilt in full: **26 themes / 462 cards**,
+460 of them carrying a verbatim quotation.
+
+### Themes (in chapter order)
+
+| # | Theme | Cards |
+|---|-------|-------|
+| 1 | The invocation, and drowning in his own thoughts | 19 |
+| 2 | The address to the reader, and a claimed honesty | 14 |
+| 3 | A new human disease, and the birth that caused it | 21 |
+| 4 | Which language to write in | 15 |
+| 5 | Every stick has two ends | 17 |
+| 6 | Greek, and the reason it cannot be used | 15 |
+| 7 | The law of associations, and two kinds of mentation | 18 |
+| 8 | The warning about the reader’s organs | 20 |
+| 9 | The Transcaucasian Kurd, and the red pepper | 20 |
+| 10 | The six coppers, and the bookseller’s principle | 18 |
+| 11 | Swearing by the English soul | 14 |
+| 12 | The two consciousnesses | 20 |
+| 13 | The grandmother’s injunction | 21 |
+| 14 | The pig pit, the requiem, and the braying of the donkey | 18 |
+| 15 | The ball, the hill, and the pastry | 15 |
+| 16 | The slobbering boy, and the fight on the roof | 21 |
+| 17 | The seven-pronged tooth | 20 |
+| 18 | The Russian merchant, and the postage | 20 |
+| 19 | The proverb is born, and Beelzebub is changed | 20 |
+| 20 | The change, and the scale Beelzebub chooses | 18 |
+| 21 | The heroes Beelzebub intends, and the choice of Beelzebub | 15 |
+| 22 | Greasing the palm | 14 |
+| 23 | The hornets’ nest, and the two souls | 15 |
+| 24 | Karapet of Tiflis, and the steam whistle | 14 |
+| 25 | The barber-surgeon, and the exclamation that solved it | 20 |
+| 26 | Karapet’s solution, and the signature | 20 |
+
+### Material recovered that earlier drafts had dropped
+
+- the Trinitarian invocation and the "drowning in my own thoughts" conceit;
+- the whole language decision — Russian, Armenian, French, Greek — and the
+  "every stick has two ends" proverb that settles it;
+- the law of associations and the mentation-by-form doctrine, with the four
+  determiners (locality, climate, time, environment);
+- the warning about the reader’s "perceptive as well as digestive organs";
+- the Transcaucasian Kurd and the six coppers, plus the bookseller’s "fish that
+  has swallowed the bait" principle;
+- the English-soul/sole pun and the complaint about degradation of language;
+- the two independent consciousnesses, "waking" and "subconscious";
+- all three psychic data: the grandmother’s "in life never do as others do",
+  the seven-pronged wisdom tooth and the chronic oozing socket, and the
+  Russian merchant’s "go the whole hog, including the postage";
+- the rooftop pigeon traps, the barber’s diagnosis, the six months’ unease;
+- the choice of Beelzebub as chief hero and the "greasing the palm" cunning;
+- Karapet of Tiflis, the steam whistle, the barber-surgeon’s dogs and the
+  "Oh, Hell! What a time to ring!" that solves it;
+- the closing list of names and the signature.
+
+### Tooling notes
+
+- `applyell.py` globbed `/tmp/c%d*.py`, which for chapter 1 (`/tmp/c01a.py`)
+  matched nothing and reported "applied 0 of 31". The glob now tries the plain
+  number, `n%100`, and the two-digit form, and all 31 ellipsis quotes were
+  expanded.
+- Two quotes were BAD for reasons `applyell.py` cannot solve and were fixed by
+  hand: the "either in Russian or in Armenian" sentence is interrupted in the
+  source by a footnote on Mullah Nasr Eddin, so the quote is split into two
+  spans with the interruption named; and "Then and then" was a misreading of
+  "There and then".
+- `chk.py` flagged four sentence-initial words and two figures in the
+  commentary: `Oozed`, `Trinitarian`, "chapter 26" and "chapter 46". All four
+  were rewritten rather than left to be explained later.
+- The `tales1.ts` header comment claimed "Nothing here is quoted from any
+  edition." That was true when the file held only paraphrase; chapters 1–5 now
+  quote, so the comment was corrected rather than left misleading.
+
+### Verification
+
+- `pcheck.py 1 /tmp/body1.ts` — 460 OK, 0 BAD, 0 unquoted, `bad theme list: []`.
+- `chk.py 1` — proper nouns: none; quoted phrases not verbatim: 0; numbers not
+  in chapter: none.
+- `npx tsc --noEmit -p tsconfig.json` — clean.
+- `npm test` — ALL PASS.
+- `cov.py` — 7,123 cards over 48 chapters; **every chapter is now at or under
+  the 1,052-characters-per-card floor**, so no chapter needs more cards.

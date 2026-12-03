@@ -1,10 +1,8 @@
 import type { Chapter } from '../types';
 
-/**
- * Original chapter guides for Beelzebub's Tales to His Grandson, chapters 1–7.
- * Every "idea" is a single sentence written for this reader; "plain" is its
- * paraphrase. Nothing here is quoted from any edition.
- */
+/** Chapter guides for Beelzebub's Tales to His Grandson, chapters 1–7.
+ * Chapters 1–5 quote their "idea" text verbatim from the source; the rest are
+ * paraphrased, with "plain" unpacking the idea in ordinary words. */
 export const tales1: Chapter[] = [
   {
     id: 'tales-1',
@@ -13,148 +11,2423 @@ export const tales1: Chapter[] = [
     label: 'Chapter 1',
     part: 'First Book',
     title: 'The Arousing of Thought',
-    gist: 'The author speaks in his own voice before the story starts: a warning rather than a preface, two kinds of mentation, two consciousnesses, and three sayings that between them explain how the whole book is built.',
+    gist: 'The author introduces himself, warns the reader about the two kinds of mentation and the two consciousnesses, and tells three childhood stories — a dead grandmother’s injunction, a knocked-out tooth, and a Russian merchant’s toast — that between them explain why he writes this way.',
     themes: [
       {
-        title: 'A warning instead of a preface',
-        summary: 'He opens as a novice author would, then immediately tells the reader what the book is going to do to them.',
+        title: 'The invocation, and drowning in his own thoughts',
+        summary: 'Beelzebub begins with a formula, and then confesses what he feels.',
       },
       {
-        title: 'Two kinds of mentation',
-        summary: 'Thinking in words versus thinking in form, and why the saying about the two ends of a stick decides which language he writes in.',
+        title: 'The address to the reader, and a claimed honesty',
+        summary: 'A warning that is also a confession, and a promise about the reader’s treasures.',
       },
       {
-        title: 'The Transcaucasian Kurd',
-        summary: 'A short story about a man who eats what is burning him, offered as the model for the method of the whole book.',
+        title: 'A new human disease, and the birth that caused it',
+        summary: 'An epidemic among writers, and an absurd cause assigned to Beelzebub’s own ignorance.',
       },
       {
-        title: 'Two consciousnesses',
-        summary: 'The waking consciousness he considers fictitious, and the subconscious he considers the real one that ought to be running a man.',
+        title: 'Which language to write in',
+        summary: 'Four languages considered, and three rejected on grounds that are not literary.',
       },
       {
-        title: 'Three data from the preparatory age',
-        summary: 'A grandmother’s injunction, a lost tooth, and a Moscow merchant’s complaint about postage — the three sayings that shaped his personality.',
+        title: 'Every stick has two ends',
+        summary: 'A proverb arrives uninvited, and it decides the question of language.',
       },
       {
-        title: 'The scale, the hero, and the signature',
-        summary: 'He sets the stage of the tale at the scale of the Universe, names Beelzebub as his chief hero, and signs with the names he has been called.',
+        title: 'Greek, and the reason it cannot be used',
+        summary: 'The native language, and a purely practical obstacle to writing in it.',
+      },
+      {
+        title: 'The law of associations, and two kinds of mentation',
+        summary: 'The chapter’s one piece of doctrine, and it arrives as an aside.',
+      },
+      {
+        title: 'The warning about the reader’s organs',
+        summary: 'Beelzebub tells the reader what his writings may do to him, and then excuses himself.',
+      },
+      {
+        title: 'The Transcaucasian Kurd, and the red pepper',
+        summary: 'A story that states the principle the whole book will run on.',
+      },
+      {
+        title: 'The six coppers, and the bookseller’s principle',
+        summary: 'The principle is named at last, and applied to the reader who has paid.',
+      },
+      {
+        title: 'Swearing by the English soul',
+        summary: 'A philological joke that carries a serious complaint about language.',
+      },
+      {
+        title: 'The two consciousnesses',
+        summary: 'The chapter’s second doctrine: what most people call consciousness is not it.',
+      },
+      {
+        title: 'The grandmother’s injunction',
+        summary: 'The first of the three data, given at a deathbed.',
+      },
+      {
+        title: 'The pig pit, the requiem, and the braying of the donkey',
+        summary: 'What the injunction produced in a child, and what the child could not explain.',
+      },
+      {
+        title: 'The ball, the hill, and the pastry',
+        summary: 'Three childhood games, and the same refusal in each.',
+      },
+      {
+        title: 'The slobbering boy, and the fight on the roof',
+        summary: 'A long speech about brains, delivered with a shower of saliva.',
+      },
+      {
+        title: 'The seven-pronged tooth',
+        summary: 'A lost tooth, a barber’s diagnosis, and a consequence that lasts a lifetime.',
+      },
+      {
+        title: 'The Russian merchant, and the postage',
+        summary: 'The third datum: a drunken sentence in a Moscow bookshop.',
+      },
+      {
+        title: 'The proverb is born, and Beelzebub is changed',
+        summary: 'A sentence spoken in a bookshop becomes a principle, and a principle becomes a man.',
+      },
+      {
+        title: 'The change, and the scale Beelzebub chooses',
+        summary: 'What the principle now compels, and why the subject must be the Universe.',
+      },
+      {
+        title: 'The heroes Beelzebub intends, and the choice of Beelzebub',
+        summary: 'What kind of character the book will have, and who the chief hero is.',
+      },
+      {
+        title: 'Greasing the palm',
+        summary: 'Beelzebub’s cunning, and three proverbs in support of it.',
+      },
+      {
+        title: 'The hornets’ nest, and the two souls',
+        summary: 'Beelzebub reads his own chapter aloud, and does not like what he finds.',
+      },
+      {
+        title: 'Karapet of Tiflis, and the steam whistle',
+        summary: 'A man who cursed the town every morning, and the reason he gave.',
+      },
+      {
+        title: 'The barber-surgeon, and the exclamation that solved it',
+        summary: 'Karapet’s six months of uneasiness, and the morning that solved it.',
+      },
+      {
+        title: 'Karapet’s solution, and the signature',
+        summary: 'The lesson of the whistle, and the last line of the book.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'He begins by putting his hand on his heart and pronouncing the old invocation aloud, as people do before starting anything new.',
-        plain: 'A small joke about ritual. Even a man setting out on a venture as strange as authorship says the words first, and expects them to make everything run “like a pianola”.',
+        idea: 'The first sentence: “AMONG ALL the convictions formed in my ’common presence’ during my responsible, peculiarly composed life, there is one unshakable conviction that people—whatever the degree of development of their understanding and whatever the form taken by the factors present in their individuality for engendering all kinds of ideals—always and everywhere on the Earth feel the imperative need, on beginning anything new, to pronounce aloud, or if not aloud at least mentally, that particular invocation understandable to even the most ignorant person”',
+        plain: 'An unshakable conviction, and an imperative need. The book opens on a habit common to everyone, and Beelzebub names it before he breaks it.',
       },
       {
         theme: 0,
-        idea: 'Instead of a preface he gives a warning: his writings will make all the “treasures” of the reader’s “quieting notions” disappear.',
-        plain: 'He is telling you in advance that the comfortable ideas you inherited — from your family or from your own work — will not survive this book. Not softened, not gradually: gone.',
+        idea: 'And the words: “’In the name of the Father and of the Son and of the Holy Ghost Amen.’”',
+        plain: 'The formula is quoted in full. Beelzebub opens a cosmological work with a Christian invocation, and does not explain it.',
       },
       {
         theme: 0,
-        idea: 'He confesses that he has never written a book, or even a letter, in which it was necessary to observe what is called “grammaticality”.',
-        plain: 'He is not pretending to be a man of letters. He says the rules of polite literary language simply do not apply to him, and he will write in plain everyday language instead.',
+        idea: 'And his own use: “That is why I now also, in setting forth on this venture quite new for me, namely authorship, begin by pronouncing this invocation”',
+        plain: 'Quite new for me, namely authorship. Beelzebub is beginning something he has never done, and he says so in the second paragraph.',
       },
       {
         theme: 0,
-        idea: 'He treats the sudden urge to write “instructive article” as a new disease of contemporary people.',
-        plain: 'His joke is that whole populations have come down with a compulsion to publish, and that he has caught it too — which is his excuse for being an amateur.',
+        idea: 'And the manner: “and pronounce it not only aloud but even very distinctly and, as the ancient Toulousites used to say, with a ’fully manifested intonation’”',
+        plain: 'The ancient Toulousites. Beelzebub cites an obscure local custom for a commonplace act, which is the book’s tone in miniature.',
+      },
+      {
+        theme: 0,
+        idea: 'And the limit: “of course only to the extent permitted by data already formed in my whole presence and thoroughly rooted in it for such a manifestation”',
+        plain: 'Only to the extent permitted. Even a joke is bounded by what has been formed in him, and Beelzebub says so.',
+      },
+      {
+        theme: 0,
+        idea: 'And the expectation: “I can now be quite at ease and should even, according to contemporary notions of ’religious morality,’ be completely assured that from now on everything in this new venture of mine will proceed, as is said, ’like a pianola.’”',
+        plain: 'Like a pianola. The irony is explicit: he has said the words, so everything should now run by itself.',
+      },
+      {
+        theme: 0,
+        idea: 'And the correction: “In any case, this is the way I have begun, and how the rest will go I can only say, as the blind man put it, ’we shall see.’”',
+        plain: 'We shall see. The formula does not work, and Beelzebub admits it in the same paragraph.',
+      },
+      {
+        theme: 0,
+        idea: 'And the hand on the heart: “First and foremost, I shall place my hand, moreover the right one, which—although at the moment it is slightly injured due to an accident that recently befell me—is nevertheless really my own”',
+        plain: 'Slightly injured by an accident. The accident is referenced from the first page, and the book will not explain it for many chapters.',
+      },
+      {
+        theme: 0,
+        idea: 'And the confession: “and frankly confess that I myself have not the slightest wish to write, but am constrained to do so by circumstances quite independent of me”',
+        plain: 'Not the slightest wish. The author of the book does not want to write it, and he says so at the outset.',
+      },
+      {
+        theme: 0,
+        idea: 'And the uncertainty: “though whether these circumstances arose accidentally or were created intentionally by extraneous forces I do not yet know”',
+        plain: 'Accidentally, or created intentionally. The question of intention is raised on page one, and it governs the whole work.',
+      },
+      {
+        theme: 0,
+        idea: 'And the command: “I only know that these circumstances bid me write not just some trifle for reading oneself to sleep, but thick and weighty tomes.”',
+        plain: 'Thick and weighty tomes, and not for reading oneself to sleep. Beelzebub announces the opposite of comfort, and announces it early.',
+      },
+      {
+        theme: 0,
+        idea: 'And the panic: “Oh, the devil! Will there indeed be repeated that strange and extremely unpleasant sensation it befell me to experience about three weeks ago”',
+        plain: 'Oh, the devil! Beelzebub’s narration breaks into exclamation, and the breaks are frequent in this chapter.',
+      },
+      {
+        theme: 0,
+        idea: 'And the name he gives it: “’the fear of drowning in the overflow of my own thoughts.’”',
+        plain: 'The fear of drowning in the overflow of my own thoughts. Beelzebub’s own diagnosis, and it is the subject of the book.',
+      },
+      {
+        theme: 0,
+        idea: 'And the escape he had: “To stop this disagreeable sensation I might still have had recourse to that maleficent property inherent in me, as in all contemporary people, which enables us, without experiencing any remorse of conscience whatever, to put off anything we wish to do ’till tomorrow’”',
+        plain: 'Till tomorrow. Beelzebub names the disease by its name in the first chapter, and gives it no explanation.',
+      },
+      {
+        theme: 0,
+        idea: 'And the reason it is no longer available: “I could have done this very easily because before beginning the actual writing there seemed to be plenty of time, but today this is no longer so and, cost what it may, ’even though I burst,’ I must begin.”',
+        plain: 'Cost what it may, and even though I burst. The postponement is over, and Beelzebub states the cost.',
+      },
+      {
+        theme: 0,
+        idea: 'And the discovery: “But begin with what? Hurrah!… Eureka! Almost all the books I have happened to read in my life have begun with a preface.”',
+        plain: 'Hurrah, Eureka. The solution is that every book begins with a preface, and Beelzebub announces it as a revelation.',
+      },
+      {
+        theme: 0,
+        idea: 'And the objection: “in my entire life, from the moment I began to distinguish a boy from a girl, I have always done everything, absolutely everything, not as it is done by other, like myself, biped destroyers of Nature’s good.”',
+        plain: 'Biped destroyers of Nature’s good. Beelzebub’s definition of the human species appears in his first chapter, and it is unflattering.',
+      },
+      {
+        theme: 0,
+        idea: 'And the conclusion: “Therefore I ought now, and am perhaps even bound on principle, to begin not as any other writer would. In any case, instead of the conventional preface I shall begin quite simply with a warning.”',
+        plain: 'Instead of a preface, a warning. The form of the book is decided in its first pages, and the decision is negative.',
+      },
+      {
+        theme: 0,
+        idea: 'And the justification: “Beginning with a warning will be most judicious on my part, if only because it will not contradict any of my principles, whether organic, psychic, or even ’willful’”',
+        plain: 'Organic, psychic, or willful. The three principles are named, and the warning contradicts none of them.',
       },
       {
         theme: 1,
-        idea: 'Unable to choose between Russian, Armenian, English or Greek, he settles the question with the old saying that “every stick has two ends”.',
-        plain: 'Every situation has a good side and a bad side. What serves one person serves the opposite of what serves another.',
+        idea: 'And the honesty: “At the same time it will be quite honest—honest, of course, in the objective sense”',
+        plain: 'In the objective sense. Beelzebub distinguishes his honesty from the ordinary kind, and the distinction is the book’s.',
       },
       {
         theme: 1,
-        idea: 'He draws the conclusion that whatever is convenient for the author will be its exact opposite for the reader.',
-        plain: 'His ease is your difficulty, and that is deliberate. He is not going to smooth the path for you.',
+        idea: 'And the expectation: “since I expect without the least doubt, as do all those who know me well, that owing to my writings there will entirely disappear in the majority of readers—immediately and not gradually, as sooner or later must occur to everyone—all the ’treasures’ they have acquired”',
+        plain: 'Entirely disappear, and immediately. Beelzebub expects the reader to lose everything at once, and he says immediately.',
       },
       {
         theme: 1,
-        idea: 'He states an axiom: man has two kinds of mentation — one by thought, expressed in words that always carry only a relative meaning.',
-        plain: 'Words point at things; they are not things. Any definition you are given is relative to the language and the moment in which it was given.',
+        idea: 'And the treasures: “either by inheritance or by their own labor, in the form of ’quieting notions’ that evoke only romantic images of their present lives or naive dreams about the future”',
+        plain: 'Quieting notions. The name Beelzebub gives to what the reader will lose, and it is the most economical phrase in the chapter.',
       },
       {
         theme: 1,
-        idea: 'The other kind he calls “mentation by form”, and says it belongs to all animals as well as to man.',
-        plain: 'It is a direct, wordless way of knowing. It is the kind of thinking that actually grasps an object instead of describing it.',
+        idea: 'And the convention: “Professional writers usually begin such introductions with an address to the reader full of all kinds of bombastic, magniloquent, and so to say ’honeyed’ and inflated phrases.”',
+        plain: 'Honeyed and inflated. Beelzebub describes the genre he is about to imitate badly.',
       },
       {
         theme: 1,
-        idea: 'Mentation by form is shaped by geographical locality, climate, time and the whole environment a person grew up in.',
-        plain: 'This is why the same word means different things in different places, and why two people can hear the same sentence and receive entirely different information.',
+        idea: 'And the intention: “In this alone I shall follow their example and also begin with an ’address to the reader,’ but I shall try not to make it as sugary as they usually do”',
+        plain: 'In this alone. Beelzebub states exactly how far he will conform, and the limit is one sentence long.',
+      },
+      {
+        theme: 1,
+        idea: 'And the purpose of the sugary version: “by which they titillate the sensibilities of the more or less normal reader.”',
+        plain: 'Titillate the sensibilities. The professional writer’s aim is stated, and Beelzebub’s opposite aim is implicit.',
+      },
+      {
+        theme: 1,
+        idea: 'And the address: “My dear, highly honored, strong-willed, and of course very patient Sirs, and my very dear, charming, and impartial Ladies”',
+        plain: 'Strong-willed, and very patient. Beelzebub’s flattery carries a diagnosis: the reader will need patience.',
+      },
+      {
+        theme: 1,
+        idea: 'And the correction: “forgive me, I have omitted the most important—my in no wise hysterical Ladies!”',
+        plain: 'In no wise hysterical. Beelzebub breaks off to correct himself, and the correction is the joke.',
+      },
+      {
+        theme: 1,
+        idea: 'And the first admission: “although, due to circumstances that have arisen in one of the later stages of my life, I am now going to write books, during my whole life I have never written a single book or ’instructive article,’ or even a letter in which it was necessary to observe what is called ’grammaticality’”',
+        plain: 'Never written a single book, or even a letter. Beelzebub’s inexperience is total, and he states it before the reader can notice it.',
+      },
+      {
+        theme: 1,
+        idea: 'And the consequence: “so that although I am about to become a ’professional writer’ I have no practice at all in the established rules and procedures or in what is called ’bon ton literary language’”',
+        plain: 'Bon ton literary language. The phrase will be repeated at every opportunity, and Beelzebub knows it.',
+      },
+      {
+        theme: 1,
+        idea: 'And the comparison: “to whose form of writing you are in all probability as much accustomed as to your own smell.”',
+        plain: 'As much accustomed as to your own smell. Beelzebub’s simile is coarse, and it is precise.',
+      },
+      {
+        theme: 1,
+        idea: 'And the comfort he offers: “what will be troublesome for you in all this is chiefly that in childhood there was implanted in you—and has now become perfectly harmonized with your general psyche—an excellently working automatism for perceiving all kinds of new impressions”',
+        plain: 'An excellently working automatism. Beelzebub compliments the reader’s perception, and the compliment is a trap.',
+      },
+      {
+        theme: 1,
+        idea: 'And the result of the automatism: “thanks to which ’blessing’ you have now, during your responsible life, no need to make any individual effort whatsoever.”',
+        plain: 'No need to make any individual effort. The blessing is the absence of effort, and Beelzebub calls it a blessing sarcastically.',
+      },
+      {
+        theme: 1,
+        idea: 'And the real centre: “I personally see the central point of my confession not in my lack of experience in the rules and procedures of writers, but in my ignorance of what I have called ’bon ton literary language,’ required in contemporary life not only of authors but even of all ordinary mortals.”',
+        plain: 'Required of all ordinary mortals. Beelzebub’s confession is about the reader’s language, not the writer’s craft.',
       },
       {
         theme: 2,
-        idea: 'He tells the story of a Transcaucasian Kurd who buys a beautifully arranged fruit in the market and carries it home.',
-        plain: 'On the road, sitting in the sun, he eats it — and discovers it is red pepper pods. Everything inside him begins to burn.',
+        idea: 'And the diagnosis: “And I am not disturbed, because in the life of contemporary people this lack of experience is in the order of things.”',
+        plain: 'In the order of things. Beelzebub’s inexperience is normal, and the normality is the complaint.',
       },
       {
         theme: 2,
-        idea: 'A fellow villager, reputed very clever, urges him to stop; the Kurd answers that for nothing on Earth will he stop.',
-        plain: 'The lesson is the stubbornness. Once a man has decided something is good, he will swallow it even while it is destroying him — and call it duty.',
+        idea: 'And the cause: “This new ’blessing’ arose and is flourishing everywhere on Earth thanks to an extraordinary disease”',
+        plain: 'An extraordinary disease. Beelzebub’s medical vocabulary is sarcastic throughout.',
       },
       {
         theme: 2,
-        idea: 'He announces that the “tzimmes”, or salt, of this story will be one of the basic principles of the new literary form he is inventing.',
-        plain: 'The book is built so that the sting arrives after the pain. You will recognize the method by feeling it, long before you can explain it.',
+        idea: 'And its duration: “which, for the last twenty or thirty years, for some reason or other, has afflicted all those persons”',
+        plain: 'Twenty or thirty years. Beelzebub dates the epidemic, and the date places the book.',
+      },
+      {
+        theme: 2,
+        idea: 'And its victims: “from among the three sexes who sleep with half-open eyes, and whose faces are fertile soil for the growth of every kind of pimple.”',
+        plain: 'The three sexes, and faces of fertile soil. Beelzebub’s caricature is deliberate, and it is not affectionate.',
+      },
+      {
+        theme: 2,
+        idea: 'And its symptom: “if the invalid is somewhat literate and his rent is paid for three months in advance, he, she, or it inevitably starts writing some ’instructive article,’ if not a whole book.”',
+        plain: 'His rent is paid for three months in advance. Beelzebub gives a criterion, and the criterion is financial security.',
+      },
+      {
+        theme: 2,
+        idea: 'And the pronoun: “he, she, or it”',
+        plain: 'He, she, or it. Beelzebub’s pronoun choice is the joke, and it is consistent with the three sexes.',
+      },
+      {
+        theme: 2,
+        idea: 'And the immunity: “Knowing all about this new human disease and its epidemic spread on Earth, I naturally have the right to assume that you have acquired ’immunity’ to it”',
+        plain: 'Immunity. Beelzebub assumes the reader is already infected, and calls the assumption immunity.',
+      },
+      {
+        theme: 2,
+        idea: 'And the concession: “and that you will therefore not be too indignant at my lack of experience in the rules and procedures of writers”',
+        plain: 'Not too indignant. Beelzebub asks for patience on the ground that the reader is also a victim.',
+      },
+      {
+        theme: 2,
+        idea: 'And the choice: “That is why I make the center of gravity of my warning my ignorance of ’bon ton literary language.’”',
+        plain: 'The centre of gravity of my warning. Beelzebub chooses which fault to confess, and the choice is rhetorical.',
+      },
+      {
+        theme: 2,
+        idea: 'And the shame: “I consider it necessary to say, with humble heart and cheeks flushed with shame”',
+        plain: 'Cheeks flushed with shame. Beelzebub performs shame, and the performance is visible.',
+      },
+      {
+        theme: 2,
+        idea: 'And the instruction: “although I too was taught this language in my childhood, and although some of my elders who prepared me for responsible life constantly forced me, without sparing any means of intimidation, to learn by rote the host of nuances”',
+        plain: 'Without sparing any means of intimidation. Beelzebub was taught, and the teaching failed.',
+      },
+      {
+        theme: 2,
+        idea: 'And the result: “yet unfortunately, of course for you, of all that I learned by rote nothing stuck, and nothing whatever has survived for my present activities as a writer.”',
+        plain: 'Of course for you. Beelzebub’s sympathy is inverted: the failure is the reader’s loss.',
+      },
+      {
+        theme: 2,
+        idea: 'And the exoneration: “And if nothing stuck, it was not through any fault of mine or of my former ’respected’ and ’nonrespected’ teachers”',
+        plain: 'Respected and nonrespected. Both adjectives in scare-quotes, and Beelzebub declines to choose between them.',
+      },
+      {
+        theme: 2,
+        idea: 'And the event: “This human labor was spent in vain owing to an unexpected and quite exceptional event that occurred at the moment of my appearance on God’s Earth”',
+        plain: 'At the moment of my appearance. Beelzebub’s excuse is dated to his birth, which is both funny and unfalsifiable.',
+      },
+      {
+        theme: 2,
+        idea: 'And the authority: “at which moment—as a certain well-known European occultist explained to me after very minute what are called ’psycho-physico-astrological’ investigations”',
+        plain: 'Psycho-physico-astrological. Beelzebub cites a pseudo-science by a hyphenated name, and the hyphens are his.',
+      },
+      {
+        theme: 2,
+        idea: 'And the first cause: “through the hole in the window pane made by our crazy lame goat, there poured vibrations of sound from an Edison phonograph in the neighbor’s house”',
+        plain: 'A crazy lame goat, and an Edison phonograph. Two irreconcilable details, offered as an explanation of a literary style.',
+      },
+      {
+        theme: 2,
+        idea: 'And the second: “while the midwife who delivered me had in her mouth a lozenge saturated with cocaine of German make, moreover not ersatz”',
+        plain: 'Not ersatz. Beelzebub insists on the quality of the cocaine, and the insistence is the joke.',
+      },
+      {
+        theme: 2,
+        idea: 'And the third: “which she was sucking to the sound of the music without the proper enjoyment.”',
+        plain: 'Without the proper enjoyment. The midwife’s distraction completes a threefold accident, and Beelzebub presents it seriously.',
+      },
+      {
+        theme: 2,
+        idea: 'And the second cause: “my present situation also came about because later on in my preparatory and adult life— as, I must confess, I myself surmised after long reflection based on the method of the German professor Herr Stumpfsinnschmausen—I always, both instinctively and automatically, and sometimes even consciously, that is, on principle, avoided using this language”',
+        plain: 'Instinctively, automatically, and on principle. Three modes of avoidance, and the third is the one that matters.',
+      },
+      {
+        theme: 2,
+        idea: 'And the method: “as, I must confess, I myself surmised after long reflection based on the method of the German professor Herr Stumpfsinnschmausen”',
+        plain: 'Herr Stumpfsinnschmausen. Beelzebub invents a German scholar’s name to discredit a method of reflection.',
+      },
+      {
+        theme: 2,
+        idea: 'And the promise: “And I manifested myself thus in regard to this trifle, perhaps not such a trifle, thanks to three data formed in my entirety during my preparatory age”',
+        plain: 'Three data. Beelzebub announces the chapter’s structure: three formative data, to be told later.',
       },
       {
         theme: 3,
-        idea: 'He says that in the presence of every man, whatever his heredity or education, two independent consciousnesses are formed.',
-        plain: 'They have almost nothing in common. The one you call “I” is not the whole of you, and there is a second one you never consult.',
+        idea: 'And the fact: “I, who have in recent years been considered by many people a rather good teacher of temple dances, have today become a professional writer”',
+        plain: 'A teacher of temple dances. Beelzebub’s profession is stated in the middle of his first chapter, as an aside.',
       },
       {
         theme: 3,
-        idea: 'He calls the waking consciousness — which most people mistake for the real one — the fictitious consciousness.',
-        plain: 'The awareness you trust is the false one. The part people call the subconscious is, in his opinion, the real human consciousness.',
+        idea: 'And the resolve: “and will of course write a great deal—as it has been proper to me since childhood whenever I do anything to do a great deal of it”',
+        plain: 'Proper to me since childhood. Beelzebub explains his excess by a habit, not by a purpose.',
       },
       {
         theme: 3,
-        idea: 'He says he will therefore arrange his ideas in a deliberate sequence so that they pass from the first consciousness into the second.',
-        plain: 'He is not trying to win your arguments. He is trying to get the ideas past your arguments and into you, where they can actually do something.',
+        idea: 'And the consequence: “I shall be obliged to write all I have thought out in the plain, simple everyday language established by life, without any ’literary manipulations’ or ’grammatical wiseacrings.’”',
+        plain: 'The plain, simple everyday language established by life. Beelzebub’s programme, stated once and then tested.',
+      },
+      {
+        theme: 3,
+        idea: 'And the new problem: “But the pot is not yet full!… I have still not decided the most important question of all— in which language to write.”',
+        plain: 'The pot is not yet full. Beelzebub’s own idiom signals that another difficulty is coming.',
+      },
+      {
+        theme: 3,
+        idea: 'And the verdict on Russian: “Although I have begun to write in Russian, nevertheless in that language, as the wisest of the wise, Mullah Nasr Eddin, would say, ’you cannot go far.’”',
+        plain: 'You cannot go far. Mullah Nasr Eddin is quoted against Russian, and Beelzebub uses him as a court of appeal.',
+      },
+      {
+        theme: 3,
+        idea: 'And the concession: “The Russian language is very good—it cannot be denied. I even like it, but only for swapping anecdotes and for referring to someone’s parentage.”',
+        plain: 'Referring to someone’s parentage. Beelzebub likes the language and limits its use to abuse.',
+      },
+      {
+        theme: 3,
+        idea: 'And the comparison: “The Russian language is like the English, which is also very good, but only for discussing in ’smoking rooms,’ while settled in an easy chair with legs stretched out on another one”',
+        plain: 'Legs stretched out on another one. The English language is confined to the posture of comfort.',
+      },
+      {
+        theme: 3,
+        idea: 'And the topics: “the topic of ’Australian frozen meat’ or, perhaps, the ’Indian question.’”',
+        plain: 'Australian frozen meat, and the Indian question. Two imperial subjects, and Beelzebub names them as small talk.',
+      },
+      {
+        theme: 3,
+        idea: 'And the image: “Both these languages are like the dish known in Moscow as ’solianka,’ into which goes anything and everything except you and me—in fact, everything you wish, even the after-dinner ’cheshma’ of Scheherazade.”',
+        plain: 'Solianka. A soup with everything in it except the two of us, and Beelzebub excludes himself from his own metaphor.',
+      },
+      {
+        theme: 3,
+        idea: 'And the fluency: “owing to all kinds of conditions accidentally, or perhaps not accidentally, formed in my youth, I have had to learn, very seriously and of course always with self-compulsion, to speak, read, and write a great many languages”',
+        plain: 'Accidentally, or perhaps not accidentally. The hedge returns, and with it the question of intention.',
+      },
+      {
+        theme: 3,
+        idea: 'And the claim: “if in following this profession unexpectedly forced on me by fate I decided not to take advantage of the ’automatism’ acquired by practice, I could perhaps write in any one of them.”',
+        plain: 'Perhaps. Beelzebub’s confidence is qualified even about his own fluency.',
+      },
+      {
+        theme: 3,
+        idea: 'And the choice: “I would have to write either in” — the sentence is interrupted in the source by a footnote on Mullah Nasr Eddin — “Russian or in Armenian, because during the last two or three decades the circumstances of my life have been such that I have had to use just these two languages”',
+        plain: 'Russian or Armenian. The choice is reduced to the two languages he has practised.',
+      },
+      {
+        theme: 3,
+        idea: 'And the reason: “and consequently have had more practice in them.”',
+        plain: 'More practice. Practice, not suitability, decides the language of the book.',
+      },
+      {
+        theme: 3,
+        idea: 'And the torment: “Even in a case like this, one of the aspects of my peculiar psyche, unusual for a normal man, has already begun to torment the whole of me.”',
+        plain: 'Torment the whole of me. Beelzebub’s peculiarity is that he cannot make a trivial choice trivially.',
+      },
+      {
+        theme: 3,
+        idea: 'And its source: “derived from a property implanted in childhood in my peculiar psyche, with a lot of rubbish unnecessary for contemporary life, that automatically compels the whole of me always and in everything to act only according to popular wisdom.”',
+        plain: 'Implanted in childhood, with a lot of rubbish. Beelzebub’s sayings come from a property implanted in him, and he calls the rest rubbish.',
       },
       {
         theme: 4,
-        idea: 'The first datum came from his grandmother, who told him: in life, never do as others do.',
-        plain: '“Either do nothing — just go to school — or do something nobody else does.” He says this became the chief directing lever of his entire life.',
+        idea: 'And the arrival: “there has just slipped uninvited into my brain, which is constructed unsuccessfully to the point of mockery, that saying of popular wisdom”',
+        plain: 'Slipped uninvited. Beelzebub’s brain is badly constructed, and the proverbs arrive whether he wants them or not.',
       },
       {
         theme: 4,
-        idea: 'The second datum came from a tooth knocked out by some ragamuffin, and left him with an unaccountable striving to learn the real causes of every “actual fact”.',
-        plain: 'A childhood injury turned into a lifelong refusal to accept an explanation just because it was given.',
+        idea: 'And the saying: “which existed in very ancient times and which has come down to our day in the following words: ’Every stick has two ends.’”',
+        plain: 'Every stick has two ends. The proverb that will govern the choice of language.',
       },
       {
         theme: 4,
-        idea: 'The third came from a Russian merchant in Moscow who was charged sixty kopecks for a book marked at forty-five, the extra being postage.',
-        plain: '“If you go on a spree, then go the whole hog, including the postage.” He took the drunkard’s remark to be an all-universal principle of living.',
+        idea: 'And the exegesis: “all the ideas contained in this saying are based on the truth, recognized by people for centuries, that every phenomenon in the life of man is due to two causes of opposite character”',
+        plain: 'Two causes of opposite character. Beelzebub unpacks the proverb into a law of causation.',
       },
       {
         theme: 4,
-        idea: 'He says that putting this third principle into practice is the reason the book has the form it has.',
-        plain: 'Once he had the principle, he applied it completely — including the parts that are inconvenient, expensive and unreadable.',
+        idea: 'And the consequence: “and divides into two exactly opposite results, which in their turn become the cause of new phenomena”',
+        plain: 'Become the cause of new phenomena. The two-ended stick generates a chain, and Beelzebub states it as a law.',
+      },
+      {
+        theme: 4,
+        idea: 'And the first example: “if ’something’ obtained from two opposing causes produces light, then this ’something’ must also inevitably produce the opposite phenomenon, that is, darkness”',
+        plain: 'Light, and inevitably darkness. The example is cosmic, and it is the first appearance of the law of Three in the book.',
+      },
+      {
+        theme: 4,
+        idea: 'And the second: “if a factor engenders an impulse of palpable satisfaction in the organism of a living creature, it likewise inevitably engenders dissatisfaction, of course also palpable”',
+        plain: 'Palpable satisfaction, and palpable dissatisfaction. The second example is bodily, and Beelzebub insists on palpable twice.',
+      },
+      {
+        theme: 4,
+        idea: 'And the scope: “and so on and so forth, always and in everything.”',
+        plain: 'Always and in everything. Beelzebub’s universality claim, stated in the first chapter.',
+      },
+      {
+        theme: 4,
+        idea: 'And the application: “if I take advantage of the mentioned automatism acquired by me through long practice, it will of course be very good for me personally, but according to this saying, for the reader it will be just the opposite”',
+        plain: 'Good for me, opposite for the reader. The proverb converts a literary choice into a moral problem.',
+      },
+      {
+        theme: 4,
+        idea: 'And the joke: “and what the opposite of good is, even every nonpossessor of hemorrhoids can easily understand.”',
+        plain: 'Every nonpossessor of hemorrhoids. Beelzebub’s humour is bodily, and it is constant.',
+      },
+      {
+        theme: 4,
+        idea: 'And the conclusion: “In short, if I exercise my prerogative and take the good end of the stick, the bad end will inevitably fall ’on the reader’s head.’”',
+        plain: 'The bad end will fall on the reader’s head. Beelzebub states the dilemma without resolving it.',
+      },
+      {
+        theme: 4,
+        idea: 'And the first obstacle: “in Russian it is impossible to express the so to say niceties of philosophical questions, which I intend to touch upon in my writings rather fully”',
+        plain: 'The niceties of philosophical questions. Russian is ruled out on grounds of precision.',
+      },
+      {
+        theme: 4,
+        idea: 'And the second: “whereas, although it is possible to do so in Armenian, this language, to the misfortune of all contemporary Armenians, has now become quite impractical for expressing contemporary notions.”',
+        plain: 'To the misfortune of all contemporary Armenians. Beelzebub blames the language’s users, not the language.',
+      },
+      {
+        theme: 4,
+        idea: 'And the consolation: “In order to assuage the bitterness of my inner hurt owing to this, I must say that in my early youth, when I became interested in philological questions and was deeply absorbed in them, I preferred the Armenian language to all the others I then spoke, even including my native tongue”',
+        plain: 'Even including my native tongue. Beelzebub preferred Armenian to Greek, and he says so without qualification.',
+      },
+      {
+        theme: 4,
+        idea: 'And the reason: “This language was my favorite at that time chiefly because it had its own character and had nothing in common with the neighboring or kindred languages”',
+        plain: 'Nothing in common with the neighboring languages. Originality is the criterion, and it is Beelzebub’s criterion everywhere.',
+      },
+      {
+        theme: 4,
+        idea: 'And the correspondence: “All its ’tonalities,’ as the learned philologists say, were peculiar to it alone and, as I understood even then, it corresponded perfectly to the psyche of the people of that nation.”',
+        plain: 'Corresponded perfectly to the psyche of the people. Language and national psyche matched, in Beelzebub’s early judgement.',
+      },
+      {
+        theme: 4,
+        idea: 'And the change: “But during the last thirty or forty years I have witnessed such a change in this language that although it has not completely lost the originality and independence it had possessed since the remote past, it has now become a sort of ’clownish potpourri of languages”',
+        plain: 'A clownish potpourri of languages. Beelzebub’s verdict on linguistic mixing, and it is not warm.',
+      },
+      {
+        theme: 4,
+        idea: 'And the sound: “whose consonances, falling on the ear of a more or less attentive and conscious listener, sound like a collection of Turkish, Persian, French, Kurdish, and Russian tones, mixed with other ’indigestible’ and inarticulate noises.”',
+        plain: 'Five languages and inarticulate noises. Beelzebub lists them, and the list is a complaint about the modern world.',
       },
       {
         theme: 5,
-        idea: 'He announces that he will not take as his theme the events which have occurred, or are occurring, on Earth.',
-        plain: 'Instead he takes the whole Universe as his scale of events, so that human affairs can be seen from a distance they are never seen from at home.',
+        idea: 'And the native tongue: “Almost the same might be said about my native language, Greek, which I spoke in childhood, and the taste of whose ’automatic associative power’ I still retain.”',
+        plain: 'Automatic associative power. Beelzebub retains the taste of Greek, and the phrase is technical.',
       },
       {
         theme: 5,
-        idea: 'His chief hero is an individual presented before our inner eyes by this same Mr. Beelzebub.',
-        plain: 'The narrator is not the author. It is a being from another planet, and everything that follows is filtered through his particular way of seeing.',
+        idea: 'And the capability: “I could, I dare say, express anything I wish in it even now”',
+        plain: 'Express anything I wish. Beelzebub’s command of Greek is intact, and that is what makes the refusal interesting.',
       },
       {
         theme: 5,
-        idea: 'He predicts the hostility his own introduction will provoke, and describes the sensations it produced in him while writing.',
-        plain: 'An intense itching along the spine and colic in the solar plexus — he can feel the resistance before the reader has even started.',
+        idea: 'And the obstacle: “but it is impossible for me to employ it here for the simple and rather comical reason that someone must transcribe my writings and translate them into other languages.”',
+        plain: 'Someone must transcribe. The obstacle is transcription, and Beelzebub calls the reason comical.',
       },
       {
         theme: 5,
-        idea: 'He relieves the anticipation by telling of Karapet of Tiflis, and then signs with the list of names he has been called.',
-        plain: '“Tatakh” in childhood, “Darky” in early youth, the “Black Greek”, the “Tiger of Turkestan”, and now simply a teacher of dancing.',
+        idea: 'And the certainty: “even the best expert in modern Greek would understand simply nothing of what I would write in the tongue I assimilated in childhood”',
+        plain: 'Simply nothing. The gap between ancient and modern Greek is total in Beelzebub’s estimate.',
+      },
+      {
+        theme: 5,
+        idea: 'And the cause: “because during the last thirty or forty years my dear ’compatriots,’ inflamed with the desire to be at all costs like the representatives of contemporary civilization even in their conversation”',
+        plain: 'At all costs. Beelzebub’s contempt is for the effort of imitation, and the phrase is at all costs.',
+      },
+      {
+        theme: 5,
+        idea: 'And the parallel: “have treated my dear native language just as the Armenians, anxious to become Russian ’intelligentsia,’ have treated theirs.”',
+        plain: 'The Armenians, and the Russian intelligentsia. Two peoples, one behaviour, and Beelzebub pairs them.',
+      },
+      {
+        theme: 5,
+        idea: 'And the comparison: “The Greek language whose spirit and essence were transmitted to me by heredity and the language now spoken by contemporary Greeks are as much alike as, according to the expression of Mullah Nasr Eddin, ’a nail is like a requiem.’”',
+        plain: 'A nail is like a requiem. Mullah Nasr Eddin’s fourth gloss in the chapter, and the most absurd.',
+      },
+      {
+        theme: 5,
+        idea: 'And the question: “So what is now to be done? Ah me! Never mind, esteemed buyer of my wiseacrings.”',
+        plain: 'Ah me, and never mind. Beelzebub’s comic resignation, and it recurs at every impasse.',
+      },
+      {
+        theme: 5,
+        idea: 'And the resource: “As long as there is plenty of French armagnac and Khaizarian ’bastourma,’ I shall find a way even out of this tight corner. I am an old hand at this.”',
+        plain: 'Armagnac and bastourma. Two provisions, and Beelzebub claims experience of tight corners.',
+      },
+      {
+        theme: 5,
+        idea: 'And the habit: “In life, I have so often gotten into difficult situations and out of them that this has become almost a matter of habit with me.”',
+        plain: 'Almost a matter of habit. Beelzebub’s resourcefulness is itself a habit, which is the book’s central idea in miniature.',
+      },
+      {
+        theme: 5,
+        idea: 'And the decision: “Meanwhile, I shall write partly in Russian and partly in Armenian”',
+        plain: 'Partly in Russian and partly in Armenian. The solution is a mixture, and Beelzebub arrives at it by exhaustion.',
+      },
+      {
+        theme: 5,
+        idea: 'And the reason: “all the more since among those people always hanging around me there are several who know how to get along more or less easily in both these languages”',
+        plain: 'More or less easily. Beelzebub’s assistants are competent only approximately, and he says so.',
+      },
+      {
+        theme: 5,
+        idea: 'And the hope: “and I somehow entertain the hope that they will be able to transcribe and translate them fairly well for me.”',
+        plain: 'Fairly well. Beelzebub’s confidence in his translators is qualified twice.',
+      },
+      {
+        theme: 5,
+        idea: 'And the repetition: “In any case I repeat, and repeat so that you may remember it well—not as you are in the habit of ’remembering’ other things”',
+        plain: 'Not as you are in the habit of remembering. Beelzebub distrusts the reader’s memory, and says so before repeating himself.',
+      },
+      {
+        theme: 5,
+        idea: 'And the pledge: “that no matter what language I use, I shall always and in everything avoid what I have called ’bon ton literary language.’”',
+        plain: 'Always and in everything. The pledge is unconditional, and it is the only promise Beelzebub makes in the chapter.',
+      },
+      {
+        theme: 6,
+        idea: 'And the introduction: “from my earliest childhood, that is to say, ever since the birth in me of the need to rob birds’ nests and to tease my friends’ sisters”',
+        plain: 'Rob birds’ nests, and tease friends’ sisters. Beelzebub dates his doctrine to ordinary boyish mischief.',
+      },
+      {
+        theme: 6,
+        idea: 'And the place: “there arose in my ’planetary body,’ as the ancient theosophists called it, and moreover—why I don’t know—chiefly in the right half”',
+        plain: 'Chiefly in the right half. Beelzebub locates a sensation in the right half of his body, and does not know why.',
+      },
+      {
+        theme: 6,
+        idea: 'And the formation: “an involuntary, instinctive sensation that up to the period of my life when I became a ’teacher of dancing’ was gradually formed into a definite feeling”',
+        plain: 'Gradually formed into a definite feeling. The sensation becomes a conviction over a whole career.',
+      },
+      {
+        theme: 6,
+        idea: 'And the conviction: “that these languages, or rather their ’grammars,’ are composed by people who with respect to knowledge of language are exactly like those biped animals whom the esteemed Mullah Nasr Eddin characterizes thus”',
+        plain: 'Grammars are composed by ignorant people. Beelzebub’s attack on philology is personal, and he says so.',
+      },
+      {
+        theme: 6,
+        idea: 'And the saying: “’All they can do is wrangle with pigs about the quality of oranges.’”',
+        plain: 'Wrangle with pigs about the quality of oranges. Mullah Nasr Eddin’s fifth gloss, and it is aimed at experts.',
+      },
+      {
+        theme: 6,
+        idea: 'And the cause: “People of this kind, who, due to rotten heredity and nauseating upbringing, on reaching a certain age have been turned into ’voracious moths’”',
+        plain: 'Rotten heredity and nauseating upbringing. Beelzebub gives two causes, and both are inherited or imposed.',
+      },
+      {
+        theme: 6,
+        idea: 'And the destruction: “destroying the good prepared and left for us by our ancestors and by time”',
+        plain: 'Prepared and left by our ancestors. Beelzebub’s conservatism is about what has been formed, not about tradition.',
+      },
+      {
+        theme: 6,
+        idea: 'And the fact they ignore: “have not the slightest notion and have never even heard of the blatantly obvious fact that during preparatory age there is acquired in the brain functioning of every creature, and thus of man also, a definite property”',
+        plain: 'Acquired during preparatory age. The property is formed early, and the earliness is the point.',
+      },
+      {
+        theme: 6,
+        idea: 'And the law: “whose automatic manifestations proceed according to a certain law that the ancient Korkolans called the ’law of associations’”',
+        plain: 'The law of associations, called by the ancient Korkolans. Beelzebub attributes the law to a people nobody has heard of.',
+      },
+      {
+        theme: 6,
+        idea: 'And the scope: “and that the process of mentation of every creature, especially man, flows exclusively in accordance with this law.”',
+        plain: 'Exclusively. The word exclusive admits no exception, and Beelzebub uses it for mentation itself.',
+      },
+      {
+        theme: 6,
+        idea: 'And the obsession: “Since I have happened to touch upon a question that has recently become almost an ’obsession’ of mine, namely, the process of human mentation”',
+        plain: 'Almost an obsession. Beelzebub admits that the subject possesses him, and the admission is rare.',
+      },
+      {
+        theme: 6,
+        idea: 'And the permission: “I consider it possible, without waiting for the place in my writings I had designated for the elucidation of this question, to speak at least a little in this first chapter”',
+        plain: 'Without waiting for the designated place. Beelzebub breaks his own plan, and admits the breach.',
+      },
+      {
+        theme: 6,
+        idea: 'And the two kinds: “man has two kinds of mentation: one kind, mentation by thought, expressed by words always possessing a relative meaning, and another kind, proper to all animals as well as to man, which I would call ’mentation by form.’”',
+        plain: 'Mentation by thought, and mentation by form. The distinction is the chapter’s doctrine, and it is stated in one sentence.',
+      },
+      {
+        theme: 6,
+        idea: 'And the priority: “’mentation by form’—through which, by the way, the exact meaning of all writing should be perceived and then assimilated after conscious confrontation with information previously acquired”',
+        plain: 'The exact meaning of all writing should be perceived by form. Beelzebub’s theory of reading is stated in a parenthesis.',
+      },
+      {
+        theme: 6,
+        idea: 'And its determination: “The second kind of mentation, that is, ’mentation by form’—through which, by the way, the exact meaning of all writing should be perceived and then assimilated after conscious confrontation with information previously acquired—is determined in people by the conditions of geographical locality, climate, time, and in general the whole environment in which they have arisen”',
+        plain: 'Locality, climate, time, and environment. Four determiners, and none of them is the individual’s choice.',
+      },
+      {
+        theme: 6,
+        idea: 'And the consequence: “Thus, in the brains of people of different races living in different geographical localities under different conditions, there arise in regard to one and the same thing or idea quite different independent forms”',
+        plain: 'Quite different independent forms. One thing, many forms, and the difference is not errour but formation.',
+      },
+      {
+        theme: 6,
+        idea: 'And the mechanism: “which during the flow of associations evoke in their being a definite sensation giving rise to a definite picturing, and this picturing is expressed by some word or other that serves only for its outer subjective expression.”',
+        plain: 'The word serves only for outer subjective expression. Beelzebub reduces words to labels on private pictures.',
+      },
+      {
+        theme: 6,
+        idea: 'And the result: “That is why each word for the same thing or idea almost always acquires for people of different geographical localities and races a quite specific and entirely different so to say ’inner content.’”',
+        plain: 'Entirely different inner content. The chapter’s claim about language, and it is the reason for the warning to come.',
+      },
+      {
+        theme: 7,
+        idea: 'And the elaboration: “if in the ’presence’ of a man who has arisen and grown up in a given locality a certain ’form’ has been fixed as a result of specific local influences and impressions, this ’form’ evokes in him by association the sensation of a definite ’inner content’”',
+        plain: 'Form, sensation, content. The chain is causal, and Beelzebub gives it in order.',
+      },
+      {
+        theme: 7,
+        idea: 'And the hearer: “but the hearer of that word—in whose being, owing to the different conditions of his arising and growth, a form with a different ’inner content’ has been fixed for the given word—will always perceive and infallibly understand that word in quite another sense.”',
+        plain: 'Infallibly understand in quite another sense. Misunderstanding is infallible, and Beelzebub’s word choice is the joke.',
+      },
+      {
+        theme: 7,
+        idea: 'And the method: “This fact, by the way, can be clearly established by attentive and impartial observation during an exchange of opinions between persons belonging to different races”',
+        plain: 'Attentive and impartial observation. Beelzebub appeals to observation, and the appeal is genuine.',
+      },
+      {
+        theme: 7,
+        idea: 'And the advice: “I advise you to reflect seriously before you embark on reading my further expositions, and only then to undertake it”',
+        plain: 'Reflect seriously, and only then. Beelzebub’s advice is to think before reading, which inverts every other author’s.',
+      },
+      {
+        theme: 7,
+        idea: 'And the fear: “Otherwise, I am afraid that your hearing and other perceptive as well as digestive organs may be so thoroughly automatized to the ’literary language of the intelligentsia’ prevailing at the present time on Earth”',
+        plain: 'Perceptive as well as digestive organs. Beelzebub includes digestion in reading, and the inclusion is deliberate.',
+      },
+      {
+        theme: 7,
+        idea: 'And the consequence: “that these writings of mine might affect you very, very cacophonously”',
+        plain: 'Very, very cacophonously. Beelzebub repeats the intensifier, and the repetition is deliberate.',
+      },
+      {
+        theme: 7,
+        idea: 'And the loss: “and thereby you might lose… do you know what?… your appetite for your favorite dish, and that special psychic feature of yours which particularly ’titillates your vitals’ on catching sight of your neighbor, the brunette.”',
+        plain: 'The brunette. Beelzebub’s warning ends on a coarse note, and the coarseness is intentional.',
+      },
+      {
+        theme: 7,
+        idea: 'And the conviction: “That my language, or rather the form of my mentation, can produce such an effect I am, thanks to repeated past experiences, as much convinced with my whole being as a ’thoroughbred donkey’ is convinced of the rightness and justice of his obstinacy”',
+        plain: 'A thoroughbred donkey. Beelzebub compares his conviction to obstinacy, and the comparison is exact.',
+      },
+      {
+        theme: 7,
+        idea: 'And the relief: “Now that I have warned you of what is most important, I am tranquil about all that will follow.”',
+        plain: 'I am tranquil. Beelzebub’s peace of mind consists in having shifted the blame.',
+      },
+      {
+        theme: 7,
+        idea: 'And the allocation: “For if any misunderstanding should arise on account of my writings, you alone will be to blame”',
+        plain: 'You alone will be to blame. The warning is a transfer of responsibility, and Beelzebub states it plainly.',
+      },
+      {
+        theme: 7,
+        idea: 'And the simile: “and my conscience will be as clear as for instance… ex-Kaiser Wilhelm’s.”',
+        plain: 'Ex-Kaiser Wilhelm. Beelzebub’s contemporary reference dates the text precisely, and the joke is at the Kaiser’s expense.',
+      },
+      {
+        theme: 7,
+        idea: 'And the suspicion: “In all probability you are now thinking that I am a young man with an ’auspicious exterior’ and, as some express it, ’suspicious interior’”',
+        plain: 'Auspicious exterior, suspicious interior. Beelzebub anticipates the reader’s judgement of him, and quotes it.',
+      },
+      {
+        theme: 7,
+        idea: 'And the denial: “and that, as a novice at writing, I am deliberately trying to be eccentric in the hope of becoming famous and thereby rich. If you really think so, you are very, very mistaken.”',
+        plain: 'Very, very mistaken. Beelzebub denies the motive that every eccentric author is assumed to have.',
+      },
+      {
+        theme: 7,
+        idea: 'And the first proof: “First of all, I am not young. I have already lived so much that, as is said, I have not only been ’through the mill’ but ’through all the grindstones’”',
+        plain: 'Through all the grindstones. Beelzebub’s age is stated in an image of machinery, and the image is wearisome.',
+      },
+      {
+        theme: 7,
+        idea: 'And the second: “I am not writing in order to make a career for myself, or to ’plant myself firmly on my own feet’ by means of this profession”',
+        plain: 'Not for a career. Beelzebub’s motive is stated negatively, and the negation is the whole of it.',
+      },
+      {
+        theme: 7,
+        idea: 'And the opinion of the profession: “which, I must add, in my opinion provides for those who practice it many openings to become candidates direct for Hell”',
+        plain: 'Candidates direct for Hell. Beelzebub’s judgement of writers is severe, and it is delivered in the first chapter.',
+      },
+      {
+        theme: 7,
+        idea: 'And the reason: “because, knowing nothing whatever themselves, they write all kinds of ’claptrap’ and, thus automatically acquiring authority, they develop year by year one of the chief factors for the weakening of the psyche of people”',
+        plain: 'Knowing nothing, and acquiring authority. Beelzebub’s charge against his own profession is that authority follows ignorance automatically.',
+      },
+      {
+        theme: 7,
+        idea: 'And the addition: “already sufficiently weakened without this.”',
+        plain: 'Sufficiently weakened without this. Beelzebub assumes the reader is already exhausted, and says so.',
+      },
+      {
+        theme: 7,
+        idea: 'And the personal note: “thanks to all forces high and low and, if you like, even right and left, I have established it long ago, and have long been standing on ’firm feet’”',
+        plain: 'High and low, and right and left. Beelzebub’s politics are a joke about political directions, and the joke is his.',
+      },
+      {
+        theme: 7,
+        idea: 'And the boast: “I am certain moreover that their strength will suffice for many more years, to the dismay of all my past, present, and future enemies.”',
+        plain: 'Past, present, and future enemies. Beelzebub claims enemies in all three tenses, and the claim is comic and serious at once.',
+      },
+      {
+        theme: 8,
+        idea: 'And the proposal: “I think I might as well tell you about an idea that has only just arisen in my madcap brain, which is specially to request the printer to whom I shall entrust my first book to print this initial chapter of my writings in such a way that anybody can read it without cutting the pages of the book itself”',
+        plain: 'Without cutting the pages. The proposal is practical, and it reveals Beelzebub’s theory of the reader.',
+      },
+      {
+        theme: 8,
+        idea: 'And the reason: “whereupon, on learning that it is not written in the usual manner, that is, to help produce in the mind of the reader, very smoothly and easily, exciting images and lulling reveries, he may if he wishes, without wasting words with the bookseller, return it and get his money back, money perhaps earned by the sweat of his brow”',
+        plain: 'Earned by the sweat of his brow. Beelzebub’s respect for the reader’s money is real, and it is the story’s moral.',
+      },
+      {
+        theme: 8,
+        idea: 'And the precedent: “because I have just remembered the story of what happened to a certain Trans-caucasian Kurd, a story I heard in my early youth”',
+        plain: 'Heard in my early youth. Beelzebub’s authorities are usually memories of ordinary people.',
+      },
+      {
+        theme: 8,
+        idea: 'And the tenderness: “which in later years, whenever I recalled it in similar cases, aroused in me an enduring and inextinguishable impulse of tenderness”',
+        plain: 'Enduring and inextinguishable tenderness. Beelzebub’s sentiment is about a man eating peppers, and he means it.',
+      },
+      {
+        theme: 8,
+        idea: 'And the use: “I have already decided to make the ’salt’ or, as contemporary ’pure-blooded’ Jewish businessmen would say, the ’tzimmes’ of this story one of the basic principles of that new literary form”',
+        plain: 'Salt, or tzimmes. Beelzebub gives the point of the story in two words from two languages.',
+      },
+      {
+        theme: 8,
+        idea: 'And the setting out: “This Transcaucasian Kurd once set out from his village on some business or other to town, and there in the market he saw in a fruit stall a handsomely arranged display of all kinds of fruit.”',
+        plain: 'A handsomely arranged display. The Kurd’s trouble begins with appearance, and Beelzebub says so first.',
+      },
+      {
+        theme: 8,
+        idea: 'And the attraction: “In this display he noticed one particular fruit, very beautiful in both color and form, and its appearance so took his fancy and he so longed to try it”',
+        plain: 'Beautiful in both color and form. Beelzebub’s phrase anticipates his own doctrine of mentation by form.',
+      },
+      {
+        theme: 8,
+        idea: 'And the sacrifice: “in spite of having scarcely any money he decided come what may to buy at least one of these gifts of Great Nature, and taste it.”',
+        plain: 'Come what may, and scarcely any money. The purchase is extravagant relative to the means, which is the story’s condition.',
+      },
+      {
+        theme: 8,
+        idea: 'And the question: “he entered the shop and, pointing with his horny finger at the fruit that had taken his fancy, asked the shopkeeper its price.”',
+        plain: 'A horny finger. Beelzebub’s detail establishes the Kurd’s poverty without stating it.',
+      },
+      {
+        theme: 8,
+        idea: 'And the price: “The shopkeeper replied that a pound of the fruit cost six coppers. Finding that the price was not at all high for what in his opinion was such beautiful fruit, our Kurd decided to buy a whole pound.”',
+        plain: 'Six coppers, and a whole pound. The price seemed low, so he bought more — which is the whole mechanism.',
+      },
+      {
+        theme: 8,
+        idea: 'And the walk: “Walking at sunset over the hills and dales, and willy-nilly perceiving the exterior aspect of those enchanting parts of the bosom of Great Nature, our Common Mother”',
+        plain: 'Our Common Mother. Beelzebub’s nature is maternal, and the phrase is affectionate where the rest is satirical.',
+      },
+      {
+        theme: 8,
+        idea: 'And the air: “involuntarily inhaling the pure air, uncontaminated by the usual exhalations of industrial towns”',
+        plain: 'The usual exhalations of industrial towns. Beelzebub’s contrast is rural air against city air, and it is simple.',
+      },
+      {
+        theme: 8,
+        idea: 'And the wish: “our Kurd quite naturally felt a sudden wish to gratify himself with some ordinary food also, so sitting down by the side of the road, he took some bread from his provision bag”',
+        plain: 'Ordinary food, and bread from a bag. The combination of the beautiful and the ordinary is what ruins him.',
+      },
+      {
+        theme: 8,
+        idea: 'And the horror: “But.… horror of horrors!… very soon everything inside him began to burn. Yet in spite of this he kept on eating.”',
+        plain: 'Everything inside him began to burn. Beelzebub’s melodrama is exact, and he does not interrupt it.',
+      },
+      {
+        theme: 8,
+        idea: 'And the reason he continued: “And this hapless biped creature of our planet kept on eating, thanks only to that particular human inherency I mentioned… the principle of which I have decided to use as the basis of the new literary form”',
+        plain: 'That particular human inherency. Beelzebub names the principle before he names it, which is his method throughout.',
+      },
+      {
+        theme: 8,
+        idea: 'And the promise: “You will, I am sure, soon grasp the sense and meaning of this—of course according to the degree of your comprehension—during the reading of any subsequent chapter”',
+        plain: 'According to the degree of your comprehension. Beelzebub makes the reader responsible for understanding, and says so.',
+      },
+      {
+        theme: 8,
+        idea: 'And the alternative: “or perhaps even at the end of this first chapter you will already ’smell’ something.”',
+        plain: 'You will already smell something. Beelzebub’s confidence that the reader will infer the principle is considerable.',
+      },
+      {
+        theme: 8,
+        idea: 'And the witness: “there came along the same road a fellow villager of his, reputed by those who knew him to be very clever and experienced”',
+        plain: 'Reputed very clever and experienced. The wise man of the village appears, and his advice is useless.',
+      },
+      {
+        theme: 8,
+        idea: 'And what he saw: “that the whole face of the Kurd was aflame and that his eyes were streaming with tears, and that in spite of this, as if intent upon the fulfillment of his most important duty, he was eating real ’red pepper pods’”',
+        plain: 'As if intent upon the fulfilment of his most important duty. Beelzebub’s description of compulsion, and it is exact.',
+      },
+      {
+        theme: 8,
+        idea: 'And the advice: “’What are you doing, you Jericho jackass? You’ll be burnt alive! Stop eating that barbarous stuff, so foreign to your nature.’”',
+        plain: 'A Jericho jackass. The clever man’s advice is insult plus warning, and it changes nothing.',
+      },
+      {
+        theme: 9,
+        idea: 'And the refusal: “But our Kurd replied: ’No, for nothing on Earth will I stop. Didn’t I pay my last six coppers for them? Even if my soul departs from my body, I will go on eating.’”',
+        plain: 'Didn’t I pay my last six coppers? The principle is stated by the man eating peppers, and Beelzebub lets him say it.',
+      },
+      {
+        theme: 9,
+        idea: 'And the perseverance: “Whereupon our resolute Kurd—it must of course be assumed that he was such—did not stop, but went on eating the red peppers.”',
+        plain: 'It must of course be assumed. Beelzebub’s aside questions the Kurd’s resolve, and the question is gentle.',
+      },
+      {
+        theme: 9,
+        idea: 'And the expectation: “After what you have just perceived, I hope there may already be arising in your mentation a corresponding association”',
+        plain: 'A corresponding association. Beelzebub invokes his own law of associations, and asks the reader to comply.',
+      },
+      {
+        theme: 9,
+        idea: 'And the result: “which should finally lead you, as sometimes happens with certain people, to what you call ’understanding’”',
+        plain: 'As sometimes happens with certain people. Beelzebub’s praise is heavily qualified, and the qualification is customary.',
+      },
+      {
+        theme: 9,
+        idea: 'And the principle: “if anybody pays money for something he is bound to use it to the end”',
+        plain: 'Bound to use it to the end. Beelzebub’s human inherency, stated in one clause, and it governs the book’s form.',
+      },
+      {
+        theme: 9,
+        idea: 'And the application: “you, my ’brother in appetite and in spirit,’ as they say—in the event of your being accustomed to reading books written exclusively in the ’language of the intelligentsia’—having already paid money for my writings”',
+        plain: 'Brother in appetite and in spirit. Beelzebub addresses the reader as a fellow appetitive being, and the phrase is his flattery.',
+      },
+      {
+        theme: 9,
+        idea: 'And the fear: “should not be compelled to read them through to the end at any cost, as our poor Transcaucasian Kurd was compelled to go on eating what he had fancied for its appearance alone”',
+        plain: 'Fancied for its appearance alone. Beelzebub compares his own book to a beautiful fruit that burns, and he means the comparison.',
+      },
+      {
+        theme: 9,
+        idea: 'And the name: “that not-to-be-joked-with, noble ’red pepper.’”',
+        plain: 'Noble red pepper. Beelzebub’s irony at its highest: the thing that ruins the Kurd is called noble.',
+      },
+      {
+        theme: 9,
+        idea: 'And the cause of the inherency: “which arises from data formed in the ’presence’ of contemporary man thanks to his frequenting the cinema and never missing an opportunity of looking into the left eye of persons of the other sex”',
+        plain: 'The cinema, and the left eye. Beelzebub traces a deep human property to two trivial habits, and the tracing is deliberate.',
+      },
+      {
+        theme: 9,
+        idea: 'And the proposal restated: “I wish to have this opening chapter of mine printed in the said manner, so that everyone can read it through without cutting the pages of the book itself.”',
+        plain: 'Without cutting the pages. The proposal returns, and Beelzebub repeats it because the repetition is the point.',
+      },
+      {
+        theme: 9,
+        idea: 'And the bookseller: “Otherwise the bookseller will, as is said, ’cavil,’ and behave without fail according to the basic principle of all booksellers”',
+        plain: 'The basic principle of all booksellers. Beelzebub generalises from one trade, and his generalisation is unkind.',
+      },
+      {
+        theme: 9,
+        idea: 'And the principle: “’You are more a fool than a fisherman if you let go the fish that has swallowed the bait’”',
+        plain: 'The fish that has swallowed the bait. Beelzebub’s bookseller is a fisherman, and the reader is the fish.',
+      },
+      {
+        theme: 9,
+        idea: 'And the consequence: “and will decline to take back a book whose pages have been cut. I have no doubt that this would happen”',
+        plain: 'I have no doubt. Beelzebub’s certainty about trade behaviour is absolute, and it is based on experience.',
+      },
+      {
+        theme: 9,
+        idea: 'And the experience: “My certainty about this lack of conscience on the part of booksellers comes from data formed in me during the period when I was a professional ’Indian fakir’”',
+        plain: 'A professional Indian fakir. Another profession appears, and Beelzebub lists them without ranking them.',
+      },
+      {
+        theme: 9,
+        idea: 'And the purpose: “in order to clarify a certain ’ultraphilosophical’ question, I had to become familiar with the associative process of the manifestation of the automatically constructed psyche in contemporary booksellers and their salesmen, when palming off books on their buyers.”',
+        plain: 'Palming off books on their buyers. Beelzebub studied booksellers as a subject, and the study was for a philosophical question.',
+      },
+      {
+        theme: 9,
+        idea: 'And the advice: “I cannot help repeating, or rather I cannot help warning you again and even insistently advising you, before beginning to cut the pages of this first book of mine, to read very attentively, even more than once, this first chapter”',
+        plain: 'Read very attentively, even more than once. The warning is repeated because the warning is the chapter’s function.',
+      },
+      {
+        theme: 9,
+        idea: 'And the wish: “there is nothing left for me but to wish you with all my ’genuine soul’ a very, very good ’appetite,’ and that you may ’digest’ everything you read”',
+        plain: 'A very, very good appetite. Beelzebub’s blessing on the reader is about digestion, and it is not conventional.',
+      },
+      {
+        theme: 9,
+        idea: 'And the health: “not only for your own health but for the health of all those near you.”',
+        plain: 'The health of all those near you. Beelzebub extends the benefit outward, and the extension is sincere.',
+      },
+      {
+        theme: 10,
+        idea: 'And the reason: “I said ’with my genuine soul’ because recently, living here in Europe, and frequently meeting people who on every appropriate and inappropriate occasion are fond of taking in vain sacred names that belong only to man’s inner life”',
+        plain: 'Taking in vain sacred names. Beelzebub’s complaint is about profanity, and it is stated as a observation of manners.',
+      },
+      {
+        theme: 10,
+        idea: 'And the practice: “that is to say, of swearing to no purpose”',
+        plain: 'Swearing to no purpose. Beelzebub’s objection is to purposelessness, not to swearing.',
+      },
+      {
+        theme: 10,
+        idea: 'And the rule he follows: “being, as I have already confessed, a follower—not only in theory, like contemporary people, but also in practice—of the sayings of popular wisdom established throughout the centuries”',
+        plain: 'Not only in theory, like contemporary people. Beelzebub’s jab at contemporaries is that they follow proverbs in theory only.',
+      },
+      {
+        theme: 10,
+        idea: 'And the proverb: “among which is one that corresponds to the present case and is expressed in the words: ’When you are in Rome do as the Romans do’”',
+        plain: 'When you are in Rome do as the Romans do. Beelzebub cites the proverb that licenses his own compromise.',
+      },
+      {
+        theme: 10,
+        idea: 'And the compromise: “in order not to be out of harmony with the custom established here in Europe of swearing in ordinary conversation, and at the same time to act according to the commandment enunciated by the holy lips of Saint Moses not to take the sacred names in vain”',
+        plain: 'Saint Moses, and the holy lips. Beelzebub resolves a theological difficulty by a pun, and the resolution is the joke.',
+      },
+      {
+        theme: 10,
+        idea: 'And the solution: “I decided to make use of one of the oddities of that freshly baked fashionable language called ’English,’ and each time the occasion requires it, to swear by my ’English soul.’”',
+        plain: 'Freshly baked fashionable language. Beelzebub’s contempt for English is expressed in an adjective of bread.',
+      },
+      {
+        theme: 10,
+        idea: 'And the point: “The point is that in this fashionable language the word for ’soul’ and the word for the bottom of the foot, also ’sole,’ are pronounced and even written almost alike.”',
+        plain: 'Soul and sole. Beelzebub’s pun is exact, and it is the reason the anecdote exists.',
+      },
+      {
+        theme: 10,
+        idea: 'And the indignation: “as for me, no matter how great my mental desire, my peculiar nature cannot avoid being indignant at this manifestation of people of contemporary civilization”',
+        plain: 'Cannot avoid being indignant. Beelzebub’s indignation is involuntary, and he presents it as a property of his nature.',
+      },
+      {
+        theme: 10,
+        idea: 'And the complaint: “whereby the very highest in man, particularly beloved by our Common Father Creator, can be named and often understood as that which is lowest and dirtiest in man.”',
+        plain: 'The highest named as the lowest. Beelzebub’s real point is about the degradation of language, and the pun is only the example.',
+      },
+      {
+        theme: 10,
+        idea: 'And the return: “Well, enough of ’philologizing.’ Let us return to the main task of this initial chapter”',
+        plain: 'Enough of philologizing. Beelzebub breaks off his own digression, and marks the break.',
+      },
+      {
+        theme: 10,
+        idea: 'And the chapter’s purpose: “intended, among other things, to stir up my drowsy thoughts as well as yours, and also to give the reader a warning.”',
+        plain: 'To stir up my drowsy thoughts as well as yours. Beelzebub includes himself in the awakening, and the inclusion matters.',
+      },
+      {
+        theme: 10,
+        idea: 'And the plan: “I have already composed in my head the plan and sequence of my intended expositions, but what form they will take on paper, speaking frankly, I do not yet know with my consciousness”',
+        plain: 'In my head, not on paper. Beelzebub distinguishes the plan from the writing, and the distinction is the book’s subject.',
+      },
+      {
+        theme: 10,
+        idea: 'And the subconscious: “but in my subconscious, I already definitely feel that on the whole they will take the form of something, so to say, ’hot’”',
+        plain: 'Something hot. Beelzebub’s forecast of his own book is thermal, and it is consistent with the red pepper.',
+      },
+      {
+        theme: 10,
+        idea: 'And the comparison: “and will act on the common presence of every reader just as the red pepper pods did on the poor Transcaucasian Kurd.”',
+        plain: 'Just as the red pepper pods did. Beelzebub states the analogy outright, and the story was never merely an anecdote.',
+      },
+      {
+        theme: 11,
+        idea: 'And the confession: “Now that you have become familiar with the story of our common countryman, the Transcaucasian Kurd, I consider it my duty to make a confession to you.”',
+        plain: 'Our common countryman. Beelzebub claims the Kurd as a compatriot, and the claim is warm.',
+      },
+      {
+        theme: 11,
+        idea: 'And the address: “I wish to inform your so-called ’pure waking consciousness’ of the fact”',
+        plain: 'So-called pure waking consciousness. Beelzebub’s scare-quotes carry the whole doctrine.',
+      },
+      {
+        theme: 11,
+        idea: 'And the method: “in the chapters following this warning, I shall expound my thoughts intentionally in such a sequence and with such logical confrontation”',
+        plain: 'Intentionally in such a sequence. The form of the book is a technique, and Beelzebub says intentional.',
+      },
+      {
+        theme: 11,
+        idea: 'And the aim: “that the essence of certain real ideas may pass automatically from this ’waking consciousness,’ which most people in their ignorance mistake for the real consciousness”',
+        plain: 'Mistake for the real consciousness. Beelzebub’s claim about most people is stated in the first chapter and never withdrawn.',
+      },
+      {
+        theme: 11,
+        idea: 'And the correction: “but which I affirm and experimentally prove is the fictitious one”',
+        plain: 'Affirm and experimentally prove. Beelzebub claims experiment, and the claim is his warrant.',
+      },
+      {
+        theme: 11,
+        idea: 'And the destination: “into what you call the ’subconscious’—which in my opinion ought to be the real human consciousness”',
+        plain: 'Ought to be the real human consciousness. Beelzebub inverts the ordinary valuation of the two, and says ought.',
+      },
+      {
+        theme: 11,
+        idea: 'And the mechanism: “in order that these concepts may mechanically bring about by themselves that transformation which in general should proceed in the common presence of a man”',
+        plain: 'Mechanically bring about by themselves. Beelzebub’s aim is that the reader’s work be done without effort.',
+      },
+      {
+        theme: 11,
+        idea: 'And the result: “and give him, by means of his own active mentation, the results proper to him as a man and not merely as a one- or two-brained animal”',
+        plain: 'Not merely as a one- or two-brained animal. Beelzebub’s standard for a human being is set in the first chapter.',
+      },
+      {
+        theme: 11,
+        idea: 'And the purpose: “so that this introductory chapter, intended as I have already said to awaken your consciousness, may fully justify its purpose”',
+        plain: 'To awaken your consciousness. Beelzebub states the chapter’s function, and the function is not information.',
+      },
+      {
+        theme: 11,
+        idea: 'And the reach: “reaching not only your, in my opinion, ’fictitious consciousness’ but also your real consciousness, that is to say, what you call your ’subconscious,’ may compel you for the first time to reflect actively”',
+        plain: 'Compel you for the first time to reflect actively. Beelzebub’s goal is compulsion to think, and the word is compel.',
+      },
+      {
+        theme: 11,
+        idea: 'And the first doctrine: “In the ’presence’ of every man, irrespective of his heredity and education, there are formed two independent consciousnesses, having almost nothing in common either in their functioning or in their manifestations.”',
+        plain: 'Two independent consciousnesses. Beelzebub’s central anthropological claim, and it is stated as irrespective of heredity and education.',
+      },
+      {
+        theme: 11,
+        idea: 'And the first: “One consciousness is formed from the perception of all kinds of mechanical impressions, arising accidentally or deliberately produced by others”',
+        plain: 'Mechanical impressions, accidental or deliberate. The first consciousness is fed from outside, and Beelzebub says so.',
+      },
+      {
+        theme: 11,
+        idea: 'And the words: “including almost all words, which are indeed only empty ’sounds’”',
+        plain: 'Almost all words are only empty sounds. Beelzebub’s verdict on speech, and it explains the whole book’s difficulty.',
+      },
+      {
+        theme: 11,
+        idea: 'And the second: “the other consciousness is formed partly from the ’previously fixed material results’ transmitted to a man by heredity, which have become blended with the corresponding parts of his common presence”',
+        plain: 'Material results transmitted by heredity. The second consciousness has inherited substance, not only impressions.',
+      },
+      {
+        theme: 11,
+        idea: 'And the addition: “and partly from his intentionally evoked associative confrontations of these ’materialized results’”',
+        plain: 'Intentionally evoked associative confrontations. The second consciousness is also built by the person’s own deliberate work.',
+      },
+      {
+        theme: 11,
+        idea: 'And the identification: “This second human consciousness, which in itself as well as in its manifestations is none other than what is called the ’subconscious’”',
+        plain: 'None other than what is called the subconscious. Beelzebub equates his second consciousness with the ordinary word.',
+      },
+      {
+        theme: 11,
+        idea: 'And the judgement: “and which is formed, as I have just said, from the ’materialized results’ of heredity and the confrontations produced by a man’s own intention, is the one that in my opinion—based on many years of experimental investigations carried out under exceptionally favorable conditions—should predominate in his common presence”',
+        plain: 'Should predominate. Beelzebub’s prescription is an inversion of the usual hierarchy, and it is his whole programme.',
+      },
+      {
+        theme: 11,
+        idea: 'And the warrant: “based on many years of experimental investigations carried out under exceptionally favorable conditions”',
+        plain: 'Exceptionally favorable conditions. Beelzebub qualifies his evidence, and the qualification is honest.',
+      },
+      {
+        theme: 11,
+        idea: 'And the doubt: “In view of this conviction of mine, which doubtless seems to you the fantasy of an afflicted mind”',
+        plain: 'The fantasy of an afflicted mind. Beelzebub anticipates the diagnosis he expects, and names it before the reader can.',
+      },
+      {
+        theme: 11,
+        idea: 'And the consequence: “I cannot now, as you yourself see, disregard this second consciousness, and am thus obliged by my essence to construct this first chapter of my writings, which should serve as a preface for all that follows, in such a way that it will reach and, in the manner required for my aim, ’ruffle’ the perceptions accumulated in both these consciousnesses of yours”',
+        plain: 'Ruffle the perceptions in both. Beelzebub’s design targets both consciousnesses, and the verb is ruffle.',
+      },
+      {
+        theme: 12,
+        idea: 'And the claim: “thanks to three definite and peculiar psychic data crystallized in my common presence during my preparatory age, I am really ’unique’ at so to say ’muddling and befuddling’ all the notions and convictions supposedly firmly fixed”',
+        plain: 'Unique at muddling and befuddling. Beelzebub claims uniqueness in the one respect the reader would least expect.',
+      },
+      {
+        theme: 12,
+        idea: 'And the observation: “Tut! Tut! Tut! I already sense that in your false—but according to you ’real’—consciousness there are beginning to be agitated, like horseflies, all kinds of data bequeathed to you by heredity”',
+        plain: 'Like horseflies. Beelzebub’s image for inherited data is an insect, and the image is exact about their nuisance.',
+      },
+      {
+        theme: 12,
+        idea: 'And the source: “from your ’uncle’ and ’mama’”',
+        plain: 'Uncle and mama. Beelzebub’s inheritance is domestic, and the domesticity is the point.',
+      },
+      {
+        theme: 12,
+        idea: 'And the effect: “the totality of which, always and in everything, engenders in you the really touching impulse of curiosity”',
+        plain: 'The really touching impulse of curiosity. Beelzebub’s sympathy for the reader’s curiosity is genuine, and he says touching.',
+      },
+      {
+        theme: 12,
+        idea: 'And the object: “in this instance, to find out as quickly as possible why I, a mere novice at writing, whose name has not even once been mentioned in the newspapers, have suddenly become unique.”',
+        plain: 'Never mentioned in the newspapers. Beelzebub measures fame by press coverage, and he has none of it.',
+      },
+      {
+        theme: 12,
+        idea: 'And the conversion: “I personally am very pleased to see this curiosity arise in you, even though only in your ’false’ consciousness”',
+        plain: 'Very pleased. Beelzebub welcomes an unworthy impulse, and his reason follows.',
+      },
+      {
+        theme: 12,
+        idea: 'And the reason: “as I know from experience that this impulse unworthy of man can sometimes change its nature and become a worthy impulse called the ’desire for knowledge’”',
+        plain: 'Unworthy of man, and can change its nature. Beelzebub’s optimism is about the convertibility of impulses, and it is the book’s hope.',
+      },
+      {
+        theme: 12,
+        idea: 'And the benefit: “which in its turn helps a contemporary man to perceive and even to understand more clearly the essence of any object on which his attention happens to be concentrated”',
+        plain: 'The essence of any object. The desire for knowledge clarifies perception, and Beelzebub states the mechanism.',
+      },
+      {
+        theme: 12,
+        idea: 'And the willingness: “therefore I am willing and even glad to satisfy this curiosity that has arisen in you. So listen, and try to justify and not disappoint my expectations”',
+        plain: 'Try to justify and not disappoint. Beelzebub sets the reader an expectation, and the expectation is a demand.',
+      },
+      {
+        theme: 12,
+        idea: 'And the introduction: “This original personality of mine, already ’sniffed out’ by certain Individuals from both choirs of the Judgment Seat Above whence Objective Justice proceeds”',
+        plain: 'Both choirs of the Judgment Seat. Beelzebub’s cosmology has two choirs, and the phrase is the first hint of it.',
+      },
+      {
+        theme: 12,
+        idea: 'And the limitation: “and also here on Earth by an as yet very limited number of people”',
+        plain: 'A very limited number. Beelzebub’s reputation on Earth is small, and he says as yet.',
+      },
+      {
+        theme: 12,
+        idea: 'And the structure: “is based, as I have already said, on three specific data formed in me at different times during my preparatory age.”',
+        plain: 'Formed at different times. Beelzebub dates the three data to different moments, which is why the chapter is a sequence.',
+      },
+      {
+        theme: 12,
+        idea: 'And the hierarchy: “The first of these three data, from the moment of its arising, became as it were the chief directing lever of my entire whole, while the other two became the ’vivifying sources’ for the nourishing and perfecting of the first”',
+        plain: 'Chief directing lever, and vivifying sources. The three data are ranked, and the ranking is structural.',
+      },
+      {
+        theme: 12,
+        idea: 'And the age: “This first datum arose in me when I was still, as is said, a ’chubby mite’”',
+        plain: 'A chubby mite. Beelzebub’s self-description as a child is affectionate and ridiculous at once.',
+      },
+      {
+        theme: 12,
+        idea: 'And the grandmother: “My dear, now deceased, grandmother was then still alive and was a hundred and some years old.”',
+        plain: 'A hundred and some years old. Beelzebub’s grandmother’s age is given, and it licenses the authority of her words.',
+      },
+      {
+        theme: 12,
+        idea: 'And the scene: “When my grandmother—may she attain the Kingdom of Heaven—was dying, my mother, as was then the custom, took me to her bedside”',
+        plain: 'As was then the custom. Beelzebub notes the custom, and the note is the only sentiment he allows here.',
+      },
+      {
+        theme: 12,
+        idea: 'And the gesture: “and, as I kissed her right hand, my dear grandmother placed her dying left hand on my head”',
+        plain: 'The right hand kissed, the left hand laid on the head. Beelzebub’s description is precise, and the precision is reverent.',
+      },
+      {
+        theme: 12,
+        idea: 'And the words: “’Eldest of my grandsons! Listen and always remember my strict injunction to you: In life never do as others do.’”',
+        plain: 'In life never do as others do. The injunction, and it is the principle of the whole book in one sentence.',
+      },
+      {
+        theme: 12,
+        idea: 'And the perplexity: “Having said this, she gazed at the bridge of my nose and, evidently noticing my perplexity and my obscure understanding of what she had said”',
+        plain: 'The bridge of my nose. Beelzebub remembers exactly where his grandmother looked, and the memory is faithful.',
+      },
+      {
+        theme: 12,
+        idea: 'And the correction: “added somewhat angrily and imperiously: ’Either do nothing—just go to school—or do something nobody else does’”',
+        plain: 'Either do nothing, or do something nobody else does. The injunction is sharpened, and the sharpening is what makes it usable.',
+      },
+      {
+        theme: 12,
+        idea: 'And the death: “Whereupon she immediately, without hesitation and with a perceptible impulse of disdain for all around her, and with commendable self-cognizance, gave up her soul directly into the hands of His Faithfulness, the Archangel Gabriel.”',
+        plain: 'Disdain for all around her. Beelzebub’s grandmother dies with contempt for everyone, and he presents it as self-cognizance.',
+      },
+      {
+        theme: 13,
+        idea: 'And the impression: “I think it will be interesting and perhaps even instructive for you to know that all this made so powerful an impression on me that I was suddenly unable to endure anyone around me”',
+        plain: 'Unable to endure anyone around me. Beelzebub’s earliest memory is of intolerable company, and it follows the injunction.',
+      },
+      {
+        theme: 13,
+        idea: 'And the escape: “and as soon as we left the room where the mortal ’planetary body’ of the cause of the cause of my arising lay, I, very quietly, trying not to attract attention, stole away to the pit where, during Lent, the bran and potato peelings were stored for our ’sanitarians,’ that is to say, our pigs”',
+        plain: 'The sanitarians, that is to say, our pigs. Beelzebub’s irony about the pigs is exact, and the pit is his first hiding place.',
+      },
+      {
+        theme: 13,
+        idea: 'And the state: “And I lay there, without food or drink, in a tempest of whirling and confused thoughts”',
+        plain: 'Without food or drink, in a tempest. Beelzebub’s first recorded experience is of thought without direction.',
+      },
+      {
+        theme: 13,
+        idea: 'And the limitation: “of which, fortunately for me, I still had only a very limited number in my childish brain”',
+        plain: 'Fortunately for me. Beelzebub’s ignorance as a child was a protection, and he says so.',
+      },
+      {
+        theme: 13,
+        idea: 'And the interruption: “right until my mother’s return from the cemetery, when the weeping that was shaking her after finding me absent and searching for me in vain ’broke in’ on me.”',
+        plain: 'Broke in on me. Beelzebub describes his mother’s grief as an intrusion, and the description is unromantic.',
+      },
+      {
+        theme: 13,
+        idea: 'And the gesture: “At once I climbed out of the pit and stood a moment on the edge, for some reason or other with hands outstretched”',
+        plain: 'With hands outstretched. Beelzebub remembers a posture he cannot explain, and the memory is exact.',
+      },
+      {
+        theme: 13,
+        idea: 'And the behaviour: “then I ran to her and, clinging fast to her skirt, involuntarily began to stamp my feet and—why I don’t know—to imitate the braying of the donkey that belonged to our neighbor, the bailiff.”',
+        plain: 'To imitate the braying of the donkey. Beelzebub’s incongruous behaviour is the first evidence of the injunction operating.',
+      },
+      {
+        theme: 13,
+        idea: 'And the incomprehension: “Why all this produced such a strong impression on me just then, and why I almost automatically behaved so strangely, I still cannot make out”',
+        plain: 'I still cannot make out. Beelzebub admits that he does not understand his own earliest act.',
+      },
+      {
+        theme: 13,
+        idea: 'And the later pondering: “though during recent years, particularly on the days known as ’Shrovetide,’ I have pondered over it a great deal, trying to discover the reason.”',
+        plain: 'On the days known as Shrovetide. Beelzebub’s calendar is Russian and festive, and the detail localises the childhood.',
+      },
+      {
+        theme: 13,
+        idea: 'And the hypothesis: “I have only reached the logical supposition that it was because the room where this sacred scene occurred, which was to have tremendous significance for the whole of my future life, was permeated through and through with the scent of a special incense brought from a monastery of Mount Athos”',
+        plain: 'Mount Athos incense. Beelzebub’s only explanation is a smell, and the explanation is absurd and therefore honest.',
+      },
+      {
+        theme: 13,
+        idea: 'And the reserve: “Whatever it may have been, those are the facts.”',
+        plain: 'Those are the facts. Beelzebub’s method: state the fact, refuse the interpretation.',
+      },
+      {
+        theme: 13,
+        idea: 'And the aftermath: “During the days following this event, nothing particular happened in my general state, unless it was that I walked more often than usual with my feet in the air, that is to say, on my hands.”',
+        plain: 'With my feet in the air. Beelzebub’s only symptom is hand-walking, and the understatement is characteristic.',
+      },
+      {
+        theme: 13,
+        idea: 'And the first act: “My first act that was obviously not in accord with the manifestations of others, though without the participation either of my consciousness or of my subconscious”',
+        plain: 'Without the participation of my consciousness or of my subconscious. Beelzebub places the act outside both consciousnesses, which is his doctrine in advance.',
+      },
+      {
+        theme: 13,
+        idea: 'And the occasion: “occurred on exactly the fortieth day after my grandmother’s death, when our family, our relatives, and all those who had esteemed my dear grandmother, who was loved by every-body, were gathered in the cemetery”',
+        plain: 'Exactly the fortieth day. Beelzebub dates the act precisely, and the precision suggests he counted.',
+      },
+      {
+        theme: 13,
+        idea: 'And the convention: “instead of observing what was conventional among people of all degrees of tangible and intangible morality and of every station in life, that is, instead of standing quietly as if overwhelmed, with an expression of grief on one’s face”',
+        plain: 'Tangible and intangible morality. Beelzebub’s taxonomy of morality is exhaustive, and it is dismissive.',
+      },
+      {
+        theme: 13,
+        idea: 'And the act: “I started skipping and dancing around the grave and sang: Let her with the saints repose, She was a rare one, goodness knows!”',
+        plain: 'Skipping and dancing around the grave. Beelzebub’s first deliberate act is a dance at a funeral, and the song is a drinking song.',
+      },
+      {
+        theme: 13,
+        idea: 'And the consequence: “And from this moment on, as regards any form of ’aping,’ that is, imitating the habitual automatized manifestations of those around me, a ’something’ always arose in my presence”',
+        plain: 'Any form of aping. Beelzebub names imitation as aping, and the word returns throughout the book.',
+      },
+      {
+        theme: 13,
+        idea: 'And the result: “engendering what I should now call an ’irresistible urge’ to do things not as others do.”',
+        plain: 'An irresistible urge. Beelzebub’s urge is described in the language of compulsion, and the language is deliberate.',
+      },
+      {
+        theme: 14,
+        idea: 'And the introduction: “At that age, for example, I did such things as the following”',
+        plain: 'Such things as the following. Beelzebub introduces his evidence simply, and the evidence is trivial.',
+      },
+      {
+        theme: 14,
+        idea: 'And the ball: “when my brother, sisters, and the neighbors’ children who came to play with us were learning to catch a ball only with the right hand, and threw it in the air, I would first bounce the ball hard on the ground”',
+        plain: 'Bounce the ball hard on the ground. Beelzebub changes the method before the difficulty, and the change is the point.',
+      },
+      {
+        theme: 14,
+        idea: 'And the somersault: “and when it rebounded, after first doing a somersault, would catch it, but only with the thumb and middle finger of the left hand”',
+        plain: 'The thumb and middle finger of the left hand. Beelzebub specifies the fingers, and the specification is the joke.',
+      },
+      {
+        theme: 14,
+        idea: 'And the hill: “or if all the other children slid down the hill headfirst, I would try to do it, and moreover better and better each time, ’backside first’”',
+        plain: 'Better and better each time. Beelzebub’s contrariness includes excellence: he improves at the wrong end.',
+      },
+      {
+        theme: 14,
+        idea: 'And the pastry: “or if we were given various kinds of Abaramian pastries, and the others, before putting them into their mouths, would first of all lick them, evidently to try their flavor and prolong the pleasure”',
+        plain: 'Abaramian pastries. Beelzebub names the pastry, and the specificity is local and real.',
+      },
+      {
+        theme: 14,
+        idea: 'And his method: “I would first sniff one on all sides and perhaps even put it to my ear and listen intently”',
+        plain: 'Put it to my ear and listen. Beelzebub listens to a cake, and the image is of mentation by form.',
+      },
+      {
+        theme: 14,
+        idea: 'And the speech: “and then, almost unconsciously, though very seriously, I would mutter to myself, ’enough is enough, you don’t need to stuff!’”',
+        plain: 'Almost unconsciously, though very seriously. Beelzebub’s seriousness about an absurdity is the character of the whole book.',
+      },
+      {
+        theme: 14,
+        idea: 'And the end: “and humming to an appropriate rhythm, would swallow it whole without savoring it, and so on and so forth.”',
+        plain: 'Without savoring it. Beelzebub’s difference costs him the pleasure, and he reports the cost honestly.',
+      },
+      {
+        theme: 14,
+        idea: 'And the second datum: “The first event that gave rise to one of the two data I mentioned, which became the ’vivifying sources’ for nourishing and perfecting my deceased grandmother’s injunction”',
+        plain: 'Vivifying sources. The second datum will feed the first, and Beelzebub states the relation in advance.',
+      },
+      {
+        theme: 14,
+        idea: 'And the age: “occurred just at the age when I changed from a chubby mite into what is called a ’young rascal’”',
+        plain: 'A young rascal. Beelzebub’s adolescence is named in the idiom of his country, and the idiom survives the translation.',
+      },
+      {
+        theme: 14,
+        idea: 'And the further description: “and had already begun, as is sometimes said, to be a ’candidate for a young man of pleasing appearance and dubious content.’”',
+        plain: 'Pleasing appearance and dubious content. Beelzebub’s joke about himself is about his interior, as it was earlier in the chapter.',
+      },
+      {
+        theme: 14,
+        idea: 'And the setting: “which were perhaps even specially combined by Fate. One day, with a number of young rascals like myself, I was setting snares for pigeons on the roof of a neighbor’s house”',
+        plain: 'Snares for pigeons on a roof. Beelzebub’s boyhood is rural, cruel, and vivid, and he does not soften any of it.',
+      },
+      {
+        theme: 14,
+        idea: 'And the first boy: “suddenly one of the boys who was standing over me and watching me closely said: ’I think the horsehair noose ought to be set so that the pigeon’s big toe never gets caught in it’”',
+        plain: 'The big toe must not be caught. The first boy’s consideration for the pigeon is tender, and Beelzebub reports it without irony.',
+      },
+      {
+        theme: 14,
+        idea: 'And the reason: “because, as our zoology teacher recently explained to us, it is just in that toe that the pigeon’s reserve strength is concentrated”',
+        plain: 'Reserve strength concentrated in the toe. Beelzebub quotes a schoolboy’s zoology, and the quotation is exact.',
+      },
+      {
+        theme: 14,
+        idea: 'And the consequence: “and of course if this big toe gets caught in the noose, the pigeon might easily break it.”',
+        plain: 'Might easily break it. The lesson is mercy, and it is offered by a child to a child.',
+      },
+      {
+        theme: 15,
+        idea: 'And the second boy: “Another boy, leaning over just opposite me—from whose mouth, by the way, whenever he spoke saliva always splashed abundantly in all directions”',
+        plain: 'Saliva always splashed abundantly. Beelzebub characterises the boy by his slobber, and the characterisation will matter.',
+      },
+      {
+        theme: 15,
+        idea: 'And the insult: “snapped at this remark of the first boy and delivered himself, with a copious shower of saliva, of the following words: ’Shut your trap, you hopeless mongrel offshoot of the Hottentots!’”',
+        plain: 'A hopeless mongrel offshoot of the Hottentots. Beelzebub quotes the abuse of 1880s Europe without comment, and the comment would be enormous.',
+      },
+      {
+        theme: 15,
+        idea: 'And the reversal: “Even if it’s true that the pigeon’s greatest physical force is concentrated in its big toe, then all the more reason for seeing that just that toe gets caught in the noose”',
+        plain: 'All the more reason. The second boy turns mercy into cruelty by an argument, and the argument is coherent.',
+      },
+      {
+        theme: 15,
+        idea: 'And the only aim: “Only then can there be any importance for our aim—that is, catching these unfortunate pigeon creatures”',
+        plain: 'These unfortunate pigeon creatures. Beelzebub’s phrase for the victims is polite, and the politeness is ironic.',
+      },
+      {
+        theme: 15,
+        idea: 'And the description of the brain: “in a certain particularity proper to all possessors of that soft and slippery ’something,’ the brain”',
+        plain: 'That soft and slippery something. Beelzebub’s definition of the brain, and it is physical throughout.',
+      },
+      {
+        theme: 15,
+        idea: 'And the mechanism: “which consists in this, that when, thanks to the action of other influences, on which its insignificant power of manifestation depends, there arises what is called a ’change of presence’”',
+        plain: 'A change of presence. Beelzebub’s technical term appears in a boy’s mouth, and the incongruity is the joke.',
+      },
+      {
+        theme: 15,
+        idea: 'And the law: “periodically necessary according to law, the slight confusion that should proceed for the intensification of other manifestations of the general functioning”',
+        plain: 'Slight confusion, necessary for intensification. Beelzebub’s doctrine that confusion is functional, stated by a child.',
+      },
+      {
+        theme: 15,
+        idea: 'And the consequence: “immediately enables the center of gravity of the whole organism, in which this slippery ’something’ plays a very small part, to shift temporarily from its usual place to another place, and this often leads to unexpected results in the general functioning, ridiculous to the point of absurdity”',
+        plain: 'Ridiculous to the point of absurdity. The comic effect of a shifted centre of gravity is Beelzebub’s account of humour, in a schoolyard.',
+      },
+      {
+        theme: 15,
+        idea: 'And the delivery: “He discharged the last words with such a shower of saliva that it was as if my face had been exposed to one of those ’atomizers’—not of ersatz production—invented by the Germans to spray material with aniline dyes.”',
+        plain: 'Aniline dyes, not ersatz. Beelzebub’s German references are consistently about quality of manufacture.',
+      },
+      {
+        theme: 15,
+        idea: 'And the reaction: “This was more than I could endure, and without changing my squatting position, I flung myself at him head first, hitting him full force in the pit of the stomach”',
+        plain: 'Without changing my squatting position. Beelzebub’s fight is described with the precision of a wrestling report.',
+      },
+      {
+        theme: 15,
+        idea: 'And the result: “which instantly laid him out flat and made him, as is said, ’lose consciousness.’”',
+        plain: 'Laid him out flat. Beelzebub’s skill is real, and the narrative treats it as fact.',
+      },
+      {
+        theme: 15,
+        idea: 'And the reflection: “I do not know or wish to know what results will be formed in your mentation on learning about the strange convergence of life circumstances I will now describe”',
+        plain: 'I do not know or wish to know. Beelzebub declines to imagine the reader’s reaction, and the refusal is characteristic.',
+      },
+      {
+        theme: 15,
+        idea: 'And the belief: “but for my mentation, this coincidence provided material for reinforcing my belief that all the events that occurred in my youth, far from being simply the results of chance, were created intentionally by certain extraneous forces.”',
+        plain: 'Created intentionally by certain extraneous forces. Beelzebub’s reading of his own life, and it returns in the last chapter.',
+      },
+      {
+        theme: 15,
+        idea: 'And the coincidence: “The point is that this dexterity had been taught me very thoroughly only a few days before this event by a Greek priest from Turkey”',
+        plain: 'Only a few days before. The skill was fresh, and Beelzebub’s timing claim is precise.',
+      },
+      {
+        theme: 15,
+        idea: 'And the priest: “who, persecuted by the Turks for his political convictions, had been compelled to flee from there, and on arriving in our town had been engaged by my parents to teach me the modern Greek language.”',
+        plain: 'Persecuted for his political convictions. Beelzebub’s tutor is a political refugee, and the detail places the childhood.',
+      },
+      {
+        theme: 15,
+        idea: 'And the doubt: “I do not know on what he based his political convictions and ideas”',
+        plain: 'I do not know on what he based them. Beelzebub withholds judgement on the priest’s politics, and the withholding is consistent.',
+      },
+      {
+        theme: 15,
+        idea: 'And the memory: “in all our conversations, even when he was explaining the difference between ancient and modern Greek exclamations, it was apparent that this Greek priest was always dreaming of getting to the island of Crete”',
+        plain: 'Ancient and modern Greek exclamations. Beelzebub’s lesson is remembered by its absurd detail.',
+      },
+      {
+        theme: 15,
+        idea: 'And the wish: “and manifesting himself there as befits a true patriot.”',
+        plain: 'As befits a true patriot. Beelzebub’s irony about patriotism is quiet, and it is consistent with the book.',
+      },
+      {
+        theme: 15,
+        idea: 'And the fear: “on beholding the effect of my skill, I was, I must confess, extremely frightened, because knowing nothing about such a reaction to a blow in that place, I was quite sure I had killed him.”',
+        plain: 'Quite sure I had killed him. Beelzebub’s fear is immediate, and it is not theatrical.',
+      },
+      {
+        theme: 15,
+        idea: 'And the second attack: “another boy, a cousin of the one who had become the first victim of my so to say ’skill in self-defense,’ seeing what I had done and obviously overcome by a feeling called ’consanguinity,’ without a moment’s pause leaped at me”',
+        plain: 'Overcome by a feeling called consanguinity. Beelzebub names the motive in technical language, and the language is the joke.',
+      },
+      {
+        theme: 15,
+        idea: 'And the blow: “and with a wide swing punched me in the jaw. From this blow I ’saw stars,’ as is said, and at the same time my mouth felt as full as if it had been stuffed with enough food for the artificial fattening of a thousand chickens.”',
+        plain: 'A thousand chickens. Beelzebub’s simile for a full mouth is agricultural, and it is funny.',
+      },
+      {
+        theme: 16,
+        idea: 'And the discovery: “after a little while, when both these strange sensations had calmed down within me, I discovered that there actually was some foreign substance in my mouth”',
+        plain: 'Some foreign substance. Beelzebub describes his own tooth as a foreign substance, and the detachment is exact.',
+      },
+      {
+        theme: 16,
+        idea: 'And the extraction: “and when I pulled it out with my fingers, it turned out to be nothing less than a tooth of large dimensions and strange form.”',
+        plain: 'Pulled it out with my fingers. Beelzebub’s self-treatment is immediate, and the narrative does not soften it.',
+      },
+      {
+        theme: 16,
+        idea: 'And the crowd: “Seeing me staring at this extraordinary tooth, all the boys swarmed around me, and also began staring at it with great curiosity and in deep silence.”',
+        plain: 'In deep silence. Beelzebub notes the silence, and the silence is rare among boys.',
+      },
+      {
+        theme: 16,
+        idea: 'And the recovery: “By this time the boy who had been laid out flat recovered and, picking himself up, also began to stare at my tooth with the other boys, just as if nothing had happened to him.”',
+        plain: 'Just as if nothing had happened. Beelzebub’s observation about boys is unsentimental, and it is accurate.',
+      },
+      {
+        theme: 16,
+        idea: 'And the description: “This strange tooth had seven prongs, and at the end of each of them a drop of blood stood out in relief”',
+        plain: 'Seven prongs. Beelzebub counts, and the number is the one his cosmology is built on.',
+      },
+      {
+        theme: 16,
+        idea: 'And the rays: “and through each separate drop there shone clearly and distinctly one of the seven aspects of the manifestation of the white ray.”',
+        plain: 'One of the seven aspects of the white ray. Beelzebub reads a cosmic law into a boy’s tooth, and he does it without alarm.',
+      },
+      {
+        theme: 16,
+        idea: 'And the hubbub: “After this silence, rare among us young rascals, the usual hubbub broke out again, and in noisy chorus we decided to go at once to the barber”',
+        plain: 'In noisy chorus. Beelzebub’s collective decision is described as music, and the description is dry.',
+      },
+      {
+        theme: 16,
+        idea: 'And the destination: “a specialist in extracting teeth, and to ask him why this tooth was like that. So we all clambered down from the roof and went off to the barber’s.”',
+        plain: 'Clambered down from the roof. Beelzebub’s journey to the barber is physical, and the physicality is constant.',
+      },
+      {
+        theme: 16,
+        idea: 'And the rank: “And I, as the ’hero of the day,’ stalked at the head of them all.”',
+        plain: 'The hero of the day. Beelzebub’s self-description is comic, and the comic register hides a real claim.',
+      },
+      {
+        theme: 16,
+        idea: 'And the diagnosis: “The barber, after a casual glance, said it was simply a ’wisdom tooth’ and that all members of the male sex have one like it”',
+        plain: 'After a casual glance. The diagnosis takes no time, and Beelzebub reports the casualness.',
+      },
+      {
+        theme: 16,
+        idea: 'And the criterion: “that is, all those who up to the time when they can say ’papa’ and ’mama’ are fed exclusively on their own mother’s milk”',
+        plain: 'Fed exclusively on their own mother’s milk. Beelzebub quotes a folk criterion, and the criterion is about origin.',
+      },
+      {
+        theme: 16,
+        idea: 'And the second: “and who are able at first sight to pick out from many others the face of their own father.”',
+        plain: 'Pick out the face of their own father. Beelzebub’s second criterion is about recognition, and it is strange.',
+      },
+      {
+        theme: 16,
+        idea: 'And the first effect: “not only did my consciousness begin, from that time onward, to absorb on every occasion the very essence of the essence of my deceased grandmother’s behest”',
+        plain: 'The essence of the essence. Beelzebub doubles the superlative, and the doubling is deliberate.',
+      },
+      {
+        theme: 16,
+        idea: 'And the obstacle: “because I did not go to a ’qualified dentist’ to have the socket of my former tooth treated, which as a matter of fact I could not do since we lived too far from any contemporary center of culture”',
+        plain: 'Too far from any contemporary center of culture. Beelzebub’s rurality has a permanent consequence, and he states the geography.',
+      },
+      {
+        theme: 16,
+        idea: 'And the consequence: “a ’something’ began to ooze chronically from this socket”',
+        plain: 'It oozed chronically. Beelzebub’s bodily detail is unflinching, and it carries a symbol.',
+      },
+      {
+        theme: 16,
+        idea: 'And the property: “which had the property—as was only recently explained to me by a famous meteorologist with whom I chanced to become bosom friends during frequent meetings in the all-night restaurants of Montmartre”',
+        plain: 'Bosom friends in Montmartre. Beelzebub’s scientific authority is a friend met in a restaurant, and the incongruity is the point.',
+      },
+      {
+        theme: 16,
+        idea: 'And the property stated: “of arousing an interest in and a tendency to seek out the causes of every suspicious ’actual fact’”',
+        plain: 'The causes of every suspicious actual fact. Beelzebub’s defining trait, and it is described as an ooze.',
+      },
+      {
+        theme: 16,
+        idea: 'And the non-heredity: “and this property, not transmitted by heredity to my common presence, gradually and automatically led to my becoming a specialist in the investigation of every ’suspicious phenomenon’”',
+        plain: 'Not transmitted by heredity. Beelzebub’s curiosity is acquired, not inherited, and the denial matters.',
+      },
+      {
+        theme: 16,
+        idea: 'And the transformation: “when, of course with the cooperation of our All-Common Master, the Merciless Heropass, that is, the ’flow of time,’ I was transformed into the young man I have already described”',
+        plain: 'The Merciless Heropass, that is, the flow of time. Beelzebub translates a cosmic law into a trivial one, and the translation is exact.',
+      },
+      {
+        theme: 16,
+        idea: 'And the result: “this new property became a real inextinguishable hearth, always burning, of consciousness.”',
+        plain: 'An inextinguishable hearth of consciousness. Beelzebub’s last image of the chapter is fire, and it is the opposite of the cold cosmology.',
+      },
+      {
+        theme: 17,
+        idea: 'And the introduction: “The second vivifying factor I mentioned, which brought about the complete fusion of my dear grandmother’s injunction with all the data making up my individuality”',
+        plain: 'Complete fusion. Beelzebub describes the third datum as fusing with everything, and the word is fusion.',
+      },
+      {
+        theme: 17,
+        idea: 'And the source: “was the totality of impressions received from information I chanced to acquire concerning the origin here on Earth of a principle”',
+        plain: 'A principle with an origin on Earth. Beelzebub treats a proverb as a cosmic principle, and he is consistent.',
+      },
+      {
+        theme: 17,
+        idea: 'And the authority: “which later became—as was demonstrated by Mr. Allan Kardec during an ’absolutely secret’ spiritualistic séance—one of the chief ’life principles’ among beings arising and existing on all the other planets”',
+        plain: 'An absolutely secret séance. Beelzebub cites Kardec and the secrecy in the same clause, and the clause is a joke about spiritualism.',
+      },
+      {
+        theme: 17,
+        idea: 'And the principle: “This all-universal principle of living is formulated in the following words: ’If you go on a spree, then go the whole hog, including the postage.’”',
+        plain: 'Including the postage. The principle is a drinking toast, and Beelzebub ranks it with cosmic laws.',
+      },
+      {
+        theme: 17,
+        idea: 'And the claim: “As this now-universal principle arose on the same planet as you and where, moreover, you spend most of your time lolling about on a bed of roses and frequently dance the fox trot”',
+        plain: 'The fox trot. Beelzebub dates the reader by a dance, and the dance dates the book precisely.',
+      },
+      {
+        theme: 17,
+        idea: 'And the duty: “I consider that I have no right to withhold from you the information I have that will help you understand certain details of the origin of that universal principle.”',
+        plain: 'No right to withhold. Beelzebub’s obligation to the reader is to give the information, not the conclusion.',
+      },
+      {
+        theme: 17,
+        idea: 'And the arrival: “Soon after the inculcation in my nature of the new inherency I mentioned, that is, the unaccountable striving to learn the real causes of all sorts of ’actual facts,’ I arrived for the first time in the heart of Russia, in the city of Moscow”',
+        plain: 'The heart of Russia. Beelzebub’s travels are stated as facts of geography, and the phrasing is his country’s.',
+      },
+      {
+        theme: 17,
+        idea: 'And the occupation: “where, finding nothing else for the satisfaction of my psychic needs, I occupied myself with investigating Russian legends and sayings.”',
+        plain: 'Legends and sayings. Beelzebub’s scholarly occupation is folklore, and the occupation is genuine.',
+      },
+      {
+        theme: 17,
+        idea: 'And the uncertainty: “whether accidentally or as a result of some objective lawful chain of circumstances, I do not know”',
+        plain: 'Accidentally, or an objective lawful chain. The same alternation as at the beginning of the chapter, and it is never resolved.',
+      },
+      {
+        theme: 17,
+        idea: 'And the story: “Once upon a time a certain Russian, who to all appearances was just a simple merchant, had to go on some business or other from his provincial town to this second capital of his country”',
+        plain: 'To all appearances just a simple merchant. Beelzebub’s merchant is ordinary, and the ordinariness is the setup.',
+      },
+      {
+        theme: 17,
+        idea: 'And the son: “and his son—his favorite one, because he resembled only his mother—asked him to bring back a certain book.”',
+        plain: 'Because he resembled only his mother. Beelzebub’s joke about paternity is the same one he made about Russian earlier.',
+      },
+      {
+        theme: 17,
+        idea: 'And the drinking: “he and a friend of his, as was and still is the custom there, got ’blind drunk’ on genuine Russian vodka.”',
+        plain: 'Genuine Russian vodka. Beelzebub insists on genuineness, as he did about the cocaine and the atomizer.',
+      },
+      {
+        theme: 17,
+        idea: 'And the topic: “when these two members of one of the large contemporary groupings of biped breathing creatures had drunk the proper number of glasses of this ’Russian blessing,’ and were launched on a discussion about what is called ’public education”',
+        plain: 'Biped breathing creatures. Beelzebub’s species definition returns, and the discussion is about public education.',
+      },
+      {
+        theme: 17,
+        idea: 'And the customary beginning: “a topic with which it has long been customary to begin a conversation”',
+        plain: 'Customary to begin a conversation. Beelzebub notes the convention, and the note is the same as his own opening.',
+      },
+      {
+        theme: 17,
+        idea: 'And the memory: “our merchant suddenly remembered by association his dear son’s request, and decided to set off at once with his friend to a bookshop to buy the book.”',
+        plain: 'Remembered by association. Beelzebub uses his own technical term inside his own anecdote, and the usage is deliberate.',
+      },
+      {
+        theme: 17,
+        idea: 'And the price: “In the shop, after looking through the book that the salesman had handed him, the merchant asked its price. The salesman replied that the book cost sixty kopecks.”',
+        plain: 'Sixty kopecks. Beelzebub gives the figures exactly, and the exactness is what makes the story work.',
+      },
+      {
+        theme: 17,
+        idea: 'And the discrepancy: “Noticing that the price marked on the cover of the book was only forty-five kopecks, our merchant first began to ponder in an unusual way—especially unusual for Russians”',
+        plain: 'Especially unusual for Russians. Beelzebub’s national joke is gentle, and it is about the arithmetic.',
+      },
+      {
+        theme: 17,
+        idea: 'And the posture: “then, with a certain movement of his shoulders, he straightened himself up like a ramrod and, throwing out his chest like an officer of the guards”',
+        plain: 'Like a ramrod, and like an officer of the guards. Beelzebub’s physical description is theatrical, and the theatre is the point.',
+      },
+      {
+        theme: 17,
+        idea: 'And the question: “said after a little pause, very quietly but in a tone of great authority: ’But it is marked here forty-five kopecks. Why do you ask sixty?’”',
+        plain: 'Very quietly, but in a tone of great authority. Beelzebub’s contrast is exact, and it describes a particular kind of Russian dignity.',
+      },
+      {
+        theme: 17,
+        idea: 'And the reply: “the salesman, putting on the ’oleaginous’ face proper to all salesmen, replied that indeed the book cost only forty-five kopecks, but had to be sold for sixty because fifteen kopecks were added for postage.”',
+        plain: 'Oleaginous. Beelzebub’s adjective for the salesman is the same family as his adjective for the bookseller in the other story.',
+      },
+      {
+        theme: 18,
+        idea: 'And the perplexity: “At this reply our Russian merchant was greatly perplexed by these two quite contradictory but obviously reconcilable facts”',
+        plain: 'Contradictory but obviously reconcilable. Beelzebub’s description of a puzzle, and the reconciliation is the joke.',
+      },
+      {
+        theme: 18,
+        idea: 'And the image: “something visibly began to proceed in him, and gazing up at the ceiling he again began to ponder, this time like an English professor who has just invented a capsule for castor oil”',
+        plain: 'A capsule for castor oil. Beelzebub’s simile for profound thought is an invention nobody wants.',
+      },
+      {
+        theme: 18,
+        idea: 'And the formulation: “then, suddenly turning to his friend, he delivered himself for the first time on Earth of the verbal formulation which, expressing in its essence an indubitable objective truth, has since assumed the character of a proverb.”',
+        plain: 'For the first time on Earth. Beelzebub’s exaggeration is the point: a proverb is a cosmic event.',
+      },
+      {
+        theme: 18,
+        idea: 'And the words: “’Never mind, old fellow, we’ll take the book. Anyhow we’re on a spree today, and ’if you go on a spree, then go the whole hog, including the postage.’”',
+        plain: 'We’ll take the book. The principle is born as a justification for a purchase, and Beelzebub never hides that.',
+      },
+      {
+        theme: 18,
+        idea: 'And the effect: “As for me, unfortunately doomed while still living to experience the delights of Hell, as soon as I had become aware of all this, something very strange that I have never experienced before or since began to proceed in me”',
+        plain: 'Doomed while still living to experience the delights of Hell. Beelzebub’s self-description is the best in the book.',
+      },
+      {
+        theme: 18,
+        idea: 'And the image: “it was as if all the usual associations and experiences from various sources were, as contemporary Hivintzes would say, ’running races’ inside me.”',
+        plain: 'Running races. Beelzebub’s description of associations colliding, and the image is his own.',
+      },
+      {
+        theme: 18,
+        idea: 'And the body: “At the same time, in the whole region of my spine there began an intense, almost unbearable itching and in the very center of my solar plexus an equally unbearable colic”',
+        plain: 'Itching in the spine, colic in the solar plexus. Beelzebub’s transformations are always bodily, and never visionary.',
+      },
+      {
+        theme: 18,
+        idea: 'And the peace: “and after a while these two mutually stimulating sensations gave way suddenly to a peaceful inner state such as I experienced in later life only once”',
+        plain: 'A peaceful inner state. Beelzebub’s initiation is preceded by discomfort and followed by calm, and the order is the book’s order.',
+      },
+      {
+        theme: 18,
+        idea: 'And the comparison: “when the ceremony of the ’great initiation’ into the brotherhood of the ’makers of butter from air’ was performed over me”',
+        plain: 'Makers of butter from air. Beelzebub’s brotherhood has an absurd name, and the absurdity is deliberate.',
+      },
+      {
+        theme: 18,
+        idea: 'And the definition of the I: “And later, when my ’I,’ that is, this ’something unknown’ which in ancient times a certain eccentric—called by those around him a ’learned man,’ as we still call such persons—defined as a ’relatively mobile arising, depending on the quality of functioning of thought, feeling, and organic automatism,’ and which another renowned scholar of antiquity, the Arabian Mal el-Lel, defined as ’the compound result of consciousness, the subconscious, and instinct’—a definition, by the way, which was later ’borrowed’ and repeated in a different form by the no less renowned and learned Greek, Xenophon— when this same ’I’ turned its dazed attention within”',
+        plain: 'This something unknown. Beelzebub’s definition of the I is agnostic, and the agnosticism is consistent.',
+      },
+      {
+        theme: 18,
+        idea: 'And the first definition: “which in ancient times a certain eccentric—called by those around him a ’learned man,’ as we still call such persons—defined as a ’relatively mobile arising, depending on the quality of functioning of thought, feeling, and organic automatism’”',
+        plain: 'Thought, feeling, and organic automatism. Beelzebub’s first definition of the I is the same threefold as his centres.',
+      },
+      {
+        theme: 18,
+        idea: 'And the second: “and which another renowned scholar of antiquity, the Arabian Mal el-Lel, defined as ’the compound result of consciousness, the subconscious, and instinct’”',
+        plain: 'Consciousness, the subconscious, and instinct. The second definition matches the two consciousnesses of the chapter.',
+      },
+      {
+        theme: 18,
+        idea: 'And the theft: “a definition, by the way, which was later ’borrowed’ and repeated in a different form by the no less renowned and learned Greek, Xenophon”',
+        plain: 'Borrowed, and in a different form. Beelzebub’s charge against Xenophon is plagiarism with a change of wording.',
+      },
+      {
+        theme: 18,
+        idea: 'And the constatation: “when this same ’I’ turned its dazed attention within, I first constated very clearly that everything, even down to each single word of this saying, recognized as an ’all-universal life principle,’ was transformed in me into a special cosmic substance”',
+        plain: 'Even down to each single word. Beelzebub’s transformation is total, and he insists on the totality.',
+      },
+      {
+        theme: 18,
+        idea: 'And the merger: “which, merging with the data crystallized long before from my deceased grandmother’s behest, was converted into a ’something’ which, flowing everywhere through my whole presence, settled forever in each atom composing it”',
+        plain: 'Settled forever in each atom. Beelzebub’s image of assimilation is physical to the last atom.',
+      },
+      {
+        theme: 18,
+        idea: 'And the sad fact: “There and then my ill-fated ’I’ felt distinctly and, with an impulse of submission, became aware of the for me sad fact that, from that moment on, always and in everything, without exception, I would willy-nilly have to manifest myself according to this inherency”',
+        plain: 'With an impulse of submission. Beelzebub’s acceptance is active, and the word submission is his own.',
+      },
+      {
+        theme: 18,
+        idea: 'And the three causes: “not in accordance with the laws of heredity or even under the influence of surrounding conditions, but arising in my common presence from the action of three external, accidental causes having nothing in common”',
+        plain: 'Three external, accidental causes. Beelzebub denies heredity and environment as explanations of himself, and offers three accidents.',
+      },
+      {
+        theme: 18,
+        idea: 'And the first: “first, from the injunction of a person who had become, without the slightest desire on my part, the passive cause of the cause of my arising”',
+        plain: 'The passive cause of the cause of my arising. Beelzebub’s grandmother is a passive cause of a passive cause, and the regression is exact.',
+      },
+      {
+        theme: 18,
+        idea: 'And the second: “second, because a tooth of mine was knocked out by some ragamuffin, chiefly on account of somebody else’s ’slobbering’”',
+        plain: 'Chiefly on account of somebody else’s slobbering. Beelzebub’s second cause is a boy’s saliva, and he states it without irony.',
+      },
+      {
+        theme: 18,
+        idea: 'And the third: “and third, thanks to the verbal formulation delivered in a drunken state by a person totally unknown to me—a certain ’Russian merchant.’”',
+        plain: 'Delivered in a drunken state. Beelzebub’s third cause is a stranger’s sentence, and the three causes are all outside him.',
+      },
+      {
+        theme: 19,
+        idea: 'And the before: “If before my acquaintance with this ’all-universal principle of living’ I had manifested myself differently from other biped animals like myself, arising and vegetating on the same planet, I did so automatically and sometimes only half-consciously”',
+        plain: 'Vegetating. Beelzebub’s verb for ordinary human life, and it is the same verb he uses of plants elsewhere.',
+      },
+      {
+        theme: 19,
+        idea: 'And the after: “but after this event I began to do so consciously and, moreover, with an instinctive sensation of the two blended impulses of self-satisfaction and self-awareness, in correctly and honorably fulfilling my duty to Great Nature.”',
+        plain: 'Self-satisfaction and self-awareness. Beelzebub’s two blended impulses, and the duty is to Great Nature.',
+      },
+      {
+        theme: 19,
+        idea: 'And the attention: “It must be emphasized that although even before this event I did everything not as others did, my manifestations scarcely attracted the attention of those around me”',
+        plain: 'Scarcely attracted the attention. Beelzebub’s earlier difference was private, and the change made it public.',
+      },
+      {
+        theme: 19,
+        idea: 'And the first effect: “all my manifestations, whether directed toward an aim or merely to ’pass the time,’ acquired vivifyingness”',
+        plain: 'Acquired vivifyingness. Beelzebub’s word for aliveness, and even passing the time now has it.',
+      },
+      {
+        theme: 19,
+        idea: 'And the harm: “and began to assist the formation of ’corns’ on the organs of perception of every creature similar to me, without exception, who turned his attention directly or indirectly toward my actions”',
+        plain: 'Corns on the organs of perception. Beelzebub’s image for the effect he has on others, and it is unflattering to them and to himself.',
+      },
+      {
+        theme: 19,
+        idea: 'And the second effect: “I began to carry out all these actions in accordance with the injunction of my deceased grandmother to the utmost possible limits”',
+        plain: 'To the utmost possible limits. Beelzebub’s obedience is total, and the obedience is to a dead woman’s sentence.',
+      },
+      {
+        theme: 19,
+        idea: 'And the habit: “moreover, the practice was automatically acquired in me when beginning anything new and also at any change, of course on a large scale, always to utter, silently or aloud”',
+        plain: 'Automatically acquired. Beelzebub’s ritual is automatic, and it connects to the invocation at the very start of the book.',
+      },
+      {
+        theme: 19,
+        idea: 'And the formula: “’If you go on a spree, then go the whole hog, including the postage.’”',
+        plain: 'The formula returns, and it now explains the opening invocation as well as the book.',
+      },
+      {
+        theme: 19,
+        idea: 'And the application: “This time I shall put this psycho-organic principle of mine into practice by not following the custom of all writers, established from the remote past down to the present, of taking as the theme of their various writings the events that supposedly have occurred or are now occurring on Earth”',
+        plain: 'Supposedly have occurred. Beelzebub’s doubt about the subject matter of other writers is mild, and it is thoroughgoing.',
+      },
+      {
+        theme: 19,
+        idea: 'And the choice: “but instead I shall take events on the scale of the whole Universe”',
+        plain: 'Events on the scale of the whole Universe. The scale is declared, and everything that follows is measured against it.',
+      },
+      {
+        theme: 19,
+        idea: 'And the formula again: “Thus also in the present case, ’If you take, then take!’—that is to say, ’If you go on a spree, then go the whole hog, including the postage.’”',
+        plain: 'If you take, then take. Beelzebub shortens his own principle into a battle-cry, and the shortening is the joke.',
+      },
+      {
+        theme: 19,
+        idea: 'And the claim: “Any writer can write on the scale of the Earth, but I am not any writer. Can I confine myself merely to this ’paltry Earth’ of ours—paltry, that is, in the objective sense?”',
+        plain: 'Paltry in the objective sense. Beelzebub’s qualification protects the word paltry, and the protection is careful.',
+      },
+      {
+        theme: 19,
+        idea: 'And the answer: “No, this I cannot do. I cannot take for my writings the same themes that other writers generally take”',
+        plain: 'This I cannot do. Beelzebub’s inability is presented as a incapacity, not a choice.',
+      },
+      {
+        theme: 19,
+        idea: 'And the reason: “if only because what our learned spiritualists affirm might suddenly come true and my grandmother might hear of this”',
+        plain: 'My grandmother might hear of this. Beelzebub’s fear is supernatural and familial at once, and it is comic and real.',
+      },
+      {
+        theme: 19,
+        idea: 'And the image: “Would she not turn in her grave, as they say? And not only once, but—as I understand her, especially now that I have become quite skillful at entering into the position of another—she would turn so many times that she might al-most be transformed into an ’Irish weathercock”',
+        plain: 'An Irish weathercock. Beelzebub’s hyperbole is precise about direction, and the precision is the joke.',
+      },
+      {
+        theme: 19,
+        idea: 'And the reassurance: “Please, reader, do not be alarmed. I shall, of course, also write of the Earth”',
+        plain: 'I shall also write of the Earth. Beelzebub concedes the point, and the concession is immediate.',
+      },
+      {
+        theme: 19,
+        idea: 'And the proportion: “but with such an impartial attitude that this comparatively small planet and everything on it will correspond to the place it occupies in reality”',
+        plain: 'The place it occupies in reality. Beelzebub’s method is proportion, and it is the book’s method.',
+      },
+      {
+        theme: 19,
+        idea: 'And the warrant: “and which, even according to your own sane logic—arrived at thanks, of course, to my guidance—it must occupy in our Great Universe.”',
+        plain: 'Arrived at thanks to my guidance. Beelzebub claims to have guided the reader’s logic into agreement, and the claim is audacious.',
+      },
+      {
+        theme: 20,
+        idea: 'And the standard: “And of course I must make the various what are called ’heroes’ of my writings not such types as in general the writers of all ranks and in all epochs on Earth have described and extolled”',
+        plain: 'In all ranks and in all epochs. Beelzebub indicts the whole literary tradition, and he does it in one clause.',
+      },
+      {
+        theme: 20,
+        idea: 'And the examples: “that is, types such as those Toms, Dicks, or Harrys who are born through a misunderstanding”',
+        plain: 'Toms, Dicks, or Harrys. Beelzebub’s English heroes are named by their common names, and the naming is dismissive.',
+      },
+      {
+        theme: 20,
+        idea: 'And the failure: “and, during the process of their formation up to ’responsible life’ fail to acquire anything proper to a creature in the image of God—that is to say, a man”',
+        plain: 'In the image of God, that is to say, a man. Beelzebub equates the divine image with the human, and the equation is blunt.',
+      },
+      {
+        theme: 20,
+        idea: 'And the cultivation: “and who, until their last breath, progressively cultivate in themselves only such ’charms’ as ’lasciviousness,’ ’mawkishness,’ ’amorousness,’ ’malice,’ ’chicken-heartedness,’ ’envy,’ and similar vices unworthy of a man.”',
+        plain: 'Seven vices, and chicken-heartedness among them. Beelzebub’s list is moral, and it is not literary.',
+      },
+      {
+        theme: 20,
+        idea: 'And the requirement: “I intend to introduce in my writings heroes of such a kind that everybody must willy-nilly sense them with his whole being as real”',
+        plain: 'Sense them with his whole being. Beelzebub’s criterion of reality is perception by the whole being, and it is his doctrine.',
+      },
+      {
+        theme: 20,
+        idea: 'And the effect: “and about whom data must inevitably be crystallized in every reader for the notion that each one of them is indeed a ’somebody’ and not just ’anybody.’”',
+        plain: 'A somebody and not just anybody. Beelzebub’s aim for his characters, and the aim is the reader’s crystallization.',
+      },
+      {
+        theme: 20,
+        idea: 'And the composition: “During these last weeks, while lying in bed, my body completely exhausted, I mentally drafted a summary of my future writings and thought out the form and sequence of their exposition”',
+        plain: 'My body completely exhausted. Beelzebub wrote the plan while ill, and the illness is stated.',
+      },
+      {
+        theme: 20,
+        idea: 'And the choice: “and I decided to make the chief hero of the first series of my writings… do you know whom?… the great Beelzebub himself.”',
+        plain: 'The great Beelzebub himself. Beelzebub names himself as his own hero, and the reveal is the chapter’s climax.',
+      },
+      {
+        theme: 20,
+        idea: 'And the risk: “And I did this in spite of the fact that, from the very outset, this choice of mine might evoke in the mentation of most of my readers such associations as would engender in them all kinds of automatic contradictory impulses”',
+        plain: 'Automatic contradictory impulses. Beelzebub predicts hostility, and he predicts it in technical language.',
+      },
+      {
+        theme: 20,
+        idea: 'And the source: “coming from the data infallibly formed in the psyche of people by all the established abnormal conditions of their external existence”',
+        plain: 'The abnormal conditions of their external existence. Beelzebub’s causal formula, applied to the reader’s prejudice.',
+      },
+      {
+        theme: 20,
+        idea: 'And the root: “and in general ’crystallized’ in them thanks to the famous ’religious morality’ rooted in their life”',
+        plain: 'Religious morality in scare-quotes. Beelzebub’s target is a morality, and he marks it throughout.',
+      },
+      {
+        theme: 20,
+        idea: 'And the result: “all of which must inevitably result in an inexplicable hostility toward me personally.”',
+        plain: 'Inexplicable hostility. Beelzebub expects to be hated for reasons the reader cannot explain, and the prediction is exact.',
+      },
+      {
+        theme: 20,
+        idea: 'And the condition: “In the event that you decide, despite this warning, to risk further acquaintance with my writings, and you try to absorb them always in a spirit of impartiality”',
+        plain: 'A spirit of impartiality. Beelzebub’s condition of reading is impartiality, and it is the condition of the whole work.',
+      },
+      {
+        theme: 20,
+        idea: 'And the law: “in view of an inherency in the human psyche whereby the good can be perceived without opposition only when a ’contact of mutual frankness and confidence’ is established”',
+        plain: 'Mutual frankness and confidence. Beelzebub states a psychological law, and then obeys it himself.',
+      },
+      {
+        theme: 20,
+        idea: 'And the confession: “to make a sincere confession to you about the associations that arose in me and precipitated in the corresponding sphere of my consciousness the data that prompted the whole of my individuality to select as the chief hero of my writings just such an individual”',
+        plain: 'The whole of my individuality. Beelzebub attributes the choice to his entire being, and the attribution is serious.',
+      },
+      {
+        theme: 21,
+        idea: 'And the cunning: “I did this not without cunning. My cunning lies simply in the logical supposition that if I pay him this attention he will infallibly—as up till now I have no reason to doubt— show his gratitude by helping me in my intended writings with all the means at his command”',
+        plain: 'Not without cunning. Beelzebub admits strategy, and the strategy is flattery of himself through a book.',
+      },
+      {
+        theme: 21,
+        idea: 'And the confidence: “as up till now I have no reason to doubt”',
+        plain: 'No reason to doubt. Beelzebub’s expectation of Beelzebub’s assistance is based on experience.',
+      },
+      {
+        theme: 21,
+        idea: 'And the description: “Although Mr Beelzebub is, as the saying goes, of ’a different clay,’ yet— as I learned long ago from the treatise of the famous Catholic monk, Brother Foolon—he has a curly tail”',
+        plain: 'Of a different clay, and a curly tail. Beelzebub describes himself in the third person, and the description is comic.',
+      },
+      {
+        theme: 21,
+        idea: 'And the inference: “so I—being thoroughly convinced from experience that curls are never natural but can be obtained only by various intentional manipulations—have to conclude”',
+        plain: 'Curls are never natural. Beelzebub’s premise is a vanity theory, and the conclusion follows from it.',
+      },
+      {
+        theme: 21,
+        idea: 'And the conclusion: “according to the ’sane logic’ formed in my consciousness from reading books on chiromancy, that Mr Beelzebub must also have a good share of vanity”',
+        plain: 'Books on chiromancy. Beelzebub’s logic is drawn from palmistry, and the source is named with dry precision.',
+      },
+      {
+        theme: 21,
+        idea: 'And the consequence: “and will therefore find it extremely awkward not to help someone who is going to advertise his name.”',
+        plain: 'Advertise his name. Beelzebub’s argument is that vanity obliges assistance, and the argument is a joke with a real mechanism.',
+      },
+      {
+        theme: 21,
+        idea: 'And the first proverb: “It is not for nothing that our incomparable teacher, Mullah Nasr Eddin, frequently says: ’Without greasing the palm, not only is it impossible to live tolerably anywhere but even to breathe.’”',
+        plain: 'Without greasing the palm. Mullah Nasr Eddin’s sixth gloss, and it is about corruption.',
+      },
+      {
+        theme: 21,
+        idea: 'And the second: “And another terrestrial sage, named Till Eulenspiegel, who also based his wisdom on the crass stupidity of people, has expressed the same idea in the following words: ’If you don’t grease the wheels the cart won’t go.’”',
+        plain: 'Till Eulenspiegel. Beelzebub’s second authority is a German trickster, and he pairs him with Nasr Eddin.',
+      },
+      {
+        theme: 21,
+        idea: 'And the judgement: “who also based his wisdom on the crass stupidity of people”',
+        plain: 'Crass stupidity of people. Beelzebub’s account of folklore wisdom, and the account is unsentimental.',
+      },
+      {
+        theme: 21,
+        idea: 'And the resolution: “Knowing these and many other sayings of popular wisdom, formed throughout the centuries in the collective life of people, I have decided to ’grease the palm’ of Mr Beelzebub”',
+        plain: 'Formed in the collective life of people. Beelzebub’s sources are collective, and he says collective deliberately.',
+      },
+      {
+        theme: 21,
+        idea: 'And the qualification: “who, as everyone realizes, has means and knowledge enough and to spare.”',
+        plain: 'Means and knowledge enough and to spare. Beelzebub’s self-assessment of resources is confident, and it is true.',
+      },
+      {
+        theme: 21,
+        idea: 'And the break: “Hold on, old fellow! Joking, even philosophical joking, aside”',
+        plain: 'Hold on, old fellow. Beelzebub addresses himself, and the self-address marks the change of tone.',
+      },
+      {
+        theme: 21,
+        idea: 'And the complaint: “it seems that with all these digressions, you have violated one of the chief principles that you had made the basis of the system you planned”',
+        plain: 'You have violated. Beelzebub turns accusatory toward himself, and the shift of person is the book’s signature.',
+      },
+      {
+        theme: 21,
+        idea: 'And the principle: “the principle to remember and always take into account the weakening of the function of thinking in the contemporary reader, and not to fatigue him with the perception of numerous ideas over a short period of time.”',
+        plain: 'The weakening of the function of thinking. Beelzebub’s diagnosis of the reader, and he states it as a design constraint.',
+      },
+      {
+        theme: 22,
+        idea: 'And the test: “when I asked one of those people who are always hanging around me, ’eager to enter Paradise without fail with their boots on,’ to read aloud straight through everything I have written in this introductory chapter”',
+        plain: 'Eager to enter Paradise without fail with their boots on. Beelzebub’s description of his assistants is the funniest phrase in the chapter.',
+      },
+      {
+        theme: 22,
+        idea: 'And the participation: “of course, with the participation of all the data formed in my peculiar psyche during the course of my life, which have given me, among other things, an understanding of the psyche of creatures like myself but of different types”',
+        plain: 'Creatures like myself but of different types. Beelzebub’s self-knowledge includes knowledge of difference, and the phrase is exact.',
+      },
+      {
+        theme: 22,
+        idea: 'And the first result: “my ’I’ perceived and cognized with certainty that, thanks to this chapter alone, there must inevitably arise in the common presence of every reader without exception a ’something’ automatically engendering a marked hostility toward me personally.”',
+        plain: 'Hostility toward me personally. Beelzebub’s first finding is that the chapter makes enemies, and the finding is certain.',
+      },
+      {
+        theme: 22,
+        idea: 'And the indifference: “To tell the truth, it is not this which worries me the most at the moment”',
+        plain: 'Not this which worries me. Beelzebub is unmoved by the hostility, and the indifference is stated first.',
+      },
+      {
+        theme: 22,
+        idea: 'And the real worry: “what worries me is the fact that at the end of the reading I also perceived that in the sum total of everything expounded in this chapter, my whole presence, in which the aforesaid ’I’ plays a very small part, manifested itself in a way quite contrary to one of the fundamental commandments”',
+        plain: 'Quite contrary to a fundamental commandment. Beelzebub’s real concern is his own conduct, not the reader’s opinion.',
+      },
+      {
+        theme: 22,
+        idea: 'And the commandment: “of that universal teacher whom I particularly esteem, Mullah Nasr Eddin, which he expressed in the words: ’Never poke your stick into a hornets’ nest.’”',
+        plain: 'Never poke your stick into a hornets’ nest. Mullah Nasr Eddin’s seventh gloss, and it is the one Beelzebub has broken.',
+      },
+      {
+        theme: 22,
+        idea: 'And the agitation: “But the agitation that had pervaded the whole system animating my feelings when I realized that an animosity toward me must necessarily arise in the reader immediately quieted down”',
+        plain: 'Immediately quieted down. Beelzebub’s agitation is short, and the shortness is characteristic.',
+      },
+      {
+        theme: 22,
+        idea: 'And the reason: “when I remembered the ancient Russian proverb that states ’There is no offence which with time will not blow over—time grinds every grain into flour’”',
+        plain: 'Time grinds every grain into flour. Beelzebub’s Russian proverb, and the image is of a mill.',
+      },
+      {
+        theme: 22,
+        idea: 'And the relief: “Since then, the agitation that arose from realizing my failure to obey the commandment of Mullah Nasr Eddin no longer troubles me in the least”',
+        plain: 'No longer troubles me. Beelzebub resolves a moral problem with a proverb about time, and the resolution is his method.',
+      },
+      {
+        theme: 22,
+        idea: 'And the new symptom: “nevertheless, a very strange process has begun in both of my recently acquired ’souls,’ taking the form of an unusual itching”',
+        plain: 'Both of my recently acquired souls. Beelzebub now has two souls, and the phrase is the joke that carries the doctrine.',
+      },
+      {
+        theme: 22,
+        idea: 'And the increase: “which has increased progressively until it now produces an almost intolerable pain in the region a little below the right half of my already over-exercised ’solar plexus.’”',
+        plain: 'A little below the right half of my solar plexus. Beelzebub locates the pain exactly, and the exactness is comic and real.',
+      },
+      {
+        theme: 22,
+        idea: 'And the recovery: “Wait! Wait!… This process, it seems, is also quieting down”',
+        plain: 'Wait! Wait! Beelzebub interrupts himself again, and the interruptions are a feature of the narration.',
+      },
+      {
+        theme: 22,
+        idea: 'And the confidence: “in the depths of my consciousness—let us say meanwhile even of my ’subconscious’—there is beginning to arise everything required to assure me that it will cease entirely”',
+        plain: 'Let us say meanwhile even of my subconscious. Beelzebub’s slip reveals the two consciousnesses in the act of speaking.',
+      },
+      {
+        theme: 22,
+        idea: 'And the reason: “for I have just remembered another fragment of life wisdom, which leads me to understand that if indeed I acted against the advice of the highly esteemed Mullah Nasr Eddin, I nevertheless did so without premeditation”',
+        plain: 'Without premeditation. Beelzebub’s defence is that the offence was unpremeditated, and the defence is a proverb.',
+      },
+      {
+        theme: 22,
+        idea: 'And the principle: “according to the principle of that extremely engaging—not widely known on Earth, yet unforgettable by anyone who once met him—that precious nugget, Karapet of Tiflis.”',
+        plain: 'Karapet of Tiflis. Beelzebub introduces a man by praising him as a precious nugget, and the introduction is affectionate.',
+      },
+      {
+        theme: 23,
+        idea: 'And the delay: “Well, it can’t be helped… now that my introductory chapter has turned out to be so long, it will not matter if I spin it out a little more”',
+        plain: 'Spin it out a little more. Beelzebub admits the chapter has grown, and the admission is honest.',
+      },
+      {
+        theme: 23,
+        idea: 'And the setting: “First of all I must state that twenty or twenty-five years ago the Tiflis railway station had a ’steam whistle’”',
+        plain: 'Twenty or twenty-five years ago. Beelzebub dates his anecdote, and the date places the book in the 1890s or before.',
+      },
+      {
+        theme: 23,
+        idea: 'And its purpose: “It was blown every morning to wake up the railway workers and station hands”',
+        plain: 'Blown every morning. The whistle had a function, and the function is the trouble.',
+      },
+      {
+        theme: 23,
+        idea: 'And the geography: “and, as the Tiflis station stood on a hill, this whistle was heard almost all over the town, and woke up not only the railway workers but all the other inhabitants as well.”',
+        plain: 'The station stood on a hill. Beelzebub’s explanation is topographical, and it is sufficient.',
+      },
+      {
+        theme: 23,
+        idea: 'And the complaint: “The Tiflis local government, as I recall it, even entered into a lengthy correspondence with the railway authorities about the disturbance of the morning sleep of the peaceful citizens.”',
+        plain: 'A lengthy correspondence. Beelzebub’s image of bureaucracy answering a steam whistle is exact, and it is funny.',
+      },
+      {
+        theme: 23,
+        idea: 'And the man: “To release the steam into the whistle every morning was the job of this same Karapet, who was employed in the station.”',
+        plain: 'The job of this same Karapet. Beelzebub returns to the man he announced, and the return is prompt.',
+      },
+      {
+        theme: 23,
+        idea: 'And the ritual: “When he would come in the morning to the rope by which he released the steam into the whistle, before taking hold of the rope and pulling it, he would wave his arms in all directions, and solemnly, like a Muslim mullah from a minaret, cry in a loud voice”',
+        plain: 'Like a Muslim mullah from a minaret. Beelzebub’s simile is vivid, and it is not mocking of the mullah.',
+      },
+      {
+        theme: 23,
+        idea: 'And the curses: “’Your mother is a —! Your father is a —! Your grandfather is more than a —! May your eyes, ears, nose, spleen, liver, corns,…’ et cetera”',
+        plain: 'Eyes, ears, nose, spleen, liver, corns. Beelzebub lists the organs, and the elisions are in the source.',
+      },
+      {
+        theme: 23,
+        idea: 'And the completeness: “In short, he pronounced in various keys all the curses he knew, and not until he had done so would he pull the rope.”',
+        plain: 'In various keys. Beelzebub’s musical word for cursing is the key to the story, and the ordering is fixed.',
+      },
+      {
+        theme: 23,
+        idea: 'And Beelzebub’s visit: “When I heard about this Karapet and this practice of his, I went to see him one evening after the day’s work, with a small ’boordook’ of Kahketeenian wine”',
+        plain: 'A boordook of Kahketeenian wine. Beelzebub brings wine to an enquiry, and the wine is appropriate.',
+      },
+      {
+        theme: 23,
+        idea: 'And the ritual: “and after performing the indispensable solemn ’toasting ritual’ of the locality, I asked him, of course in a suitable form, according to the local code of ’amenities’ established for mutual relationship, why he did this.”',
+        plain: 'The local code of amenities. Beelzebub’s respect for local codes is consistent, and it explains his behaviour in Rome.',
+      },
+      {
+        theme: 23,
+        idea: 'And the acceptance: “He emptied his glass at a draught and, having sung the famous Georgian song ’Drink up again, boys,’ obligatory when drinking, he began in a leisurely way to answer”',
+        plain: 'Drink up again, boys. Beelzebub quotes the song, and the quotation fixes the scene.',
+      },
+      {
+        theme: 23,
+        idea: 'And the criterion: “Since you drink wine not as people do today, that is, merely for appearances, but in fact honestly, this already shows me that, unlike our engineers and technicians who plague me with questions, you wish to know about this practice of mine not out of curiosity but from a genuine desire for knowledge”',
+        plain: 'Not out of curiosity but from a genuine desire for knowledge. Karapet uses Beelzebub’s own distinction, and the usage confirms it.',
+      },
+      {
+        theme: 23,
+        idea: 'And the duty: “and therefore I wish, and even consider it my duty, to confess to you sincerely the exact reason for the inner so to say scrupulous considerations that led me to this.”',
+        plain: 'Consider it my duty. Karapet’s duty mirrors Beelzebub’s, and the parallel is deliberate.',
+      },
+      {
+        theme: 24,
+        idea: 'And the history: “Formerly I used to work in this station at night cleaning the boilers, but when they put in the steam whistle, the stationmaster, evidently considering my age and incapacity for the heavy work I was doing, gave me the one job of releasing the steam into the whistle”',
+        plain: 'Considering my age and incapacity. Karapet’s demotion is kindness, and it is also the cause of his suffering.',
+      },
+      {
+        theme: 24,
+        idea: 'And the first symptom: “The very first week of my new service, I noticed that after performing this duty of mine I felt vaguely ill at ease for an hour or two.”',
+        plain: 'Vaguely ill at ease. The symptom is vague, and Beelzebub stresses the vagueness.',
+      },
+      {
+        theme: 24,
+        idea: 'And the progression: “But when this queer feeling, increasing day by day, eventually became a definite instinctive uneasiness from which even my appetite for ’makokh’ disappeared”',
+        plain: 'Even my appetite disappeared. Karapet’s uneasiness reaches his appetite, and the detail is bodily.',
+      },
+      {
+        theme: 24,
+        idea: 'And the effort: “I began to rack my brains in order to find out the cause I thought about it with particular intensity, for some reason or other, while going to and coming from my work, but however hard I tried I could not make anything clear to myself, even approximately”',
+        plain: 'Could not make anything clear. Six months of effort produce nothing, and Beelzebub states the failure plainly.',
+      },
+      {
+        theme: 24,
+        idea: 'And the duration: “Things went on like this for almost six months, and the palms of my hands had become calloused from the rope of the steam whistle”',
+        plain: 'Calloused palms. Beelzebub gives the physical cost, and the cost measures the duration.',
+      },
+      {
+        theme: 24,
+        idea: 'And the occasion: “One morning when I had not had enough sleep, since I spent the first half of the night at the christening of my neighbor’s ninth daughter”',
+        plain: 'The ninth daughter. Beelzebub counts the children, and the count is the kind of detail only a witness gives.',
+      },
+      {
+        theme: 24,
+        idea: 'And the second half: “and the other half reading a rare and very interesting book I had come across entitled Dreams and Witchcraft”',
+        plain: 'Dreams and Witchcraft. The book Karapet read is named, and it will matter to his conclusion.',
+      },
+      {
+        theme: 24,
+        idea: 'And the encounter: “I was hurrying on my way to release the steam, when I suddenly saw at a street corner a barber-surgeon I knew, employed in the local government service, who beckoned me to stop.”',
+        plain: 'A barber-surgeon in the local government service. Beelzebub’s official is a barber, and the combination is exact.',
+      },
+      {
+        theme: 24,
+        idea: 'And the function: “to go through the town at certain hours, accompanied by an assistant pushing a specially constructed cart, and to seize all the stray dogs whose collars lacked the metal tags issued by the local authorities on payment of the tax”',
+        plain: 'The metal tags issued on payment of the tax. Beelzebub’s bureaucracy reaches the dogs, and the detail is precise.',
+      },
+      {
+        theme: 24,
+        idea: 'And the detention: “He then had to take these dogs to the municipal slaughterhouse, where they were kept for two weeks at the town’s expense and fed on slaughterhouse offal.”',
+        plain: 'Kept for two weeks at the town’s expense. Beelzebub’s municipal detail is unsparing, and it is given flatly.',
+      },
+      {
+        theme: 24,
+        idea: 'And the oven: “If by the end of this period their owners had not claimed them and paid the tax, these dogs were driven, with a certain solemnity, down a passageway that led directly to a specially designed oven.”',
+        plain: 'With a certain solemnity. Beelzebub’s irony about the solemnity is the sharpest in the chapter.',
+      },
+      {
+        theme: 24,
+        idea: 'And the products: “from the other end of this remarkable and salutary oven, there flowed, with a delightful gurgling sound, a certain quantity of pellucid and ideally clean fat, to the profit of the fathers of our town, for the manufacture of soap”',
+        plain: 'Pellucid and ideally clean fat, to the profit of the fathers of our town. Beelzebub’s irony is at its highest here.',
+      },
+      {
+        theme: 24,
+        idea: 'And the second product: “while, with a purling sound no less delightful to the ear, there poured out a fair quantity of useful substances for fertilizer.”',
+        plain: 'No less delightful to the ear. Beelzebub’s ear is the organ he keeps describing, and here it is appalled.',
+      },
+      {
+        theme: 24,
+        idea: 'And the method: “He had somewhere obtained an old, quite large fishing net, which he carried on his broad shoulders, folded in a suitable manner”',
+        plain: 'A fishing net on broad shoulders. Beelzebub’s description is painterly, and the painting is of routine.',
+      },
+      {
+        theme: 24,
+        idea: 'And the technique: “he, without haste and with the softness of a panther, would steal up close to it and, seizing a favorable moment when his victim was interested and attracted by something, would cast his net over it”',
+        plain: 'With the softness of a panther. Beelzebub’s simile for the barber-surgeon is respectful, and the respect is the joke.',
+      },
+      {
+        theme: 24,
+        idea: 'And the victim: “which at that moment was standing and wagging his tail at a bitch.”',
+        plain: 'Wagging his tail at a bitch. Beelzebub’s detail is tender toward the dog, and the tenderness is earned by the context.',
+      },
+      {
+        theme: 24,
+        idea: 'And the interruption: “My friend was just about to cast his net when suddenly the bells of a neighboring church rang out, calling the people to early prayer.”',
+        plain: 'The bells of a neighboring church. Beelzebub’s interruption is sacred, and it ruins a capture.',
+      },
+      {
+        theme: 24,
+        idea: 'And the flight: “At this unexpected sound ringing out in the morning quiet, the doe took fright and, springing aside, shot off down the empty street at its full canine velocity.”',
+        plain: 'At its full canine velocity. Beelzebub’s phrase is mock-scientific, and the mockery is gentle.',
+      },
+      {
+        theme: 24,
+        idea: 'And the fury: “This so infuriated the barber-surgeon that his hair, even in his armpits, stood on end and, flinging his net down on the pavement, he spat over his left shoulder and cried out: ’Oh, Hell! What a time to ring!’”',
+        plain: 'His hair, even in his armpits, stood on end. Beelzebub’s detail is physical, and the exclamation is the hinge of the story.',
+      },
+      {
+        theme: 24,
+        idea: 'And the effect: “As soon as this exclamation of his reached my reflecting apparatus, numerous thoughts began to swarm in it”',
+        plain: 'My reflecting apparatus. Beelzebub keeps Karapet’s speech in his own technical register, and the register is comic.',
+      },
+      {
+        theme: 25,
+        idea: 'And the understanding: “which ultimately led, in my view, to a correct understanding of lust why there proceeded in me the aforesaid instinctive uneasiness.”',
+        plain: 'In my view. Karapet’s conclusion is his own, and Beelzebub marks the ownership.',
+      },
+      {
+        theme: 25,
+        idea: 'And the annoyance: “The moment I understood this I even felt annoyed at myself that such a simple and clear idea had not entered my head before”',
+        plain: 'Annoyed at myself. Karapet’s irritation at his own slowness is the most human sentence in the chapter.',
+      },
+      {
+        theme: 25,
+        idea: 'And the sensing: “I sensed with the whole of my being that my interference in the communal life could have no other result than the very sensation that had been proceeding in me all this time.”',
+        plain: 'Interference in the communal life. Karapet’s diagnosis is social, and Beelzebub’s whole book is the same diagnosis.',
+      },
+      {
+        theme: 25,
+        idea: 'And the consequence: “And indeed, everyone awakened from his sweet morning slumbers by the blast of my steam whistle must doubtless curse me by everything under the sun—just me, the cause of this infernal din”',
+        plain: 'The cause of this infernal din. Karapet accepts the blame, and the acceptance is the resolution.',
+      },
+      {
+        theme: 25,
+        idea: 'And the mechanism: “and thanks to this, there must surely flow from all directions toward my person vibrations of all kinds of malice.”',
+        plain: 'Vibrations of all kinds of malice. Karapet describes the impression he causes in cosmic language, and Beelzebub keeps it.',
+      },
+      {
+        theme: 25,
+        idea: 'And the setting: “On that memorable morning, after performing my duties, while sitting in my usual mood of depression in a neighboring ’dukhan’ and eating ’hachi’ with garlic, I continued to ponder”',
+        plain: 'Hachi with garlic. Beelzebub’s Georgian details are specific, and they make the solution plausible.',
+      },
+      {
+        theme: 25,
+        idea: 'And the conclusion: “I came to the conclusion that if I should curse beforehand all those who are outraged by my service for the benefit of some of them”',
+        plain: 'Curse beforehand. Karapet’s remedy is to insult in advance, and the remedy works.',
+      },
+      {
+        theme: 25,
+        idea: 'And the authority: “then according to the book I had read the night before, however much all those still lying in the ’realm of idiocy’—that is, between sleep and drowsiness—might curse me, it would have no effect on me at all”',
+        plain: 'The realm of idiocy, between sleep and drowsiness. Karapet defines a state of consciousness, and Beelzebub quotes the definition.',
+      },
+      {
+        theme: 25,
+        idea: 'And the result: “And in fact, since I began to do this, I no longer feel that ’instinctive uneasiness.’”',
+        plain: 'I no longer feel it. The solution is complete, and Beelzebub reports it without qualification.',
+      },
+      {
+        theme: 25,
+        idea: 'And the application: “Well now, patient reader, I must really conclude this opening chapter. It has only to be signed.”',
+        plain: 'It has only to be signed. Beelzebub announces the end, and the announcement is itself delayed.',
+      },
+      {
+        theme: 25,
+        idea: 'And the halt: “He who… Stop! Misconceived formulation! With a signature there must be no joking.”',
+        plain: 'Stop! Misconceived formulation! Beelzebub corrects his own grammar mid-sentence, and the correction is the last joke of the book’s opening.',
+      },
+      {
+        theme: 25,
+        idea: 'And the example: “Otherwise the same thing will happen to you as happened once before in one of the countries of Central Europe, when you were forced to pay ten years’ rent for a house you occupied for only three months”',
+        plain: 'Ten years’ rent for three months. Beelzebub’s legal anecdote is a warning about signatures, and the warning is real.',
+      },
+      {
+        theme: 25,
+        idea: 'And the cause: “simply because you had signed a paper obliging you to renew the lease for the house each year.”',
+        plain: 'A paper obliging you to renew. Beelzebub’s caution about written commitments is consistent with the book’s suspicion of words.',
+      },
+      {
+        theme: 25,
+        idea: 'And the resolve: “After this and many similar life experiences, I must, in any case as regards my own signature, be very, very careful.”',
+        plain: 'Very, very careful. Beelzebub’s care is about his signature, and the care is comic after a chapter of carelessness.',
+      },
+      {
+        theme: 25,
+        idea: 'And the names: “He who in childhood was called ’Tatakh’; in early youth, ’Darky’; later, the ’Black Greek’”',
+        plain: 'Tatakh, Darky, the Black Greek. Three names for one person, and Beelzebub lists them in order.',
+      },
+      {
+        theme: 25,
+        idea: 'And the fourth: “in middle age, the ’Tiger of Turkestan’”',
+        plain: 'The Tiger of Turkestan. Beelzebub’s middle-age name is the most grandiose, and the grandiosity is deliberate.',
+      },
+      {
+        theme: 25,
+        idea: 'And the fifth: “and now, not just anybody, but the genuine ’Monsieur’ or ’Mister’ Gurdjieff”',
+        plain: 'The genuine Monsieur Gurdjieff. Beelzebub signs the book with his own name, and the name arrives in the last line of the chapter.',
+      },
+      {
+        theme: 25,
+        idea: 'And the sixth: “or the ’nephew of Prince Mukhransky’”',
+        plain: 'The nephew of Prince Mukhransky. Beelzebub offers an aristocratic relation, and the offer is a joke about ancestry.',
+      },
+      {
+        theme: 25,
+        idea: 'And the last: “or finally, simply a ’teacher of dancing.’”',
+        plain: 'Simply a teacher of dancing. The book ends on the humblest of the names, and the humility is the last word of the opening.',
+      },
+      {
+        theme: 25,
+        idea: 'So the first chapter closes as it began: with a name, a formula, and a warning that the reader may return the book.',
+        plain: 'A name, a formula, and a warning. The chapter’s frame is complete, and everything after it follows from these three things.',
       },
     ],
   },
