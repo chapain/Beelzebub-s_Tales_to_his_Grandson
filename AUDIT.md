@@ -2239,3 +2239,111 @@ needs the source added to the Drive before the chapter can be rebuilt.
    (97), ch. 42 (178), ch. 31 (52).
 2. **`meetings.ts`** — rebuild to ~619 cards with verbatim quotations.
 3. **`life.ts`** — blocked on a missing source text.
+
+---
+
+## Round 20 — `meetings.ts`: the remaining three chapters (1, 7, 11)
+
+Round 19 left eight of eleven Meetings chapters rebuilt. This round closes the
+series. Ch. 1 (INTRODUCTION, 66,209 chars), ch. 7 (PRINCE YURI LUBOVEDSKY,
+124,677) and ch. 11 (THE MATERIAL QUESTION, 135,387) were rebuilt — 326,273
+source characters, the whole of what was left.
+
+| commit | chapter | themes | cards |
+|---|---|---|---|
+| `d84f0b0` + `6b52416` | 1 INTRODUCTION | 23 | 63 |
+| `fce0b48` | 7 PRINCE YURI LUBOVEDSKY | 48 | 107 |
+| `881e18e` | 11 THE MATERIAL QUESTION | 71 | 144 |
+| `837c461` | 7 top-up to clear the density floor | 58 | 125 |
+
+### The delimiter spec format is now the only way to author
+
+Hand-writing `SPEC` as literal Python tuples inside heredocs failed three times
+on ch. 2 and was abandoned for good. `/tmp/spec2py.py` reads a flat, one-card-
+per-anchor-line text file:
+
+```
+## <Theme title>          <- once per theme, <=58 chars
+# <theme summary>         <- exactly one, immediately after the ##
+--- <lead-in>             <- one per card
+<start anchor> ||| <end anchor>
+<one plain-text line>     <- no ASCII apostrophes
+```
+
+`/tmp/valspec.py` then validates every anchor with exactly `mkmet.py`'s
+quote-stripping logic before a single card is generated. Ch. 11's spec went in
+as four appended chunks (37 → 76 → 144 cards) and needed six anchor repairs;
+ch. 7's needed three plus four. Every failure was an anchor problem, never a
+formatting one.
+
+### Anchor lessons, refined
+
+- **Never begin an anchor with an apostrophe or a quotation mark.** A leading
+  `'` does not survive quote-stripping, so `valspec.py` — which only checks
+  uniqueness and ordering — reports the card as fine while `mkmet.py` chokes.
+  The separate inline role check (`STRIP.find(a2)` then `STRIP.find(b2, i+len(a2))`)
+  catches these; it was run on ch. 7 and ch. 11 before generating.
+- **`valspec.py` reporting 0 problems does not mean the spec is sound.** It
+  checks anchors, not that START precedes END. Two ch. 7 cards passed
+  `valspec.py` and then raised `AssertionError: END not found after` in
+  `mkmet.py`, because the chosen END sat *earlier* in the source than the START.
+- **A duplicated paragraph block in the source defeats short anchors.** Ch. 1's
+  text repeats a 2,131-character block verbatim (`In all the cities of Europe…`
+  through `…misunderstandings.'`), so any anchor inside it is DUP 2. Three cards
+  had to be re-anchored onto prose outside the duplication.
+- **Extend an END with adjacent source words, then re-check.** On ch. 11 the
+  extension `at this moment` collided three ways and had to become
+  `at my disposal at this moment`.
+
+### A splice error, and how it was caught
+
+Ch. 1 was first spliced passing only `m1a m1b m1c` of the six generated modules,
+so the chapter landed with 36 of its 63 cards. `msplice.py` printed
+`meetings-1: themes 12  cards 36` and the mismatch was visible only because the
+theme count did not match the spec's 23. Re-spliced with all six modules
+(`6b52416`). **Always pass the full module list that `mkmet.py` printed, and
+compare the printed theme count against the spec's.**
+
+### The density floor, and ch. 7 failing it
+
+The accepted floor is that no chapter may average more than roughly 1,052 source
+characters per card. Measured after all eleven chapters were rebuilt, ch. 7 sat
+at 1,165 — over the floor, i.e. too thin. Fourteen further cards were authored
+from material the first pass had skipped (the wealth spent on `searches`, the
+first sight of Vitvitskaia and the Thais comparison, her death on the Volga and
+burial in Samara, the waterfall and the refilled samovar, the sheikh's
+275-year-old monk and the temple, Pogossian's wooden-stick saddles, the
+astronomer Dashtamirov, the resumed experiments and the absolute `la`, the
+bitten finger) taking ch. 7 to 125 cards at 997 chars/card (`837c461`).
+
+### Final state of `meetings.ts`
+
+| ch | source heading | cards | quoted | chars/card |
+|---|---|---|---|---|
+| 1 | INTRODUCTION | 63 | 63 | 1,050 |
+| 2 | MR. POGOSSIAN | 78 | 78 | 428 |
+| 3 | ARCHEOLOGY AND SCIENCE | 32 | 32 | 486 |
+| 4 | THE SEARCH FOR THE TRUE | 81 | 81 | 492 |
+| 5 | MR. X | 66 | 66 | 953 |
+| 6 | DR. BORAH | 50 | 50 | 372 |
+| 7 | PRINCE YURI LUBOVEDSKY | 125 | 125 | 997 |
+| 8 | EKIM BEY | 56 | 56 | 811 |
+| 9 | PIOTR KARPENKO | 56 | 56 | 960 |
+| 10 | OMA KHARBEIN | 58 | 58 | 780 |
+| 11 | THE MATERIAL QUESTION | 144 | 144 | 940 |
+| | **total** | **809** | **809 (100%)** | **718** |
+
+Every chapter clears the floor; every card quotes the source verbatim. The
+series went from 77 unquoted cards at 8,457 chars/card to 809 quoted cards at
+718. Verification for each commit was `mpcheck.py` (BAD: 0) plus
+`npx tsc --noEmit -p tsconfig.json`.
+
+### Still open after Round 20
+
+1. **1,070 *Beelzebub* cards** — 848 with no quotation, 222 quoted in both
+   fields. Worst: ch. 39 (176 + 12), ch. 42 (178), ch. 24 (104), ch. 41 (98 + 1),
+   ch. 20 (97), ch. 31 (52). This is the next unit of work.
+2. **`life.ts`** — still blocked. The Google Drive holds only the *Beelzebub*
+   and *Meetings* texts, numbered `.mp4` videos and a Gita PDF; no third-series
+   text exists to quote against, so its 55 cards cannot be verified and must
+   stay labelled as unverified paraphrase.
