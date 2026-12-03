@@ -584,6 +584,38 @@ They now read as the text reads:
   `1, 439` and `3 040, 000` with spacing artifacts, which is why the checker
   initially flagged them.
 
+### Chapters rewritten in this round (continued)
+
+**4** (9 → 21 cards), **6** (7 → 17), **7** (8 → 13). These were the three worst
+remaining on the overlap triage.
+
+- **Ch. 4** had 9 cards and omitted almost the whole engineering story. It now
+  carries the date (year 185 by objective time calculation), Saint Venoma's
+  favourite work defined in his own words, the law stated in full including what
+  "bottom" and "stability" mean, the three looniases spent solving the
+  atmosphere problem, the chamber with its sliding shutters impervious to
+  *elekilpomagtistzen*, the battery, the wings, the Commission of Inspection
+  under the Archangel Adossia, the *etzikolnianakhnian* rays, the speed
+  reductions of hundreds of times, the comets, and the twenty-three years.
+  Its last two cards previously described the captain's confirmation, which
+  belongs to chapter 5.
+- **Ch. 6** now has the "WAIT! WAIT!" interruption, the full diagnosis of the
+  rage, the town of collected models, the force-of-weight design explained, the
+  lunatic asylums, the demented old dotard, and — previously missing entirely —
+  the captain's answer about materials: **amber** with **platinum** hoops,
+  staves of **anthracite**, **copper**, **ivory** and a very strong **mastic**
+  unaffected by paischakir (heat), tainolair (cold) or saliakooriap (water),
+  with the levers and cogwheels needing renewal and the hull not guaranteed.
+- **Ch. 7** now quotes Hassein's actual reasoning instead of summarising it,
+  including the sentence that carries the chapter — *"they did for us — beings
+  quite unknown and entirely indifferent to them"* — and the morning practice
+  given in full, including the instruction to convince the unconscious parts
+  *"as if they were conscious"* and what the argument to them is: not virtue,
+  but capacity to serve.
+
+Chapters 1, 2, 3 and 5 in `tales1.ts` were verified byte-identical after these
+splices.
+
 ### Chapters rewritten in this round
 
 **28** (26 cards, was 7) and **33** (32 cards, was 7). Both were the worst
