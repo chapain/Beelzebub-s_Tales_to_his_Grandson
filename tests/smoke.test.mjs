@@ -64,6 +64,37 @@ check('previous key goes back', text().includes(`1 / ${slideCount}`));
 for (let i = 0; i < slideCount + 2; i++) await key('ArrowRight');
 check('end of chapter screen', text().includes('End of chapter') && text().includes('marked as read'));
 
+// --- Chapter 42: the longest chapter in the book ---
+const { tales5 } = await server.ssrLoadModule('/src/data/tales5.ts');
+const ch42 = tales5.find((c) => c.id === 'tales-42');
+check('chapter 42 exists', !!ch42);
+const ch42slides = ch42.themes.length + ch42.cards.length;
+check('chapter 42 has 22 themes', ch42.themes.length === 22, ch42.themes.length + ' themes');
+check('chapter 42 has 218 cards', ch42.cards.length === 218, ch42.cards.length + ' cards');
+check(
+  'every chapter 42 card points at a real theme',
+  ch42.cards.every((c) => c.theme >= 0 && c.theme < ch42.themes.length),
+);
+check(
+  'every chapter 42 theme has at least one card',
+  ch42.themes.every((_, ti) => ch42.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 42 themes are balanced',
+  Math.max(...ch42.themes.map((_, ti) => ch42.cards.filter((c) => c.theme === ti).length)) <= 20,
+);
+await go('#/chapter/tales/42');
+check('chapter 42 view shows title', text().includes('Beelzebub in America'));
+check('chapter 42 view lists its themes', text().includes(ch42.themes[0].title) && text().includes(ch42.themes[21].title));
+await go('#/read/tales/42');
+check(
+  'chapter 42 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch42.themes.length}`) && text().includes(`1 / ${ch42slides}`),
+);
+// jump to the last card of the last theme
+for (let i = 0; i < ch42slides + 2; i++) await key('ArrowRight');
+check('chapter 42 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
