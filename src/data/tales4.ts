@@ -13,11 +13,11 @@ export const tales4: Chapter[] = [
     themes: [
       {
         title: 'Two brotherhoods',
-        summary: 'The Tchaftantouri and the Heechtvori, and the different tasks they were given.',
+        summary: 'The Tchaftantouri and the Heeshtvori, and the different tasks they were given.',
       },
       {
-        title: 'The Heechtvori',
-        summary: 'A name that defines a son of God as one who acquires conscience in himself.',
+        title: 'The Heeshtvori',
+        summary: 'A name that defines a son of God as one who acquires conscience in himself \u2014 founded in the city of Djoolfapal.',
       },
       {
         title: 'The spread of the work',
@@ -32,12 +32,12 @@ export const tales4: Chapter[] = [
       {
         theme: 0,
         idea: 'Ashiata Shiemash created two brotherhoods to carry out his work.',
-        plain: 'They were the Tchaftantouri and the Heechtvori. Each had its own task, and both were guided by him.',
+        plain: 'They were the Tchaftantoori \u2014 whose name signifies \u201cTo be\u2014or not to be at all\u201d, founded five of their years before Ashiata Shiemash arrived, by two genuine initiates named Poundoliro and Sensiminiriko \u2014 and the Heeshtvori. Each had its own task, and both were guided by him.',
       },
       {
         theme: 1,
-        idea: 'The name Heechtvori means that only one who acquires conscience in himself becomes a son of God.',
-        plain: 'The definition is the teaching. It is not enough to be called a son of God; a person has to acquire conscience as a fact of their own being.',
+        idea: 'The name Heeshtvori signifies: \u201cOnly he will be called and become the son of God who acquires in himself Conscience.\u201d',
+        plain: 'The definition is the teaching. It is not enough to be called a son of God; a person has to acquire conscience as a fact of their own being. The brotherhood was founded in the city of Djoolfapal, capital of a country then called Kurlandtech, in the middle of the continent of Asia.',
       },
       {
         theme: 2,

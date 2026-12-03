@@ -465,7 +465,7 @@ export const tales2: Chapter[] = [
       {
         theme: 0,
         idea: 'He states flatly that the books fabricated by contemporary writers are the principal factor in diluting Reason.',
-        plain: 'Diluting it, in the presence of all the other three-brained beings of the planet, until it has become — as Mullah Nasr Eddin says — “tinner than air”.',
+        plain: 'Diluting it, in the presence of all the other three-brained beings of the planet, until it has become — as Mullah Nasr Eddin says — “thinner than air”.',
       },
       {
         theme: 1,

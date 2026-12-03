@@ -323,7 +323,7 @@ export const tales5: Chapter[] = [
       {
         theme: 0,
         idea: 'While they were eating, Bogga-Eddin told Asvatz-Troov that Beelzebub was also very interested in the science Shat-Chai-Mernis.',
-        plain: 'They ate cold Bokharan Shila-Plav. Beelzebub notes that the beings of this part of the planet are the only ones among whom the relationship of true friendship still exists — and that is why Asvatz-Troov treated him benevolently: he was the friend of a good friend.',
+        plain: 'They ate cold Bokharan \u201cshila pilaff\u201d \u2014 a dish, not a name. Beelzebub notes that the beings of this part of the planet are the only ones among whom the relationship of true friendship still exists — and that is why Asvatz-Troov treated him benevolently: he was the friend of a good friend.',
       },
       {
         theme: 1,

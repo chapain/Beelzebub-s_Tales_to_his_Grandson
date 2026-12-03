@@ -261,7 +261,7 @@ export const tales1: Chapter[] = [
         summary: 'A predicted obstacle in space, and the decision to wait rather than to fight.',
       },
       {
-        title: 'The wisdom of Mullah Nassr Eddin',
+        title: 'The wisdom of Mullah Nasr Eddin',
         summary: 'An earthly folk sage provides the practical rule for meeting a greater force.',
       },
       {
@@ -290,8 +290,8 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 1,
-        idea: 'Beelzebub answers with a saying of Mullah Nassr Eddin, a wise man of the Earth.',
-        plain: 'Mullah Nassr Eddin is a folk sage, half joker and half philosopher. His earthy proverbs run through the book and cut through pretension.',
+        idea: 'Beelzebub answers with a saying of Mullah Nasr Eddin, a wise man of the Earth.',
+        plain: 'Mullah Nasr Eddin is a folk sage, half joker and half philosopher. His earthy proverbs run through the book and cut through pretension.',
       },
       {
         theme: 1,

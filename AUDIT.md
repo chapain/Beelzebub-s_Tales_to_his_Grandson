@@ -429,6 +429,70 @@ against published sources rather than a text.
   Tales* states the Third Series is for those selected as capable of
   understanding it.
 
+## Round 3 — claim-level verification, and four errors found
+
+Rounds 1 and 2 checked *chapters*. This round checks *claims*: every proper
+noun, number and quoted term in every Tales card was extracted and looked for
+in that chapter of the PDF. **740 discrete claims were checked.**
+
+### Four real errors, all fixed
+
+| Where | The app said | The book says |
+| --- | --- | --- |
+| ch. 19 | the third independent group was in **Gemchania** | the third was in a country which still exists and was then called **Pearl-land**. *Gemchania* appears nowhere in the book |
+| ch. 21 + glossary | the caravan went from Arguenia to Pearl-land's capital **Kaimon** | no capital is named; **Kaimon** appears nowhere in the book. The chapter says only that the beings in a *chaikhana* in Arguenia planned a caravan to Pearl-land to exchange turquoise for pearls |
+| ch. 27 + glossary | **Heechtvori** | **Heeshtvori** — and the app's gloss of the name was right: "Only he will be called and become the son of God who acquires in himself Conscience." Added the founders (Poundoliro, Sensiminiriko), the city (Djoolfapal, capital of Kurlandtech) and the Tchaftantoori Brotherhood's own meaning, "To be—or not to be at all" |
+| ch. 41 | "cold Bokharan **Shila-Plav**", treated as a name | "cold **'Bukharian shila pilaff'**" — a *dish*, brought in an earthenware vessel from a neighbouring chamber |
+
+Also fixed in passing: **"tinner than air"** → "thinner than air" (a typo
+introduced during the chapter 12 rewrite), and **"Mullah Nassr Eddin"** →
+"Mullah Nasr Eddin" in five places (the book uses *Nasr* 84 times and *Nassr*
+never).
+
+### The rest were transliteration variants, not errors
+
+Your printing renders many proper nouns differently from `gurdjieff.org`.
+Every one of these was checked and is the **same entity** — the app follows
+the `gurdjieff.org` spelling, which is equally attested. **Do not "correct"
+the app to match the PDF without reading this table.**
+
+| Your PDF | The app / `gurdjieff.org` |
+| --- | --- |
+| Koniutsion | Konuzion |
+| Choon Kil Tess | Choon-Kill-Tez |
+| chootboglitanical | Choot-God-Litanical |
+| Akhldanns | Akhaldan |
+| Sincratorsa | Sincratorza |
+| Havatviernonis | Havatvernonis |
+| Anodnatius / Cathodnatius / Parijrahatnatius | Anodnatious / Cathodnatious / Parijrahatnatioose |
+| Orthodoxhaidooraki / Katoshkihaidooraki | Orthodoxhydooraki / Katoshkihydooraki |
+| Tchaftantoori | Tchaftantouri |
+| Ethernokrilno | Etherokrilno |
+| Bukhara / Bukharian | Bokhara / Bokharian |
+| hrakhartzakha | Hrhaharhtzaha |
+| khrkh | Khrh |
+| life-chakhans / khrikhirkhis | Lifechakans / Krhrrhihirhi |
+| solookhnorakhoona | Soloohnorahoona |
+| hippodrenekakh | Epodrenekhs |
+| sakronoolantsaknian | Sekronoolanzaknian |
+
+New terms found in your printing and not yet in the app: *vznooshlitzval*,
+*askalnooazar*, *harakhrakhrookhry*, *tirzikiano*, *Poundoliro*,
+*Sensiminiriko*, *Djoolfapal*, *Kurlandtech*, *Oxoseria*, *Iranan*.
+
+### What this check can and cannot prove
+
+It verifies that a **name or number** occurs in the right chapter. It cannot
+verify that a card's **interpretation** is right — chapters 8, 11, 12 and 13
+passed a name check reasonably well and were still substantively wrong. So a
+clean claim-check is necessary but not sufficient; only reading a chapter in
+full is sufficient.
+
+Of the 48 chapters, **25 have now been read in full against the PDF**:
+1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 21, 22, 23, 25, 32, 35, 36,
+38, 39, 40, 41. **23 have not**: 2, 7, 15, 16, 19, 20, 24, 26, 27, 28, 29, 30,
+31, 33, 34, 37, 42, 43, 44, 45, 46, 47, 48.
+
 ## Known open items
 
 1. ~~**Book division.**~~ **RESOLVED — no change needed.** The user's PDF

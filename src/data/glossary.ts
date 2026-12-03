@@ -66,7 +66,7 @@ export const GLOSSARY: GlossaryEntry[] = [
     def: 'A story, saying or text handed down on purpose to carry real knowledge to later generations, usually in a form that only the prepared can read.',
   },
   {
-    term: 'Mullah Nassr Eddin',
+    term: 'Mullah Nasr Eddin',
     def: 'A folk sage of the East, half joker and half philosopher, whose proverbs are quoted throughout the Tales as a voice of plain common sense.',
   },
   {
@@ -307,12 +307,22 @@ export const GLOSSARY: GlossaryEntry[] = [
     def: 'The name the Tales use for India, the country of Beelzebub’s first visit.',
   },
   {
-    term: 'Kaimon',
-    def: 'The capital of Pearl-land, to which Beelzebub travelled by caravan from Arguenia.',
+    term: 'Heeshtvori',
+    aliases: ['Heeshtvori Brotherhood'],
+    def: 'The brotherhood founded by the Very Saintly Ashiata Shiemash in the city of Djoolfapal. The name signifies: \u201cOnly he will be called and become the son of God who acquires in himself Conscience.\u201d',
+  },
+  {
+    term: 'Tchaftantoori',
+    aliases: ['Tchaftantoori Brotherhood'],
+    def: 'A brotherhood existing not far from Djoolfapal before Ashiata Shiemash arrived. Its name signifies \u201cTo be\u2014or not to be at all\u201d. It was founded five of their years earlier by two genuine initiates, Poundoliro and Sensiminiriko, from among the monks of the neighbourhood.',
+  },
+  {
+    term: 'Djoolfapal',
+    def: 'The capital of a country then called Kurlandtech, in the middle of the continent of Asia, and the city where Ashiata Shiemash founded the Heeshtvori Brotherhood.',
   },
   {
     term: 'Arguenia',
-    def: 'A place reached by Beelzebub sailing up the river Naria-Chi; the caravan to Kaimon, capital of Pearl-land, set out from there.',
+    def: 'A place reached by Beelzebub sailing up the river Naria-Chi; the small town where, in a \u201cchaikhana\u201d, he overheard the caravan plan to Pearl-land that began his first visit to India.',
   },
   {
     term: 'Sincratorza',

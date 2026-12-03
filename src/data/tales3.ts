@@ -151,7 +151,7 @@ export const tales3: Chapter[] = [
       {
         theme: 3,
         idea: 'The chapter ends with Beelzebub’s return from exile: he must present himself to the Archcherub Peshtvogner.',
-        plain: 'He had to undergo the sacred Essence-Sacred-Aliamizoornakalu over his essence — which Mullah Nassr Eddin explains as “giving-one’s-word-of-honor-not-to-poke-one’s-nose-into-the-affairs-of-the-authorities”.',
+        plain: 'He had to undergo the sacred Essence-Sacred-Aliamizoornakalu over his essence — which Mullah Nasr Eddin explains as “giving-one’s-word-of-honor-not-to-poke-one’s-nose-into-the-affairs-of-the-authorities”.',
       },
       {
         theme: 3,
@@ -194,8 +194,8 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 0,
-        idea: 'Three independent groups had formed there, in Tikliamish, Maralpleicie and Gemchania.',
-        plain: 'Each group developed its own way of life and its own centre. The tale treats them as the ancestors of the later peoples of the region.',
+        idea: 'Three large independent groups had been established on the newly formed continent of Ashhark: the first in a region then called Tikliamish, the second in a region known as Maralpleicie, and the third in a country which still exists and was then called Pearl-land.',
+        plain: 'Each group developed its own \u201cvavatviernonis\u201d \u2014 the book\u2019s word for the psychic strivings whose total process the beings themselves call \u201creligion\u201d. Although these religions have nothing in common, one religious custom is widely spread among all three groups.',
       },
       {
         theme: 1,
@@ -299,7 +299,7 @@ export const tales3: Chapter[] = [
     themes: [
       {
         title: 'Pearl-land',
-        summary: 'The journey by caravan from Arguenia to Kaimon, and a land of trinkets and pearls.',
+        summary: 'The journey by caravan from the small town of Arguenia to Pearl-land, and a land of trinkets and pearls.',
       },
       {
         title: 'The genuine teaching and the cure',
@@ -313,8 +313,8 @@ export const tales3: Chapter[] = [
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub’s first visit to India — the country the tale calls Pearl-land — was made by caravan from Arguenia to its capital Kaimon.',
-        plain: 'Pearl-land is the tale’s name for India. The journey itself is part of the story: days of caravan life through countries Beelzebub had never seen.',
+        idea: 'Beelzebub’s first visit to India — the country the tale calls Pearl-land — began in a “chaikhana” in the small town of Arguenia, where he overheard beings planning a caravan.',
+        plain: 'They were talking about traveling by caravan to Pearl-land and deciding when and how to go. He gathered they intended to exchange their “turquoise” for what are called “pearls” — rare and dear in the second Asiatic group, plentiful and cheap in Pearl-land.',
       },
       {
         theme: 0,
