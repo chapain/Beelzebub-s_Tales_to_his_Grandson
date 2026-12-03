@@ -2850,7 +2850,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 1,
-        idea: 'So the point of the trouble is fixed in advance, and before any advice is given.',
+        idea: 'So the point of the trouble is fixed in advance, and before any advice is given: “Faced with these alternatives, I cannot decide on my own what to do, so I am venturing to trouble Your Right Reverence for the benefit of your wise advice ." When the captain had finished speaking, Beelzebub thought a moment and then answered : "Really, I do not know how to advise you, my dear Captain . . .”',
         plain: 'The difficulty is arithmetical before it is moral. Beelzebub’s answer will turn on that order.',
       },
       {
@@ -3255,7 +3255,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 12,
-        idea: 'So the two worlds differ in what their bodies are for: eyes and wings on Mars, sight and digestion on the cold planet.',
+        idea: 'So the two worlds differ in what their bodies are for: eyes and wings on Mars, sight and digestion on the cold planet: “Almost the entire strength of this huge planetary body is adapted by nature to generate energy for their eyes and their wings "As a result, the three-brained beings breeding on that planet can see freely everywhere, however great the ’kldatsakhti,’* and can move about not only on the planet but also in its atmosphere, and occasionally some of them even manage to travel beyond its limits.”',
         plain: 'Two adaptations, and neither is preferred. Beelzebub reports both without ranking them.',
       },
       {

@@ -506,7 +506,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 4,
-        idea: 'And the reason it matters for the chapter: Okidanokh arises from emanations, and the favourites cannot tell an emanation from a ray.',
+        idea: 'And the reason it matters for the chapter: Okidanokh arises from emanations, and the favourites cannot tell an emanation from a ray: “All the three-brained beings of that planet who have reached responsible age, under the influence of the many and various wiseacrings they call ’sciences,’ are without exception categorically convinced that these phenomena arrive on their planet completely ready-made, as it were, di-rect- ly from their own sun and, as Mullah Nasr Eddin would say in such cases, ’no more hokey-pokey about it.’ "What is most peculiar about this is that, apart from certain beings who existed there before the second transapalnian perturbation, not a single one of them has ever had the least doubt about this conviction of theirs.”',
         plain: 'They cannot tell the two apart. The whole cosmology of the chapter rests on a distinction nobody on Earth has made.',
       },
       {
@@ -606,7 +606,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 5,
-        idea: 'So the commandment is the practical form of everything Beelzebub has explained: keep the deposits clean.',
+        idea: 'So the commandment is the practical form of everything Beelzebub has explained: keep the deposits clean: “Concerning the quality of the ’being-impulsakri,’ there is one special commandment, among the direct commandments of our All-Embracing Endlessness, which is strictly observed by all normal three-brained beings of our Great Universe, and is expressed in the words ’Always guard against such perceptions as may soil the purity of your brains .’ "Three-brained beings have the possibility of personal self-perfecting because of the localization in their common presence of three centers, or three brains, upon which, when the Omnipresent Okidanokh undergoes the process of ’djartklom,’ the three holy forces of the sacred Triamazikamno are deposited and acquire the possibility of further, this time independent, actualizations .”',
         plain: 'A guard over what enters. The cosmology reduces to one instruction about quality.',
       },
       {
@@ -726,7 +726,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 7,
-        idea: 'So the third holy force in a human being is dispersed through the chest, and Beelzebub says this in plain anatomical terms.',
+        idea: 'So the third holy force in a human being is dispersed through the chest, and Beelzebub says this in plain anatomical terms: “It is interesting to note that most of these places of concentration are located in the very region of the planetary body where this being-brain would normally be, that is, in the region of the chest, and the totality of these nerve nodes they call the ’solar plexus.’ "And so, my boy, in the presence of each one of your favorites, the Omnipresent Okidanokh undergoes the process of ’djartklom,’ and in them also, each of its three holy forces blends independently with other cosmic crystallizations for a corresponding actualization.”',
         plain: 'Dispersed through the chest. The claim is anatomical, and Beelzebub names the region.',
       },
       {
@@ -791,7 +791,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 8,
-        idea: 'So the chapter’s shape is complete: an absurd belief, a cosmology, a brain, and then a witness.',
+        idea: 'So the chapter’s shape is complete: an absurd belief, a cosmology, a brain, and then a witness: “CHAPTER 17 The arch-absurd: According to the assertion of Beelzebub, our sun neither lights nor heats "SO , MY DEAR Hassein, in order that you may have some idea of how completely the function called the ’instinctive sensing of reality,’ proper to every three-brained being of the whole of our Great Universe, is lacking in the presence of the three-centered beings breeding on the planet Earth—especially in those of recent periods—it will be enough for the moment to tell you how they understand and explain to themselves the reasons why there occur periodically on their planet the cosmic phenomena they call ’daylight,’ ’darkness,’ ’heat,’ ’cold,’ and so on.”',
         plain: 'What they believe, what the laws are, and what he saw. Beelzebub moves through all three.',
       },
       {
@@ -801,7 +801,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 8,
-        idea: 'Note also that the experiments are elucidating, not confirming.',
+        idea: 'Note also that the experiments are elucidating, not confirming: “In the meantime, I shall tell you about the elucidating experiments pertaining to this omnipresent cosmic crystallization at which I was present in person.”',
         plain: 'Elucidating, not confirming. Beelzebub wants understanding, which is the theme of the Book.',
       },
       {
@@ -2378,7 +2378,7 @@ export const tales3: Chapter[] = [
         theme: 15, idea: 'The shared condition of all three groups: “there Was present in all the three-brained beings of these three independent groups, instead of the impulse called ’needful striving for self-perfection,’ which should be in every three-brained being, an also needful but very strange striving already thoroughly crystallized, to have all the other beings of their planet consider their country the ’center of culture’ of the whole Earth.”', plain: 'The impulse that should be in every three-brained being — needful striving for self-perfection — replaced by a striveing to be considered the center of culture of the whole Earth.',
       },
       {
-        theme: 15, idea: 'Note the structure of the sentence: the new striving is described as “also needful.” Beelzebub does not call it unnecessary. He calls it needful and strange, and that combination is the point.', plain: 'Also needful. Not a mistake — a needful striving aimed at the wrong object.',
+        theme: 15, idea: 'Note the structure of the sentence: the new striving is described as also needful. Beelzebub does not call it unnecessary. He calls it needful and strange, and that combination is the point: “The name of this region also was changed many times, and at present the whole of that part of the land surface of your planet is known as ’Hindustan’ or ’India.’ "It must be noted here without fail that at the time of my second descent in person to the surface of your planet, there Was present in all the three-brained beings of these three independent groups, instead of the impulse called ’needful.’ striving for self-perfection,’ which should be in every three-brained being, an also needful but very strange striving already thoroughly crystallized, to have all the other beings of their planet consider their country the ’center of culture’ of the whole Earth.”', plain: 'Also needful. Not a mistake — a needful striving aimed at the wrong object.',
       },
       {
         theme: 15, idea: 'And the consequence: “this very strange needful striving had become for each of the three-centered beings of your planet the principal meaning and aim of existence and, in consequence, bitter struggles, both material and psychic, were constantly proceeding among the beings of the three independent groups for the attainment of this aim.”', plain: 'Bitter struggles, material and psychic, among three groups, all for the same aim. The aim is comparative, so it can never be satisfied.',
@@ -2681,7 +2681,7 @@ export const tales3: Chapter[] = [
         theme: 43, idea: 'And the result: “In short, the result of it all was that he began to cognize and sense almost as he should have about the custom of ’sacrificial offerings.’”', plain: 'Almost as he should have. Beelzebub’s phrasing is careful throughout this chapter: almost that attitude, almost as he should have. He never claims an arrival.',
       },
       {
-        theme: 43, idea: 'And what two days of thinking produced: a change in what the man cognized and sensed, not in his station, his income, or his safety. Beelzebub measures the result by the only measure he uses — the inner one.', plain: 'The chapter does not claim Abdil arrived anywhere. It claims he moved, and that the movement was enough to change what he did next.',
+        theme: 43, idea: 'And what two days of thinking produced: a change in what the man cognized and sensed, not in his station, his income, or his safety. Beelzebub measures the result by the only measure he uses — the inner one: “His words produced such a strong impression on the whole congregation that although his sermon lasted into the next day, instead of the customary half hour or so, nobody wished to leave; and when it was over, everyone remained standing for a long time as if spellbound.”', plain: 'The chapter does not claim Abdil arrived anywhere. It claims he moved, and that the movement was enough to change what he did next.',
       },
       {
         theme: 44, idea: 'The setting: “Several days after this conversation of ours, one of the two big religious festivals in Tikliamish took place, the festival called ’Zadik’; and in the temple where he was the chief priest my friend Abdil, instead of delivering the usual sermon at the close of the ceremony, suddenly began speaking about ’sacrificial offerings.’”', plain: 'At the festival called Zadik, in place of the usual sermon at the close of the ceremony. The occasion is given precisely, because the timing matters.',
@@ -2747,7 +2747,7 @@ export const tales3: Chapter[] = [
         theme: 48, idea: 'And the sentence: “By sentence of the high court, this Earth friend of mine was irrevocably expelled from the priesthood, and at the same meeting his colleagues also organized further ways of persecuting him.”', plain: 'The sentence and the persecution are one event, organized at the same meeting. Beelzebub reports the sequence without editorialising.',
       },
       {
-        theme: 48, idea: 'Note the word irrevocably. The chapter uses it, and then the persecution continues anyway — which tells the reader what irrevocable meant in practice.', plain: 'Beelzebub reports the word rather than endorsing it. The reader is left to notice that nothing about the sentence was in fact irrevocable.',
+        theme: 48, idea: 'Note the word irrevocably. The chapter uses it, and then the persecution continues anyway — which tells the reader what irrevocable meant in practice: “By sentence of the high court, this Earth friend of mine was irrevocably expelled from the priesthood, and at the same meeting his colleagues also organized further ways of persecuting him.”', plain: 'Beelzebub reports the word rather than endorsing it. The reader is left to notice that nothing about the sentence was in fact irrevocable.',
       },
       {
         theme: 49, idea: 'The turning of the ordinary beings: “All this, of course, had a strong effect on the psyche of the ordinary beings, so that even those who had formerly respected him the most began to avoid him and to repeat all sorts of calumnies about him.”', plain: 'The turning begins with the ones who respected him most. Beelzebub says of course, as though it were the only outcome available.',
@@ -2834,7 +2834,7 @@ export const tales3: Chapter[] = [
         theme: 55, idea: 'And the introduction: “Among them, by the way, was your grandmother, who, according to the indications of the chief ’zirlikner’ of the planet Karatas, had been designated for me as the passive half for the continuation of my line.”', plain: 'The most consequential fact in the chapter is delivered as an aside, and the designation was arranged by a healer on another planet. Beelzebub reports it and moves on.',
       },
       {
-        theme: 55, idea: 'The phrase by the way is doing a great deal of work. A being designated for the continuation of a line, selected by indication rather than by choice, is reported in the same tone as a greeting.', plain: 'That is how the book reports such things. The reader is given the fact and left to weigh it, which is the same method the chapter used for everything else.',
+        theme: 55, idea: 'The phrase by the way is doing a great deal of work. A being designated for the continuation of a line, selected by indication rather than by choice, is reported in the same tone as a greeting: “Among them, by the way, was your grandmother, who, according to the indications of the chief ’zirlikner’ of the planet Karatas, had been designated for me as the passive half for the continuation of my line.”', plain: 'That is how the book reports such things. The reader is given the fact and left to weigh it, which is the same method the chapter used for everything else.',
       },
     ],
   },
@@ -3364,7 +3364,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 0,
-        idea: 'What is a tribal obligation? Something that is discharged without discussion, in the interest of the whole.',
+        idea: 'What is a tribal obligation? Something that is discharged without discussion, in the interest of the whole: “CHAPTER 20 The third flight of Beelzebub to the planet Earth AFTER A BRIEF pause Beelzebub continued: "This time I stayed at home on the planet Mars for a very short while, only long enough to see and talk with those who had just arrived, and to give certain instructions of a common tribal character.”',
         plain: 'Beelzebub’s phrase carries no irritation. The instructions were common, that is, owed to the group, and they were given.',
       },
       {
@@ -3434,7 +3434,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 6,
-        idea: 'An ordinary three-centered being of Atlantis discovered that the powdered horn of a being called pirmaral was a very effective remedy for all sorts of diseases.',
+        idea: 'An ordinary three-centered being of Atlantis discovered that the powdered horn of a being called pirmaral was a very effective remedy for all sorts of diseases: “Owing to this factor, crystallized in the presence of the three-brained beings of that period, it became the custom that anyone who ’fell ill,’ as they say, of some disease or other had to be given a dose of this powdered horn to swallow .”',
         plain: 'A remedy discovered by an ordinary being, in an ordinary age, for all sorts of diseases.',
       },
       {
@@ -3574,7 +3574,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 18,
-        idea: 'They came to exist, as is said, on a bed of roses.',
+        idea: 'They came to exist, as is said, on a bed of roses: “So they settled there and multiplied, soon adapting themselves to the surrounding conditions and existing, as is said, ’on a bed of roses.’ "At this place in my tale, I must tell you about an extraordinary coincidence that had important consequences both for the first settlers of this second group and for their descendants down to recent times.”',
         plain: 'As is said, in the beings’ formula. Beelzebub quotes a idiom and leaves it.',
       },
       {
@@ -4549,7 +4549,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 97,
-        idea: 'And then the crowd would very gently unyoke the oxen.',
+        idea: 'And then the crowd would very gently unyoke the oxen: “He too would be dragged from his cart and beaten, and then the crowd would very gently unyoke the oxen, and escort them ceremoniously wherever they wanted to go.”',
         plain: 'Very gently, the adverb Beelzebub chose, and it carries the whole joke.',
       },
       {
@@ -5214,7 +5214,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 1,
-        idea: 'Note the tense structure: liked in former epochs, as they still do today. Beelzebub presents the habit as continuous across the whole span he is describing, not as an ancient practice that has ended.',
+        idea: 'Note the tense structure: liked in former epochs, as they still do today. Beelzebub presents the habit as continuous across the whole span he is describing, not as an ancient practice that has ended: “Overhearing their conversation, I gathered that they intended to go there to exchange their ’turquoise’ for what are called ’pearls.’ "Here, by the way, let me draw your attention to the fact that in former epochs your favorites liked, as they still do today, to wear pearls, turquoise, and many what are called ’precious trinkets,’ for the purpose, as they say, of ’adorning’ their exteriors.”',
         plain: 'The continuity is the point. Whatever the beings have achieved cosmically, this particular instinct has not moved.',
       },
       {
@@ -5604,7 +5604,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 26,
-        idea: 'Note the tense. Beelzebub says during the period when the Messenger was personally guiding — the success is bounded by his presence, and the chapter is careful not to suggest the work outlasted him.',
+        idea: 'Note the tense. Beelzebub says during the period when the Messenger was personally guiding — the success is bounded by his presence, and the chapter is careful not to suggest the work outlasted him: “During the period when this Sacred Individual, coated with a presence like your own and already at the age of a responsible terrestrial three-centered being, was personally guiding the ordinary process of being-existence of your ancestors, many of them did indeed free themselves completely from the consequences of the properties of the organ kundabuffer, and thereby acquired being for themselves personally or became normal sources for the arising of a normal presence in future beings like themselves.”',
         plain: 'The bound is stated before the failure is described, so the reader cannot mistake the failure for a failure of the method.',
       },
       {
@@ -6144,7 +6144,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 55,
-        idea: 'And the phrase Beelzebub chooses for it: a profound mystery. Not an error, not a loss, and not a secret kept on purpose.',
+        idea: 'And the phrase Beelzebub chooses for it: a profound mystery. Not an error, not a loss, and not a secret kept on purpose: “And as for the way in which the significance of that part of the spinal marrow is defined by contemporary terrestrial beings, learned in what are called the ’exact sciences,’ that, my dear boy, is a profound mystery.”',
         plain: 'Beelzebub withholds the accusation of deception. The definition is not wrong in the way a false teaching is wrong; it is simply unknown to the people who rely on it.',
       },
       {
@@ -6387,7 +6387,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 2,
-        idea: 'So the comparison is exact: a mob pressing for advantage, and a pack pressing for food, are the same behaviour.',
+        idea: 'So the comparison is exact: a mob pressing for advantage, and a pack pressing for food, are the same behaviour: “A pack of wild beings would gather around our camp at night, having come there to pounce on something suitable for their first being-food, they were rather like a’ mob of your favorites on the ’floor of the stock exchange,’ or at an ’election of representatives’ to some society or other whose nominal aim is the common pursuit of a means to a happy existence for all their fellow beings, regardless of their notorious ’castes.’ "We kept huge fires burning all night to ’scare away’ the wild beings, and our biped workers, although forbidden to do so, destroyed with poisoned ’kilnapara’ arrows the ones that came too near our camp Yet not a single night passed without some of what are called ’lions,’ ’tigers,’ and ’hyenas’ carrying off one or more of our quadruped beings, so that their number shrank daily.”',
         plain: 'The same behaviour in two settings. Beelzebub’s simile is an argument, not an ornament.',
       },
       {
@@ -6492,7 +6492,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 3,
-        idea: 'So Beelzebub’s digression is not about Buddhism: it is a general law about how any belief becomes official.',
+        idea: 'So Beelzebub’s digression is not about Buddhism: it is a general law about how any belief becomes official: “In one half of this building the monks carried on their ordinary being-existence; and in the other they practiced those manipula- tions that were the special feature of the belief of their sect, but which to outsiders were ’arcana.’ "Along the inner side of the encircling wall, and built solidly into the wall itself, was a row of small cell-like com- partments, set close together And it was precisely in the nature of these cell- like structures that lay the difference between this monastery and monasteries in general on the planet Earth.”',
         plain: 'A general law, not a local anecdote. The digression is the chapter’s thesis about institutions.',
       },
       {
@@ -7611,7 +7611,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 23,
-        idea: 'Which is why the chapter treats the resemblance as evidence rather than as a curiosity: each species looks like the quadruped whose substance was used.',
+        idea: 'Which is why the chapter treats the resemblance as evidence rather than as a curiosity: each species looks like the quadruped whose substance was used: “The most interesting result of this highly abnormal manifestation of the three-brained beings of your planet is that there now exist a great many species of the descendants of these ape-beings, differing in exterior form, and each of these different species bears a striking resemblance to some form of two-brained quadruped being still in existence there.”',
         plain: 'The appearance follows from the mechanism. Beelzebub is not collecting oddities; he is showing a cause.',
       },
       {
@@ -7656,7 +7656,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 27,
-        idea: 'Note the qualifier at any rate. Beelzebub is confident about a specific part of the experiment and silent about the rest, and the silence is informative.',
+        idea: 'Note the qualifier at any rate. Beelzebub is confident about a specific part of the experiment and silent about the rest, and the silence is informative: “From all I have learned about them during my observations, I foresee that this ’scientific experiment’ will unquestionably arouse the serious interest of the rest of your favorites, and will for a time serve their strange Reason as material for endless discussion and argument .”',
         plain: 'He commits to one part and withholds judgement on the other.',
       },
       {
@@ -8402,7 +8402,7 @@ export const tales3: Chapter[] = [
         theme: 4, idea: 'The chapter turns to what the beings did about it: “It is interesting to note here that your contemporary favorites also learned, by some means or other, that the three-centered beings of that period changed the places of their permanent existence, and having attached one of their ‘labels’ to this, namely, the ‘great migration of races,’ they stuck it on to what they call their ‘knowledge.’”', plain: 'Now the chapter turns to what the beings did about it, and to the label they attached.',
       },
       {
-        theme: 4, idea: 'The verbs are the point: attached, stuck on.', plain: 'A label is not an explanation. It is a name that stands in for one, and it is fixed before anyone looks.',
+        theme: 4, idea: 'The verbs are the point: attached, stuck on: “It is interesting to note here that your contemporary favorites also learned, by some means or other, that the three-centered beings of that period changed the places of their permanent existence, and having attached one of their ’labels’ to this, namely, the ’great migration of races,’ they stuck it on to what they call their ’knowledge.’ "A number of the ’learned’ there are now puffing and blowing with all their might to find out why and how it all occurred, so that they can tell everybody else about it.”', plain: 'A label is not an explanation. It is a name that stands in for one, and it is fixed before anyone looks.',
       },
       {
         theme: 4, idea: 'The effort spent instead of looking: “A number of the ‘learned’ there are now puffing and blowing with all their might to find out why and how it all occurred, so that they can tell everybody else about it.”', plain: 'And the effort spent instead of looking.',
@@ -8480,7 +8480,7 @@ export const tales3: Chapter[] = [
         theme: 7, idea: 'The other end of the scale: “For you to have a clearer picture of the rate at which the length of their existence diminished during this period, it is enough to tell you that when I left that solar system forever, the maximum length of their existence had decreased to no more than seventy to ninety of their years.”', plain: 'And the other end of the scale.',
       },
       {
-        theme: 7, idea: 'The comparison is twelve or fifteen centuries down to seventy or ninety years.', plain: 'A reduction of better than ninety per cent, across the whole span of his acquaintance with the planet.',
+        theme: 7, idea: 'The comparison is twelve or fifteen centuries down to seventy or ninety years: “For you to have a clearer picture of the rate at which the length of their existence diminished during this period, it is enough to tell you that when I left that solar system forever, the maximum length of their existence had decreased to no more than seventy to ninety of their years.”', plain: 'A reduction of better than ninety per cent, across the whole span of his acquaintance with the planet.',
       },
       {
         theme: 7, idea: 'What a long life now means: “And in recent times, if one of them were to exist even as long as this, all the other beings of that peculiar planet would consider that he had lived to a ‘great age.’”', plain: 'And what a long life now means.',
@@ -8489,7 +8489,7 @@ export const tales3: Chapter[] = [
         theme: 7, idea: 'What a century now means: “And if anyone were to exist for a little over a century he would be exhibited in their museums, and of course all the rest of the beings there would know about him because his ‘photograph’ and descriptions of his manner of existence, down to each step he takes, would keep appearing in all their ‘newspapers,’ as they are called.”', plain: 'And what a century now means.',
       },
       {
-        theme: 7, idea: 'A man of a hundred and a few years becomes an exhibit, with his every step reported.', plain: 'Beelzebub adds the detail about the newspapers and the photograph, and it is the sharpest thing in the passage: the beings who bury a man in a museum record each step he takes while he is alive.',
+        theme: 7, idea: 'A man of a hundred and a few years becomes an exhibit, with his every step reported: “And in recent times, if one of them were to exist even as long as this, all the other beings of that peculiar planet would consider that he had lived to a ’great age.’ "And if anyone were to exist for a little over a century he would be exhibited in their museums, and of course all the rest of the beings there would know about him because his ’photograph’ and descriptions of his manner of existence, down to each step he takes, would keep appearing in all their ’newspapers,’ as they are called .”', plain: 'Beelzebub adds the detail about the newspapers and the photograph, and it is the sharpest thing in the passage: the beings who bury a man in a museum record each step he takes while he is alive.',
       },
       {
         theme: 7, idea: 'The decision that follows: “So, my boy, since at the time when I suddenly became aware of this fact I had no special business on the planet Mars, and since it was quite impossible to try to probe this new peculiarity by means of the teskooano, I decided to go in person to the planet Earth, in order to clear up for myself on the spot the causes of this phenomenon.”', plain: 'And the decision that follows, for the same reason as before.',
@@ -8522,7 +8522,7 @@ export const tales3: Chapter[] = [
         theme: 9, idea: 'Three named factors: “ought to exist in the presence of every three-brained being.”', plain: 'Three named factors, and they are the ones being lost.',
       },
       {
-        theme: 9, idea: 'And the word “preparing” is doing heavy work.', plain: 'They were not yet degenerate. They were preparing what would accelerate the degeneration. The chapter is about the moment before the fall, not the fall.',
+        theme: 9, idea: 'And the word preparing is doing heavy work: “When I first arrived in this ’center of culture’ of theirs, they were just then preparing what later became the principal cause of acceleration in the rate of degeneration of their ’psychic organization,’ especially in the sense of the atrophy in them of the instinctive functioning of those three fundamental factors which ought to exist in the presence of every three-brained being— namely, those factors which give rise to the being-impulses existing under the names of ’Faith,’ ’Hope,’ and ’Love.”', plain: 'They were not yet degenerate. They were preparing what would accelerate the degeneration. The chapter is about the moment before the fall, not the fall.',
       },
       {
         theme: 9, idea: 'The degeneration is generational: “And the degeneration of these being-factors, increasing from one generation to another, has reached such a point that instead of the real being-psyche that should exist in the presence of every kind of three-brained being, there now exists in the presence of your contemporary favorites a ‘real’ psyche, to be sure, but one that can be very well described by the following wise saying of our dear Mullah Nasr Eddin: ‘It has everything in it except the core, or even the kernel.’”', plain: 'The degeneration is generational, and it has a direction.',
@@ -8594,7 +8594,7 @@ export const tales3: Chapter[] = [
         theme: 13, idea: 'The custom that ignores how the metal was obtained: “At the same time it is the custom there never to take into account the kind of being-manifestations through which someone came to own a great quantity of this metal, and what is more, such a being evokes in the presences of all those around him the functioning of that crystallized consequence of the properties of the organ kundabuffer called ‘envy.’”', plain: 'And the custom that ignores how the metal was obtained.',
       },
       {
-        theme: 13, idea: 'The origin is never asked about, and the owner is envied.', plain: 'Two properties working together: the sensation depends on the metal, and the metal’s source is irrelevant. Envy is named as a crystallized consequence of kundabuffer.',
+        theme: 13, idea: 'The origin is never asked about, and the owner is envied: “Just what this particularity of terrestrial ’morality’ is you can easily represent to yourself and understand if I tell you that, both inwardly and outwardly, it has acquired the unique property that belongs to the being named ’chameleon.’ "And the strangest and most original aspect of this particularity of the ’morality’ there, especially of the contemporary ’morality,’ is that its functioning automatically depends on the moods of the ’local authorities’, and these moods in their turn depend, also automatically, on the state of the four sources of action existing there under the names of ’mother-in-law,’ ’digestion,’ ’John Thomas,’ and ’cash.”', plain: 'Two properties working together: the sensation depends on the metal, and the metal’s source is irrelevant. Envy is named as a crystallized consequence of kundabuffer.',
       },
       {
         theme: 14, idea: 'The second fact is about war: “And the second fact is this, that when their chief particularity functions in the presences of your favorites at an accelerated tempo, and the process of reciprocal destruction breaks out among their different communities according to established custom, then after this maleficent property, inherent in them alone, has run its course and this process of theirs ceases for a while, the king of the community in which a greater number of subjects has survived, on receiving the title of ‘conqueror,’ usually seizes for himself everything belonging to the beings of the conquered community.”', plain: 'The second fact is about war, and it is the mechanism of accumulation.',
@@ -8612,7 +8612,7 @@ export const tales3: Chapter[] = [
         theme: 14, idea: 'The exception, which is the whole reason for the gathering: “Well, my boy, when the subjects of that eccentric Persian king conquered the beings of another community, he ordered them not to take or even touch any of these, but instead to bring back as ‘captives’ only the learned beings of the conquered community.”', plain: 'And the exception, which is the whole reason for the gathering.',
       },
       {
-        theme: 14, idea: 'Everything else forbidden; one class required.', plain: 'A conqueror who waives lands, women, and treasure, and demands only the learned. The eccentricity is now visible, and its cause is next.',
+        theme: 14, idea: 'Everything else forbidden; one class required: “The king-conqueror then usually commands his subjects to despoil the conquered community of all their lands, and to seize all the young beings of female sex and all the ’riches’ accumulated in the course of centuries.”', plain: 'A conqueror who waives lands, women, and treasure, and demands only the learned. The eccentricity is now visible, and its cause is next.',
       },
       {
         theme: 15, idea: 'The origin of the craze: “In order to represent clearly to yourself and understand just why this peculiar craze, proper to him alone, arose in the individuality of that Persian king, you must know that at the period of the Tikliamishian civilization, in the town of ‘Chiklaral,’ a learned three-brained being by the name of Harnakhoom—whose essence later became crystallized into what is called an ‘Eternal Hasnamuss Individual’—invented the notion that any old metal you like, found in abundance on the surface of that planet, could easily be transformed into the rare metal ‘gold,’ and that all you needed to know for this was one very small secret.”', plain: 'The origin of the craze, and it is attributed to a named individual.',
@@ -8657,7 +8657,7 @@ export const tales3: Chapter[] = [
         theme: 17, idea: 'The first inquiry, and the result: “When it was reported to him the following day that not a single one of the learned beings of the capital knew this secret, he ordered further inquiries to be made among learned beings of his entire realm and, when after several days he received the same negative reply, he began once more to ponder, this time very seriously.”', plain: 'The first inquiry, and the result.',
       },
       {
-        theme: 17, idea: 'Nobody in the capital, nobody in the realm.', plain: 'The inference was sound and the premise was false. No one knew, because no one knew there was anything to know.',
+        theme: 17, idea: 'Nobody in the capital, nobody in the realm: “His serious reflection first led his Reason to the conclusion that one or another of the learned beings of his community undoubtedly knew this secret but of course, since ’professional secrecy’ was strictly observed among beings of that fraternity, nobody was willing to reveal it .”', plain: 'The inference was sound and the premise was false. No one knew, because no one knew there was anything to know.',
       },
       {
         theme: 17, idea: 'His second conclusion: “His serious reflection first led his Reason to the conclusion that one or another of the learned beings of his community undoubtedly knew this secret, but of course, since ‘professional secrecy’ was strictly observed among beings of that fraternity, nobody was willing to reveal it.”', plain: 'And his second conclusion, which is worse than the first.',
@@ -8699,7 +8699,7 @@ export const tales3: Chapter[] = [
         theme: 19, idea: 'Beelzebub declines to answer: “Since before long I intend to make the problem of the terrible process of reciprocal destruction, which they call ‘war,’ the theme of one of my tales concerning the three-brained beings of the planet Earth, it is better to defer this question of yours until this special tale, because then, I think, you will understand it clearly.”', plain: 'And Beelzebub declines to answer, with a reason.',
       },
       {
-        theme: 19, idea: 'The deferral is structural, not evasive.', plain: 'The question belongs to a tale not yet told. Beelzebub says so, names the future subject, and returns to his narrative.',
+        theme: 19, idea: 'The deferral is structural, not evasive: “Now at that period to which my tale relates, this Persian king needed for one or another of his undoubtedly hasnamussian aims a large amount of the metal called ’gold,’ rare on the surface of the Earth; and as he had heard about this method, invented by the future Hasnamuss Individual Harnakhoom, he was eager to obtain gold by so easy a means.”', plain: 'The question belongs to a tale not yet told. Beelzebub says so, names the future subject, and returns to his narrative.',
       },
       {
         theme: 19, idea: 'The narrative resumes exactly where it broke: “Having said this, Beelzebub returned to his narrative about the Babylonian events.”', plain: 'And the narrative resumes exactly where it broke.',
@@ -8726,7 +8726,7 @@ export const tales3: Chapter[] = [
         theme: 21, idea: 'Then the craze changes: “But when a little later a new craze arose in the presence of that eccentric Persian king, this time for the process itself of the destruction of the existence of his fellow-beings, the new craze supplanted the former one, and he forgot all about the learned beings, who then began to exist freely in the city of Babylon awaiting his further instructions.”', plain: 'And then the craze changes, and the whole arrangement collapses.',
       },
       {
-        theme: 21, idea: 'The second craze replaced the first, and the learned were left free.', plain: 'He wanted war better than he wanted gold. The greatest concentration of learning on the planet was released with no purpose assigned to it.',
+        theme: 21, idea: 'The second craze replaced the first, and the learned were left free: “At this point Hassein interrupted Beelzebub with the following words: "Dear Grandfather, I do not understand why the issuing of the vibrations required to actualize this most great cosmic process should depend on a particular region of the surface of the planet." To his grandson’s question Beelzebub replied: "Since before long I intend to make the problem of the terrible process of reciprocal destruction, which they call ’war,’ the theme of one of my tales concerning the three-brained beings of the planet Earth, it is better to defer this question of yours until this special tale, because then, I think, you will understand it clearly." Having said this, Beelzebub returned to his narrative about the Babylonian events.”', plain: 'He wanted war better than he wanted gold. The greatest concentration of learning on the planet was released with no purpose assigned to it.',
       },
       {
         theme: 21, idea: '“Awaiting his further instructions” is the precise state.', plain: 'Not freed, exactly. Only released from a purpose. They stayed because nobody told them to leave.',
@@ -8774,7 +8774,7 @@ export const tales3: Chapter[] = [
         theme: 23, idea: 'The proliferation of theories: “All sorts of fantastic theories about this question existed in Babylon, and at every moment new theories were being ‘cooked up’; and of course, each of these ‘catchy theories’ had its devotees.”', plain: 'And the proliferation of theories.',
       },
       {
-        theme: 23, idea: '“Cooked up” and “catchy.”', plain: 'Theories are produced to order and marketed by appeal. Devotees are the evidence that the marketing worked.',
+        theme: 23, idea: 'Cooked up and catchy: “This ’burning question of the day,’ which both the ’sorry scientists’ and the ordinary beings of the city of Babylon wanted to resolve, was whether or not they had a ’soul.’ "All sorts of fantastic theories about this question existed in Babylon, and at every moment new theories were being ’cooked up’; and of course, each of these ’catchy theories’ had its devotees.”', plain: 'Theories are produced to order and marketed by appeal. Devotees are the evidence that the marketing worked.',
       },
       {
         theme: 23, idea: 'The two opposing assumptions: “In spite of the number and variety of these theories, they were all based upon two quite opposite assumptions. One of these was called the ‘atheistic’ and the other the ‘idealistic,’ or ‘dualistic.’”', plain: 'And the two opposing assumptions.',
@@ -8789,7 +8789,7 @@ export const tales3: Chapter[] = [
         theme: 23, idea: 'The chapter’s transition: “In short, my boy, when we arrived in the city of Babylon, there was then taking place what is called the ‘building of the Tower of Babel.’”', plain: 'And the chapter’s transition, delivered as a casual remark.',
       },
       {
-        theme: 23, idea: 'The expression is introduced before it is explained, and the pause is deliberate.', plain: 'Beelzebub uses a familiar phrase, then stops and says he will explain it. The explanation is the next section, and it is about how phrases survive.',
+        theme: 23, idea: 'The expression is introduced before it is explained, and the pause is deliberate: “In short, my boy, when we arrived in the city of Babylon, there was then taking place what is called the ’building of the Tower of Babel.’ " Having uttered these words, Beelzebub thought a moment and went on as follows: "Now I wish to explain to you the expression, the ’building of the Tower of Babel,’ which I just used and which is very often used on your planet by the contemporary three-brained beings.”', plain: 'Beelzebub uses a familiar phrase, then stops and says he will explain it. The explanation is the next section, and it is about how phrases survive.',
       },
       {
         theme: 24, idea: 'The reason he explains it: “I wish to touch upon this expression and explain it to you, first because I chanced to be a witness of all the events that gave rise to it, and second because the history of its arising and its transformation in the understanding of your contemporary favorites can show you very clearly that, thanks as always to the same abnormally established conditions of ordinary being-existence, no exact information about events that have really occurred there among beings of former epochs ever reaches the beings of later generations.”', plain: 'The reason he explains it, and the first reason is personal.',
@@ -8843,7 +8843,7 @@ export const tales3: Chapter[] = [
         theme: 25, idea: 'His condition when Beelzebub met him: “When I first met him he was at an age when his ‘I’—in the sense of intelligently directing the ‘automatic psychic functioning’ of his common presence—had already attained the maximum stability possible for a three-centered being of the planet Earth at that time, so that during what is called his ‘passive waking state’ he had being-manifestations that were very clearly expressed, such as ‘consciousness of self,’ ‘impartiality,’ ‘sincerity,’ ‘sensitivity,’ ‘resourcefulness,’ and so forth.”', plain: 'And his condition when Beelzebub met him.',
       },
       {
-        theme: 25, idea: 'The “I” is defined as intelligently directing automatic functioning.', plain: 'Not a soul, and not a will in the ordinary sense. A capacity for direction, at whatever level the being has reached.',
+        theme: 25, idea: 'The I is defined as intelligently directing automatic functioning: “Although this learned Hamolinadir was descended from the race of beings called ’Assyrian,’ and his arising and preparation for becoming a responsible being had taken place in that very city of Babylon, his knowledge had been acquired in Egypt, in the highest school of all those existing on the Earth at that time, called the ’School for Materializing Thought.’ "When I first met him he was at an age when his ’I’—in the sense of intelligently directing the ’automatic psychic functioning’ of his common presence—had already attained the maximum stability possible for a three- centered being of the planet Earth at that time, so that during what is called his ’passive waking state’ he had being-manifestations that were very clearly expressed, such as ’consciousness of self,’ ’impartiality,’ ’sincerity,’ ’sensitivity,’ ’resourcefulness,’ and so forth.”', plain: 'Not a soul, and not a will in the ordinary sense. A capacity for direction, at whatever level the being has reached.',
       },
       {
         theme: 25, idea: 'And five qualities listed as clearly expressed in him: “Although this learned Hamolinadir was descended from the race of beings called ’Assyrian,’ and his arising and preparation for becoming a responsible being had taken place in that very city of Babylon, his knowledge had been acquired in Egypt, in the highest school of all those existing on the Earth at that time, called the ’School for Materializing Thought.’ "When I first met him he was at an age when his ’I’—in the sense of intelligently directing the ’automatic psychic functioning’ of his common presence—had already attained the maximum stability possible for a three- centered being of the planet Earth at that time, so that during what is called his ’passive waking state’ he had being-manifestations that were very clearly expressed, such as ’consciousness of self,’ ’impartiality,’ ’sincerity,’ ’sensitivity,’ ’resourcefulness,’ and so forth.”', plain: 'Consciousness of self, impartiality, sincerity, sensitivity, resourcefulness. Note that sincerity is on the list — the quality a later chapter says had atrophied everywhere.',
@@ -8930,7 +8930,7 @@ export const tales3: Chapter[] = [
         theme: 28, idea: 'The sobbing: “Although in the midst of the shouting of this terrestrial friend of mine, Hamolinadir, the sound of his sobbing could be heard, nevertheless, even while sobbing, he continued to shout.”', plain: 'And the sobbing.',
       },
       {
-        theme: 28, idea: 'Shouting and sobbing at once.', plain: 'Beelzebub records the physical detail without commentary. The speech is not an argument; it is a man arriving at a conclusion about himself.',
+        theme: 28, idea: 'Shouting and sobbing at once: “Although in the midst of the shouting of this terrestrial friend of mine, Hamolinadir, the sound of his sobbing could be heard, nevertheless, even while sobbing, he continued to shout: ’To every man, and also of course to me, it is quite easy to prove anything whatever, all you need to know is which shocks and which associations to arouse in the various brains while one or another "truth" is being proved It is even easy to prove to a man that our whole world and all the people in it are nothing but an illusion, and that the authenticity and reality of the world are nothing but a "corn," and what is more, the corn on the big toe of his left foot Apart from this corn, nothing in the world exists, everything only "seems," and even then only to "psychopaths squared.”', plain: 'Beelzebub records the physical detail without commentary. The speech is not an argument; it is a man arriving at a conclusion about himself.',
       },
       {
         theme: 29, idea: 'The central passage of the speech: “‘To every man, and also of course to me, it is quite easy to prove anything whatever. All you need to know is which shocks and which associations to arouse in the various brains while one or another “truth”', plain: 'The central passage of the speech.',
@@ -8948,7 +8948,7 @@ export const tales3: Chapter[] = [
         theme: 29, idea: 'The interruption that restores him: “At this point in the speech of this likable terrestrial three-brained being, an attendant offered him a bowl of water, and after he had eagerly gulped it down, he continued to speak, but now more calmly.”', plain: 'And the interruption that restores him.',
       },
       {
-        theme: 29, idea: 'A bowl of water, and then calm.', plain: 'The body interrupts the speech, and the speech resumes at a lower pitch. Beelzebub does not explain the transition, and it does not need explaining.',
+        theme: 29, idea: 'A bowl of water, and then calm: “At this point in the speech of this likable terrestrial three-brained being, an attendant offered him a bowl of water, and after he had eagerly gulped it down, he continued to speak, but now more calmly.”', plain: 'The body interrupts the speech, and the speech resumes at a lower pitch. Beelzebub does not explain the transition, and it does not need explaining.',
       },
       {
         theme: 30, idea: 'The second part, which is autobiographical: “‘Take myself as an example. I am not just an ordinary learned man. I am known all over Babylon and in many other cities as an exceedingly learned and wise man. I completed the highest course of study that has ever existed on Earth, and the like of which will probably never exist again.’”', plain: 'And the second part, which is autobiographical.',
@@ -8972,19 +8972,19 @@ export const tales3: Chapter[] = [
         theme: 30, idea: 'The confession that follows: “‘Over this period, I have followed with the greatest attention and utmost seriousness all the old and new theories about the “soul,”', plain: 'And the confession that follows, which is the heart of the speech.',
       },
       {
-        theme: 30, idea: 'He agrees with every one of them, including the contradictory ones.', plain: '“Cannot but agree” is the formula Beelzebub described a moment earlier: with instinctive sensing atrophied, agreement is compulsory.',
+        theme: 30, idea: 'He agrees with every one of them, including the contradictory ones: “Over this period, I have followed with the greatest attention and utmost seriousness all the old and new theories about the "soul," and there is not a single one of them with whose author I do not inwardly agree, for all these theories are very logically and plausibly expounded, and such Reason as I have cannot but agree with their logic and plausibility.”', plain: '“Cannot but agree” is the formula Beelzebub described a moment earlier: with instinctive sensing atrophied, agreement is compulsory.',
       },
       {
         theme: 30, idea: 'The work he wrote: “‘I myself have written a very lengthy work on this “question of the beyond,”', plain: 'And the work he wrote.',
       },
       {
-        theme: 30, idea: 'A lengthy work, envied for its logic.', plain: 'The audience envies the reasoning. The reasoning is about the soul. Neither fact supports the other.',
+        theme: 30, idea: 'A lengthy work, envied for its logic: “I myself have written a very lengthy work on this "question of the beyond" and no doubt many of those present are familiar with the logic of my thought, and probably there is not one of you here who does not envy this logical thinking of mine .”', plain: 'The audience envies the reasoning. The reasoning is about the soul. Neither fact supports the other.',
       },
       {
         theme: 30, idea: 'The declaration: “‘Yet now, I honestly and sincerely declare before you all that, regarding this “question of the beyond,”', plain: 'And the declaration.',
       },
       {
-        theme: 30, idea: 'All the knowledge accumulated in him, and an idiot cubed.', plain: 'The store of knowledge is the measure, and the measure is zero. This is the same conclusion Beelzebub drew about the “learned” two sections earlier, reached here from inside.',
+        theme: 30, idea: 'All the knowledge accumulated in him, and an idiot cubed: “Yet now, I honestly and sincerely declare before you all that, regarding this "question of the beyond," I, with all the knowledge accumulated in me, am neither more nor less than an "idiot cubed." " ’At this moment in the city of Babylon what is taking place among us is the collective building of a tower by which to ascend to Heaven and see with our own eyes what goes on there .”', plain: 'The store of knowledge is the measure, and the measure is zero. This is the same conclusion Beelzebub drew about the “learned” two sections earlier, reached here from inside.',
       },
       {
         theme: 31, idea: 'Then the image that gave the city its proverb: “‘At this moment in the city of Babylon what is taking place among us is the collective building of a tower by which to ascend to Heaven and see with our own eyes what goes on there.’”', plain: 'And then the image that gave the city its proverb.',
@@ -8996,7 +8996,7 @@ export const tales3: Chapter[] = [
         theme: 31, idea: 'The bricks: “‘This tower is being built of bricks that outwardly all look alike, but that are made of quite different materials. Among these bricks are bricks of “iron”', plain: 'And the bricks.',
       },
       {
-        theme: 31, idea: 'Iron, wood, dough, eider-down — indistinguishable from outside.', plain: 'This is the diagnosis of the theories: they look alike and are made of incompatible things. The appearance of a unified structure is all they share.',
+        theme: 31, idea: 'Iron, wood, dough, eider-down — indistinguishable from outside: “Among these bricks are bricks of "iron" and "wood," and also of "dough," and even some of "eider-down." " ’Well then, with these bricks an immensely high tower is now being built right in the center of Babylon, and every more or less conscious person must realize that sooner or later this tower is certain to fall and crush not only all the people of Babylon but also everything else there.”', plain: 'This is the diagnosis of the theories: they look alike and are made of incompatible things. The appearance of a unified structure is all they share.',
       },
       {
         theme: 31, idea: 'The prediction: “‘Well then, with these bricks an immensely high tower is now being built right in the center of Babylon, and every more or less conscious person must realize that sooner or later this tower is certain to fall and crush not only all the people of Babylon but also everything else there.’”', plain: 'And the prediction.',
@@ -9017,7 +9017,7 @@ export const tales3: Chapter[] = [
         theme: 32, idea: 'He left the same day, lived to a ripe old age, and grew maize: “As I learned later, he left the city of Babylon that same day forever, and went to ’Nineveh’ and existed somewhere there to a ripe old age I also ascertained that this Hamolinadir never again occupied himself with ’sciences’ and spent the rest of his existence in growing ’choongary,’ which in contemporary language is called ’maize.’ "Well, my boy, the speech of this Hamolinadir at first made such a deep impression upon the beings there that for almost a month they went about, as is said, ’down in the mouth .”', plain: 'The most intelligent man in Babylon stopped theorising and started farming. And he lived long — which is the only reward the chapter offers.',
       },
       {
-        theme: 32, idea: 'The modern name is supplied, and it is the last such gloss in the chapter.', plain: '“Choongary,” which in contemporary language is called “maize.” Beelzebub translates for Hassein’s benefit, and the translation is flat and domestic.',
+        theme: 32, idea: 'The modern name is supplied, and it is the last such gloss in the chapter: “As I learned later, he left the city of Babylon that same day forever, and went to ’Nineveh’ and existed somewhere there to a ripe old age I also ascertained that this Hamolinadir never again occupied himself with ’sciences’ and spent the rest of his existence in growing ’choongary,’ which in contemporary language is called ’maize.’ "Well, my boy, the speech of this Hamolinadir at first made such a deep impression upon the beings there that for almost a month they went about, as is said, ’down in the mouth .”', plain: '“Choongary,” which in contemporary language is called “maize.” Beelzebub translates for Hassein’s benefit, and the translation is flat and domestic.',
       },
       {
         theme: 32, idea: 'The effect of the speech on the city: “Well, my boy, the speech of this Hamolinadir at first made such a deep impression upon the beings there that for almost a month they went about, as is said, ‘down in the mouth.’”', plain: 'And the effect of the speech on the city.',
@@ -9035,7 +9035,7 @@ export const tales3: Chapter[] = [
         theme: 33, idea: 'The one that survived: “Some of these sayings have even reached contemporary beings of the planet Earth, and among these is the ‘building of the Tower of Babel.’”', plain: 'And the one that survived.',
       },
       {
-        theme: 33, idea: 'The phrase in the headline is a household saying from a speech about the instability of Reason.', plain: 'The tower was never a plan to reach Heaven. It was Hamolinadir’s image for a body of theories built from incompatible materials.',
+        theme: 33, idea: 'The phrase in the headline is a household saying from a speech about the instability of Reason: “This time our ship Occasion alighted on what is now called the ’Persian Gulf,’ because before our flight we had ascertained through the teskooano that the most convenient place both for our plan of travel—which was to reach the city of Babylon—and for the mooring of our ship Occasion would be that particular saliakooriapnian space of the surface of your planet.”', plain: 'The tower was never a plan to reach Heaven. It was Hamolinadir’s image for a body of theories built from incompatible materials.',
       },
       {
         theme: 33, idea: 'What the beings of today believe: “So the beings of today picture to themselves quite clearly that once upon a time a certain tower was built in this city of Babylon to enable beings to ascend in their planetary bodies to God Himself. And the contemporary beings also say, and are even quite persuaded, that during the building of this Babylonian tower a confusion of tongues occurred.”', plain: 'And what the beings of today believe.',
@@ -9092,13 +9092,13 @@ export const tales3: Chapter[] = [
         theme: 35, idea: 'Their duty, which is to interfere: “It is among the duties of these two spirits to prompt a man and compel him to carry out as many manifestations as possible in their respective domains. The spirit on the right constantly strives to make the man refrain from those acts which are in the domain of the opposite spirit, and perform as many acts as possible in his own domain. And the spirit on the left does the same thing, but vice versa.”', plain: 'And their duty, which is to interfere.',
       },
       {
-        theme: 35, idea: 'Prompt and compel, in both directions.', plain: 'Each spirit works to increase its own column. The man is the arena, and his deeds are their scores.',
+        theme: 35, idea: 'Prompt and compel, in both directions: “It is among the duties of these two spirits to prompt a man and compel him to carry out as many manifestations as possible in their respective domains .”', plain: 'Each spirit works to increase its own column. The man is the arena, and his deeds are their scores.',
       },
       {
         theme: 35, idea: 'The competition: “In this strange teaching it was further said that these two rival spirits are always contending with each other, and that each strives with ‘might and main’ to make the man perform more of those actions which are under his charge.”', plain: 'And the competition.',
       },
       {
-        theme: 35, idea: '“Might and main,” for a contest over a man’s actions.', plain: 'The doctrine makes moral effort a contest between two external agents, and the man’s part is to be the more heavily scored.',
+        theme: 35, idea: 'Might and main, for a contest over a man’s actions: “In this strange teaching it was further said that these two rival spirits are always contending with each other, and that each strives with ’might and main’ to make the man perform more of those actions which are under his charge.”', plain: 'The doctrine makes moral effort a contest between two external agents, and the man’s part is to be the more heavily scored.',
       },
       {
         theme: 36, idea: 'What happens at death: “When the man dies, these spirits leave his ‘physical body’ on the Earth and take his ‘soul’ to ‘God,’ who exists somewhere ‘up in Heaven.’ There ‘up in Heaven’ this ‘God’ sits surrounded by His devoted angels and archangels, with a pair of ‘scales’ suspended in front of him.”', plain: 'And what happens at death.',
@@ -9116,7 +9116,7 @@ export const tales3: Chapter[] = [
         theme: 36, idea: 'The weighing: “The spirits who have been sitting on the man’s shoulders all his life bring his ‘soul’ after death to ‘God,’ and ‘God’ then takes from their hands the ‘notebooks’ where the notes of all the man’s actions have been written down, and places them on the pans of the scales. On the right pan He puts the notebook of the angel and on the left the notebook of the devil and, depending on which pan sinks lower, ‘God’ commands the spirits on duty on that side to take this ‘soul’ into their charge.”', plain: 'And the weighing.',
       },
       {
-        theme: 36, idea: 'The decision is made by which pan sinks lower.', plain: 'A mechanical criterion applied to two ledgers. Nothing in the description allows for the man’s intention, which the doctrine itself said was irrelevant.',
+        theme: 36, idea: 'The decision is made by which pan sinks lower: “On the right pan He puts the notebook of the angel and on the left the notebook of the devil and, depending on which pan sinks lower, ’God’ commands the spirits on duty on that side to take this ’soul’ into their charge.”', plain: 'A mechanical criterion applied to two ledgers. Nothing in the description allows for the man’s intention, which the doctrine itself said was irrelevant.',
       },
       {
         theme: 37, idea: 'Paradise, as described: “In the charge of the spirits on duty on the right is the place called ‘Paradise.’ This ‘Paradise’ is a realm of indescribable beauty and splendiferousness. It abounds in magnificent fruits, and innumerable fragrant flowers. Enchanting sounds of cherubic songs and seraphic music constantly echo in the air.”', plain: 'Paradise, as described.',
@@ -9134,7 +9134,7 @@ export const tales3: Chapter[] = [
         theme: 38, idea: 'Hell, as described: “The spirits on duty to the left of the scales, who, according to this Babylonian teaching, are the ‘devils,’ are in charge of what is called ‘Hell.’ As for ‘Hell,’ it was said to be a place without a trace of vegetation, always unimaginably hot, and without a single drop of water. In this ‘Hell’ there constantly echo sounds of frightful ‘cacophony’ and furious ‘insults.’”', plain: 'Hell, as described.',
       },
       {
-        theme: 38, idea: 'No vegetation, no water, cacophony and insults.', plain: 'The negatives mirror the positives exactly. Both destinations are described in the same sensory register.',
+        theme: 38, idea: 'No vegetation, no water, cacophony and insults: “The spirits on duty to the left of the scales, who, according to this Babylonian teaching, are the ’devils,’ are in charge of what is called ’Hell.’ "As for ’Hell,’ it was said to be a place without a trace of vegetation, always unimaginably hot, and without a single drop of water.”', plain: 'The negatives mirror the positives exactly. Both destinations are described in the same sensory register.',
       },
       {
         theme: 38, idea: 'The instruments: “All around stand instruments of torture of every conceivable sort, from the ‘rack’ and ‘wheel’ to machines for ‘lacerating bodies’ and rubbing them with salt, and so on and so forth.”', plain: 'And the instruments.',
@@ -9170,7 +9170,7 @@ export const tales3: Chapter[] = [
         theme: 40, idea: 'The rule itself: “This way of understanding is expressed there as follows: ‘Every deed of a man is good in the objective sense if it is done according to his conscience, and every deed is bad if from it he later experiences remorse.’”', plain: 'And the rule itself.',
       },
       {
-        theme: 40, idea: 'Conscience before, remorse after.', plain: 'The criterion is entirely internal and entirely temporal. It requires no notebook, no scale, and no external recorder.',
+        theme: 40, idea: 'Conscience before, remorse after: “The first way of understanding exists there and passes from one generation to another through such three-brained beings as were the members of the learned Society of Akhldanns on the continent of Atlantis, and through such as those who, several centuries later, after the second transapalnian perturbation, were beginning, although in a different manner, to acquire almost the same data in the foundation of their common presence, and who were called ’initiates.’ "This way of understanding is expressed there as follows: ’Every deed of a man is good in the objective sense if it is done according to his conscience, and every deed is bad if from it he later experiences remorse.”', plain: 'The criterion is entirely internal and entirely temporal. It requires no notebook, no scale, and no external recorder.',
       },
       {
         theme: 40, idea: 'The second way, with its origin: “And the second way of understanding arose soon after the ‘wise invention’ of the great King Koniutsion, and, passing from generation to generation through ordinary beings there, it gradually spread over almost the entire planet under the name of ‘morality.’”', plain: 'And the second way, with its origin.',
@@ -9251,7 +9251,7 @@ export const tales3: Chapter[] = [
         theme: 44, idea: 'What was destroyed: “The last remnants and even the traces of the results of the holy labors of the Very Saintly Ashiata Shiemash.”', plain: 'And what was destroyed.',
       },
       {
-        theme: 44, idea: 'The remnants of Ashiata Shiemash’s work, destroyed by a conference.', plain: 'The next chapter is about Shiemash. This chapter ends by naming what the Babylonian gathering accomplished against him.',
+        theme: 44, idea: 'The remnants of Ashiata Shiemash’s work, destroyed by a conference: “Not only was the city of Babylon itself destroyed but also everything acquired and accomplished by the beings who had existed there for many of their centuries.”', plain: 'The next chapter is about Shiemash. This chapter ends by naming what the Babylonian gathering accomplished against him.',
       },
       {
         theme: 44, idea: 'What those labors were for: “The remnants, that is to say, of those holy labors, ‘consciously suffered,’ which he intentionally actualized in order to create the special external conditions of ordinary being-existence in which alone the maleficent consequences of the properties of the organ kundabuffer could gradually disappear from the presence of your favorites, so that in their place there could gradually be acquired those properties befitting every three-brained being—whose whole presence is an exact likeness of the whole Universe.”', plain: 'And what those labors were for.',
@@ -9293,7 +9293,7 @@ export const tales3: Chapter[] = [
         theme: 46, idea: 'The order is fixed: Shiemash first, Lentrohamsanin after: “But I shall speak of Lentrohamsanin only after I have told you all about the Very Saintly Ashiata Shiemash, since the information about this now Most Saintly Individual and his activities in relation to this planet of yours is of the utmost importance and value for deepening your understanding of the strangeness of the psyche of the three-brained beings who please you and who breed on the planet Earth.”', plain: 'The saint before the hasnamuss, because understanding the psyche requires the saint’s material first. The next chapter supplies it.',
       },
       {
-        theme: 46, idea: 'And the chapter closes on the same note it opened on.', plain: 'It began with two centres of culture buried by sand and ended with a third swept from the face of the Earth. The subject throughout is not wickedness but accumulation — of gold, of information, of theories — and its disappearance.',
+        theme: 46, idea: 'And the chapter closes on the same note it opened on: “Another result of the diverse wiseacrings on the ’question of the soul’ by those ’learned’ beings in the city of Babylon was that, soon after my fifth appearance in person on the surface of your planet, this ’center of culture’ of theirs, the incomparable and indeed magnificent Babylon, was in its turn, as is said there, ’completely swept from the face of the Earth,’ down to its very foundations .”', plain: 'It began with two centres of culture buried by sand and ended with a third swept from the face of the Earth. The subject throughout is not wickedness but accumulation — of gold, of information, of theories — and its disappearance.',
       },
     ],
   },
@@ -10306,7 +10306,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 8,
-        idea: 'So the chapter’s picture of a human life is complete: knowledge arrives, effort is understood, and the time is gone.',
+        idea: 'So the chapter’s picture of a human life is complete: knowledge arrives, effort is understood, and the time is gone: “And it was only when I had finally attained complete freedom from the influence of all bodily and spiritual associations linked with the impressions of ordinary life that I began to ponder what I was to do.”',
         plain: 'Knowledge, effort, and no time. Beelzebub’s account is a schedule as much as a diagnosis.',
       },
       {
@@ -10371,7 +10371,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 9,
-        idea: 'And the whole arc is now visible: prayer, doubt, forty days, a year, a tablet, a disease, and a plan.',
+        idea: 'And the whole arc is now visible: prayer, doubt, forty days, a year, a tablet, a disease, and a plan: “CHAPTER 26 The legomonism concerning the deliberations of the Very Saintly Ashiata Shiemash under the title of "The Terror of the Situation" "THE LEGOMONISM," Beelzebub continued, "through which the deliberations of the Very Saintly Ashiata Shiemash were transmitted began with the following prayer: ’In the name of the Cause of my arising, I will always strive to be just toward every already spiritualized source and toward all sources of future spiritualized manifestations of our Common Creator, Almighty Autocrat Endlessness Amen.”',
         plain: 'Prayer, doubt, forty days, a year, a tablet, a disease, a plan. The chapter is a sequence of instruments, each one narrower.',
       },
     ],
