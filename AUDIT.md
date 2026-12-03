@@ -846,3 +846,78 @@ After chapters 37 and 31, **2,589 cards** are in the app and **17 chapters**
 remain above 1,200 book characters per card, needing about **542** more
 quote-verified cards. Worst first: 24, 41, 39, 29, 23, 19, 27, 21, 44, 32, 20,
 18, 22, 1, 46, 26, 17.
+
+### Round 8 — chapter 24, "Beelzebub’s Flight to the Planet Earth for the Fifth Time"
+
+Chapter 24 was the worst-covered chapter left in the book: 43,965 book
+characters carried by six cards, or 7,328 characters apiece against the
+1,052 that chapter 42 averages. It is now **47 themes and 317 cards**, with
+222 quoted fragments of which 221 are verbatim and one is a deliberate
+ellipsis-join. `chk.py 24` reports no proper nouns, no numerals, and no
+unverified quotations.
+
+The chapter had been summarised as a travelogue — Babylon, the shortening of
+the lifespan, the tower. Read whole, it is something tighter: a chapter about
+**accumulation and its loss**. It opens with two centres of culture, Tikliamish
+and Maralpleicie, buried under sand by winds caused by an unharmonized Moon,
+and it closes with the centre that replaced them, “the incomparable and indeed
+magnificent Babylon,” swept from the face of the Earth down to its foundations.
+Between the two stands a Persian king who wants gold, a science that kept the
+name of a real science, and a room full of the most learned beings on the
+planet who cannot answer one question.
+
+Several of the chapter’s best passages are now on cards for the first time.
+The definition of a “learned” being runs in two halves — the real one, which
+requires “conscious labor and intentional suffering” and the capacity to
+contemplate everything “from the point of view of world-arising,” and the one
+actually in use, which is beings who have “learned by rote the greatest
+possible amount of vacuous information.” The Mullah Nasr Eddin joke that
+“our learned professors know that half a hundred is fifty” sits between them,
+and the measurement is inverse: the more unverified information one stores up,
+the more learned one is.
+
+Hamolinadir’s speech is the set piece, and the rebuild gives it sixteen cards
+where it previously had one. The placard above the rostrum announces the
+“instability of human Reason”; he begins calmly about the structure of the
+head-brain, then shouts, then sobs while continuing to shout, and a bowl of
+water restores him. His reductio is the passage that has survived two and a
+half thousand years without being understood: it is easy to prove to a man that
+the world is nothing but “a corn . . . the corn on the big toe of his left
+foot.” His verdict on himself is “an idiot cubed,” and his image for the city
+is a tower of bricks “of ‘iron’ and ‘wood,’ and also of ‘dough,’ and even some
+of ‘eider-down’” that “is certain to fall.” He then runs off to Nineveh and
+grows maize.
+
+The chapter’s real subject arrives afterwards. His phrases become “household
+sayings,” and one of them — “the building of the Tower of Babel” — reaches the
+present day attached to a meaning it never had. Beelzebub’s account of the
+transmission is the most general statement in the book about how this happens:
+no exact information about real events ever reaches later generations; what
+arrives is a scrap, and Reason “at once elaborates a whole theory on the basis
+of it,” multiplying illusory `being-egoplastikoori`. The tower was never a plan
+to reach Heaven. It was a diagnosis of a body of theories built from materials
+that cannot hold together.
+
+The two Babylonian teachings get their full description here, including the
+notebooks kept by the spirits on the shoulders, the scales, the paradise of
+fruits and “cherubic songs and seraphic music,” and the hell of rack, wheel and
+salt-rubbing. Hassein’s interruption — “which . . . do they consider good and
+which bad?” — is answered not with a doctrine but with a strange look and a
+shaking of the head, because there are two incompatible answers. One comes
+from the Society of Akhldanns and the initiates: every deed is good if done
+according to conscience and bad if remorse follows. The other is “morality,”
+the “wise invention” of King Koniutsion, which has “the unique property that
+belongs to the being named ‘chameleon’” and depends automatically on the moods
+of the local authorities, who in turn depend on “mother-in-law,” “digestion,”
+“John Thomas,” and “cash.”
+
+The chapter ends by moving the blame. “In the name of justice” the prime
+initiative did not belong to the Babylonian learned but to Lentrohamsanin, one
+of the 313 Eternal Hasnamuss Individuals on the small planet called
+“Retribution” — a name withheld until after the tale of Ashiata Shiemash, which
+is chapter 25.
+
+After chapter 24, **2,900 cards** are in the app and **16 chapters** remain
+above 1,200 book characters per card, needing about **488** more quote-verified
+cards. Worst first: 41, 39, 29, 23, 19, 27, 21, 44, 32, 20, 18, 22, 1, 46, 26,
+17.

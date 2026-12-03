@@ -307,6 +307,45 @@ check(
 for (let i = 0; i < ch31slides + 2; i++) await key('ArrowRight');
 check('chapter 31 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 24: rebuilt from the Babylonian "Tower of Babel" material ---
+const { tales3 } = await server.ssrLoadModule('/src/data/tales3.ts');
+const ch24 = tales3.find((c) => c.id === 'tales-24');
+check('chapter 24 exists', !!ch24);
+const ch24slides = ch24.themes.length + ch24.cards.length;
+check('chapter 24 has 47 themes', ch24.themes.length === 47, ch24.themes.length + ' themes');
+check('chapter 24 has 317 cards', ch24.cards.length === 317, ch24.cards.length + ' cards');
+check(
+  'every chapter 24 card points at a real theme',
+  ch24.cards.every((c) => c.theme >= 0 && c.theme < ch24.themes.length),
+);
+check(
+  'every chapter 24 theme has at least one card',
+  ch24.themes.every((_, ti) => ch24.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 24 themes are balanced',
+  Math.max(...ch24.themes.map((_, ti) => ch24.cards.filter((c) => c.theme === ti).length)) <= 13,
+);
+check(
+  'chapter 24 titles are unique',
+  new Set(ch24.themes.map((t) => t.title)).size === ch24.themes.length,
+);
+check(
+  'chapter 24 carries the Babylonian through-line',
+  ch24.cards.some((c) => c.plain.includes('Tower of Babel')) &&
+    ch24.cards.some((c) => c.plain.includes('Hamolinadir')) &&
+    ch24.cards.some((c) => c.plain.includes('Lentrohamsanin')),
+);
+await go('#/chapter/tales/24');
+check('chapter 24 view shows its title', text().includes('Beelzebub’s Flight to the Planet Earth for the Fifth Time'));
+await go('#/read/tales/24');
+check(
+  'chapter 24 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch24.themes.length}`) && text().includes(`1 / ${ch24slides}`),
+);
+for (let i = 0; i < ch24slides + 2; i++) await key('ArrowRight');
+check('chapter 24 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
