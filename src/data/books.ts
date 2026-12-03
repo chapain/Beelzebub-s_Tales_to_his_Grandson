@@ -25,10 +25,10 @@ export const BOOKS: BookMeta[] = [
     title: 'Life Is Real Only Then, When “I Am”',
     subtitle: 'A prologue, five talks and an unfinished essay',
     blurb:
-      'The practical side of the work: five talks given in New York from 1930, and an unfinished essay on the outer and inner world of man that breaks off mid-sentence. The facsimile edition is compiled from typescripts in the papers of Muriel Draper, J. G. Bennett, Solita Solano and Jane Heap.',
+      'The practical side of the work: five talks given in New York from 1930, and an unfinished essay on the outer and inner world of man that breaks off mid-sentence. The facsimile edition is compiled from typescripts in the papers of Muriel Draper, J. G. Bennett, Solita Solano and Jane Heap. The third series runs to four books under this common title; the chapters here cover one of them.',
     firstPublished: 1975,
     provenance:
-      'No text of the third series is available to quote from. The slides here are written as chapter guides and summaries rather than as quoted passages; the first and second series quote their sources word for word.',
+      'No text of the third series is available to quote from, so these slides are chapter guides and summaries rather than quoted passages; the first and second series quote their sources word for word. They were cross-checked against a published summary of the book, which agrees with them on structure and content but errs on some details, so nothing was taken from it.',
   },
 ];
 

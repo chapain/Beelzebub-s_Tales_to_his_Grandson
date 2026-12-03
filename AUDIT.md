@@ -2464,3 +2464,74 @@ chunks captures the benefit that *is* real here: after 21 rounds of editing
 Verified: `tsc` clean, build clean, all four chunks import as valid ES modules
 in node with their chapter counts intact (48 / 11 / 8), `index.html` references
 all four, and every asset serves 200 from `dist/`.
+
+---
+
+## Round 22 — the third series: what the two candidate sources could and could not do
+
+Two sources for *Life Is Real Only Then, When "I Am"* were supplied and both
+were tested against the deck rather than taken at face value.
+
+### Source 1 — a Bookey summary PDF (Google Drive)
+
+A commercial summary service, paywalled mid-document. It contains **no
+verbatim passage from the book**: everything is third-person paraphrase, and
+the only quoted strings are the service's own scare-quoted glosses. It
+therefore cannot serve as a quotation source under the standard the other two
+series meet.
+
+As a cross-check it is better than nothing. Compared against all 55 cards, the
+deck and the summary agree on every point both cover: the November 1930 first
+talk, the three groups with practical training in the esoteric one, the
+thirteen conditions, Orage signing the statement, the phrase *collective
+titillation*, the three camps of the fourth talk, the turn to the planet's
+composition and air, the unfinished text, and the two exercises of the fifth
+talk with their insistence on sincerity. The guides are not invented.
+
+But it is not reliable enough to source facts from. It states that the
+Institute for the Harmonious Development of Man was "established two years
+prior to World War I in Russia". The workspace's own primary text refutes
+this on both counts — `meetings.txt` has the arrival in France in the summer
+of 1922, the leasing of the Château du Prieuré near Fontainebleau, and the
+move with fifty pupils on **the first of October 1922**:
+
+```
+'In short, we arrived in France during the summer of 1922.
+...
+'Having leased the Château du Prieuré under these conditions, I moved to
+this estate the next day with fifty pupils. This was on the first of October 1922.
+```
+
+Wrong country, wrong date, and wrong on a fact checkable from a source already
+in the repo. **Decision: nothing was imported from the summary.** It confirmed
+the guides; it did not earn the right to add to them.
+
+### Source 2 — a Book2Look record
+
+The link carries no book text: a cover image, the publisher's front matter,
+three ISBNs and an auto-generated FAQ, with the book itself behind a
+page-image viewer. No text layer, and page scans of a 1975 book were not
+going to be scraped into the app in any case.
+
+It did yield two things worth keeping:
+
+- **The blurb was wrong.** It claimed the facsimile was compiled from
+  "typescripts preserved by two of his students". The publisher names four:
+  Muriel Draper, J. G. Bennett, Solita Solano and Jane Heap, of whom only
+  Bennett was a student. Corrected in `ccde22a`.
+- **The third series is four books** under the common title, not one. The
+  deck presents eight chapters as though they were the whole series. The blurb
+  now says plainly that these chapters cover one of the four.
+
+### The solution
+
+There is one route to finishing this series and it is not available to me:
+a text. The book is in print as a paperback from Book Studio (ISBN
+9780957248168), it is one volume of a four-volume series, and the pipeline
+that would finish it already exists and is tested — anchor extraction, a
+validator that rejects any quotation not found word for word, and the
+per-chapter checkers. Drop a text in the workspace or Drive and the rebuild is
+mechanical.
+
+Until then the series stands at eight chapters of labelled guides, which is
+the honest description of what it is.
