@@ -134,47 +134,193 @@ export const meetings: Chapter[] = [
     themes: [
       {
         title: 'Dean Borsh',
-        summary: 'A priest of unusual simplicity who became the boy’s tutor.',
+        summary: 'The first tutor is named, and the reason for the connection is accidental: a good voice in the cathedral choir.',
       },
       {
-        title: 'The first lesson',
-        summary: 'Humility is the beginning of the search for truth.',
+        title: 'The two men',
+        summary: 'A sick child brings the dean and a carpenter together, and they talk for hours.',
       },
       {
-        title: 'The questions that stayed',
-        summary: 'The boy noticed things no one could explain, and was told not to throw the questions away.',
+        title: 'The dean’s peculiarities',
+        summary: 'A wealthy man who lives in one room, and is considered peculiar for it.',
+      },
+      {
+        title: 'Out of school',
+        summary: 'The dean thinks eight years for a three-class certificate is senseless, and the family agrees.',
+      },
+      {
+        title: 'The tutors',
+        summary: 'Five teachers in different districts, and no free moment in the day.',
+      },
+      {
+        title: 'A priest who is also a physician',
+        summary: 'The dean’s particular conception of a priest, stated in his own words.',
+      },
+      {
+        title: 'Two directions at once',
+        summary: 'The boy is drawn elsewhere, and prepares for both lives simultaneously.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'The author’s first tutor was Dean Borsh, a priest who lived more simply than other priests.',
-        plain: 'His way of living made an impression on the boy before anything he taught did. The teaching and the life were not separate.',
+        idea: 'The tutor named: “my first tutor was Dean Borsh. He was at that time dean of the Kars Military Cathedral and was the highest spiritual authority for the whole of that region”',
+        plain: 'The highest spiritual authority in a recently conquered region becomes a boy’s first tutor.',
+      },
+      {
+        theme: 0,
+        idea: 'What he became: “He became for me, through quite accidental life circumstances, so to say, a ‘factor for the secondary stratum of my present individuality”',
+        plain: 'Accidental circumstances, and the phrase ‘secondary stratum’ says he became part of a later self.',
+      },
+      {
+        theme: 0,
+        idea: 'How it began: “choristers for the choir of the fortress cathedral were being chosen from among the pupils of this school and I, having then a good voice, was one of those chosen”',
+        plain: 'The connection starts with a good voice, not with any search for a teacher.',
+      },
+      {
+        theme: 0,
+        idea: 'Why he came to practices: “who was interested in the new choir chiefly because the melodies of the various sacred canticles to be sung that year were of his own composition”',
+        plain: 'The dean’s interest is his own canticles, which is a vanity the author reports without irony.',
+      },
+      {
+        theme: 0,
+        idea: 'The special kindness: “he began to be especially kind to me, perhaps because for a child I had an exceptionally good voice, which stood out even in a big choir when I sang second voice, or perhaps simply because I was very mischievous and he liked such rascals”',
+        plain: 'Two reasons offered, and the second — that the boy was mischievous — is the likelier one.',
       },
       {
         theme: 1,
-        idea: 'The dean taught the boy humility.',
-        plain: 'A person who seeks the truth must not think himself above others. Pride closes the door that knowledge comes through.',
+        idea: 'The illness: “because of having contracted trachoma. Learning of this, the father dean himself came to our house”',
+        plain: 'The dean comes to the house himself, which is what makes the meeting possible.',
       },
       {
         theme: 1,
-        idea: 'He taught the boy to be patient with what he did not understand.',
-        plain: 'Not understanding is not a failure. It is the normal condition of a mind that is beginning to look.',
+        idea: 'The doctors: “bringing with him two military physicians who were eye-specialists. My father was at home when he came, and after the doctors had examined me and left (having decided to send an assistant to give me a copper sulphate cauterization twice a day and apply golden ointment every three hours”',
+        plain: 'The treatment is specific and mundane, and it is what keeps the two men in the same room.',
+      },
+      {
+        theme: 1,
+        idea: 'The first conversation: “these two men, who had lived their lives to old age relatively normally—with almost identical convictions, in spite of having received their preparation for responsible age in entirely different conditions—talked with each other for the first time”',
+        plain: 'Identical convictions reached by entirely different routes. That is the point of the sentence.',
+      },
+      {
+        theme: 1,
+        idea: 'The workshop visits: “afterwards the old dean often came to see my father in the workshop, where, sitting on the soft shavings at the back of the shop and drinking coffee made there by my father, they would converse for hours on all sorts of religious and historical subjects”',
+        plain: 'He sits on the shavings at the back of the shop and drinks coffee made there.',
+      },
+      {
+        theme: 1,
+        idea: 'Assyria: “I remember how especially animated the dean would become when my father said anything about Assyria, about the history of which my father knew a great deal, and which for some reason or other at that time greatly interested Father Borsh”',
+        plain: 'The father knew a great deal about Assyria, and the dean’s animation marks what he valued.',
       },
       {
         theme: 2,
-        idea: 'The boy had questions that no one could answer, such as why some predictions come true.',
-        plain: 'These were not idle curiosities. They were real observations that the adults around him could not explain.',
+        idea: 'His age and bearing: “Father Borsch was then seventy years old. He was tall, thin, with a fine-looking face, of delicate health but strong and firm in spirit”',
+        plain: 'Delicate health, firm spirit, and the two are stated together without resolution.',
       },
       {
         theme: 2,
-        idea: 'The dean did not dismiss these questions; he told the boy to keep them.',
-        plain: 'A real teacher does not answer what he does not know. He protects the question until the student is able to answer it.',
+        idea: 'Considered peculiar: “He was a man distinguished by the depth and breadth of his knowledge, and his life and views were quite different from those of the people round him, who in consequence considered him peculiar”',
+        plain: 'His views differed from those around him, and they took him for peculiar as a result.',
       },
       {
         theme: 2,
-        idea: 'The tutor’s deepest influence was that learning became a matter of inner attitude.',
-        plain: 'Information was secondary. How a person stands in relation to what they do not know was the real lesson.',
+        idea: 'The one room: “although he was very well off and received a large allowance and the right to special quarters, he occupied only one room and a kitchen in the guard’s house at the cathedral, whereas his assistant priests, who received much less than he, lived in quarters of from six to ten rooms with every kind of comfort”',
+        plain: 'He took one room and a kitchen while his assistants, paid less, had six to ten. The contrast is the judgement.',
+      },
+      {
+        theme: 2,
+        idea: 'His seclusion: “He led a very secluded life, mixing very little with those round him and paying no visits to acquaintances. And at that time he allowed no one access to his room except myself and his orderly”',
+        plain: 'Even his orderly could not enter in his absence. The room had exactly two keys.',
+      },
+      {
+        theme: 2,
+        idea: 'His spare time: “Conscientiously fulfilling his obligations, he gave all his spare time to science, especially to astronomy and chemistry”',
+        plain: 'Astronomy and chemistry, not theology, are what he gave his spare time to.',
+      },
+      {
+        theme: 2,
+        idea: 'The canticles: “some of which came to be very well known in Russia. Several of these canticles, which had been composed in my presence, I happened to hear many years later on the gramophone, for example, ‘0 Thou Almighty God’, ‘Calm Light’, ‘Glory to Thee’, and others”',
+        plain: 'He heard them on a gramophone years later, which is how the author knows they were composed in his presence.',
+      },
+      {
+        theme: 2,
+        idea: 'Visiting inconspicuously: “In order, as he said, ‘not to lead others into temptation’, he tried to make these visits inconspicuously, since he occupied a very eminent position in the town and almost everyone knew him by sight, whereas my father was only a simple carpenter”',
+        plain: 'He occupied an eminent position in the town and the father was a simple carpenter, so the visits were made quiet.',
+      },
+      {
+        theme: 3,
+        idea: 'The judgment: “He said that he saw in me a very capable boy and that he considered it senseless for me to stay in school and drag out the eight-year period, merely in order to receive at the end a three-class certificate”',
+        plain: 'Staying eight years to end with a certificate equivalent to three classes strikes him as senseless.',
+      },
+      {
+        theme: 3,
+        idea: 'The absurd arrangement: “the arrangement of the municipal schools was then quite absurd. The school consisted of eight grades and one was compelled to attend each grade for a year, receiving a final certificate equivalent only to the first three classes in a higher school”',
+        plain: 'Eight grades, one year each, and the final certificate is worth only the first three classes of a higher school.',
+      },
+      {
+        theme: 3,
+        idea: 'The advice: “That is why Father Borsh advised my father so convincingly to take me away from school and have me taught at home, promising to give me some of the lessons himself”',
+        plain: 'He offers to teach some subjects himself, and to leave the certificate to be obtained by examination.',
+      },
+      {
+        theme: 3,
+        idea: 'The family council: “After a family council this was settled. I left school and from then on Father Borsch undertook my education”',
+        plain: 'A family council decides it, and from then on the dean is responsible for the education.',
+      },
+      {
+        theme: 4,
+        idea: 'The first teachers: “At first these teachers were the candidates for the priesthood, Ponomarenko and Krestovsky, graduates of the Theological Seminary who were serving as deacons at the cathedral while waiting for posts as army chaplains”',
+        plain: 'Two candidates for the priesthood and a physician, all waiting for something else.',
+      },
+      {
+        theme: 4,
+        idea: 'Who taught what: “Ponomarenko taught me geography and history; Krestovsky, Scripture and Russian; Sokolov, anatomy and physiology; mathematics and other subjects were taught me by the dean himself”',
+        plain: 'Geography and history, Scripture and Russian, anatomy and physiology, and mathematics from the dean.',
+      },
+      {
+        theme: 4,
+        idea: 'No free moment: “I began to study very hard. Although I was very capable and learning came very easily to me, I nevertheless scarcely found time to prepare so many lessons and rarely had a single moment free”',
+        plain: 'Learning came easily, and still there was scarcely time to prepare.',
+      },
+      {
+        theme: 4,
+        idea: 'The walks: “A great deal of time was spent in going and coming from the house of one teacher to that of another, as they lived in different districts; particularly long was the walk to Sokolov, who lived at the military hospital at Fort Chakmak, three or four miles from the town”',
+        plain: 'The teachers lived in different districts, so the travel was part of the education.',
+      },
+      {
+        theme: 5,
+        idea: 'The family’s plan: “My family had at first intended me for the priesthood, but Father Borsh had a quite particular conception of what a real priest should be”',
+        plain: 'The family intended the priesthood; the dean had a different idea of what that required.',
+      },
+      {
+        theme: 5,
+        idea: 'His notion: “According to his notion a priest should not only care for the souls of the members of his flock but should know all about their bodily diseases and how to cure them. As he conceived it, the duties of a priest should be combined with those of a physician”',
+        plain: 'A priest should know their bodily diseases and how to cure them, not only care for their souls.',
+      },
+      {
+        theme: 5,
+        idea: 'His words: “Just as a physician who does not have access to the soul of his patient cannot be of any real help to him, so also one cannot be a good priest without being at the same time a physician, because the body and soul are interconnected and it is often impossible to cure the one when the cause of the illness lies in the other”',
+        plain: 'The body and soul are interconnected, so one cannot be cured when the cause lies in the other.',
+      },
+      {
+        theme: 5,
+        idea: 'The aim: “He was in favour of my having a medical education, though not in the ordinary sense but as he understood it, that is, with the aim of becoming a physician for the body and a confessor for the soul”',
+        plain: 'Not an ordinary medical education: a physician for the body and a confessor for the soul.',
+      },
+      {
+        theme: 6,
+        idea: 'The other inclination: “I myself, however, was drawn towards quite another way of life. Having had from my early childhood an inclination for making all sorts of things, I dreamed of technical specialization”',
+        plain: 'An inclination for making things from childhood, and a dream of technical specialization.',
+      },
+      {
+        theme: 6,
+        idea: 'Preparing for both: “As at first it was not definitely decided which way I was to go, I began at the same time to prepare myself to be a priest and a physician, the more so since there were certain subjects necessary in both cases”',
+        plain: 'Neither path was settled, and some subjects served both, so he prepared for both.',
+      },
+      {
+        theme: 6,
+        idea: 'Reading: “I even found time to read a great many books on various subjects, either given to me by Father Borsh or which fell into my hands”',
+        plain: 'Some books were given by the dean, some simply fell into his hands.',
       },
     ],
   },
