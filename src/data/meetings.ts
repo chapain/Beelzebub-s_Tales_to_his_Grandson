@@ -712,48 +712,459 @@ export const meetings: Chapter[] = [
     gist: 'A quarrel with a proud young man nearly ended in a duel. Years later the same man, now a monk, taught the author the difference between objective and subjective morality.',
     themes: [
       {
-        title: 'The quarrel',
-        summary: 'Two young men, pride, and a duel that almost happened.',
+        title: 'Father Evlissi',
+        summary: 'A deacon at Kars who became the teacher, and who ended as an assistant to the abbot of the Essene Brotherhood.',
       },
       {
-        title: 'The monastery',
-        summary: 'Bogachevsky became a monk, known as Father Evlissi.',
+        title: 'Table-turning',
+        summary: 'A discussion about spiritualism, an experiment with a three-legged table, and a tutor’s blunt refusal to be impressed.',
+      },
+      {
+        title: 'The master of all trades',
+        summary: 'A boy who earned money by repairing locks and mending watches, and did not want the learned circles to know it.',
+      },
+      {
+        title: 'The prediction',
+        summary: 'A fortune-teller’s two remaining predictions, one of which had already come true without anyone having told the aunt.',
+      },
+      {
+        title: 'The accident at Lake Alagheuz',
+        summary: 'A shooting party, a service rifle fired at the first duck, and a bullet through the leg.',
+      },
+      {
+        title: 'The Yezidi circle',
+        summary: 'A boy trapped in a chalk circle on the ground, and an experiment years later that confirmed what he had seen.',
+      },
+      {
+        title: 'What the educated said',
+        summary: 'Six answers to one question, none of them an explanation, and a growing doubt about people considered educated.',
+      },
+      {
+        title: 'The gornakh',
+        summary: 'An evil spirit said to have entered the body of a man buried the day before, and the neighbours’ satisfaction.',
+      },
+      {
+        title: 'The confessions, and the road to the Dead Sea',
+        summary: 'A teacher who heard his pupil’s confession weekly, then a monk, then a rosary-seller’s friend, then prior.',
       },
       {
         title: 'Two moralities',
-        summary: 'Subjective morality depends on the judge; objective morality does not.',
+        summary: 'An objective morality established by life, and a subjective one invented by man — with Transcaucasia as the example.',
+      },
+      {
+        title: 'Two lieutenants',
+        summary: 'Two Kars incidents on the same week, both about debts, and the reason the outcomes differ.',
+      },
+      {
+        title: 'Conscience',
+        summary: 'The closing argument: conventions stuffed into children prevent the conscience that took form over thousands of years.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Bogachevsky was a young man of the author’s acquaintance, quick-tempered and proud.',
-        plain: 'The two were alike in this respect, which is why they clashed so easily.',
+        idea: 'Where he ended: “BOGACHEVSKY, OR FATHER EVLISSI, is still alive and well, and has the good fortune to be an assistant to the abbot of the chief monastery of the Essene Brotherhood, situated not far from the shores of the Dead Sea. This brotherhood was founded, according to certain surmises, twelve hundred years before the Birth of Christ; and it is said that in this brotherhood Jesus Christ received his first initiation”',
+        plain: 'Assistant to the abbot of the chief monastery of the Essene Brotherhood near the Dead Sea, a brotherhood said to be twelve hundred years older than Christ and to have initiated him.',
       },
       {
         theme: 0,
-        idea: 'A quarrel between them almost became a duel.',
-        plain: 'The incident shook the author. It showed him how quickly pride can take over and how little it takes to destroy a life.',
+        idea: 'What he was when met: “I met Bogachevsky, or Father Evlissi, for the first time when he was a very young man and when, having finished his course at the Russian Theological Seminary, he was waiting to be ordained to the priesthood and was a deacon at the military cathedral of Kars”',
+        plain: 'Met as a very young man, finished at the theological seminary, waiting to be ordained, and a deacon at the military cathedral of Kars.',
+      },
+      {
+        theme: 0,
+        idea: 'How he came to be the teacher: “Soon after his arrival in Kars he consented, at the request of my first tutor, Dean Borsh, to become my teacher in place of Krestovsky, another candidate for the priesthood, who several weeks before had received a post as chaplain to a regiment somewhere in Poland. Bogachevsky had then taken his place at the cathedral”',
+        plain: 'Consented at the request of Dean Borsh to take the place of Krestovsky, who had gone off as regimental chaplain in Poland.',
+      },
+      {
+        theme: 0,
+        idea: 'His sociability: “Bogachevsky turned out to be a very sociable and kindly man; he soon won the confidence of all the cathedral clergy, even of Ponomarenko, who was also a candidate, but crude and, in the full sense of the word, a boor, and not on good terms with anyone. With Bogachevsky, however, he got along so well that they even shared the same lodgings, taking rooms together near the public gardens close to the military fire-brigade”',
+        plain: 'He won the confidence of all the clergy, including the boorish Ponomarenko, so well that they even shared lodgings.',
+      },
+      {
+        theme: 0,
+        idea: 'The household: “Although I was then still very young, my relationship with Bogachevsky soon became very friendly. I often went to see him in my spare time, and when I had afternoon lessons I would often stay after they were finished, either to prepare other lessons or to listen to his conversations with Ponomarenko and with the acquaintances who were always visiting them. Sometimes I helped them in their simple household”',
+        plain: 'He stayed after lessons to prepare others or to listen, and sometimes helped in the simple household.',
+      },
+      {
+        theme: 0,
+        idea: 'Who came: “Among those who often came to see them was an army engineer, Vseslavsky, who was a fellow-countryman of Bogachevsky, and an artillery officer and pyrotechnical expert named Kouzmin”',
+        plain: 'An army engineer, a fellow-countryman, and an artillery officer who was a pyrotechnical expert, discussing anything and everything round the samovar.',
+      },
+      {
+        theme: 0,
+        idea: 'Listening without joining: “I would always listen very attentively to Bogachevsky and his friends, as, reading at that time a large number of books on the most varied subjects in Greek, Armenian and Russian, I was interested in many questions; but because of my youth I naturally never joined in their conversation”',
+        plain: 'Reading widely in Greek, Armenian and Russian, interested in many questions but never joining in because of his youth.',
+      },
+      {
+        theme: 0,
+        idea: 'Why it mattered: “It was, by the way, all the conversations and discussions of these men, who gathered at my teacher Bogachevsky’s to kill time in the monotonous life of the remote and very boring town of Kars, which awakened my ever-continuing interest in abstract questions. Since this interest played an important part in my life, leaving a definite mark on my entire subsequent existence”',
+        plain: 'The conversations of men killing time in a boring remote town awakened an interest in abstract questions that marked his entire subsequent existence.',
       },
       {
         theme: 1,
-        idea: 'Bogachevsky later became a monk, and was known as Father Evlissi.',
-        plain: 'The same energy that had made him quarrelsome was turned in a different direction. The author visited him in the monastery.',
+        idea: 'The discussion: “Once, during one of these conversations, a lively discussion arose about spiritualism and, among other things, about table-turning, which at that time was a subject of absorbing interest everywhere. The army engineer asserted that this phenomenon occurs through the participation of spirits. The others denied this, attributing it to other forces of nature, such as magnetism, the law of attraction, auto­ suggestion and so forth; but nobody denied the existence of the fact itself”',
+        plain: 'The engineer held that spirits caused it; others attributed it to magnetism, attraction and auto-suggestion; nobody denied the fact.',
+      },
+      {
+        theme: 1,
+        idea: 'Why it landed: “This discussion about spiritualism made a particularly strong impression on me because of the recent death of my favourite sister and my grief over it, from which I had not yet recovered. In those days I often thought about her and involuntarily questions arose in my mind about death and life beyond the grave. What was said that evening seemed to be in response to the thoughts and questions which had unconsciously arisen in me and were demanding a solution”',
+        plain: 'It landed because of the recent death of his favourite sister, and answered questions that had unconsciously arisen in him.',
+      },
+      {
+        theme: 1,
+        idea: 'The ironless table: “As a result of their discussion they decided to make an experiment with a table. For this a table with three legs was necessary, and there was one in the corner of the room; but the specialist in these experiments, the army engineer, would not use it because there were nails in it. He explained that the table had to be without iron, and so they sent me to a neighbouring photographer to ask whether he had such a table. Finding that he had one, I brought it back with me”',
+        plain: 'A three-legged table without iron was needed, and the engineer’s nails ruled out the one in the corner, so the boy was sent to a photographer for one.',
+      },
+      {
+        theme: 1,
+        idea: 'The experiment: “It was evening. Having closed the doors and turned down the light, we all sat down round the table and, placing our hands on it in a certain way, began to wait. Sure enough, in about twenty minutes our table did begin to move, and when the engineer asked it the age of each one present it tapped out the numbers with one leg. How and why it was tapping was incomprehensible to me; I did not even try to explain anything to myself, so strong was the impression of the vast, unknown fields opening up before me. What I had heard and seen agitated me so profoundly that when I went home I thought about these questions all that night and the next morning, and even decided to ask Father Borsh about them during my lessons. This I did, and told him about the conversation and experiment of the previous evening. ‘All that is nonsense,’ replied my first tutor. ‘Don’t think and bother about such things, but learn what is necessary for you to know for leading a tolerable existence.’ And he could not resist adding: ‘Come, you little garlic-head’ —that was his favourite expression—’think! If spirits can really tap with the leg of a table, it means that they have some physical force. And if they have, why should they resort to such an idiotic and moreover complicated means of communicating with people as tapping with the leg of a table”',
+        plain: 'The table moved in about twenty minutes and tapped out the age of each person present.',
+      },
+      {
+        theme: 1,
+        idea: 'The refusal to explain: “How and why it was tapping was incomprehensible to me; I did not even try to explain anything to myself, so strong was the impression of the vast, unknown fields opening up before me”',
+        plain: 'He did not even try to explain it to himself, so strong was the impression of unknown fields opening up.',
+      },
+      {
+        theme: 1,
+        idea: 'The tutor’s answer: “All that is nonsense,’ replied my first tutor. ‘Don’t think and bother about such things, but learn what is necessary for you to know for leading a tolerable existence”',
+        plain: 'The categorical reply: nonsense, and learn what is necessary for leading a tolerable existence.',
+      },
+      {
+        theme: 1,
+        idea: 'The garlic-head: “Come, you little garlic-head’ —that was his favourite expression—’think! If spirits can really tap with the leg of a table, it means that they have some physical force. And if they have, why should they resort to such an idiotic and moreover complicated means of communicating with people as tapping with the leg of a table? Surely they could transmit whatever they wished to say either by touch or by some other means”',
+        plain: 'The favourite expression, then the argument: if spirits have physical force to tap a table leg, why use so idiotic and complicated a means?',
+      },
+      {
+        theme: 1,
+        idea: 'The doubt: “Much as I valued the opinion of my old tutor, I could not accept his categorical reply without criticism, the more so since it seemed to me that my younger instructor and his friends, who had been through the seminary and other higher educational institutions, might know more about some things than the old man who had studied in the days when science was not so advanced. So, in spite of all my respect for the old dean, I doubted his views on certain problems concerning higher mattters”',
+        plain: 'He could not accept the categorical reply, reasoning that the younger instructors from the seminary might know more than the old man.',
       },
       {
         theme: 2,
-        idea: 'He taught the author about two kinds of morality: objective and subjective.',
-        plain: 'Subjective morality changes with the person who judges and with the circumstances. Objective morality does not.',
+        idea: 'Why he went: “I went there also to earn money. I always needed money for personal expenses, for clothes, books and so on, and also now and then for helping some member or other of my family, which at that time was in great want. I went to Alexandropol to earn money, firstly, because everyone knew me there as a ‘master of all trades’ and I was always asked to make or repair something. One person wanted a lock repaired, another a watch mended, a third a special stove hewn out of the local stone, and another a cushion embroidered for a trousseau or for decorating the parlour. In short, I had a large clientele there and plenty of work and, for those times, I was very well paid. I also went to Alexandropol because in Kars I mixed with people of the ‘learned’ and ‘superior’ circles, according to my youthful understanding, and I did not wish them to know me as an artisan or to suspect that my family was in need and that I was compelled to earn money for my own expenses as a simple craftsman. At that time all this deeply wounded my self-love. And so at Easter that year I went as usual to Alexandropol, which was only about sixty miles from Kars, to stay with the family of my uncle, to whom I was much attached and whose favourite I had always been”',
+        plain: 'Money was needed for clothes, books and help for a family in great want, and he went to Alexandropol, sixty miles off, to his uncle.',
       },
       {
         theme: 2,
-        idea: 'The distinction stayed with the author for the rest of his life.',
-        plain: 'It became one of the foundations of his teaching: there is a right and a wrong that do not depend on opinion.',
+        idea: 'The clientele: “I went to Alexandropol to earn money, firstly, because everyone knew me there as a ‘master of all trades’ and I was always asked to make or repair something. One person wanted a lock repaired, another a watch mended, a third a special stove hewn out of the local stone, and another a cushion embroidered for a trousseau or for decorating the parlour. In short, I had a large clientele there and plenty of work and, for those times, I was very well paid”',
+        plain: 'A lock repaired, a watch mended, a stove hewn out of local stone, a cushion embroidered for a trousseau. A large clientele, and very well paid.',
       },
       {
         theme: 2,
-        idea: 'The chapter is about how a serious fault can become the material of real development.',
-        plain: 'Bogachevsky did not become a monk in spite of his temper. He became one because he had seen what his temper could do.',
+        idea: 'The reason for hiding it: “I also went to Alexandropol because in Kars I mixed with people of the ‘learned’ and ‘superior’ circles, according to my youthful understanding, and I did not wish them to know me as an artisan or to suspect that my family was in need and that I was compelled to earn money for my own expenses as a simple craftsman. At that time all this deeply wounded my self-love”',
+        plain: 'In Kars he mixed with the ‘learned’ and ‘superior’ circles and did not wish them to know him as an artisan. All this deeply wounded his self-love.',
+      },
+      {
+        theme: 3,
+        idea: 'The warning: “Listen, take care not to have an accident.’ I was astonished. What could possibly happen to me? I asked her what she meant. ‘I don’t quite believe it myself,’ said she, ‘but something that was foretold about you has already come true, and I am afraid that the rest of it might also come true”',
+        plain: 'The aunt’s warning at dinner, and her admission that she did not quite believe it herself.',
+      },
+      {
+        theme: 3,
+        idea: 'The two things: “But thank God,’ she continued, ‘there are two things which have not yet happened to you: one, that you will have a large sore on your right side; the other, that you are in danger of a serious accident from a fire-arm. You should, therefore, be very cautious wherever shooting is going on,’ concluded my aunt, stating that, although she did not believe this lunatic, it was in any case better to be careful”',
+        plain: 'A large sore on the right side, and danger of a serious accident from a fire-arm. Caution wherever shooting is going on.',
+      },
+      {
+        theme: 3,
+        idea: 'The carbuncle: “I was very much astonished by what she told me, because two months before a carbuncle had indeed appeared on my right side, which I had had to have treated for a month, going to the military hospital almost every day to have it dressed. But I had not spoken of it to anyone, and even at home no one knew about it, so how could my aunt, who lived far away, have possibly known anything about it”',
+        plain: 'A carbuncle had appeared on his right side two months before, treated for a month at the military hospital, and nobody at home had known.',
+      },
+      {
+        theme: 3,
+        idea: 'The dismissal: “However, I did not attach any great importance to my aunt’s story, since I did not believe at all in any of this fortune-telling, and I soon quite forgot about this prediction”',
+        plain: 'He did not believe in the fortune-telling at all and soon quite forgot about it.',
+      },
+      {
+        theme: 3,
+        idea: 'The method: “His way of telling fortunes was as follows: Sitting between two lighted candles, he held his thumb up before him and stared for a long time at his thumb-nail until he fell into a doze. Then he began to tell what he saw in the nail, first of all saying what the person was wearing and then what would happen to him in the future”',
+        plain: 'Sitting between two lighted candles, staring at his thumb-nail until he fell into a doze, then saying what the person was wearing and what would happen.',
+      },
+      {
+        theme: 4,
+        idea: 'The invitation: “In Alexandropol I had a friend named Fatinov. He had a friend, Gorbakoun, the son of a company commander in the Baku regiment, which was stationed not far from the Greek quarter. About a week after my aunt’s story this Fatinov came and asked me to go with him and his friend to shoot wild duck. They were going to Lake Alagheuz at the foot of the mountain of the same name”',
+        plain: 'A friend’s friend, the son of a company commander, inviting him to shoot wild duck at Lake Alagheuz.',
+      },
+      {
+        theme: 4,
+        idea: 'The fondness for shooting: “I was really very tired, as I had been working hard studying certain absorbing books on neuropathology. Moreover, I had been very fond of shooting since early childhood. Once, when I was only six years old, I had taken my father’s rifle without permission and had gone out to shoot sparrows, and although the first shot knocked me down this not only did not discourage me but even added zest to my love of shooting. Of course they at once took the rifle away from me, and hung it so high that I could not possibly reach it; but out of old cartridge shells I made myself another one, which shot the cardboard bullets I had for my toy gun”',
+        plain: 'Tired from neuropathology, and fond of shooting since six, when his father’s rifle knocked him down with the first shot and only added zest.',
+      },
+      {
+        theme: 4,
+        idea: 'The homemade rifle: “This rifle, loaded with small lead shot, hit the mark no worse than a real one and became so sought after among my comrades that they began to order such fire-arms from me; and besides passing for an excellent ‘gunsmith’, I began to earn a good income”',
+        plain: 'Made from old cartridge shells for cardboard bullets, hitting the mark no worse than a real one, and ordered by his comrades.',
+      },
+      {
+        theme: 4,
+        idea: 'The walk: “We had to walk about fifteen miles, so we started at daybreak in order to arrive by evening, without hurrying, and be ready early the next morning for the ducks to rise”',
+        plain: 'Fifteen miles, starting at daybreak, four of them, one with a service rifle.',
+      },
+      {
+        theme: 4,
+        idea: 'The shot: “On my left was Gor-bakoun with his service rifle. He fired at the first duck that rose while it was still very low, and the bullet hit me right in the leg. Fortunately it passed clean through, missing the bone. Of course this spoiled the shooting-party. My leg was bleeding profusely and began to be painful, and as I was unable to walk, my comrades had to carry me all the way home on an improvised litter made with the rifles. I stayed at home and the wound soon healed, as only the flesh had been injured; but I limped for a long time afterwards”',
+        plain: 'Fired at the first duck while it was still very low, the bullet passing clean through the leg and missing the bone. He limped for a long time.',
+      },
+      {
+        theme: 5,
+        idea: 'The monogram: “One day I was sitting under the poplars, busy with some work ordered by a neighbour for his niece’s wedding the following day. My task was to draw a monogram on a shield—to be hung over the door of his house—a monogram combining his niece’s initials with those of the man she was to marry. I had also to find space on the shield for the day of the month and the year”',
+        plain: 'Drawing a monogram on a shield for a niece’s wedding, combining two sets of initials, and racking his brains to fit in the figures of 1888.',
+      },
+      {
+        theme: 5,
+        idea: 'The shriek: “I was deep in my work when suddenly I heard a desperate shriek. I jumped up, certain that an accident had happened to one of the children during their play. I ran and saw the following picture: In the middle of a circle drawn on the ground stood one of the little boys, sobbing and making strange movements, and the others were standing at a certain distance laughing at him”',
+        plain: 'A desperate shriek, and on running up: a boy sobbing in the middle of a circle drawn on the ground, the others laughing at a distance.',
+      },
+      {
+        theme: 5,
+        idea: 'The circle: “I learned that the boy in the middle was a Yezidi, that the circle had been drawn round him and that he could not get out of it until it was rubbed away. The child was indeed trying with all his might to leave this magic circle, but he struggled in vain. I ran up to him and quickly rubbed out part of the circle, and immediately he dashed out and ran away as fast as he could”',
+        plain: 'The circle had been drawn round him and he could not get out until it was rubbed away. Rubbing out part of it released him at once.',
+      },
+      {
+        theme: 5,
+        idea: 'Rooted to the spot: “This so dumbfounded me that I stood rooted to the spot for a long time as if bewitched, until my usual ability to think returned. Although I had already heard something about these Yezidis, I had never given them any thought; but this astonishing incident, which I had seen with my own eyes, now compelled me to think seriously about them”',
+        plain: 'Dumbfounded and rooted to the spot until his usual ability to think returned, and then compelled to think seriously about the Yezidis.',
+      },
+      {
+        theme: 5,
+        idea: 'The sect: “The Yezidis are a sect living in Transcaucasia, mainly in the regions near Mount Ararat. They are sometimes called devil-worshippers”',
+        plain: 'A sect in Transcaucasia, mainly near Mount Ararat, sometimes called devil-worshippers.',
+      },
+      {
+        theme: 5,
+        idea: 'The verification: “Many years after the incident just described, I made a special experimental verification of this phenomenon and found that, in fact, if a circle is drawn round a Yezidi, he cannot of his own volition escape from it”',
+        plain: 'Years later he verified it experimentally: inside the circle a Yezidi can move freely, and the larger the circle the larger his space, but he cannot get out.',
+      },
+      {
+        theme: 5,
+        idea: 'The strength needed: “Some strange force, much more powerful than his normal strength, keeps him inside. I myself, although strong, could not pull a weak woman out of the circle; it needed yet another man as strong as I”',
+        plain: 'A force much more powerful than his normal strength; the author, though strong, could not pull a weak woman out alone.',
+      },
+      {
+        theme: 5,
+        idea: 'The catalepsy: “If a Yezidi is forcibly dragged out of a circle, he immediately falls into the state called catalepsy, from which he recovers the instant he is brought back inside. But if he is not brought back into the circle, he returns to a normal state, as we ascertained, only after either thirteen or twenty-one hours. To bring him back to a normal state by any other means is impossible. At least my friends and I were not able to do so, in spite of the fact that we already possessed all the means known to contemporary hypnotic science”',
+        plain: 'Dragged out, he falls into catalepsy and recovers the instant he is put back; left out, he returns to normal only after thirteen or twenty-one hours.',
+      },
+      {
+        theme: 5,
+        idea: 'The priests: “Only their priests could do so, by means of certain short incantations”',
+        plain: 'Nothing in contemporary hypnotic science could bring him out; only their priests, by short incantations.',
+      },
+      {
+        theme: 6,
+        idea: 'Ananiev: “I remember that the first person I spoke to about the phenomenon which had so greatly astonished me was my good friend Ananiev, who was also much older than I. He did not even listen until I finished, but authoritatively stated: ‘These boys simply played on your credulity. They were pulling your leg and have made an ass of you. But look, how smart this is!’ he added, running to the next room and putting on, as he came back, his brand new uniform. (He had recently been appointed a postal-telegraph official”',
+        plain: 'He did not even listen until the end: the boys had pulled his leg and made an ass of him, he said, then went to put on a new uniform.',
+      },
+      {
+        theme: 6,
+        idea: 'Pavlov’s house: “I made the excuse of not having time and went off to see Pavlov, who lived in the same street. Pavlov, who was a treasury official, was a very good fellow but a great drinker. At his house were the deacon of the fortress church, Father Maxim, an artillery officer called Artemin, Captain Terentiev, the teacher Stolmakh and two others whom I hardly knew”',
+        plain: 'A treasury official and a great drinker, with a deacon, an artillery officer, a captain and a teacher among the others.',
+      },
+      {
+        theme: 6,
+        idea: 'How the drinking began: “It must be said that that year I had already begun to drink, not much, it is true, but when I was invited to do so, as sometimes happened, I did not refuse. I had begun to drink owing to an incident in Kars. One morning, being very tired from studying all night long, I was about to go to bed when suddenly a soldier came to call me to come to the cathedral. That day a service was to be held at a certain fort—I do not remember in honour of what—and at the last minute it was decided to have the choir for it, so the attendants and orderlies were sent to all parts of the town to call the choristers. Having had no sleep all night, I was so exhausted by the walk up the steep hill to the fort and by the service itself that I could hardly stand on my feet. After the service a dinner had been prepared at the fort for the people invited and a special table had been laid for the choristers. The choir-master, a hearty drinker, seeing how weak I was, persuaded me to drink a small glass of vodka. When I had drunk it I did in fact feel much better, and after taking a second glass all my weakness disappeared. After that whenever I was very tired or nervous I took one or two, or sometimes even three, small glasses”',
+        plain: 'Beginning after a sleepless night and a service at a fort, where the choir-master gave him a glass of vodka and the weakness disappeared.',
+      },
+      {
+        theme: 6,
+        idea: 'The captain: “The first to speak was the captain, who said that he himself had recently seen some soldiers draw a circle on the ground round a Kurd who begged them almost in tears to rub it away. Not until he, the captain, had ordered a soldier to erase a part of the circle, was the Kurd able to get out of it. ‘I think,’ added the captain, ‘that they take some vow never to go out of a closed circle, and they do not go out of it, not because they cannot, but because they do not wish to break their vow”',
+        plain: 'He had seen soldiers circle a Kurd who begged to be let out, and concluded they take a vow never to leave a closed circle.',
+      },
+      {
+        theme: 6,
+        idea: 'The deacon: “The deacon said: ‘They are devil-worshippers and under ordinary circumstances the devil does not touch them, as they are his own. But as the devil himself is only a subordinate and is obliged by his office to impose his authority on everyone, he therefore, as you might say, for the sake of appearances, has limited the Yezidis’ independence in this way so that other people should not suspect that they are his servants. It’s exactly like Philip.’ Philip was a policeman who stood at the street-corner and whom these fellows, having no one else available, sometimes sent for cigarettes and drinks. The police service there at that time, as is said, ‘even made the cat laugh’. ‘Now if I,’ the deacon continued, ‘make a row, let’s say, in the street, this Philip is obliged without fail to take me to the police-station, and for appearances’ sake, so that it should not seem strange to others, he will of course do so, but as soon as we turn the comer he will let me go, not forgetting to say, “Please, a little tip...” ‘Well, the Unclean One is just the same, you might say, with his servants, the Yezidis”',
+        plain: 'The devil limits their independence for the sake of appearances, exactly like the policeman Philip, who takes a rowmaker to the station and lets him go round the corner for a tip.',
+      },
+      {
+        theme: 6,
+        idea: 'The artillery officer: “The artillery officer said that he had never heard about such a phenomenon and that, in his opinion, nothing of the sort could exist. He much regretted that we, intelligent people, should believe in such marvels and, still more, rack our brains about them”',
+        plain: 'Nothing of the sort could exist, and he regretted that intelligent people should believe in such marvels.',
+      },
+      {
+        theme: 6,
+        idea: 'Stolmakh: “Stolmakh, the teacher, retorted that on the contrary he firmly believed in supernatural phenomena and that, if there were much that positive science could not explain, he was fully convinced that, with the present rapid progress of civilization, contemporary science would soon prove that all mysteries of the metaphysical world could be fully explained by physical causes”',
+        plain: 'He believed in supernatural phenomena, and expected contemporary science to prove that all metaphysical mysteries could be explained by physical causes.',
+      },
+      {
+        theme: 6,
+        idea: 'Pavlov’s toast: “He was going to say something more but Pavlov interrupted him, exclaiming: ‘The devil take them and all the devil-worshippers! Give them each a half-bottle of vodka and then no devil will hold them back. Let’s drink to the health of lsakov!’ (Isakov was the proprietor of the local vodka distillery”',
+        plain: 'Interrupted with a toast to the health of Isakov, proprietor of the local vodka distillery.',
+      },
+      {
+        theme: 6,
+        idea: 'The doubt: “These discussions not only did not calm my thoughts, but on the contrary on leaving Pavlov’s I began to think all the more, and at the same time began to have doubts about people whom I had until then considered educated”',
+        plain: 'The discussions did not calm his thoughts, and he began to doubt people he had until then considered educated.',
+      },
+      {
+        theme: 6,
+        idea: 'The worm: “The more I realized how difficult it was to find a solution, the more I was gnawed by the worm of curiosity. For several days I was not myself and did not wish to do anything. I thought and thought of one thing only: ‘What is true? What is written in books and taught by my teachers”',
+        plain: 'Gnawed by the worm of curiosity, thinking of one thing only: what is true, what is written in books, or the facts he kept running up against.',
+      },
+      {
+        theme: 7,
+        idea: 'The women at the corner: “Five or six days after the incident of the Yezidis, while going one morning to the fountain to wash—it was the custom there to wash in spring water every morning—I saw a group of women at the comer talking excitedly. I went up to them and learned the following: That night in the Tartar quarter a gornakh had appeared. This was the name there of an evil spirit which used the bodies of people who had recently died and appeared in their shape to do all sorts of villainies, especially to the enemies of the dead person”',
+        plain: 'A gornakh, an evil spirit using the bodies of the recently dead, appeared in the Tartar quarter that night.',
+      },
+      {
+        theme: 7,
+        idea: 'The dead man: “This time one of these spirits had appeared in the body of a Tartar who had been buried the day before, the son of Mariam Batchi. I knew about the death and burial of this man, as his house was next to our old house, where our family had lived before our departure for Kars and where I had gone the day before to collect the rent from the tenants. I had also called on several Tartar neighbours and had seen the body of the dead man being carried out. He was a young man who had recently joined the police guard, and he used to visit us. I had known him very well”',
+        plain: 'It had appeared in the body of a Tartar buried the day before, a young man of the police guard whom the author had known well.',
+      },
+      {
+        theme: 7,
+        idea: 'How he died: “Several days before, during a dzhigitovka contest, he had fallen from his horse and, as they said, had twisted his intestines. Although a military doctor, named Koulchevsky, had given him a full glass of mercury to ‘readjust his intestines’, the poor man had died and, according to the Tartar custom, was buried very soon”',
+        plain: 'Fallen from his horse in a dzhigitovka contest, given a full glass of mercury by a military doctor to readjust his intestines, and dead.',
+      },
+      {
+        theme: 7,
+        idea: 'What the neighbours did: “Then this evil spirit, it seems, entered his body and tried to drag it back home, but someone, happening to see this, raised an outcry and rang the alarm, and to prevent the spirit from doing any great harm the good neighbours quickly cut the throat of the body and carried it back to the cemetery”',
+        plain: 'The body tried to drag itself home, an outcry was raised, and the neighbours cut its throat and carried it back to the cemetery.',
+      },
+      {
+        theme: 7,
+        idea: 'The belief: “It is believed there among the followers of the Christian religion that these spirits enter exclusively the bodies of Tartars because, according to the Tartar custom, the coffin is not deeply buried at first but only lightly covered with earth, and food is often put inside. It is difficult for spirits to go off with the bodies of Christians buried deep in the earth, and that is why they prefer Tartars”',
+        plain: 'The spirits are said to enter only Tartars because their coffins are only lightly covered with earth and food is put inside.',
+      },
+      {
+        theme: 7,
+        idea: 'The faces: “I looked round me. Gathered at the corner were my uncle, the esteemed Giorgi Mercourov, and his son, who had nearly finished school, and a police official, all talking about this. All were generally respected; all had lived much longer than I and surely knew many things that I had not even dreamed of. Did I see in their faces indignation, grief or astonishment? No: they even seemed to be glad that somebody had succeeded this time in punishing the evil spirit and warding off its mischief”',
+        plain: 'Uncle, a respected merchant and a police official, all talking, and none of them indignant or grieving — seemed glad that the spirit had been punished.',
+      },
+      {
+        theme: 8,
+        idea: 'The departure: “Bogachevsky helped me very much, but unfortunately he soon went away, because two years after his arrival in Kars he was appointed chaplain of the garrison in a town of the Transcaspian region”',
+        plain: 'Two years after arriving in Kars he was appointed chaplain of the garrison in a town of the Transcaspian region.',
+      },
+      {
+        theme: 8,
+        idea: 'The weekly confession: “While he lived in Kars and was my teacher, he introduced into our relationship a certain peculiarity, namely, although he was not yet a priest, he confessed me every week. When he left he bade me, among other things, write out my confession each week and send it to him in a letter, promising that he would sometimes reply”',
+        plain: 'Although not yet a priest he confessed the boy every week, and on leaving asked him to write out the confession weekly and post it.',
+      },
+      {
+        theme: 8,
+        idea: 'Becoming a monk: “A year later in the Transcaspian region, Bogachevsky gave up his duties as chaplain and became a monk. At the time it was said that the cause of his action was that his wife seemed to be having an affair with some officer, and Bogachevsky had turned her out and had not wished to remain in the town or even to hold office in the church”',
+        plain: 'He gave up the chaplaincy and became a monk, said to be because his wife was having an affair with an officer and he had turned her out.',
+      },
+      {
+        theme: 8,
+        idea: 'The two letters: “Soon after Bogachevsky’s departure from Kars I went to Tiflis. At this time I received two letters from Bogachevsky through my uncle, after which I had no news of him for several years”',
+        plain: 'Two letters through the uncle, then no news for several years.',
+      },
+      {
+        theme: 8,
+        idea: 'Samara: “Once, much later, I met him quite by accident in the town of Samara as he was leaving the house of the local bishop. He was then wearing the monk’s habit of a well-known monastery. He did not immediately recognize me, as I had by then grown up and changed a good deal, but when I told him who I was he was very glad to see me, and for several days we saw each other often, until both of us left Samara”',
+        plain: 'Met by accident in Samara as he came out of the bishop’s house in a monk’s habit, did not recognize him at first, and was glad to see him.',
+      },
+      {
+        theme: 8,
+        idea: 'The wandering: “After this meeting I never saw him again. I heard later that he had not wished to remain in his monastery in Russia and had soon left for Turkey, then for Holy Athos, where he also did not stay long. He had then renounced his monastic life and had gone to Jerusalem”',
+        plain: 'Never seen again: left the monastery for Turkey, then Holy Athos, then renounced monastic life for Jerusalem.',
+      },
+      {
+        theme: 8,
+        idea: 'The rosary-seller: “There he chanced to become friends with a vendor of rosaries who traded near the Lord’s Temple. This trader was a monk of the Essene Order who, having gradually prepared Bogachevsky, introduced him into his brotherhood”',
+        plain: 'A monk of the Essene Order trading rosaries near the Lord’s Temple gradually prepared him and introduced him into the brotherhood.',
+      },
+      {
+        theme: 8,
+        idea: 'The rise: “Owing to his exemplary life, Bogachevsky was appointed warden and, a few years later, prior in one of the branches of this brotherhood in Egypt; and later, on the death of one of the assistants to the abbot of the chief monastery, Bogachevsky was appointed in his place”',
+        plain: 'Warden, then prior in a branch in Egypt, then assistant to the abbot of the chief monastery on one’s death.',
+      },
+      {
+        theme: 9,
+        idea: 'The two moralities: “When he was in Kars, still only a candidate for the priesthood, Bogachevsky had very original views on morality. He then said and taught me that on earth there are two moralities: one objective, established by life in the course of thousands of years, and the other subjective, pertaining to individuals as well as to whole nations, kingdoms, families, groups of people and so forth”',
+        plain: 'On earth there are two moralities: one objective, established by life over thousands of years, and one subjective, pertaining to individuals and whole nations.',
+      },
+      {
+        theme: 9,
+        idea: 'Objective morality: “Objective morality,’ he said, ‘is established by life and by the commandments given us by the Lord God Himself through His prophets, and it gradually becomes the basis for the formation in man of what is called conscience. And it is by this conscience that objective morality, in its turn, is maintained. Objective morality never changes, it can only broaden in the course of time”',
+        plain: 'Established by life and by commandments given through the prophets, becoming the basis of conscience, and maintained by conscience in turn. It never changes, it only broadens.',
+      },
+      {
+        theme: 9,
+        idea: 'Subjective morality: “As for subjective morality, it is invented by man and is therefore a relative conception, differing for different people and different places and depending upon the particular understanding of good and evil prevailing in the given period”',
+        plain: 'Invented by man, therefore relative, differing between people and places, and depending on the understanding of good and evil prevailing in the period.',
+      },
+      {
+        theme: 9,
+        idea: 'The woman’s face: “For example, here in Transcaucasia,’ said Bogachevsky, ‘if a woman does not cover her face and if she speaks with a guest, everyone will regard her as immoral, spoiled and badly brought up. But in Russia, on the contrary, if a woman does cover her face and if she does not welcome a guest and entertain him with conversation, everyone will consider her badly brought up, rude, disagreeable and so forth”',
+        plain: 'A woman who does not cover her face is immoral here and badly brought up in Russia; one who does is rude here and correct in St Petersburg.',
+      },
+      {
+        theme: 9,
+        idea: 'The Turkish bath: “Another example: if a man here in Kars does not go once a week, or at least once in two weeks, to the Turkish bath, everyone round him will dislike him and be disgusted by him, and even find that he has a bad odour, which he may not have at all. But in St. Petersburg it is just the opposite: if a man even mentions going to the baths, he is considered uneducated, unintelligent, boorish and so on; and if by chance he should actually go, he will hide the fact from others so that such a low taste should not be attributed to him”',
+        plain: 'Not going to the bath weekly earns dislike and a supposed bad odour in Kars; mentioning it earns the label of boor in St Petersburg.',
+      },
+      {
+        theme: 10,
+        idea: 'The two incidents: “As a very good illustration of the relative understanding of so-called morality or honour,’ continued Bogachevsky, ‘let us take the two incidents which occurred here in Kars last week among the officers and which made a great stir. ‘The first was the trial of Lieutenant K and the second the suicide of Lieutenant Makarov”',
+        plain: 'The trial of Lieutenant K and the suicide of Lieutenant Makarov, both occurring in Kars the previous week.',
+      },
+      {
+        theme: 10,
+        idea: 'The acquittal: “Lieutenant K was tried by the military court for having struck a shoemaker, Ivanov, in the face so brutally that he lost an eye. The court acquitted him, after having found out on investigation that the shoemaker had caused Lieutenant K much annoyance and had spread insulting rumours about him”',
+        plain: 'Tried for striking a shoemaker in the face so brutally that he lost an eye, and acquitted because the shoemaker had spread insulting rumours.',
+      },
+      {
+        theme: 10,
+        idea: 'The real reason: “Having become very interested in this case, I decided, disregarding the evidence of the court, to question the family and acquaintances of the unfortunate shoemaker, so as to ascertain for myself the real reasons for the conduct of Lieutenant K”',
+        plain: 'Disregarding the court’s evidence, he questioned the family and acquaintances to ascertain the real reasons for the conduct.',
+      },
+      {
+        theme: 10,
+        idea: 'The debt: “This lieutenant, as I learned, had ordered first one pair and then two more pairs of boots from the shoemaker Ivanov and had promised to send him the money on the twentieth of the month, when he would receive his pay. When the lieutenant did not send the money on the twentieth, Ivanov went to his house to ask for what was due to him. The officer promised to pay the next day, but the next day he again put him off till the next, and in short, fed him for a long time, as is said, on “tomorrows”. Ivanov, however, went to him time after time to ask for the money, as it represented for him a very large sum. It was almost all he possessed—consisting of the entire savings of his wife, a laundress, who for many years had put it away kopek by kopek, and had given it to her husband to buy material for the lieutenant’s boots. Besides, Ivanov kept coming for his money because he had six small children to feed”',
+        plain: 'Three pairs of boots ordered, payment promised on the twentieth, and the shoemaker fed on ‘tomorrows’ for a long time.',
+      },
+      {
+        theme: 10,
+        idea: 'The savings: “Ivanov, however, went to him time after time to ask for the money, as it represented for him a very large sum. It was almost all he possessed—consisting of the entire savings of his wife, a laundress, who for many years had put it away kopek by kopek, and had given it to her husband to buy material for the lieutenant’s boots. Besides, Ivanov kept coming for his money because he had six small children to feed”',
+        plain: 'Almost all he possessed: the entire savings of his wife, a laundress, put away kopek by kopek, and six small children to feed.',
+      },
+      {
+        theme: 10,
+        idea: 'The goose: “At last Lieutenant K grew annoyed at Ivanov’s insistence and told his orderly to say he was not at home; then he simply had him driven off, and threatened to have him sent to prison. Finally the lieutenant told his orderly to give Ivanov a good thrashing if he came again. ‘ The orderly, a kindly man, did not beat Ivanov, as his master had ordered, but, wanting to persuade him in a friendly way not to annoy the lieutenant with his repeated visits, invited him into the kitchen to talk. Ivanov sat down on a stool, and the orderly began to pluck a goose for roasting. Seeing this, Ivanov remarked: “So! Our lords and masters eat roast goose every day and do not pay their debts, and meanwhile my children go hungry!” ‘At this moment Lieutenant K happened to come into the kitchen and, overhearing what Ivanov had said, grew so furious that he took a large beetroot from the table and struck Ivanov in the face so hard that he knocked his eye out”',
+        plain: 'The orderly did not beat him but invited him to the kitchen, where, plucking a goose, Ivanov remarked that lords eat roast goose daily and do not pay their debts.',
+      },
+      {
+        theme: 11,
+        idea: 'The question: “Both these events occurred on account of debts. In one case, the creditor has his eye knocked out by the debtor, and in the other case, the debtor shoots himself. Why? Simply because everyone round Makarov would have severely condemned him for not paying his debt to the sharper Mashvelov, whereas in the case of Ivanov, the shoemaker, even if all his children were to starve to death—that would be quite in the order of things, for the code of honour of an officer is not concerned with the payment of his debts to a shoemaker”',
+        plain: 'In one case the creditor has his eye knocked out by the debtor, in the other the debtor shoots himself, and the difference is who would condemn.',
+      },
+      {
+        theme: 11,
+        idea: 'The diagnosis: “And in general, I repeat, acts of this kind occur simply because people stuff their children, while the future man is still being formed in them, with all sorts of conventions, and so prevent Nature herself from developing in them that conscience which has taken form over thousands of years of struggle by our ancestors against just such conventions”',
+        plain: 'People stuff children with conventions while the future man is being formed, preventing Nature from developing the conscience built over thousands of years.',
+      },
+      {
+        theme: 11,
+        idea: 'The urging: “Bogachevsky often urged me not to adopt any conventions, either those of my immediate circle or those of any other people. He said: ‘From the conventions with which one is stuffed subjective morality is formed, but for real life objective morality is needed, which comes only from conscience”',
+        plain: 'Urged not to adopt the conventions of his own circle or of any other people, because real life needs objective morality, which comes only from conscience.',
+      },
+      {
+        theme: 11,
+        idea: 'Conscience is everywhere the same: “Conscience is everywhere the same. As it is here, so it is in St. Petersburg, America, Kamchatka, and in the Solomon Islands. Today you happen to be here, but tomorrow you may be in America; if you have a real conscience and live according to it, it will always be well with you wherever you may be”',
+        plain: 'The same in St Petersburg, America, Kamchatka and the Solomon Islands, so a real conscience will always be well with you wherever you are.',
+      },
+      {
+        theme: 11,
+        idea: 'The young: “You are still quite young; you have not yet begun life. Everybody here may now call you badly brought up; you may not know how to bow correctly, or to say the right thing in the proper manner, but this does not matter if only when you grow up and begin to live you have in yourself a real conscience, that is, the foundation of objective morality”',
+        plain: 'Everybody may call you badly brought up now, and you may not know how to bow correctly, but that does not matter if you have a real conscience later.',
+      },
+      {
+        theme: 11,
+        idea: 'The rule: “You must learn not what people round you consider good or bad, but to act in life as your conscience bids you. An untrammelled conscience will always know more than all the books and teachers put together. But for the present, until your own conscience is formed, live according to the commandment of our Teacher Jesus Christ: “Do not do to others what you would not wish them to do to you”',
+        plain: 'Act as conscience bids, not as the people round you judge, and until your own conscience is formed, live by the commandment not to do to others what you would not wish done to you.',
+      },
+      {
+        theme: 11,
+        idea: 'The untrammelled conscience: “An untrammelled conscience will always know more than all the books and teachers put together”',
+        plain: 'An untrammelled conscience will always know more than all the books and teachers put together.',
+      },
+      {
+        theme: 11,
+        idea: 'The verdict: “Father Evlissi, who is now an aged man, happened to become one of the first persons on earth who has been able to live as our Divine Teacher Jesus Christ wished for us all. May his prayers be an aid to all those who wish to be able to live according to the Truth”',
+        plain: 'The closing verdict: one of the first persons on earth able to live as the Divine Teacher wished, with the prayer that his prayers aid others.',
       },
     ],
   },
