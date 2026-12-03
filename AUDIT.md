@@ -488,10 +488,40 @@ passed a name check reasonably well and were still substantively wrong. So a
 clean claim-check is necessary but not sufficient; only reading a chapter in
 full is sufficient.
 
-Of the 48 chapters, **25 have now been read in full against the PDF**:
-1, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 21, 22, 23, 25, 32, 35, 36,
-38, 39, 40, 41. **23 have not**: 2, 7, 15, 16, 19, 20, 24, 26, 27, 28, 29, 30,
-31, 33, 34, 37, 42, 43, 44, 45, 46, 47, 48.
+### Exactly how far the reading has gone
+
+Being precise, because this is the part that determines how much confidence
+the app deserves.
+
+**Read end to end against the PDF, then rewritten (10 chapters):** 5, 8, 10,
+11, 12, 13, 14, 25, 35, 36.
+
+**Read in substance against the PDF and rewritten, but not every line
+(1 chapter):** 1 — its full structure, the three data, the Kurd story, the
+merchant story, the two consciousnesses and the signature were all checked in
+the text; the chapter runs to 82,000 characters including front matter.
+
+**Checked at passage and term level against the PDF, not read end to end
+(16 chapters):** 3, 4, 17, 18, 19, 20, 21, 22, 23, 27, 30, 32, 38, 39, 40, 41
+— the specific claims in their cards were located in the text, but the
+chapters were not read whole.
+
+**Never examined against the PDF (21 chapters):** 2, 6, 7, 9, 15, 16, 24, 26,
+28, 29, 31, 33, 34, 37, 42, 43, 44, 45, 46, 47, 48. Several of these (2, 6, 7,
+9, 24, 26, 34, 37, 42–48) were checked in an earlier round against the
+`gurdjieff.org` web text, which is a different source and a different
+transliteration; none has been read against your book. The rest have only ever
+been touched by the automated triage and the claim scan, both of which detect
+*wrong names*, not *wrong ideas*. Chapters 28 and 33 score 33–36% on the
+overlap triage and are the most likely to be wrong in the way chapters 8, 11,
+12, 13, 14, 25, 35 and 36 were.
+
+10 + 1 + 16 + 21 = 48.
+
+So the honest answer to "is the app accurate?" is: **for the 11 chapters that
+have been read against your book and rewritten, yes, with high confidence.
+For the 16 checked only at claim level, probably, but not proven. For the
+other 21, no — not yet.**
 
 ## Known open items
 
