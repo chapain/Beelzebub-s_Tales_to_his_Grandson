@@ -203,6 +203,32 @@ check(
 for (let i = 0; i < ch48slides + 2; i++) await key('ArrowRight');
 check('chapter 48 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 40: rebuilt from the history of the Law of Seven ---
+const ch40 = tales5.find((c) => c.id === 'tales-40');
+check('chapter 40 exists', !!ch40);
+const ch40slides = ch40.themes.length + ch40.cards.length;
+check('chapter 40 has 33 themes', ch40.themes.length === 33, ch40.themes.length + ' themes');
+check('chapter 40 has 221 cards', ch40.cards.length === 221, ch40.cards.length + ' cards');
+check(
+  'every chapter 40 card points at a real theme',
+  ch40.cards.every((c) => c.theme >= 0 && c.theme < ch40.themes.length),
+);
+check(
+  'every chapter 40 theme has at least one card',
+  ch40.themes.every((_, ti) => ch40.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 40 themes are balanced',
+  Math.max(...ch40.themes.map((_, ti) => ch40.cards.filter((c) => c.theme === ti).length)) <= 13,
+);
+await go('#/read/tales/40');
+check(
+  'chapter 40 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch40.themes.length}`) && text().includes(`1 / ${ch40slides}`),
+);
+for (let i = 0; i < ch40slides + 2; i++) await key('ArrowRight');
+check('chapter 40 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
