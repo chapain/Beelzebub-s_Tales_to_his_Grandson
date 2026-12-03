@@ -8,8 +8,8 @@ export interface Theme {
 
 /**
  * One slide of the built-in reader.
- * `idea` is a single sentence stating one idea from the chapter in plain words;
- * `plain` is the paraphrase that unpacks it.
+ * `idea` states the point of the card and carries the verbatim quotation from
+ * the source text in curly quotes; `plain` is the commentary that unpacks it.
  */
 export interface Card {
   /** Index into the chapter's `themes` array. */

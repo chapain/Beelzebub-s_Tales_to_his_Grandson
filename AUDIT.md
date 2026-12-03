@@ -2347,3 +2347,82 @@ series went from 77 unquoted cards at 8,457 chars/card to 809 quoted cards at
    and *Meetings* texts, numbered `.mp4` videos and a Gita PDF; no third-series
    text exists to quote against, so its 55 cards cannot be verified and must
    stay labelled as unverified paraphrase.
+
+---
+
+## Round 21 — closing out *Beelzebub* and verifying the whole app
+
+This round finished the *Beelzebub* quote work and verified the application
+end to end rather than chapter by chapter.
+
+### What changed
+
+| commit | change |
+|---|---|
+| `40b972c` | 21 cards whose `plain:` was a second copy of the same quotation now carry hand-written commentary |
+| `b90d206` | chapter 42: 146 cards de-duplicated the same way |
+| (this one) | stale `Card` doc comment in `src/types.ts` corrected; audit round 21 |
+
+The 167 "bare" cards found at the end of Round 18 — cards where `idea:` and
+`plain:` held the *same* verbatim quotation — are now gone. In each case the
+quotation stayed in `idea:` (chapters 7, 24, 30, 34, 38, 39, 41, 43, 45, 47
+append it as a second quoted passage after `— and further:`), and `plain:`
+was rewritten as analysis of the passage being quoted.
+
+### The writer bug worth recording
+
+The first attempt at this used offset arithmetic: splice the `idea:` span,
+then splice the `plain:` span. Every absolute offset after the first splice is
+wrong, so text landed outside its string literal and produced cascading
+`TS1002`/`TS1005`/`TS1127` across `tales1/4/5.ts`. Two further traps compounded
+it: spans from `cards_of()` are relative to the *chapter block*, not the file,
+and a replacement string built by hand can drop the closing `'` delimiter —
+which is what actually survived into the committed attempt.
+
+`/tmp/mp2.py` replaces that approach. It matches the **exact literal**
+(`"idea: '" + text + "'"`), asserts exactly one occurrence before replacing,
+and refuses any quotation containing an ASCII apostrophe or double quote. It
+cannot drift, and a typo in the replacement fails loudly instead of silently.
+
+### Final *Beelzebub* matrix
+
+```
+ch    cards   idea-q  plain-q     both    neith  plainOK
+TOT    7424     7174        0        4      246        4
+```
+
+`python3 /tmp/chk.py 1..48` → all 48 chapters report `not verbatim: 0`.
+`python3 /tmp/matrix.py` → 7,174 of 7,424 cards carry a verbatim quotation in
+`idea:`; zero cards carry a quotation only in `plain:`.
+
+The 4 remaining "both" cards are not duplicates: chapters 7 and 39 keep short
+commentary beside the quotation, and chapters 31 and 42 hold two *different*
+quotations in `plain:`.
+
+The 246 "neith" cards were examined individually. They are editorial
+connective cards — short lead-ins such as `And the list: "’and so on.”"` or
+`Note the order of the praise:` — whose median length is 70 characters. They
+summarise or rank what the preceding passage said rather than quoting it.
+Forcing a 20-character verbatim quotation into all 246 would mean padding, so
+they are left as they are.
+
+### Application verification
+
+- `npx tsc --noEmit -p tsconfig.json` — clean.
+- `npm run build` — succeeds; service worker precaches 22 files.
+- `python3 /tmp/mval.py` (new) — checks every chapter of `meetings.ts` against
+  the source in one pass: **809 cards, 809 quoted, BAD 0**. The previous
+  per-chapter invocation of `mpcheck.py` against the whole file was wrong and
+  produced 746 false failures; `mval.py` slices by chapter id first.
+- Dev server runs and serves on `0.0.0.0:5173`.
+
+### Still open
+
+1. **`life.ts`** — 55 cards, 2 quoted. Unchanged and unchangeable: no
+   third-series text exists in the workspace or in Google Drive. These cards
+   are paraphrase and are presented as such.
+2. **`npm test`** — `tests/smoke.test.mjs` still does not complete in this
+   sandbox (~200 s). Verification here is `tsc` + `chk.py` + `mval.py`.
+3. **Bundle size** — the production JS is 4.0 MB (1.1 MB gzipped) because all
+   three series are inlined into one chunk. Code-splitting per series would fix
+   it; nothing is broken by it.
