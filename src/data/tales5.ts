@@ -174,8 +174,13 @@ export const tales5: Chapter[] = [
       },
       {
         theme: 2,
-        idea: 'The substance used to form them is Exioehary, which is produced in the body.',
+        idea: 'The substance used to form them is Exioëhary, which is produced in the body.',
         plain: 'How a person lives determines what becomes of it. It can be used for the higher bodies, or it can be wasted.',
+      },
+      {
+        theme: 2,
+        idea: 'Beelzebub points out that the terrestrial “monks” neither intentionally aid the further evolution of these substances nor remove them in the way foredesigned by Nature.',
+        plain: 'Substances that are neither consciously transformed nor removed in the normal way begin to “involve” in the being — and during that involution a transient substance is worked out with two kinds of action on the planetary body.',
       },
       {
         theme: 3,
@@ -195,7 +200,17 @@ export const tales5: Chapter[] = [
       {
         theme: 4,
         idea: 'After death, the higher bodies go to Purgatory for purification, if they have been formed.',
-        plain: 'Purgatory is not a place of punishment. It is a place where what a person has built is refined and made fit to continue.',
+        plain: 'Beelzebub describes the Holy Planet Purgatory as the “heart and place of concentration of all the completing results of the pulsation”. It is not a place of punishment, but a place where what a person has built is completed.',
+      },
+      {
+        theme: 4,
+        idea: 'After the Choot-God-Litanical period, the higher being-parts lost their direct access to the Most Most Holy Sun Absolute.',
+        plain: 'The perfected higher being-parts then emanated “in miniature” and established the “Geneotriamazikamnian contact”, whose vibrations mixed with the sacred Theomertmalogos.',
+      },
+      {
+        theme: 4,
+        idea: 'By that mixing the arisings ceased to correspond in the sphere of the Most Most Holy Protocosmos.',
+        plain: 'And so, by Divine Decree, the best planet was arranged in the Megalocosmos: the Holy Planet Purgatory, where the higher being-parts can still be completed.',
       },
       {
         theme: 4,
@@ -233,6 +248,11 @@ export const tales5: Chapter[] = [
     cards: [
       {
         theme: 0,
+        idea: 'Hassein asks how the three-brained beings of Earth, possessors of only “automatic-Reason”, could have constated the sacred cosmic laws at all.',
+        plain: 'Beelzebub’s answer: at each arising the germs of all possibilities are present, but the abnormality they call “education” — an Oskiano implanted from without — atrophies them, and only in very rare cases is genuine objective being-Reason formed.',
+      },
+      {
+        theme: 0,
         idea: 'Beelzebub explains the difference between automatic reason and objective reason.',
         plain: 'Automatic reason associates, repeats and imitates. Objective reason sees what is, independently of the person who is thinking.',
       },
@@ -258,8 +278,8 @@ export const tales5: Chapter[] = [
       },
       {
         theme: 3,
-        idea: 'Some practical fragments survived in music, in the octave and in the Enneagram symbol.',
-        plain: 'Musicians knew that seven steps make an octave long before anyone could say why. The symbol preserved the structure even when the explanation was gone.',
+        idea: 'Some practical fragments survived in music — in the octave of sounds.',
+        plain: 'Musicians knew that seven steps make an octave long before anyone could say why. The structure was preserved in practice even when the explanation was gone.',
       },
       {
         theme: 3,
@@ -275,60 +295,70 @@ export const tales5: Chapter[] = [
     label: 'Chapter 41',
     part: 'Third Book',
     title: 'The Bokharian Dervish Hadji-Asvatz-Troov',
-    gist: 'Beelzebub meets a dervish in Bokhara who is studying the Law of Seven through vibrations, and who builds an instrument to test it with his own hands.',
+    gist: 'How Beelzebub came to Hadji-Asvatz-Troov, the Bokharian dervish: the ancient-Chinese-science Shat-Chai-Mernis, the octave of sound, and an instrument built to test the law of vibrations by hand.',
     themes: [
       {
         title: 'The meeting',
-        summary: 'A dervish in Bokhara who has spent ten years on a practical study.',
+        summary: 'Beelzebub is taken by Hadji-Zephir-Bogga-Eddin to his friend, a great authority on the ancient science, in a cave in Upper Bokhara.',
       },
       {
         title: 'The ancient science',
-        summary: 'Fragments of the Law of Seven preserved under another name.',
+        summary: 'Shat-Chai-Mernis — “the totality of true information about the law of ninefoldness” — preserved among the dervishes.',
       },
       {
         title: 'The instrument',
-        summary: 'A dulcimer with a mechanism of small hammers, built to test the law.',
+        summary: 'A zimbal with a mechanism of little hammers, and a grand piano tuned according to the laws of the science.',
       },
       {
         title: 'The experiment',
-        summary: 'The same ratios appear at every level, which shows the law is real.',
+        summary: 'Two kinds of vibrations, and the same conformity to law in every aspect of the octave.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub met a dervish in Bokhara named Hadji-Asvatz-Troov.',
-        plain: 'He was a member of a dervish brotherhood and a practical scientist, and the two became friends.',
+        idea: 'Beelzebub met a dervish in Bokhara named Hadji-Zephir-Bogga-Eddin, who proposed that he go with him to see a friend — “a great authority on this ancient Chinese science”.',
+        plain: 'The friend was Hadji-Asvatz-Troov. The journey took three days, to a gorge in Upper Bokhara hidden behind a stone slab and iron bars; the rock opened at a touch, and inside was a cave lit by gas and electricity.',
+      },
+      {
+        theme: 0,
+        idea: 'While they were eating, Bogga-Eddin told Asvatz-Troov that Beelzebub was also very interested in the science Shat-Chai-Mernis.',
+        plain: 'They ate cold Bokharan Shila-Plav. Beelzebub notes that the beings of this part of the planet are the only ones among whom the relationship of true friendship still exists — and that is why Asvatz-Troov treated him benevolently: he was the friend of a good friend.',
       },
       {
         theme: 1,
-        idea: 'The dervish was studying an ancient science that preserved fragments of the Law of Seven.',
-        plain: 'It was known as the totality of true information about the law of ninefoldness, and it had come down from very ancient times.',
+        idea: 'The science they discussed is called Shat-Chai-Mernis — “the totality of true information about the law of ninefoldness”.',
+        plain: 'It had come down in fragments from very ancient times. Beelzebub recognizes in it the remains of the true knowledge of the cosmic laws.',
       },
       {
         theme: 1,
-        idea: 'He had been studying it practically for ten years, and had reached results that few could reach.',
-        plain: 'He was not interested in theory for its own sake. He wanted to verify the law with his own hands.',
+        idea: 'Asvatz-Troov became interested in this knowledge through the laws of vibrations of sound — “and they were the cause of my devoting the whole of my life subsequently to this knowledge”.',
+        plain: 'Before entering the brotherhood he had been a very rich man, and he used to make stringed musical instruments: sayaz, tar, kiamancha, zimbal. After initiation he devoted all his free time to the same craft, chiefly for the dervishes.',
       },
       {
         theme: 2,
-        idea: 'He said that each of the seven aspects of the sound octave obeys the same law within itself.',
-        plain: 'The same pattern repeats inside every step. This is the practical form of the Law of Seven.',
+        idea: 'The Sheikh of the monastery had noticed that the sacred canticles, played on wind instruments in the new monastery, produced no effect on the brother dervishes — while in the old monastery, played on stringed instruments, they always did.',
+        plain: 'The two monasteries decided to replace the wind instruments with stringed ones, but there were no players. The Sheikh asked Asvatz-Troov to invent an instrument that any dervish could play by mere mechanical action — turning, striking, pressing.',
       },
       {
         theme: 2,
-        idea: 'With a friend he built a dulcimer with a mechanism of small hammers.',
-        plain: 'He stretched and tuned the strings himself, and the friend built the mechanism that would strike them.',
+        idea: 'He made an ordinary zimbal and, with his friend the dervish Kerbalai-Azis-Nuaran — formerly a professional watchmaker — devised a mechanism of little hammers.',
+        plain: 'Kerbalai-Azis-Nuaran was meanwhile working on his own “freakish idea”: a mechanical watch that would show the time very exactly without the aid of any spring whatsoever — because “Nothing on the Earth is absolutely still”.',
       },
       {
         theme: 3,
-        idea: 'While tuning the strings he discovered that the same ratios appear at every level.',
-        plain: 'Halving a string doubles the number of vibrations. The same relation holds within each step, which is what the law predicts.',
+        idea: 'Asvatz-Troov told Beelzebub that the octave of sound has seven aspects of relatively independent whole manifestations, and that the vibrations of any one of them follow, in their arising as well as in their manifestation, the same conformity to law.',
+        plain: 'The same pattern repeats within every step — the Law of Seven seen in sound, which is what the preceding chapter is about.',
       },
       {
         theme: 3,
-        idea: 'The experiment shows that the law is real and can be verified.',
-        plain: 'The dervish is presented as a model of the genuine scientist: humble, practical and willing to test an idea before believing it.',
+        idea: 'His investigations of long years convinced him that there exist in the world two kinds of vibrations: “creative vibrations” and “momentum vibrations”.',
+        plain: 'And when the grand piano was placed in the cave, its strings were tuned exactly according to those laws of vibrations indicated in the ancient Chinese science Shat-Chai-Mernis.',
+      },
+      {
+        theme: 3,
+        idea: 'The dervish is presented as a model of the genuine scientist: humble, practical and willing to test an idea before believing it.',
+        plain: 'Beelzebub’s sympathy is obvious. The genuine scientist in the tale is not a professor but a dervish who asks why the sacred canticles no longer produce their effect — and then builds an instrument to find out.',
       },
     ],
   },

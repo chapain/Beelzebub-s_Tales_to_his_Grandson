@@ -25,7 +25,7 @@ export const BOOKS: BookMeta[] = [
     title: 'Life Is Real Only Then, When “I Am”',
     subtitle: 'A prologue, five talks and an unfinished essay',
     blurb:
-      'The practical side of the work: why Gurdjieff went back to America in 1930, five talks to his students there, and an unfinished essay on the outer and inner world of man.',
+      'The practical side of the work: five talks given in New York from 1930, compiled from the typescripts preserved by two of his students, and an unfinished essay on the outer and inner world of man that breaks off mid-sentence.',
     firstPublished: 1975,
   },
 ];

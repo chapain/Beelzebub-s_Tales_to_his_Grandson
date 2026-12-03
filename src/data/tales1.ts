@@ -215,11 +215,11 @@ export const tales1: Chapter[] = [
     label: 'Chapter 3',
     part: 'First Book',
     title: 'The Cause of the Delay in the Falling of the Ship Karnak',
-    gist: 'A comet forces the ship to stop. The captain asks Beelzebub what to do, and the delay gives Beelzebub time to talk about the beings who live on Mars, the Earth and the Moon.',
+    gist: 'The captain asks Beelzebub’s advice about a comet that lies on their route, and the delay gives Beelzebub time to talk about the beings who live on Mars, the Moon and the Earth.',
     themes: [
       {
         title: 'The comet and the delay',
-        summary: 'A sudden obstacle in space, and the decision to wait rather than to fight.',
+        summary: 'A predicted obstacle in space, and the decision to wait rather than to fight.',
       },
       {
         title: 'The wisdom of Mullah Nassr Eddin',
@@ -227,7 +227,7 @@ export const tales1: Chapter[] = [
       },
       {
         title: 'The beings of the three worlds',
-        summary: 'Mars, Earth and the Moon are each inhabited, and their inhabitants are not what we would expect.',
+        summary: 'Mars, the Moon and the Earth are each inhabited, and their inhabitants are not what we would expect.',
       },
       {
         title: 'What the beings of Earth lost',
@@ -235,18 +235,18 @@ export const tales1: Chapter[] = [
       },
       {
         title: 'How the ships of space evolved',
-        summary: 'From heavy engines to a design that works with cosmic law instead of against it.',
+        summary: 'From heavy, cumbersome engines to a design that works with cosmic law instead of against it.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'A huge comet suddenly appears in the ship’s path, and the captain orders the ship to stop and wait.',
-        plain: 'The ship cannot safely go on. The delay is not a malfunction but a sensible response to a force that cannot be opposed.',
+        idea: 'The captain warns that on their intended course the ship will meet the great comet Sakoor, called the “Madcap”.',
+        plain: 'The comet leaves a track of a noxious substance called Zilnotrago, which disorganizes a being’s functions until it has burnt away.',
       },
       {
         theme: 0,
-        idea: 'The captain, who is very old and very learned, comes to Beelzebub for advice.',
+        idea: 'The captain cannot decide between a long detour and waiting, and comes to Beelzebub for advice.',
         plain: 'Even the most capable being on the ship respects Beelzebub’s judgement, which shows how highly he is regarded.',
       },
       {
@@ -256,33 +256,38 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 1,
-        idea: 'The saying is that when you meet a force you cannot master, you should not fight it.',
-        plain: 'The practical lesson is to yield to what is stronger and wait for the right moment. Beelzebub adds that this is intelligence, not cowardice.',
+        idea: 'The saying is that you cannot jump over your own knees, and it is absurd to try to kiss your own elbow.',
+        plain: 'Beelzebub’s gloss is the practical rule: when an event arises from forces immeasurably greater than our own, one must submit.',
       },
       {
         theme: 1,
-        idea: 'Hassein is secretly pleased, because a delay means more stories.',
-        plain: 'The author is smiling at the reader here. We benefit from the delay too, since it is the occasion for the whole book.',
+        idea: 'He chooses to stop and wait rather than detour, to spare the ship’s machinery.',
+        plain: 'The practical lesson is to yield to what is stronger, and to use the delay for something useful instead.',
+      },
+      {
+        theme: 1,
+        idea: 'Hassein is openly delighted, because a delay means more stories.',
+        plain: 'He dances and claps, and defends himself to the old Ahoon: he is glad not at the misadventure but at the chance to hear the tales again.',
       },
       {
         theme: 2,
-        idea: 'Beelzebub describes the beings who live on the planets of our solar system, and their bodies are not what we would expect.',
+        idea: 'Beelzebub describes the beings who live on the planets of that solar system, and their bodies are not what we would expect.',
         plain: 'Each world has beings suited to it. The descriptions are strange on purpose: they are meant to loosen our fixed ideas about what a being must look like.',
       },
       {
         theme: 2,
-        idea: 'The beings of Mars are described as more advanced in certain ways than the beings of the Earth.',
-        plain: 'Beelzebub lived among them first and speaks of them with respect. The point is that the Earth is not the centre of the picture.',
+        idea: 'The beings of Mars have bodies like a “karoona”: a long trunk, enormous shining eyes, two large wings and strong-clawed feet.',
+        plain: 'Beelzebub lived among them first. The point is that the Earth is not the centre of the picture.',
       },
       {
         theme: 2,
-        idea: 'The beings of Earth are described as physically denser and less refined than those of Mars.',
-        plain: 'This is the background to Hassein’s later insult that Earth beings are “slugs”: they are heavy, they leave traces, and they cover their feet.',
+        idea: 'The beings of the Moon are described as ant-like: frail in body but with extraordinary perseverance and capacity for work.',
+        plain: 'They resemble large ants and have tunnelled their whole planet, driven by a climate so unstable that its regulation was never arranged in advance.',
       },
       {
         theme: 2,
-        idea: 'The beings of the Moon are described as industrious but without real mind.',
-        plain: 'They work ceaselessly but do not think or feel as we do. The Moon is treated as a world with inhabitants of its own.',
+        idea: 'The beings of Earth outwardly resemble Beelzebub’s own kind, but their skin is slimier, they have no tail, no horns and no hoofs.',
+        plain: 'This is the background to Hassein’s later insult that Earth beings are “slugs”: the comparison is with something heavy and without horns.',
       },
       {
         theme: 3,
@@ -291,18 +296,18 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 3,
-        idea: 'He says their reason has degenerated, so they can no longer tell the real from the merely plausible.',
+        idea: 'He says their reason has degenerated, so it is now “uniquely strange” and exceedingly peculiar.',
         plain: 'The problem is not that they are stupid. Their thinking has been deformed, so that they are convinced by whatever fits their habits.',
       },
       {
         theme: 4,
-        idea: 'Beelzebub tells how the ships of space were improved, from crude engines to the elegant design of Saint Venoma.',
-        plain: 'Early ships used a cosmic energy that was heavy and dangerous to handle. Later designs became simpler and more lawful.',
+        idea: 'Beelzebub recalls that in his time the big transspace ships were so complicated that nearly half their power went into carrying the machinery for moving them.',
+        plain: 'The contemporary ships are described as simple and roomy, almost like a planet. Technology and cosmology turn out to be two views of one subject.',
       },
       {
         theme: 4,
-        idea: 'The account of the ship’s machinery is also a lesson about the universe.',
-        plain: 'The laws that move a ship through space also organise the cosmos. Technology and cosmology are two views of one subject.',
+        idea: 'He asks the captain to explain how the modern ships work, which sets up the next chapters.',
+        plain: 'The account of the ship’s machinery is also a lesson about the universe. The laws that move a ship through space also organise the cosmos.',
       },
     ],
   },
@@ -313,7 +318,7 @@ export const tales1: Chapter[] = [
     label: 'Chapter 4',
     part: 'First Book',
     title: 'The Law of Falling',
-    gist: 'Beelzebub explains the law that makes travel through space possible: everything falls towards the nearest point of stability, and Saint Venoma saw how to use that.',
+    gist: 'The tale of Saint Venoma, who invented the Law of Falling: everything in space falls towards its nearest centre, and a ship can cross space by choosing where to fall.',
     themes: [
       {
         title: 'The law itself',
@@ -335,6 +340,11 @@ export const tales1: Chapter[] = [
     cards: [
       {
         theme: 0,
+        idea: 'The idea arose through Saint Venoma, a holy being of the solar system Soort.',
+        plain: 'He was taken for his merits from Soort to the world called Purgatory and became, in the tale, the first being to see the law clearly.',
+      },
+      {
+        theme: 0,
         idea: 'Everything in the universe falls towards the nearest point of stability.',
         plain: 'A point of stability is where the lines of force of a world converge, in practice the centre of a sun or a planet. Falling is the basic direction of things.',
       },
@@ -350,8 +360,8 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 1,
-        idea: 'The insight was honoured by the cosmic authorities, who blessed the building of such ships.',
-        plain: 'In the tale a real discovery is always welcomed by the higher powers, because it is in harmony with the general order rather than a theft from it.',
+        idea: 'The idea was honoured by the cosmic authorities, who blessed the building of such ships.',
+        plain: 'It was approved by a commission of archangels and great angels, with the Great Archangel Adossia in charge of the practical experiments.',
       },
       {
         theme: 2,
@@ -360,18 +370,18 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 2,
-        idea: 'A special cosmic substance was used to make that vacuum and to give the ship its impulse.',
-        plain: 'The details are invented, but the idea is clear: travel through space needs a way to isolate the ship from the medium it passes through.',
-      },
-      {
-        theme: 2,
-        idea: 'Piloting near planets and in zones full of comets was slow, exacting and dangerous.',
-        plain: 'The closer a ship comes to a centre of gravity, the more precise the work becomes. Only beings of very high reason could do it, and they had to move painfully slowly.',
+        idea: 'In an atmosphereless space of world Etherokrilno the ships work best of all.',
+        plain: 'There is no resistance at all, so the Law of Falling can be used in full without any assistance. In a dense substance the movement is slower and harder.',
       },
       {
         theme: 3,
-        idea: 'After twenty-three years, news came that a new kind of ship had been built on a different principle.',
-        plain: 'Even a good solution has limits. The next step came from another mind, the archangel Hariton, and the older system was eventually replaced.',
+        idea: 'The ships of the Law of Falling were the best system for a long time, and then a better one appeared.',
+        plain: 'The tale says a new system of ships was announced twenty-three years before, on which Hassein asks Beelzebub straight away whether they will be using it on this journey.',
+      },
+      {
+        theme: 3,
+        idea: 'The captain confirms that it is: this ship was built on the system of the new system.',
+        plain: 'Even a good solution gives way to a better one. It is the same lesson the book applies to human beings.',
       },
     ],
   },

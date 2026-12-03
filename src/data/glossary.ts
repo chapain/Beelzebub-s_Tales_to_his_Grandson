@@ -54,7 +54,12 @@ export const GLOSSARY: GlossaryEntry[] = [
   },
   {
     term: 'Etherokrilno',
-    def: 'The finest “world ether” that fills space and serves as the medium of the cosmic processes.',
+    def: 'The prime-source substance with which the whole Universe is filled, and from which all crystallizations arise. It is the basis for the arising and maintenance of everything that exists.',
+  },
+  {
+    term: 'Theomertmalogos',
+    aliases: ['Word-God'],
+    def: 'The prime emanation of the Most Holy Sun Absolute. Only the omnipresent Okidanokh takes its first arising from it, which is why so much depends on this one substance.',
   },
   {
     term: 'Legominism',
@@ -70,7 +75,7 @@ export const GLOSSARY: GlossaryEntry[] = [
   },
   {
     term: 'Ors',
-    def: 'The solar system to which Beelzebub was banished during his exile; its inhabitants call it simply “the Solar System.” In the Tales it is our solar system.',
+    def: 'The solar system to which Beelzebub was banished during his exile, and to which the Earth belongs. Its inhabitants call it simply “the Solar System”.',
   },
   {
     term: 'Karnak',
@@ -149,7 +154,7 @@ export const GLOSSARY: GlossaryEntry[] = [
   },
   {
     term: 'Spirit',
-    def: 'The active principle in a person, as opposed to the passive principle, the soul. Both have to be developed and kept in balance.',
+    def: 'A word used in the traditional religions of the Earth, but not a technical term of the Tales. In the tale’s own vocabulary the active principle is the kesdjan body and the soul is the passive one; the higher being-bodies are formed through the transformation of Exioëhary and the fulfilment of being-duty.',
   },
   {
     term: 'Attention',
@@ -181,6 +186,7 @@ export const GLOSSARY: GlossaryEntry[] = [
   },
   {
     term: 'Intentional suffering',
+    aliases: ['intentional-suffering'],
     def: 'The voluntary acceptance of difficulty in order to grow. Together with conscious labour it makes up a person’s real duty.',
   },
   {
@@ -193,27 +199,36 @@ export const GLOSSARY: GlossaryEntry[] = [
   },
   {
     term: 'Djartklom',
-    def: 'The “prime source” of the cosmic substances: the place where the materials of the universe originate.',
+    def: 'What happens when the omnipresent Active-Element enters a new cosmic unit: it is dispersed into the three fundamental sources it came from, so that the law of Three can then manifest within that unit.',
   },
   {
     term: 'Mirozinoo',
-    def: 'A cosmic substance described as a prime source of everything that exists, with three independent properties.',
+    def: 'A degree of Reason of the higher being-body. A being whose Reason has reached the sacred being-Mirozinoo can take part in the sacred process called Almznoshinoo.',
   },
   {
-    term: 'Ischmali',
-    def: 'The passive cosmic substance used in the “feeding” process of the universe.',
+    term: 'Almznoshinoo',
+    def: 'A sacred process by which beings whose own Reason has reached a high degree can re-materialize the body Kesdjan of a being that is already entirely destroyed.',
   },
   {
-    term: 'Selbeano',
-    def: 'The beings said to live on the Moon: learned, but not sane.',
+    term: 'Loonderperzo',
+    def: 'The larger of the two fragments broken off the planet Earth when the comet Kondoor struck it. Beings of later times came to call it simply the Moon.',
   },
   {
     term: 'Karoona',
-    def: 'A small planet that, in the Tales, was destroyed when comets struck it. Its fragments became the Moon.',
+    def: 'Not a world but a comparison: in the Tales the planetary bodies of the three-brained beings of Mars are said to have the form of a “karoona”, with a long broad trunk, enormous protruding eyes, two large wings and two strong-clawed feet.',
   },
   {
     term: 'Anulios',
-    def: 'The small moon of the planet Karoona, whose loss begins the story of how the Moon came to exist.',
+    def: 'The smaller of the two fragments broken off the planet Earth by the collision with the comet Kondoor. The Atlanteans knew it; beings of their last period called it Kimespai, “never-allowing-one-to-sleep-in-peace”, and its name was gradually forgotten.',
+  },
+  {
+    term: 'Kimespai',
+    def: 'The name late Atlanteans gave to the small second fragment Anulios, meaning “never-allowing-one-to-sleep-in-peace”.',
+  },
+  {
+    term: 'Sakoor',
+    aliases: ['the Madcap'],
+    def: 'The great comet of the solar system Vuanik, whose track is left full of the noxious substance Zilnotrago and which forces the Karnak to stop.',
   },
   {
     term: 'Atlantis',
@@ -225,19 +240,19 @@ export const GLOSSARY: GlossaryEntry[] = [
   },
   {
     term: 'Hadji-Asvatz-Troov',
-    def: 'A Bokharian dervish and scientist who, in the Tales, carried out experiments on the Law of Seven and on vibrations.',
+    def: 'A Bokharian dervish and scientist, a great authority on the ancient-Chinese-science Shat-Chai-Mernis, whom Beelzebub meets in a cave in Upper Bokhara. He tuned a grand piano according to the laws of vibrations and showed the same conformity to law in the octave of sound.',
   },
   {
     term: 'Sarmoung',
-    def: 'The legendary monastery or school in Central Asia that Gurdjieff says he found, where the teaching was kept in a living form.',
+    def: 'The name of the “sacred” school that Gurdjieff says he joined in his youth, as he reports in Meetings. Accounts place it in Mesopotamia, “founded in Babylon” about 2500 B.C. and existing there until the sixth century A.D. No independent evidence of its existence has ever been produced.',
   },
   {
     term: 'Institute for the Harmonious Development of Man',
-    def: 'The school Gurdjieff founded in Russia in 1914 and re-established at the Prieuré near Fontainebleau in 1922.',
+    def: 'The name of the school Gurdjieff founded and led. It is best documented from 1922, when it was established at the Prieuré near Fontainebleau in France; claims about earlier foundations are less certain.',
   },
   {
     term: 'Prieuré',
-    def: 'The property near Fontainebleau that housed the Institute from 1922. Beelzebub’s Tales was written there.',
+    def: 'The property near Fontainebleau that housed the Institute from 1922. Beelzebub’s Tales was dictated there between 1924 and 1927, after the car accident of 1924.',
   },
   {
     term: 'Seeker after Truth',
@@ -254,5 +269,110 @@ export const GLOSSARY: GlossaryEntry[] = [
   {
     term: 'Emanation',
     def: 'The way higher worlds produce lower ones: each level passes on what it has, and what is received must be transformed and returned.',
+  },
+  {
+    term: 'Venoma',
+    def: 'The saint of the solar system Soort, after whom the first system of space-ships was named. His ships required complicated manipulations and were later superseded by the system of the Archangel Hariton.',
+  },
+  {
+    term: 'Hariton',
+    def: 'The Great Angel, now Archangel, whose system of ships — a single cylinder-barrel that works with the atmospheres of space — is in use everywhere at the present day, including on the Karnak.',
+  },
+  {
+    term: 'Adossia',
+    def: 'The Great Archangel under whose superintendence the practical experiments with the new system of Archangel Hariton were made.',
+  },
+  {
+    term: 'Soort',
+    def: 'A solar system mentioned in the Tales. Saint Venoma, the inventor of the Law of Falling, was taken from it for his merits to the Holy Planet Purgatory.',
+  },
+  {
+    term: 'Sakaki',
+    def: 'The Great Archangel who headed the commission sent from the Sun Absolute after the collision of the comet Kondoor with the young planet Earth.',
+  },
+  {
+    term: 'Konuzion',
+    def: 'The king of the city of Gob in Maralpleicie who, according to the Tales, ended the practice of sacrificial offerings by inventing a new religious doctrine — and with it the figure of “Mr. God”.',
+  },
+  {
+    term: 'Abdil',
+    def: 'The priest of the Kaltaani at Koorkalai who spoke against the custom of sacrificial offerings and was murdered by rival priests; his body was buried on Mars.',
+  },
+  {
+    term: 'Kaltaani',
+    def: 'The group of beings at Koorkalai to which the priest Abdil belonged, in the tale of Beelzebub’s second descent.',
+  },
+  {
+    term: 'Pearl-land',
+    def: 'The name the Tales use for India, the country of Beelzebub’s first visit.',
+  },
+  {
+    term: 'Kaimon',
+    def: 'The capital of Pearl-land, to which Beelzebub travelled by caravan from Arguenia.',
+  },
+  {
+    term: 'Arguenia',
+    def: 'A place reached by Beelzebub sailing up the river Naria-Chi; the caravan to Kaimon, capital of Pearl-land, set out from there.',
+  },
+  {
+    term: 'Sincratorza',
+    def: 'The settlement in Tibet where Beelzebub found the Self-tamers who had come from Pearl-land, on his first visit to that country.',
+  },
+  {
+    term: 'Self-tamers',
+    def: 'Beings who try to tame themselves by their own efforts, without a genuine Messenger. A settlement of them from Pearl-land is described in the tale of Beelzebub’s first time in Tibet.',
+  },
+  {
+    term: 'Orthodoxhydooraki',
+    def: 'One of the two sections into which the settlement of Self-tamers at Sincratorza split after the revolt of the wives.',
+  },
+  {
+    term: 'Katoshkihydooraki',
+    def: 'The other section into which the settlement of Self-tamers at Sincratorza split after the revolt of the wives.',
+  },
+  {
+    term: 'Menitkel',
+    def: 'The “learned being” of Tikliamish who, according to the Tales, first stirred up the “Ape question” with his erudite theory of the origin of the apes.',
+  },
+  {
+    term: 'Teskooano',
+    def: 'An apparatus constructed by Gornahoor Harharkh that increases the visibility of remote cosmic concentrations up to 7,000,285 times — what your favorites on the planet Earth call a telescope.',
+  },
+  {
+    term: 'Exioëhary',
+    def: 'The sacred substance that arises in the presence of every being as the final result of the evolving transformations of every kind of being-food. Your favorites on the planet Earth call it “sperm”. In three-brained beings it can be consciously transformed for coating their highest being-bodies.',
+  },
+  {
+    term: 'Choot-God-Litanical',
+    def: 'The period in the life of a being after which the higher being-parts can no longer be formed in the old way; in the Tales, after this period the higher being-parts lost their direct access to the Most Most Holy Sun Absolute.',
+  },
+  {
+    term: 'Choon-Kil-Tez',
+    aliases: ['Choon-Kill-Tez'],
+    def: 'A learned being of the ancient world who, with Choon-Tro-Pel, rediscovered the fundamental cosmic law of Heptaparaparshinokh and preserved it in a legend. In the Tales he is also called the only scientist of the Earth to notice the difference between emanation and radiation.',
+  },
+  {
+    term: 'Choon-Tro-Pel',
+    def: 'The learned being of the ancient world who, with Choon-Kil-Tez, rediscovered the law of Heptaparaparshinokh and preserved its fragments in a legend and in music.',
+  },
+  {
+    term: 'Geneotriamazikamnian',
+    def: 'The “contact” established by the perfected higher being-parts after the Choot-God-Litanical period. Its vibrations mixed with the sacred Theomertmalogos, and the arisings ceased to correspond in the sphere of the Most Most Holy Protocosmos.',
+  },
+  {
+    term: 'Megalocosmos',
+    def: 'The “Great Cosmos”, the whole of the created universes. The Holy Planet Purgatory was arranged by Divine Decree as the best planet in the Megalocosmos.',
+  },
+  {
+    term: 'Aieioiuoa',
+    def: 'The second-order fundamental sacred law called “Remorse”.',
+  },
+  {
+    term: 'Hadji-Zephir-Bogga-Eddin',
+    def: 'The Bokharian dervish whom Beelzebub meets first, and who takes him three days to the cave in Upper Bokhara where his friend Hadji-Asvatz-Troov lives.',
+  },
+  {
+    term: 'Shat-Chai-Mernis',
+    def: 'The “ancient-Chinese-science” studied by the Bokharian dervishes — “the totality of true information about the law of ninefoldness”. Hadji-Asvatz-Troov became interested in it through the laws of vibrations of sound and devoted his whole life to it.',
   },
 ];
