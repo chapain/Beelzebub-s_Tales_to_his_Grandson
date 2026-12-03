@@ -7,7 +7,7 @@ export const BOOKS: BookMeta[] = [
     title: "Beelzebub's Tales to His Grandson",
     subtitle: 'An Objectively Impartial Criticism of the Life of Man',
     blurb:
-      'Forty-eight chapters in which Beelzebub, an exiled being from another world, tells his grandson the real history of the Earth and of its inhabitants. It is written to break the reader’s inherited certainties, and it is hard on purpose.',
+      'Forty-eight chapters in which Beelzebub, a being from another world once exiled to ours, tells his grandson the real history of the Earth and of its inhabitants during a long voyage to a cosmic conference. It is written to break the reader’s inherited certainties, and it is hard on purpose.',
     firstPublished: 1950,
   },
   {

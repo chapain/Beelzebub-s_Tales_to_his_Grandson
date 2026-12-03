@@ -126,11 +126,11 @@ export const tales1: Chapter[] = [
     label: 'Chapter 2',
     part: 'First Book',
     title: 'Introduction: Why Beelzebub Was in Our Solar System',
-    gist: 'The story proper begins. An old and respected being called Beelzebub is travelling home with his grandson Hassein, and he explains why he once lived in our solar system.',
+    gist: 'The story proper begins. Beelzebub, an old being who has already been pardoned and has returned home from his exile, is sailing with his grandson Hassein aboard the ship Karnak to a conference on a distant planet, and he explains why he once lived in our solar system.',
     themes: [
       {
         title: 'The frame of the tale',
-        summary: 'Who is speaking, to whom, and where: an old being, a boy, and a ship crossing space.',
+        summary: 'Who is speaking, to whom, and where: an old being, his grandson, and a ship crossing space to a conference.',
       },
       {
         title: 'The crime and the exile',
@@ -148,13 +148,13 @@ export const tales1: Chapter[] = [
     cards: [
       {
         theme: 0,
-        idea: 'A young boy travelling on a huge space ship overhears the old Beelzebub talking to his grandson.',
-        plain: 'The boy is the narrator. He reports what Beelzebub says to Hassein, and that report is the frame of the whole book.',
+        idea: 'An unnamed narrator reports a conversation aboard the ship Karnak: the old Beelzebub talking, and a handsome boy always near him — his grandson Hassein.',
+        plain: 'The book presents itself as a reported conversation. Beelzebub talks, Hassein listens and asks, and the narrator sets it all down; that report is the frame of the whole book.',
       },
       {
         theme: 0,
-        idea: 'Beelzebub is travelling home with his family and his servants aboard the ship Karnak.',
-        plain: 'After a long exile he has been pardoned and is on his way back to his own planet. The journey gives him time to tell his stories.',
+        idea: 'Beelzebub, his kinsmen and his attendants are sailing aboard the Karnak from his home planet Karatas to the planet Revozvradendr, for a conference he had agreed to attend.',
+        plain: 'This is not the voyage home from exile: the pardon and the return happened before the story begins. The long trip to the conference gives him time to educate Hassein and to tell his stories.',
       },
       {
         theme: 0,

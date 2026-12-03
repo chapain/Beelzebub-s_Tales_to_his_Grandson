@@ -69,6 +69,26 @@ export const GLOSSARY: GlossaryEntry[] = [
     def: 'A messenger “sent from above” to help the beings of Earth. He tried to organise human life around conscience, and his work was destroyed.',
   },
   {
+    term: 'Ors',
+    def: 'The solar system to which Beelzebub was banished during his exile; its inhabitants call it simply “the Solar System.” In the Tales it is our solar system.',
+  },
+  {
+    term: 'Karnak',
+    def: 'The great “transspace” ship on which Beelzebub travels with his kinsmen, his servants and his grandson Hassein. All the conversations of the book take place aboard it.',
+  },
+  {
+    term: 'Karatas',
+    def: 'Beelzebub’s home planet, “the place of his arising,” near the centre of the Universe. He returned there after his exile, and the voyage of the book begins from it.',
+  },
+  {
+    term: 'Revozvradendr',
+    def: 'The distant planet to which the Karnak carries Beelzebub and Hassein; the seat of the conference that gives the journey its purpose.',
+  },
+  {
+    term: 'Pandetznokh',
+    def: 'The solar system whose sun is also called the Pole Star. Important events on one of its planets are what the conference at Revozvradendr concerns.',
+  },
+  {
     term: 'Kundabuffer',
     aliases: ['Organ Kundabuffer'],
     def: 'A hypothetical organ implanted in human beings that made them see reality upside down and seek only pleasure. Its removal left lasting effects behind.',
