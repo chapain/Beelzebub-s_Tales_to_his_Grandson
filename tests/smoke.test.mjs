@@ -1,0 +1,96 @@
+import { JSDOM } from 'jsdom';
+import 'fake-indexeddb/auto';
+
+const dom = new JSDOM('<!doctype html><html><body><div id="root"></div></body></html>', {
+  url: 'http://localhost:5173/',
+  pretendToBeVisual: true,
+});
+const w = dom.window;
+for (const k of ['window', 'document', 'navigator', 'localStorage', 'HTMLElement', 'Node', 'Event', 'KeyboardEvent', 'MutationObserver']) {
+  try {
+    globalThis[k] = w[k];
+  } catch {
+    Object.defineProperty(globalThis, k, { value: w[k], configurable: true, writable: true });
+  }
+}
+w.scrollTo = () => {};
+globalThis.requestAnimationFrame = (cb) => setTimeout(() => cb(Date.now()), 0);
+globalThis.cancelAnimationFrame = clearTimeout;
+globalThis.IS_REACT_ACT_ENVIRONMENT = true;
+
+const React = (await import('react')).default;
+const { createRoot } = await import('react-dom/client');
+const { act } = await import('react');
+const { createServer } = await import('vite');
+
+const server = await createServer({ root: process.cwd(), server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' });
+const { default: App } = await server.ssrLoadModule('/src/App.tsx');
+
+const root = createRoot(document.getElementById('root'));
+const text = () => document.body.textContent.replace(/\s+/g, ' ');
+const results = [];
+const check = (name, ok, extra = '') => { results.push(ok); console.log((ok ? 'PASS' : 'FAIL') + '  ' + name + (extra ? '  — ' + extra : '')); };
+const flush = async () => { await act(async () => { await new Promise((r) => setTimeout(r, 30)); }); };
+const go = async (hash) => { await act(async () => { w.location.hash = hash; }); await flush(); };
+const key = async (k) => { await act(async () => { w.dispatchEvent(new w.KeyboardEvent('keydown', { key: k, bubbles: true })); }); await flush(); };
+
+await act(async () => { root.render(React.createElement(App)); });
+await flush();
+
+// --- Library ---
+check('library renders', text().includes('All and Everything'));
+const slidesMatches = (text().match(/slides ·/g) || []).length;
+check('library lists 67 chapters', slidesMatches === 67, 'found ' + slidesMatches);
+check('library lists all three series', text().includes('Beelzebub') && text().includes('Meetings with Remarkable Men') && text().includes('Life Is Real Only Then'));
+
+// --- Chapter view ---
+await go('#/chapter/tales/1');
+check('chapter view shows title', text().includes('The Arousing of Thought'));
+check('chapter view shows thematic breakdown', text().includes('Thematic breakdown') && text().includes('A book that is hard on purpose'));
+
+// --- Reader ---
+await go('#/read/tales/1');
+check('reader opens on theme slide', text().includes('Theme 1 of 5') && text().includes('1 / 21'));
+await key('ArrowRight');
+check('next key advances', text().includes('2 / 21') && text().includes('In plain words'));
+await key('p');
+check('P hides paraphrase', !text().includes('In plain words') && text().includes('Show the paraphrase'));
+await key('p');
+await key('ArrowLeft');
+check('previous key goes back', text().includes('1 / 21'));
+for (let i = 0; i < 25; i++) await key('ArrowRight');
+check('end of chapter screen', text().includes('End of chapter') && text().includes('marked as read'));
+
+// --- Glossary / settings ---
+await go('#/glossary');
+check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
+await go('#/settings');
+check('settings renders', text().includes('Reading preferences') && text().includes('Keyboard shortcuts'));
+
+// --- Import own copy ---
+const sample = `Mr. Smith arrived at 3 p.m. He was late. "I am not surprised," she said. "You always are." This is a very long sentence that keeps going and going; it has a second clause; and then a third clause which is also long, so the reader would otherwise lose the thread before reaching the end of it. Was it worth the wait? Yes!`;
+await go('#/copy/tales/1');
+const ta = document.querySelector('textarea');
+await act(async () => {
+  const setter = Object.getOwnPropertyDescriptor(w.HTMLTextAreaElement.prototype, 'value').set;
+  setter.call(ta, sample);
+  ta.dispatchEvent(new w.Event('input', { bubbles: true }));
+});
+await flush();
+const m = text().match(/(\d+) sentences ·/);
+check('splits pasted text into sentences', !!m && Number(m[1]) >= 6, m ? m[1] + ' sentences' : 'no count');
+const save = [...document.querySelectorAll('button')].find((b) => /Save and read/.test(b.textContent));
+await act(async () => { save.click(); });
+await flush();
+check('save opens the imported chapter', w.location.hash === '#/read/custom/tales/1', w.location.hash);
+check('imported reader shows the first sentence', text().includes('Mr. Smith arrived at 3 p.m.'));
+check('imported reader has a paraphrase panel', text().includes('Paraphrase') && !!document.querySelector('textarea[placeholder*="own words"]'));
+const total = text().match(/\d+ \/ (\d+)/);
+await key('ArrowRight');
+check('imported reader advances', text().includes('He was late.') && /2 \/ \d+/.test(text()));
+console.log('deck size:', total && total[1]);
+
+await server.close();
+const failed = results.filter((r) => !r).length;
+console.log(failed === 0 ? '\nALL PASS' : `\n${failed} FAILED`);
+process.exit(failed === 0 ? 0 : 1);
