@@ -2535,3 +2535,56 @@ mechanical.
 
 Until then the series stands at eight chapters of labelled guides, which is
 the honest description of what it is.
+
+---
+
+## Round 23 — the smoke test finishes
+
+`3791f21`
+
+For twenty-three rounds the standing caveat on every commit was that
+`npm test` does not complete in this sandbox. It now finishes in **26 seconds**
+and passes **191 assertions, 0 failures**.
+
+### Why it never finished
+
+The suite walked every slide of eighteen chapters to prove each one reaches
+its end screen. Those chapters hold several thousand slides between them —
+chapter 1 alone is 462 cards, chapter 39 is 572 — and `flush()` slept 30 ms
+after every keypress. The sleep alone accounted for minutes of the run, and
+the run was linear in a corpus that had been growing for twenty rounds.
+
+### What changed
+
+- **`flush()` no longer sleeps.** `act()` already flushes effects; a zero-delay
+  macrotask turn is enough for the promise chains behind the IndexedDB
+  progress writes. This is the change that took the run from unbounded to 26 s.
+- **Three through-line checks read both fields.** They asserted on `plain:`
+  alone, which stopped being true when earlier rounds moved quotations into
+  `idea:`. The content was never lost — *Hadji Asvatz Troov* appears 25 times
+  in chapter 41's `idea:` fields, *vibrometer* 19 times — so the assertions
+  were testing field placement rather than substance. They now use a `carries`
+  helper that accepts either field, which is what they always meant to test.
+  Chapter 24's identical check was converted at the same time; it passed, and
+  a superset check cannot break it.
+- **The custom-import assertions wait for the write.** They had been passing
+  only because the 30 ms sleep happened to cover the IndexedDB read. At zero
+  delay the imported reader had not finished loading and all three failed. The
+  wait is now explicit and commented rather than accidental.
+
+That last point is the one worth keeping: two of the six failures were masked
+by the same sleep that made the suite unusable. Removing it exposed them.
+
+### Verification
+
+```
+npm test          exit 0   191 PASS / 0 FAIL   26 s
+npx tsc --noEmit  clean
+npm run build     clean, service worker precaches 25 files
+python3 /tmp/chk.py 1..48   all 48 chapters verbatim-clean
+python3 /tmp/mval.py        meetings: 809 cards, 809 quoted, BAD 0
+```
+
+### What is still open
+
+Only the third series, and only for want of a text. See Round 22.
