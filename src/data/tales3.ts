@@ -548,56 +548,129 @@ export const tales3: Chapter[] = [
     label: 'Chapter 25',
     part: 'First Book',
     title: 'The Very Saintly Ashiata Shiemash, Sent from Above to the Earth',
-    gist: 'Beelzebub tells of Ashiata Shiemash, a messenger sent from above, who examined the human situation and chose to work on the one thing that was still alive in people: conscience.',
+    gist: 'Beelzebub tells Hassein about the one Messenger who succeeded, and about why succeeding meant teaching nothing: a boy from a village near Babylon, seven centuries before the Babylonian events, and the two ways the word “initiate” came to mean two entirely different things.',
     themes: [
       {
-        title: 'The messenger',
-        summary: 'Who Ashiata Shiemash was, and what he achieved.',
+        title: 'A “definitized conception” of a Sacred Individual',
+        summary: 'What is sent, why it is sent, and what it is meant to remove.',
       },
       {
-        title: 'The three sacred ways',
-        summary: 'Faith, Hope and Love, and the state in which he examined them.',
+        title: 'A boy of poor family from Pispascana',
+        summary: 'Where the conception took form, and how far back it happened.',
       },
       {
-        title: 'The decision',
-        summary: 'To bring conscience out of the subconscious and into ordinary waking life.',
+        title: 'The only Messenger who refused the customary methods',
+        summary: 'He taught nothing and preached nothing — and that is why nothing survived of his teaching.',
+      },
+      {
+        title: 'What did survive',
+        summary: 'A legomonism, a marble tablet, and the Olbogmek Brotherhood.',
+      },
+      {
+        title: 'Two meanings of “initiate”',
+        summary: 'The word originally had one sense. In the last two centuries it has acquired a second.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Ashiata Shiemash was a messenger sent from above to help the beings of Earth.',
-        plain: 'The tale says he was the only messenger who managed to create conditions in which human life came to resemble the life of beings on other worlds.',
+        idea: 'Beelzebub says that by the all-gracious command of our Infinitely Loving Common Father Endlessness, the Highest and Most Saintly Cosmic Individuals sometimes actualize, within the presence of a terrestrial three-brained being, the “definitized conception” of a Sacred Individual.',
+        plain: 'The point is not to send a teacher. It is to send a being who can comprehend the situation on the spot and give a suitable new direction to the process of ordinary being-existence.',
+      },
+      {
+        theme: 0,
+        idea: 'The aim is to remove from their presences the already crystallized consequences of the properties of the organ kundabuffer.',
+        plain: 'And also the predisposition to new crystallizations — so that the damage stops reproducing itself.',
       },
       {
         theme: 1,
-        idea: 'Before choosing among the three sacred ways of Faith, Hope and Love, he decided to look at the situation with a balanced mind.',
-        plain: 'He brought himself into a state of complete, clear perceptiveness, so that his choice would not be swayed by feeling or habit.',
+        idea: 'This happened just seven centuries before the Babylonian events Beelzebub has already described.',
+        plain: 'The “definitized conception” of a Sacred Individual named Ashiata Shiemash was actualized in the planetary body of a three-brained being there.',
       },
       {
         theme: 1,
-        idea: 'He found that the consequences of the Kundabuffer had crystallized in human beings.',
-        plain: 'What had begun as an imposed distortion had been passed on for so long that it now seemed a lawful part of human nature.',
+        idea: 'He became in his turn a Messenger from Above, and is now one of the Highest and Most Saintly Common-Cosmic Sacred Individuals.',
+        plain: 'Beelzebub is careful to say what he is now, as well as what he was then.',
       },
       {
         theme: 1,
-        idea: 'The impulses of Faith, Hope and Love had degenerated in human beings.',
-        plain: 'In their place had grown distorted versions: belief without understanding, hope as wishful thinking, and love as possession.',
+        idea: 'The conception took form in the planetary body of a boy of poor family, descended from what is called the “Sumerian race”.',
+        plain: 'In a small village called “Pispascana”, situated not far from Babylon.',
+      },
+      {
+        theme: 1,
+        idea: 'He grew up and became a responsible being partly in that village and partly in Babylon itself.',
+        plain: 'Which, Beelzebub notes, although not yet magnificent at that time, was already a famous city.',
       },
       {
         theme: 2,
-        idea: 'One thing was not dead: the impulse of objective conscience, still present in the subconscious.',
-        plain: 'It was buried, but it could still be reached. This was the one real hope he found.',
+        idea: 'Ashiata Shiemash was the only Messenger sent from Above to this planet who succeeded, by his holy labours, in creating conditions in which the existence of its beings somewhat resembled that of three-brained beings with the same possibilities on other planets.',
+        plain: 'For a certain time. Not permanently — and the reason he is the only one is the reason it did not last.',
       },
       {
         theme: 2,
-        idea: 'He decided to devote himself to creating conditions in which conscience could enter ordinary consciousness.',
-        plain: 'His aim was practical: to make the sense of right and wrong a living part of daily life rather than a buried possibility.',
+        idea: 'He was also the first to refuse, for the accomplishment of the mission assigned to him, the customary methods established during centuries by all the other Messengers from Above.',
+        plain: 'Those methods were preaching and teaching. He declined both.',
       },
       {
         theme: 2,
-        idea: 'His deliberations were preserved in a legominism, a text handed down on purpose.',
-        plain: 'It was written to survive, so that later generations could learn what he had understood and what he had tried to do.',
+        idea: 'He taught nothing whatever to the ordinary three-brained beings of the Earth, nor did he preach anything to them.',
+        plain: 'As was done before and after him by all the other Messengers sent from Above with the same aim.',
+      },
+      {
+        theme: 2,
+        idea: 'Consequently none of his teachings in any form passed from his contemporaries even to the third generation.',
+        plain: 'Let alone to contemporary beings. What he did not write down and what he did not found, disappeared.',
+      },
+      {
+        theme: 3,
+        idea: 'Definite information about his activities did, however, pass to following generations through those known as “initiates”.',
+        plain: 'By means of a certain legomonism of his deliberations, under the title “The Terror of the Situation”.',
+      },
+      {
+        theme: 3,
+        idea: 'There is also preserved from that period, and exists to the present day, a “marble tablet” engraved with his “counsels” and “commandments”.',
+        plain: 'The tablet has remained intact and is now the most precious sacred relic of a small group of initiated beings called the “Olbogmek Brotherhood”.',
+      },
+      {
+        theme: 3,
+        idea: 'The Olbogmek Brotherhood’s place of existence is in the middle of the continent of Asia.',
+        plain: 'And “Olbogmek” means: “There are no different religions, there is only one God.”',
+      },
+      {
+        theme: 3,
+        idea: 'Beelzebub says he happened to become acquainted with this legomonism on his last visit in person to the surface of the planet.',
+        plain: 'It was of great help to him in elucidating certain strange aspects of the psyche of these beings which, until then, he had been unable to understand at all — in spite of his careful observations during tens of centuries.',
+      },
+      {
+        theme: 4,
+        idea: 'Hassein asks what “legomonism” means, and Beelzebub explains that it is a means of transmitting information from generation to generation.',
+        plain: 'Through those three-brained beings who have become worthy to be, and to be called, “initiates”. The method had been devised by the beings of the continent of Atlantis.',
+      },
+      {
+        theme: 4,
+        idea: 'In former times on the planet Earth the word “initiates” was used in one sense only.',
+        plain: 'Those beings were called initiates who had acquired in their presences almost identical objective data, which could be sensed by other beings.',
+      },
+      {
+        theme: 4,
+        idea: 'But during the last two centuries the word has come to have two different meanings.',
+        plain: 'The first is the old one: beings who become initiates thanks to their personal, conscious labour and intentional suffering, and who thus acquire objective merits perceptible to other beings of any brain-system, evoking trust and respect.',
+      },
+      {
+        theme: 4,
+        idea: 'The second meaning is a title conferred upon one another by beings belonging to what are called “robber gangs”.',
+        plain: 'Gangs that have greatly multiplied, whose members’ principal aim is to “steal” from those around them only “essence-values”.',
+      },
+      {
+        theme: 4,
+        idea: 'Under the pretence of following “supernatural” or “occult” sciences, these gangs are really occupied — and very successfully — with this kind of plunder.',
+        plain: 'And any and every regular member of such a gang calls himself an “initiate”.',
+      },
+      {
+        theme: 4,
+        idea: 'Among these “initiates of new formation” there are even “great initiates”.',
+        plain: 'Who, especially at the present time, in the course of their virtuoso enterprises, go through “fire, water, copper pipes, and even through all the roulette halls of Monte Carlo”.',
       },
     ],
   },
@@ -607,12 +680,12 @@ export const tales3: Chapter[] = [
     n: 26,
     label: 'Chapter 26',
     part: 'First Book',
-    title: 'The Legominism Concerning the Deliberations of the Very Saintly Ashiata Shiemash Under the Title of “The Terror-of-the-Situation”',
+    title: 'The [Ll]egomonism Concerning the Deliberations of the Very Saintly Ashiata Shiemash Under the Title of “The Terror-of-the-Situation”',
     gist: 'The text of Ashiata Shiemash’s deliberations, followed by Beelzebub’s commentary on a strange human disease called “tomorrow”.',
     themes: [
       {
         title: 'The prayer',
-        summary: 'The legominism begins as a prayer by a small particle of the Great Whole.',
+        summary: 'The [Ll]egomonism begins as a prayer by a small particle of the Great Whole.',
       },
       {
         title: 'What he found',
@@ -634,7 +707,7 @@ export const tales3: Chapter[] = [
     cards: [
       {
         theme: 0,
-        idea: 'The legominism begins with a prayer: a trifling particle of the Great Whole was commanded to help.',
+        idea: 'The [Ll]egomonism begins with a prayer: a trifling particle of the Great Whole was commanded to help.',
         plain: 'It is written in the first person, as the record of a being who accepted a task far larger than himself.',
       },
       {
@@ -654,7 +727,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 2,
-        idea: 'The legominism was engraved on a marble tablet, preserved by the Olbogmek brotherhood.',
+        idea: 'The [Ll]egomonism was engraved on a marble tablet, preserved by the Olbogmek brotherhood.',
         plain: 'Tablets with precepts were set up in many large towns. One survived and became the chief relic of that small group of initiates.',
       },
       {

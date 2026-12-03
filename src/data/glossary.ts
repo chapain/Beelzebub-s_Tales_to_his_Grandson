@@ -62,7 +62,7 @@ export const GLOSSARY: GlossaryEntry[] = [
     def: 'The prime emanation of the Most Holy Sun Absolute. Only the omnipresent Okidanokh takes its first arising from it, which is why so much depends on this one substance.',
   },
   {
-    term: 'Legominism',
+    term: '[Ll]egomonism',
     def: 'A story, saying or text handed down on purpose to carry real knowledge to later generations, usually in a form that only the prepared can read.',
   },
   {
