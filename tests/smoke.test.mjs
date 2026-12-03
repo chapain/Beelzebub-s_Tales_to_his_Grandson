@@ -638,6 +638,69 @@ check(
 for (let i = 0; i < ch27slides + 2; i++) await key('ArrowRight');
 check('chapter 27 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 21: rebuilt from the Pearl-land / Saint Buddha material ---
+const { tales3: t3d } = await server.ssrLoadModule('/src/data/tales3.ts');
+const ch21 = t3d.find((c) => c.id === 'tales-21');
+check('chapter 21 exists', !!ch21);
+const ch21slides = ch21.themes.length + ch21.cards.length;
+check('chapter 21 has 58 themes', ch21.themes.length === 58, ch21.themes.length + ' themes');
+check('chapter 21 has 198 cards', ch21.cards.length === 198, ch21.cards.length + ' cards');
+check(
+  'every chapter 21 card points at a real theme',
+  ch21.cards.every((c) => c.theme >= 0 && c.theme < ch21.themes.length),
+);
+check(
+  'every chapter 21 theme has at least one card',
+  ch21.themes.every((_, ti) => ch21.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 21 themes are balanced',
+  Math.max(...ch21.themes.map((_, ti) => ch21.cards.filter((c) => c.theme === ti).length)) <= 10,
+);
+check(
+  'chapter 21 titles are unique',
+  new Set(ch21.themes.map((t) => t.title)).size === ch21.themes.length,
+);
+check(
+  'chapter 21 carries the Pearl-land through-line',
+  ch21.cards.some((c) => c.idea.includes('Arguenia')) &&
+    ch21.cards.some((c) => c.idea.includes('Kaiamon')) &&
+    ch21.cards.some((c) => c.idea.includes('Pearl-land')) &&
+    ch21.cards.some((c) => c.idea.includes('Hindustan')),
+);
+check(
+  'chapter 21 keeps the kundabuffer and predisposition material',
+  ch21.cards.some((c) => c.idea.includes('organ kundabuffer')) &&
+    ch21.cards.some((c) => c.idea.includes('predisposition')) &&
+    ch21.cards.some((c) => c.idea.includes('saliakooriapi')) &&
+    ch21.cards.some((c) => c.idea.includes('transapalnian')),
+);
+check(
+  'chapter 21 keeps the Saint Buddha and Prana material',
+  ch21.cards.some((c) => c.idea.includes('Saint Buddha')) &&
+    ch21.cards.some((c) => c.idea.includes('Holy Prana')) &&
+    ch21.cards.some((c) => c.idea.includes('instincto-titillarian')) &&
+    ch21.cards.some((c) => c.idea.includes('kundalina')),
+);
+check(
+  'chapter 21 keeps the wiseacring and monasteries material',
+  ch21.cards.some((c) => c.idea.includes('wiseacring')) &&
+    ch21.cards.some((c) => c.idea.includes('monasteries')) &&
+    ch21.cards.some((c) => c.idea.includes('Saint Kirmininasha')) &&
+    ch21.cards.some((c) => c.idea.includes('Tibet')),
+);
+await go('#/read/tales/21');
+check(
+  'chapter 21 view shows its title',
+  text().includes('The First Visit of Beelzebub to India'),
+);
+check(
+  'chapter 21 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch21.themes.length}`) && text().includes(`1 / ${ch21slides}`),
+);
+for (let i = 0; i < ch21slides + 2; i++) await key('ArrowRight');
+check('chapter 21 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));

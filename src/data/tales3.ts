@@ -1463,51 +1463,1231 @@ export const tales3: Chapter[] = [
     label: 'Chapter 21',
     part: 'First Book',
     title: 'The First Visit of Beelzebub to India',
-    gist: 'Beelzebub’s first visit to India — the country the tale calls Pearl-land — where he found the consequences of the organ Kundabuffer on display, and where only one teaching came from a genuine Messenger of the Universe.',
+    gist: 'Beelzebub’s first descent into Pearl-land — the country the tale later calls India — where he found the consequences of the organ kundabuffer on display, and where the teaching of a genuine Messenger from Above was destroyed by the very beings it was sent to free.',
     themes: [
       {
-        title: 'Pearl-land',
-        summary: 'The journey by caravan from the small town of Arguenia to Pearl-land, and a land of trinkets and pearls.',
+        title: 'The chaikhana in Arguenia',
+        summary: 'An overheard conversation about a caravan, and what Beelzebub gathered from it.',
       },
       {
-        title: 'The genuine teaching and the cure',
-        summary: 'Havatvernonis of Saint Buddha, an “instincto-terebelnian” Reason, and intentional suffering.',
+        title: 'To offset their inner insignificance',
+        summary: 'Beelzebub’s own opinion about why beings wear trinkets.',
       },
       {
-        title: 'What became of it',
-        summary: 'The teaching did not die; it was “super-wiseacred” into new doctrines.',
+        title: 'Why pearls were cheap in Pearl-land',
+        summary: 'Pearls rare on one side of a trade, and plentiful on the other.',
+      },
+      {
+        title: 'The association, and the caravan',
+        summary: 'A crystallized being-love of knowledge, and two days’ notice.',
+      },
+      {
+        title: 'The gorges, and a month’s travel',
+        summary: 'Rocky projections, intraplanetary minerals, and a planet that had undergone two perturbations.',
+      },
+      {
+        title: 'The summit, and the city of Kaiamon',
+        summary: 'A water space on the horizon, and four days later a capital.',
+      },
+      {
+        title: 'The first days in the streets',
+        summary: 'No errand at first: strolling, and observing the specific manifestations.',
+      },
+      {
+        title: 'Hassein’s blessing, and the smile',
+        summary: 'An interruption from the reader’s grandfather, and Beelzebub’s answer to it.',
+      },
+      {
+        title: 'The pirmaral hunters, and the talismans',
+        summary: 'Where the third group came from, and what the kundabuffer had begun to produce.',
+      },
+      {
+        title: 'How pearls are formed',
+        summary: 'In one-brained beings, in a part of the planet’s common presence.',
+      },
+      {
+        title: 'The blood of the planet',
+        summary: 'The term, the gloss, and the Trogoautoegocrat it serves.',
+      },
+      {
+        title: 'The pearl-bearing beings destroyed',
+        summary: 'So many destroyed that none were left along the shores of Atlantis.',
+      },
+      {
+        title: 'The storm, and Pearl-land',
+        summary: 'A displacement that carried rafts to waters nobody was looking for.',
+      },
+      {
+        title: 'Free rein, and the decision to settle',
+        summary: 'A few days of wanton destruction, and then a discovery about the neighbouring land.',
+      },
+      {
+        title: 'The bartering voyages, and the Land of Beneficence',
+        summary: 'Pearls exchanged for articles, and families and labourers brought back.',
+      },
+      {
+        title: 'The survivors, and the two great rivers',
+        summary: 'Who reached Pearl-land when Atlantis went, and where they settled first.',
+      },
+      {
+        title: 'The aim, and several religions',
+        summary: 'Beelzebub’s usual method, and the difficulty it ran into here.',
+      },
+      {
+        title: 'The two basic kinds of religious teaching',
+        summary: 'One invented from below, one revealed from Above.',
+      },
+      {
+        title: 'Why a Sacred Individual was sent',
+        summary: 'A crystallized property, a hindered exchange of substances, and a decision from Above.',
+      },
+      {
+        title: 'What ‘hasnamuss’ designates',
+        summary: 'Hassein asks, and Beelzebub answers with a definition rather than a type.',
+      },
+      {
+        title: 'The decision, and instincto-titillarian',
+        summary: 'A Reason that functions only under shocks from without, chosen as the instrument anyway.',
+      },
+      {
+        title: 'The first address, and the second',
+        summary: 'One to the chiefs, one in more detail to those he initiated himself.',
+      },
+      {
+        title: 'The unforeseen misfortune',
+        summary: 'The change made in the ancestors, and the organ implanted with special properties.',
+      },
+      {
+        title: 'The command to annul',
+        summary: 'The organ removed, the properties destroyed, and the matter closed.',
+      },
+      {
+        title: 'The predisposition not foreseen',
+        summary: 'A cosmic result flowing lawfully from the properties, and missed.',
+      },
+      {
+        title: 'The Sacred Individual sent',
+        summary: 'Coated with a presence like theirs, and sanctioned by the Common Father.',
+      },
+      {
+        title: 'Many freed themselves',
+        summary: 'What the guidance actually produced while it was present.',
+      },
+      {
+        title: 'The premature rascooarno',
+        summary: 'The abnormal conditions, the shortened duration, and a task left unfinished.',
+      },
+      {
+        title: 'Changed by the second generation',
+        summary: 'Everything changed, and then the whole teaching destroyed.',
+      },
+      {
+        title: 'The present period, and the hindrance',
+        summary: 'The same action again and again, and the reason it matters now.',
+      },
+      {
+        title: 'How the process should be conducted',
+        summary: 'The positive part guiding the unconscious parts, and the order of it.',
+      },
+      {
+        title: 'Superwiseacre',
+        summary: 'The first descendants, and what reached the third and fourth generations.',
+      },
+      {
+        title: 'The author would not recognize his own counsels',
+        summary: 'Beelzebub’s essence-grief at a practice that has become lawful.',
+      },
+      {
+        title: 'A trifling cause is enough',
+        summary: 'The chief characteristic of the habit, stated as a rule.',
+      },
+      {
+        title: 'The source was authentic words',
+        summary: 'Cleared up during the sixth descent, and the culprit turned out to be genuine.',
+      },
+      {
+        title: 'The notion that endurance requires solitude',
+        summary: 'The most consequential single error in the chapter.',
+      },
+      {
+        title: 'Trentroodianos, and the first monasteries',
+        summary: 'What the endurance was for, and the colonies founded to produce it.',
+      },
+      {
+        title: 'To save their souls',
+        summary: 'The purpose assigned by the beings themselves, in their own words.',
+      },
+      {
+        title: 'A particular notion, and a decision',
+        summary: 'Beelzebub uncertain at first, then certain of how to act.',
+      },
+      {
+        title: 'Particles of the Most Great Greatness',
+        summary: 'The teaching as it was actually given, with two laws named.',
+      },
+      {
+        title: 'Holy Prana',
+        summary: 'The name, and what the contemporaries did with it.',
+      },
+      {
+        title: 'He could never possibly have said that',
+        summary: 'Beelzebub’s investigations, and the difference between the two versions.',
+      },
+      {
+        title: 'Saint Kirmininasha’s beatitude',
+        summary: 'A second warning, from a second genuine Messenger.',
+      },
+      {
+        title: 'The invention, and on every scale',
+        summary: 'What Beelzebub added, and how widely he spread it.',
+      },
+      {
+        title: 'Friends who helped unconsciously',
+        summary: 'The first converts, and the cost of the attribution.',
+      },
+      {
+        title: 'If only they had stopped at this point',
+        summary: 'The result Beelzebub wanted, achieved — and then what happened next.',
+      },
+      {
+        title: 'The water, and the veils',
+        summary: 'Stilts, springs, and the comical aspects of a havatviernoni.',
+      },
+      {
+        title: 'The societies, and first being-food',
+        summary: 'What the protective societies prohibited, and how far the prohibition reached.',
+      },
+      {
+        title: 'The intentional suffering that hovered in vain',
+        summary: 'Beelzebub’s judgement on the whole result.',
+      },
+      {
+        title: 'The pseudo teachings',
+        summary: 'Four names, and what Beelzebub says they are for.',
+      },
+      {
+        title: 'Absolutely nothing has survived',
+        summary: 'Except half of one of the words.',
+      },
+      {
+        title: 'Where the organ was implanted',
+        summary: 'Looisos, the spinal column, and the lower extremity of that brain.',
+      },
+      {
+        title: 'No significance whatsoever',
+        summary: 'The material formation, and the condition attached to its destruction.',
+      },
+      {
+        title: 'Kundalina',
+        summary: 'A root, a coincidence, and a name that outlived the thing it named.',
+      },
+      {
+        title: 'Hindu philosophy, and the occult sciences',
+        summary: 'What was built on the surviving half word.',
+      },
+      {
+        title: 'A profound mystery',
+        summary: 'The definition given by the exact sciences, and Beelzebub’s verdict on it.',
+      },
+      {
+        title: 'Scheherazade’s mole',
+        summary: 'Where the explanation has been preserved intact.',
+      },
+      {
+        title: 'The decision to leave, and Tibet',
+        summary: 'Not by the way they came, but by another route quite unusual for those days.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub’s first visit to India — the country the tale calls Pearl-land — began in a “chaikhana” in the small town of Arguenia, where he overheard beings planning a caravan.',
-        plain: 'They were talking about traveling by caravan to Pearl-land and deciding when and how to go. He gathered they intended to exchange their “turquoise” for what are called “pearls” — rare and dear in the second Asiatic group, plentiful and cheap in Pearl-land.',
+        idea: 'The chapter opens the way several others do, with an overheard conversation: “One day while sitting in a ’chaikhana’ in the small town of Arguenia I overheard a conversation among several beings seated not far from me.”',
+        plain: 'The whole journey begins in a chaikhana in a small town, from a conversation Beelzebub did not join. The method of the book is established in the first sentence: he arrives, he listens, and then he goes.',
       },
       {
         theme: 0,
-        idea: 'The beings of Pearl-land wear trinkets — pearls and ornaments — as a consequence of the properties of the organ Kundabuffer.',
-        plain: 'Kundabuffer, implanted in them long ago, makes beings perceive reality inverted and take pleasure in sensation for its own sake. The love of shining things is one of its consequences.',
+        idea: 'And what he gathered: “They were talking about traveling by caravan to ’Pearl-land’ and deciding when and how they should go.” And the purpose: “Overhearing their conversation, I gathered that they intended to go there to exchange their ’turquoise’ for what are called ’pearls.’”',
+        plain: 'Turquoise for pearls. Beelzebub reports the trade as the beings themselves understood it, and gives both goods by name.',
       },
       {
         theme: 1,
-        idea: 'Of all the teachings of that country, Beelzebub says only the Havatvernonis of Saint Buddha came from a genuine Messenger of the Universe.',
-        plain: 'Havatvernonis is the teaching Beelzebub recognizes as genuine; what came after it, in his account, is human addition and distortion.',
+        idea: 'Beelzebub then gives his own opinion, and marks it as his: “Here, by the way, let me draw your attention to the fact that in former epochs your favorites liked, as they still do today, to wear pearls, turquoise, and many what are called ’precious trinkets,’ for the purpose, as they say, of ’adorning’ their exteriors.”',
+        plain: 'Note the two attributions in one sentence: for the purpose, as they say. Beelzebub reports the beings’ stated reason and then sets his own against it.',
       },
       {
         theme: 1,
-        idea: 'The Reason of the beings of Earth is “instincto-terebelnian” — the book’s own gloss: “a Reason which functions only from corresponding shocks from without”.',
-        plain: 'Beelzebub’s diagnosis is harsh: their Reason works by outward shock, not by conscious intention. The means Saint Buddha gave against it is “intentional suffering” — book wording: “One of the best means of rendering ineffective the predisposition in your nature to crystallize the consequences of the properties of the organ kundabuffer is ‘intentional suffering’; and the greatest ‘intentional suffering’ can be obtained in our presences by compelling ourselves to endure the displeasing manifestations of others toward ourselves.”',
+        idea: 'And the opinion: “But if you would like my opinion, they do this simply by instinct, in order to offset their inner insignificance.”',
+        plain: 'To offset their inner insignificance. The phrase is Beelzebub’s and it is not gentle — but it is also not a moral judgement about individuals. It is a diagnosis of a species.',
+      },
+      {
+        theme: 1,
+        idea: 'Note the tense structure: liked in former epochs, as they still do today. Beelzebub presents the habit as continuous across the whole span he is describing, not as an ancient practice that has ended.',
+        plain: 'The continuity is the point. Whatever the beings have achieved cosmically, this particular instinct has not moved.',
       },
       {
         theme: 2,
-        idea: 'The knowledge of Pearl-land was later “super-wiseacred” into what the beings of Earth now call Occultism, Theosophy, Spiritualism and Psychoanalysis.',
-        plain: 'The outer forms remained while the inner sense was lost. Beelzebub’s joke is that each new name attracts more “wiseacrings” than it dispels.',
+        idea: 'The economics of the trade: “At the period to which my present tale refers, these ’pearls’ were very rare among the beings of the second Asiatic group and commanded a high price.”',
+        plain: 'Rare on one side of the continent and dear. The second Asiatic group is the one founded by the pirmaral hunters, and Beelzebub has already told Hassein its history.',
       },
       {
         theme: 2,
-        idea: 'He left that country by the route that later became known as Tibet.',
-        plain: 'That return journey is the subject of the next chapter.',
+        idea: 'And the other side: “In Pearl-land, on the contrary, they were plentiful and could be bought quite cheaply, for at that time pearls were obtained only from the water spaces surrounding that country.”',
+        plain: 'The reason for the cheapness is geographic and it is the reason the country has its name. Beelzebub gives the cause in the same sentence as the effect.',
+      },
+      {
+        theme: 3,
+        idea: 'Why the conversation interested him: “as I myself had the intention of going to Pearl-land, which was the place of existence of the three-brained beings of the third group on the continent of Ashhark.”',
+        plain: 'He was already going. The caravan is an opportunity, not a plan — and Beelzebub says the intention preceded the conversation.',
+      },
+      {
+        theme: 3,
+        idea: 'The comparison he makes: it might be better “to go directly to Pearl-land with the caravan of these beings than to return to the Sea of Beneficence by the way we had come and travel from there to Pearl-land in our ship Occasion.”',
+        plain: 'The alternative is named precisely, including the ship. Beelzebub weighs two routes and gives the reason for preferring the slower one.',
+      },
+      {
+        theme: 3,
+        idea: 'And the reason, which is partly practical: “Although this journey, in those days almost impossible for the beings of the Earth, would take a great deal of time, I reflected that the journey back to the Sea of Beneficence, with its unforeseeable contingencies, would perhaps take not much less time.”',
+        plain: 'Unforeseeable contingencies. Beelzebub accepts a long journey to avoid a longer one, and the word perhaps keeps the estimate honest.',
+      },
+      {
+        theme: 3,
+        idea: 'And the reason that is not practical: “Moreover, an association arose in my thoughts because long before this I had heard a great deal about the peculiarities of nature in the regions through which the proposed caravan route lay.”',
+        plain: 'He had heard a great deal about the country they were crossing. The route was interesting before he decided to take it, which is why the detour was worth considering at all.',
+      },
+      {
+        theme: 3,
+        idea: 'And the crystallized impulse: “a certain ’being-love of knowledge’ that was already crystallized in me, having been shocked into functioning by what I had overheard, at once imposed on my common presence the need to experience all this myself directly with my own organs of perception.”',
+        plain: 'Already crystallized, and shocked into functioning. Beelzebub describes his own motive in the same technical language he uses for every being — the difference is only the gradation.',
+      },
+      {
+        theme: 3,
+        idea: 'The result: “That is why, my boy, I purposely went over and sat down with those beings and joined in their discussion. As a result, Ahoon and I were included in their caravan, and two days later we set off with them.”',
+        plain: 'Purposely. Beelzebub admits he joined the conversation on purpose, and the caravan followed within two days.',
+      },
+      {
+        theme: 4,
+        idea: 'The country crossed: “We then passed through some most unusual places, unusual even for the nature of that ill-fated planet, certain parts of which, by the way, had become so strange only because this planet had already undergone two what are called ’transapalnian perturbations,’ almost without precedent in the Universe.”',
+        plain: 'Almost without precedent in the Universe. Beelzebub attributes the strangeness of the landscape to two specific cosmic events rather than to the passage of time.',
+      },
+      {
+        theme: 4,
+        idea: 'And what the first day brought: “From the very first day we had to make our way through gorges overhung with rocky ’projections’ of unusual forms, containing conglomerations of all kinds of ’intraplanetary minerals.’”',
+        plain: 'Intraplanetary minerals — substances formed within a planet rather than above its surface. The term does the work of explaining why the gorge looks as it does.',
+      },
+      {
+        theme: 4,
+        idea: 'The measure of the journey: “It was only after a month’s travel, according to their time calculation, that our caravan from Arguenia came to places where Nature had not completely lost the possibility of producing surplanetary formations in the soil.”',
+        plain: 'According to their time calculation. Beelzebub marks the month as the beings’ month, and the destination as the first place where Nature had not entirely stopped producing.',
+      },
+      {
+        theme: 4,
+        idea: 'And the standard behind that phrase: “and of creating corresponding conditions for the arising and existence of various one-brained and two-brained beings.”',
+        plain: 'The test of a region is whether it can support one-brained and two-brained beings at all. Beelzebub grades the landscape by that standard, and it is a cold standard.',
+      },
+      {
+        theme: 5,
+        idea: 'The arrival: “After all sorts of difficulties, at last, one clear morning, we reached a summit and suddenly saw on the horizon the outline of a large water space, bordering the shores of that part of the continent of Ashhark then called ’Pearl-land.’”',
+        plain: 'Then called Pearl-land. Beelzebub gives the contemporary name only much later in the chapter, and the parenthesis is the whole point of the book’s method.',
+      },
+      {
+        theme: 5,
+        idea: 'And the capital: “Four days later we arrived at the chief center of existence of the third Asiatic group, the city then known as ’Kaiamon.’”',
+        plain: 'The chief centre of existence of the third Asiatic group. Beelzebub identifies the city by its function before its name.',
+      },
+      {
+        theme: 6,
+        idea: 'What he did first: “Having arranged for a place to stay, Ahoon and I spent the first few days simply strolling about the streets of the city, observing the specific manifestations of the beings of that third group in the process of their ordinary existence.”',
+        plain: 'Simply strolling. No errand, no appointment, no teaching — the first days are observation, and Beelzebub uses the word simply to mark that it was enough.',
+      },
+      {
+        theme: 6,
+        idea: 'And the transition he announces: “It cannot be helped, my dear Hassein! Now that I have told you the history of the arising of the second group of beings on the continent of Ashhark, I shall also have to tell you about the arising of the third group.”',
+        plain: 'It cannot be helped. Beelzebub treats the digression into the third group’s origin as an obligation rather than a digression, and the exclamation point is addressed to Hassein.',
+      },
+      {
+        theme: 7,
+        idea: 'The interruption: “Tell me, tell me, dear beloved Grandfather!” cried Hassein eagerly. Then, with reverence, he lifted his arms and said with great sincerity. “May my dear and kind grandfather become worthy of perfecting himself to the degree of Reason of the sacred Anklad!”',
+        plain: 'A blessing offered by a reader to his grandfather, in the middle of a narrative. Beelzebub reproduces the whole exchange, including the lifting of the arms.',
+      },
+      {
+        theme: 7,
+        idea: 'And the answer: “Saying nothing to this, Beelzebub only smiled and continued as follows.” Beelzebub does not accept the blessing and does not decline it.',
+        plain: 'The smile is the reply. Beelzebub neither confirms nor corrects the degree of Reason Hassein wished for him, and the narrative moves on without comment.',
+      },
+      {
+        theme: 8,
+        idea: 'The origin of the third group: “The history of this third group begins shortly after that period when the families of the ’pirmaral’ hunters had first come from the continent of Atlantis to the shores of the Sea of Beneficence and, having settled there, had founded the second group of Asiatic beings.”',
+        plain: 'The pirmaral hunters, and the Sea of Beneficence. Beelzebub ties the third group to the second by a single genealogy, and the distance is marked as infinitely remote.',
+      },
+      {
+        theme: 8,
+        idea: 'And what had begun to happen in Atlantis: “not long before the second transapalnian perturbation occurred to this ill-fated planet, certain consequences of the properties of the ’organ kundabuffer’ had begun to be crystallized in the presences of the beings of the continent of Atlantis.”',
+        plain: 'The consequences were crystallizing before the perturbation. Beelzebub separates the organ’s removal, its consequences, and the catastrophe into three events at three times.',
+      },
+      {
+        theme: 8,
+        idea: 'And the need it produced: “and this aroused in them the need, among other needs unbecoming to three-brained beings, to adorn them- selves with various trinkets and to wear the famous ’talismans’ they had invented.”',
+        plain: 'Among other needs unbecoming to three-brained beings. Beelzebub files the love of trinkets under a heading he has already established, and the phrase is his rather than the beings’.',
+      },
+      {
+        theme: 9,
+        idea: 'How pearls are formed: “’Pearls’ are formed in certain one-brained beings breeding in the ’saliakooriapi’ of your planet Earth, that is, in the part called ’hentralispana,’ or as your favorites might express it, the ’blood of the planet.’”',
+        plain: 'Beelzebub gives the technical term, then the favourites’ expression for it, and then the ordinary word. Three names for one part of a planet’s presence.',
+      },
+      {
+        theme: 9,
+        idea: 'And where those beings used to breed: “The one-brained beings in which ’pearls’ are formed used to breed in the ’saliakooriapi,’ or water spaces, surrounding the continent of Atlantis.”',
+        plain: 'Used to. The past tense carries the whole history of the next three themes, and Beelzebub places it before he tells it.',
+      },
+      {
+        theme: 10,
+        idea: 'What the hentralispana is: “which is found in the common presence of every planet and serves the actualizing of the process of the Most Great Common-Cosmic Trogoautoegocrat.”',
+        plain: 'Found in the common presence of every planet. The part is not particular to Earth; what is particular is the name given to it here, which the beings call the blood of the planet.',
+      },
+      {
+        theme: 10,
+        idea: 'And the name: “and there on your planet this part is called ’water.’” The sentence is four words long and it redefines the preceding three paragraphs.',
+        plain: 'On this planet, that part is called water. Beelzebub lets the trivial name stand next to the cosmic one and does not reconcile them, because the beings do not.',
+      },
+      {
+        theme: 10,
+        idea: 'Note the structure of the explanation. The pearl is a part of a one-brained being’s common presence; that being breeds in a part of the planet’s presence; and that part serves the Trogoautoegocrat. Three levels, one chain.',
+        plain: 'Beelzebub never jumps between levels. Each term is defined by the level above it, which is why the passage reads as cosmology rather than as gemology.',
+      },
+      {
+        theme: 11,
+        idea: 'The over-shooting: “but on account of the great demand, so many of these ’pearl-bearing beings’ were de- stroyed that soon there were none left along the shores of that continent.”',
+        plain: 'On account of the great demand. Beelzebub does not blame the beings for wanting pearls; he states the demand and the consequence, and the consequence is an empty sea.',
+      },
+      {
+        theme: 11,
+        idea: 'And the description of those who did it: “when those beings who made the aim and sense of their existence the destruction of these one-brained beings—that is to say, who destroyed them only to procure that part of their common presence called ’pearl’ for the gratification of their absurd egoism.”',
+        plain: 'Made the aim and sense of their existence. Beelzebub uses the strongest formulation he has for a vocation, and then reduces the vocation to the gratification of absurd egoism.',
+      },
+      {
+        theme: 11,
+        idea: 'And what followed: “these ’professionals’ began to look for them in other water spaces, and gradually moved farther and farther away from their own continent.”',
+        plain: 'The word professionals is Beelzebub’s, in quotation marks. It is the first time in the book that a trade is named as the aim and sense of a being’s existence.',
+      },
+      {
+        theme: 12,
+        idea: 'The accident: “Once during this search, their rafts were unexpectedly earned by prolonged ’saliakooriapnian displacements’ or, as they say, ’storms,’ to a region abounding in these ’pearl-bearing beings,’ where conditions were extremely favorable for their destruction.”',
+        plain: 'Unexpectedly earned — the source’s word for carried. Beelzebub gives the technical term for a storm and then the ordinary one, and the accident is what founds a country.',
+      },
+      {
+        theme: 12,
+        idea: 'And the identification: “The waters that these destroyers happened to reach, and where these ’pearl-bearing beings’ bred in large numbers, were precisely those surrounding the country then called ’Pearl-land,’ and now called ’Hindustan’ or ’India.’”',
+        plain: 'Precisely. Beelzebub uses the word because the coincidence is the mechanism: the destroyers went where the pearls were, and the pearls were where the country is.',
+      },
+      {
+        theme: 13,
+        idea: 'The first days: “For the first few days, these terrestrial professionals gave free rein to the inclination, already inherent in their presences, wantonly to destroy these one-brained beings of their planet.”',
+        plain: 'Already inherent in their presences. Beelzebub is careful to say the inclination was there before the opportunity, which removes any suggestion that the waters caused it.',
+      },
+      {
+        theme: 13,
+        idea: 'And the turn: “but later, after they found out, also by chance, that almost everything required for ordinary existence grew in abundance on the neighboring land mass, they decided not to return to Atlantis but to settle permanently in Pearl-land.”',
+        plain: 'Also by chance. Both halves of the discovery are accidental — the storm and the abundance — and Beelzebub marks the second one the same way as the first, and the decision to settle permanently reads as chance rather than as policy.',
+      },
+      {
+        theme: 14,
+        idea: 'The return voyages: “Thereupon a few of these destroyers of ’pearl-bearing beings’ sailed back to the continent of Atlantis, and after bartering their pearls for articles still lacking in the new place, they returned to Pearl-land, bringing with them their families and those of their comrades who had stayed behind.”',
+        plain: 'Families and comrades. The settlement grows by voyages rather than by migration, and Beelzebub gives the mechanism of the growth rather than the growth itself.',
+      },
+      {
+        theme: 14,
+        idea: 'And the continuation: “Later on, others among those first settlers in this country, still ’new’ for the beings of that period, visited their native land from time to time to exchange pearls for various articles they needed, and each time they brought back with them more of their relatives and kinsmen, or simply laborers in- dispensable for their extensive activities.”',
+        plain: 'Or simply laborers. Beelzebub lists the categories in descending order of ceremony and the last one is the largest, which is the point of the word simply.',
+      },
+      {
+        theme: 14,
+        idea: 'And the name the place acquired: “So, my boy, from then on, that part of the surface of the planet Earth became known to all the three-brained beings there, and especially to those of Atlantis, as the ’Land of Beneficence.’”',
+        plain: 'The Land of Beneficence — a name given by pearl-divers to a country they had emptied of the beings that made it valuable. Beelzebub reports the name and lets it stand.',
+      },
+      {
+        theme: 15,
+        idea: 'The catastrophe and its filter: “when the continent of Atlantis was engulfed within your planet many of its inhabitants who happened to be saved, chiefly those who had relatives by blood or marriage in Pearl-land, gradually collected there.”',
+        plain: 'Chiefly those who had relatives. Who survived a planetary catastrophe was decided by family connections, The survivors were chosen by kinship, and Beelzebub states it as a fact about the sorting rather than as luck.',
+      },
+      {
+        theme: 15,
+        idea: 'And the first settlement pattern: “With the ’fecundity’ proper to them they multiplied steadily, and began to spread over this part of their planet. At first they populated only two particular regions around the mouths of two great rivers.”',
+        plain: 'Two particular regions around the mouths of two great rivers. Beelzebub gives a geographic detail precise enough to be checked, and quotes fecundity as the beings’ own word.',
+      },
+      {
+        theme: 15,
+        idea: 'And the reason those two regions: “which flowed from the interior of the continent of Ashhark and emptied into the vast water space just where many of the ’pearl-bearing beings’ bred.”',
+        plain: 'Just where the pearl-bearing beings bred. The rivers were chosen for the same reason the sea was: the one-brained beings were there.',
+      },
+      {
+        theme: 15,
+        idea: 'And the later spread: “But as their numbers continued to increase, they also began to settle in the interior of the country, although their favorite regions were still the valleys of the two rivers.”',
+        plain: 'Their favorite regions were still the valleys. Beelzebub notes that the preference persisted after the necessity ended, which is the same observation he made about the trinkets.',
+      },
+      {
+        theme: 16,
+        idea: 'The method Beelzebub reached for: “when I first arrived in Pearl-land, I decided to attain my aim as before by means of the ’havatviernoni’ existing there, that is, through their ’religion.’”',
+        plain: 'As before. Beelzebub presents this as his standing method rather than a choice made for this country, and the gloss — through their religion — is his.',
+      },
+      {
+        theme: 16,
+        idea: 'And the difficulty: “But it turned out that at that time the beings of this third group of the continent of Ashhark had several peculiar ’havatviernonis,’ or ’religions,’ each based upon a quite independent ’religious teaching’ having nothing in common with the others.”',
+        plain: 'Having nothing in common with the others. Several religions, each independent — which is the opposite of the single teaching his method needs.',
+      },
+      {
+        theme: 16,
+        idea: 'How he chose: “In view of this I began to make a serious study of these ’religious teachings’ and, having ascertained that the one founded on the teaching of a genuine Messenger of our Common Endless Creator—afterward called Saint Buddha —had the most followers, I devoted all my attention to its study.”',
+        plain: 'The criterion is the number of followers and the authenticity of the Messenger, and Beelzebub gives both. The name Saint Buddha is marked as one applied afterward.',
+      },
+      {
+        theme: 17,
+        idea: 'The distinction Beelzebub draws: “ever since the custom arose of having independent ’havatviernonis’ or ’religions,’ there have existed and still exist among your favorites two basic kinds of ’religious teachings.’”',
+        plain: 'Two basic kinds, and the sentence spans from the arising of the custom to the present. Beelzebub is not describing a historical phase but a permanent division.',
+      },
+      {
+        theme: 17,
+        idea: 'The first kind: “One kind is invented by certain three-brained beings in whom, for some reason or other, the psychic functioning proper to a ’hasnamuss’ has been developed.”',
+        plain: 'Invented, and by a being with hasnamussian functioning. Beelzebub names the source and the condition in the same clause, and the condition is deferred to theme nineteen.',
+      },
+      {
+        theme: 17,
+        idea: 'And the second kind: “the other kind of religious teaching is founded upon detailed instructions revealed as it were by genuine Messengers from Above, who are indeed sent from time to time by certain of the closest assistants of our Common Father.”',
+        plain: 'Founded upon, not invented. Beelzebub contrasts the verbs, and the difference between the two kinds of teaching is a difference in authorship.',
+      },
+      {
+        theme: 17,
+        idea: 'And the purpose of the sent Messengers: “to help the three-brained beings of your planet destroy in their presence the crystallized consequences of the properties of the organ kundabuffer.”',
+        plain: 'The purpose is narrow and specific: destroy the crystallized consequences. Not to console, not to save, and not to explain — the word Beelzebub uses is destroy.',
+      },
+      {
+        theme: 18,
+        idea: 'The condition that caused the sending: “As the three-brained beings of that third group multiplied, many of them were formed with ’hasnamussian’ properties and began spreading ideas more maleficent than usual among the other beings around them.”',
+        plain: 'Ideas more maleficent than usual. Beelzebub’s comparative is doing work: the beings were already bad, and the hasnamuss-type beings made it worse.',
+      },
+      {
+        theme: 18,
+        idea: 'And the result that reached the cosmos: “so that a special psychic property began to be crystallized in the presences of most of them, engendering a factor that greatly hindered the normal ’exchange of substances’ actualized by the Most Great Common-Cosmic Trogoautoegocrat.”',
+        plain: 'A hindered exchange of substances. The scale of the consequence is cosmic and the cause is a psychic property in a third group of beings on one continent.',
+      },
+      {
+        theme: 18,
+        idea: 'And the decision: “as soon as that lamentable result—again issuing from this same planet—became known to certain Most Sacred Individuals, they graciously vouchsafed that a corresponding Sacred Individual be sent especially to that group of beings.”',
+        plain: 'Again issuing from this same planet. Beelzebub inserts the phrase because the repetition is the information: this is not the first time Earth has produced a result of this kind.',
+      },
+      {
+        theme: 18,
+        idea: 'And the standard the sending had to meet: “to regulate their being-existence in a more or less tolerable manner, in accordance with the existence of the whole of that solar system.”',
+        plain: 'In a more or less tolerable manner. Beelzebub quotes the modest formulation and does not upgrade it, and the clause about the whole solar system sets the scale against which tolerable is measured.',
+      },
+      {
+        theme: 19,
+        idea: 'The individual sent: “The Sacred Individual who was sent to them was coated with the planetary body of a terrestrial three-brained being and was called, as I have said, Saint Buddha. This actualization took place several centuries before my first visit to the country of Pearl-land.”',
+        plain: 'Coated with the planetary body of a terrestrial being. The Messenger became one of them, and Beelzebub dates the event relative to his own first visit rather than in absolute terms.',
+      },
+      {
+        theme: 19,
+        idea: 'Hassein’s question, which the narrative interrupts for: “Dear Grandfather, more than once in your talks you have used the expression ’hasnamuss.’ Until now I have understood, merely from the intonation of your voice and the consonance of the word itself, that by this expression you designated certain three-brained beings you always set apart from others as if they deserved ’objective contempt.’”',
+        plain: 'The reader notices a word and asks about it. Beelzebub lets the narrative stop for the question, which is how the book handles vocabulary it has been using without definition.',
+      },
+      {
+        theme: 19,
+        idea: 'And the answer, which is a definition rather than a type: “meanwhile know that this word designates the already defined common presence of any three-brained being—whether consisting of the planetary body alone or already coated with higher being-bodies—in whom for some reason or other data have not been crystallized for the divine impulse of Objective Conscience.”',
+        plain: 'Any three-brained being, coated or not. The word does not name a kind of creature; it names a condition of a presence. Beelzebub adds that he will describe the type at the proper time.',
+      },
+      {
+        theme: 19,
+        idea: 'And the refusal to go further: “With no further explanation of the word ’hasnamuss,’ Beelzebub continued.” The narrative resumes exactly where it stopped.',
+        plain: 'Beelzebub gives the minimum needed to understand the sentence and declines to expand. The discipline is the same one he applies to every term in the book.',
+      },
+      {
+        theme: 20,
+        idea: 'The decision, and how Beelzebub knows it: “during my detailed study of that religious teaching, I also discovered that when this Sacred Individual had become coated with the presence of a three-brained being of that planet, and had seriously pondered how to fulfill the task laid upon him from Above, he decided to accomplish it by the enlightenment of their Reason.”',
+        plain: 'Seriously pondered, and then decided. Beelzebub marks the decision as preceded by deliberation, which matters because the instrument chosen is the one the chapter is about to criticize.',
+      },
+      {
+        theme: 20,
+        idea: 'The diagnosis Beelzebub says had already crystallized in Buddha: “at that time there had already been crystallized in the presence of Saint Buddha, as my detailed investigations made evident, a very clear understanding that during the process of its abnormal formation, the Reason of the beings of the planet Earth becomes ’instincto-titillarian,’ that is, it functions only under the action of corresponding shocks from without.”',
+        plain: 'Instincto-titillarian, glossed in the same sentence: it functions only under the action of corresponding shocks from without. The term is Beelzebub’s technical vocabulary, and the gloss is his too.',
+      },
+      {
+        theme: 20,
+        idea: 'And the choice made in spite of it: “In spite of this, Saint Buddha decided to carry out his task by means of their ’Reason’—so peculiar for three-brained beings—and he began informing that Reason of theirs with objective truths of every kind.”',
+        plain: 'In spite of this. Beelzebub presents the choice as deliberate rather than optimistic: the teacher knew exactly what instrument he had and used it anyway.',
+      },
+      {
+        theme: 21,
+        idea: 'The first address, to the chiefs: “First of all, Saint Buddha assembled a number of the chiefs of the third Asiatic group and spoke to them as follows: ’Beings with a presence in the image of the Creator of all things!’”',
+        plain: 'The salutation is cosmological rather than political. Beelzebub quotes it whole, and the address is to a presence in the image of the Creator, not to a rank.',
+      },
+      {
+        theme: 21,
+        idea: 'And its content: “My essence has been sent to you by certain Enlightened and Most Sacred Final Results, who guide in perfect justice the actualization of everything existing in the Universe, to serve as a helping factor for each of you in the striving to free yourselves from the consequences of those abnormal being-properties.”',
+        plain: 'A helping factor for each of you. Beelzebub quotes the modest claim exactly: the Messenger is a factor, not a saviour, and the striving is attributed to the beings.',
+      },
+      {
+        theme: 21,
+        idea: 'And the history given in it: “which, because of important common-cosmic needs, were implanted in the presence of your ancestors and, passing by heredity from generation to generation, have reached you also.”',
+        plain: 'Because of important common-cosmic needs. The implantation is presented as having had a reason, and the reason is cosmic rather than local — a point the chapter returns to twice.',
+      },
+      {
+        theme: 21,
+        idea: 'The second address, and Beelzebub marks its limit: “Saint Buddha spoke about this again and in a little more detail, but only to certain beings he himself had initiated.”',
+        plain: 'Only to certain beings he himself had initiated. Beelzebub distinguishes the public address from the initiated one, and notes that the second was more detailed.',
+      },
+      {
+        theme: 21,
+        idea: 'And its salutation: “’Beings with a presence designed to actualize the Hope of our Common Father!’” The two salutations differ, and the second states a function rather than a likeness.',
+        plain: 'Designed to actualize the Hope. Beelzebub gives both openings so the reader can see the difference in address rather than being told about it.',
+      },
+      {
+        theme: 22,
+        idea: 'The misfortune: “Soon after the arising of your species, there occurred in the process of the normal existence of the whole solar system an unforeseen misfortune which entailed serious consequences for everything existing.”',
+        plain: 'Unforeseen, and in the process of NORMAL existence. Beelzebub places the catastrophe inside normality rather than as a violation of it, which is why the measures taken were normal measures.',
+      },
+      {
+        theme: 22,
+        idea: 'And the measure: “In order to avert universal disaster it was then considered necessary, according to the calculations of certain Most High Most Sacred Individuals, among other measures to make a change in the functioning of the common presence of your ancestors.”',
+        plain: 'Among other measures, and according to the calculations. Beelzebub quotes the bureaucracy of the decision without irony, and the phrase among other measures is doing real work.',
+      },
+      {
+        theme: 22,
+        idea: 'And what the change was: “namely, to implant in them a certain organ with special properties, owing to which everything external perceived by their presence and transformed in them for their own coating would be manifested not in accordance with reality.”',
+        plain: 'Manifested not in accordance with reality. The organ inverted perception at the point of coating — which is why every later consequence follows from how beings appraise what they perceive.',
+      },
+      {
+        theme: 23,
+        idea: 'The reversal: “A little later, when the normal existence of your solar system had been stabilized and there was no further need for various intentionally created measures, our Most All-Gracious Common Father did not fail to give the command to annul certain artificial measures.”',
+        plain: 'Did not fail to give the command. Beelzebub’s phrasing implies the annulment was expected, and the measures are called artificial by the same voice that ordered them.',
+      },
+      {
+        theme: 23,
+        idea: 'And the removal: “and among other things to remove from the common presence of your ancestors the now superfluous organ kundabuffer, with all its special properties.”',
+        plain: 'The now superfluous. The adjective is the command’s own, and it is accurate as far as it goes — which is the whole tragedy of the next theme.',
+      },
+      {
+        theme: 23,
+        idea: 'And the execution: “And this command was immediately carried out by the corresponding Sacred Individuals who superintend such cosmic actualizations.”',
+        plain: 'Immediately carried out. Beelzebub assigns no blame for the omission that follows; the execution was prompt and complete, and the problem was in the specification.',
+      },
+      {
+        theme: 24,
+        idea: 'The oversight: “After a considerable time had passed, it suddenly became clear that, although all the properties of that organ had indeed been removed from the presence of your ancestors by these Most Sacred Individuals, nevertheless a certain cosmic result flowing lawfully from these properties, namely, the ’predisposition’ that arises in every more or less independent cosmic presence from the repeated action of any function, had not been foreseen and destroyed.”',
+        plain: 'Flowing lawfully from these properties. Beelzebub uses the word lawfully: the result was not an accident but a lawful consequence that the order failed to name.',
+      },
+      {
+        theme: 24,
+        idea: 'And the mechanism named: “namely, the predisposition that arises in every more or less independent cosmic presence from the repeated action of any function.”',
+        plain: 'In every more or less independent cosmic presence, from the repeated action of ANY function. Beelzebub states the law generally, which is what makes the oversight comprehensible rather than stupid.',
+      },
+      {
+        theme: 24,
+        idea: 'And the consequence: “And so it turned out that as this predisposition passed by heredity to succeeding generations, the consequences of many of the properties of the organ kundabuffer began gradually to be crystallized in their presence.”',
+        plain: 'Gradually, and by heredity. The organ was removed; its consequences were inherited. Beelzebub separates the two completely, and the separation is the subject of the whole book.',
+      },
+      {
+        theme: 25,
+        idea: 'The second sending: “As soon as this lamentable factor in the presence of the three-brained beings breeding on the planet Earth was ascertained, a corresponding Sacred Individual was sent here, with the all-gracious sanction of our Common Father.”',
+        plain: 'As soon as … was ascertained. The response is prompt once the factor is known, and the sanction is described as all-gracious.',
+      },
+      {
+        theme: 25,
+        idea: 'And the qualification required: “so that, having been coated with a presence like your own and having perfected himself by Objective Reason in the conditions already established on Earth, he might indicate the way and show you how to uproot from your presence the already crystallized consequences.”',
+        plain: 'Coated with a presence like your own AND perfected by Objective Reason in the conditions already established. Both halves are required, and Beelzebub quotes them in that order.',
+      },
+      {
+        theme: 25,
+        idea: 'And the second object of the task: “as well as your inherited predisposition to new crystallizations.”',
+        plain: 'The task had two objects: the consequences already crystallized, and the predisposition to new ones. Beelzebub lists both, and only the first is ever addressed in what follows.',
+      },
+      {
+        theme: 26,
+        idea: 'What the guidance produced: “many of them did indeed free themselves completely from the consequences of the properties of the organ kundabuffer.”',
+        plain: 'Many, and completely. Many freed themselves, and completely. Beelzebub does not claim universal success and does not downgrade the partial success — many, completely, is the exact claim.',
+      },
+      {
+        theme: 26,
+        idea: 'And the two results named: “and thereby acquired being for themselves personally or became normal sources for the arising of a normal presence in future beings like themselves.”',
+        plain: 'Acquired being, or became normal sources for the arising of a normal presence. The second is the larger claim: some beings did not merely improve themselves but became conditions for others.',
+      },
+      {
+        theme: 26,
+        idea: 'Note the tense. Beelzebub says during the period when the Messenger was personally guiding — the success is bounded by his presence, and the chapter is careful not to suggest the work outlasted him.',
+        plain: 'The bound is stated before the failure is described, so the reader cannot mistake the failure for a failure of the method.',
+      },
+      {
+        theme: 27,
+        idea: 'The cause of the early death: “But even before this Sacred Individual’s appearance here, owing to the many abnormal conditions of ordinary existence created by you, the duration of your existence had become unnaturally short.”',
+        plain: 'Created by you. Beelzebub puts the responsibility on the beings in the middle of a sentence praising the Messenger, and the pronoun is direct.',
+      },
+      {
+        theme: 27,
+        idea: 'And the consequence for the task: “and consequently the process of the sacred rascooarno had to occur very early to this Sacred Individual also—that is to say, he too, like yourselves, had to die prematurely, without having time to accomplish the task assigned to him.”',
+        plain: 'He too, like yourselves. Beelzebub places the Messenger inside the same condition as the beings he came to help, and the phrase without having time is the chapter’s quietest sentence.',
+      },
+      {
+        theme: 27,
+        idea: 'And what happened after: “After his death, everything gradually became as it had been before, partly due to the same abnormal conditions of ordinary being-existence and partly to that maleficent property in your psyche called wiseacring.”',
+        plain: 'Partly … and partly. Beelzebub gives two causes and does not weight them, which leaves the reader to notice that one of them is permanent and the other is not.',
+      },
+      {
+        theme: 28,
+        idea: 'The speed of the corruption: “Thanks to this property in your psyche the beings here, even of the second generation after the contemporaries of this Sacred Individual sent from Above, gradually began to change everything he had explained and indicated.”',
+        plain: 'Even of the second generation the teaching was already changed. Beelzebub gives the number because the number is the evidence: it did not survive its first witnesses’ children.',
+      },
+      {
+        theme: 28,
+        idea: 'And the endpoint: “until ultimately the whole of his teaching was completely destroyed.”',
+        plain: 'Completely destroyed. Beelzebub does not say distorted or corrupted at this point; he uses the strongest verb available, and then qualifies it two themes later.',
+      },
+      {
+        theme: 28,
+        idea: 'And the repetition: “Again and again the same action was taken by the Most High Common-Cosmic Final Results—and each time with the same fruitless outcome.”',
+        plain: 'Again and again, and the same fruitless outcome. Beelzebub reports a pattern rather than an incident, and the dash before each time is in the source.',
+      },
+      {
+        theme: 29,
+        idea: 'The present situation: “And now, in this present period of the flow of time, when the abnormal existence of the three-brained beings of the Earth, particularly of those on that part of its surface called Pearl-land, is becoming a serious hindrance to the normal harmonious existence of the whole of this solar system.”',
+        plain: 'A serious hindrance to the whole solar system. Beelzebub scales the problem up before he scales the response down, and the two moves are in the same sentence.',
+      },
+      {
+        theme: 29,
+        idea: 'And the response: “my essence is manifested among you from Above in order that here on the spot, together with your own essences and in the already established conditions, it may look for some way.”',
+        plain: 'Look for some way. Not prescribe, not command — look for. Beelzebub quotes the modest verb and leaves it there.',
+      },
+      {
+        theme: 29,
+        idea: 'And the phrase at the end of the address: “those consequences still existing in you owing to the lack of foresight on the part of certain Most Saintly Cosmic Final Results.”',
+        plain: 'Lack of foresight, attributed to Most Saintly Cosmic Final Results. The beings are told, in their own teacher’s words, that the omission was someone’s failure — and Beelzebub lets the sentence stand.',
+      },
+      {
+        theme: 30,
+        idea: 'The method: “by means of various talks with them, Saint Buddha first clarified for himself and then explained to the others how the process of their existence should be conducted.”',
+        plain: 'First clarified for himself and then explained. The order is stated, and it puts the teacher’s own understanding before the transmission.',
+      },
+      {
+        theme: 30,
+        idea: 'And the content: “and in what order their positive part should consciously guide the manifestations of their unconscious parts.”',
+        plain: 'In what order, and consciously guide. The teaching is about the relation between two parts of a being, and the word order tells the reader that sequence matters.',
+      },
+      {
+        theme: 30,
+        idea: 'And the aim: “so that the crystallized consequences of the properties of the organ kundabuffer, and also the inherited predisposition to them, might gradually disappear from their common presence.”',
+        plain: 'Gradually disappear. The aim is stated as a disappearance rather than a destruction, and Beelzebub quotes both objects of the task named two themes earlier.',
+      },
+      {
+        theme: 30,
+        idea: 'And Beelzebub’s confirmation: “as my detailed research made clear to me, during the period when the inner psyche of the beings on that part of the surface of the Earth was guided by this genuine Messenger from Above, Saint Buddha, those consequences so maleficent for them once more began to disappear from the presences of many of them.”',
+        plain: 'Once more. Beelzebub says the consequences began to disappear again, which implies they had disappeared before — and the word once more is his.',
+      },
+      {
+        theme: 31,
+        idea: 'The reversal, introduced with a double attribution: “But to the sorrow of every Individual with Pure Reason of any gradation whatever and to the misfortune of the three-brained beings of all succeeding generations who arise on that planet.”',
+        plain: 'Every Individual with Pure Reason of any gradation whatever. Beelzebub widens the sorrow to every gradation of Reason before narrowing it to one planet’s succeeding generations.',
+      },
+      {
+        theme: 31,
+        idea: 'And the cause: “the first descendants of the contemporaries of this genuine Messenger from Above, Saint Buddha, fell victim to that evil property of their psyche, namely wiseacring.”',
+        plain: 'Fell victim. Beelzebub uses the language of victimhood for the wiseacring, which is unusual in him — the property is treated as something that happens to beings rather than something they choose.',
+      },
+      {
+        theme: 31,
+        idea: 'And the escalation: “and this time to superwiseacre so thoroughly that all that reached the beings of the third and fourth generations who arise on that planet was what our honorable Mullah Nasr Eddin defines by the words: Only information about its specific smell.”',
+        plain: 'This time — worse than before. And the residue that reached the third and fourth generations is information about a smell. Beelzebub cites Mullah Nasr Eddin as the definer, not as the source of the judgement.',
+      },
+      {
+        theme: 32,
+        idea: 'The standard Beelzebub sets: “Little by little they so completely changed these indications and counsels of his that should their saintly author reappear there and for some reason or other wish to learn about them, he would never even suspect that he himself had given these indications and counsels.”',
+        plain: 'The test is whether the author would recognize his own counsels if he saw them. Beelzebub defines complete distortion as the point at which the originator would not identify his own teaching.',
+      },
+      {
+        theme: 32,
+        idea: 'And Beelzebub’s own feeling: “Here I cannot refrain from expressing my essence-grief at that strange practice of your favorites, which in the course of many of their centuries has gradually become, as it were, lawful in the process of their ordinary existence.”',
+        plain: 'Essence-grief, and cannot refrain. This is one of the very few places in the book where Beelzebub names his own feeling, and the word lawful marks how long the practice has gone on.',
+      },
+      {
+        theme: 32,
+        idea: 'Note what the practice distorted: “all the true indications and exact counsels of Saint Buddha, and thus created yet another factor for the dilution of their psyche.”',
+        plain: 'Yet another factor for the dilution. Beelzebub counts the distortions as they accumulate, and the word yet another implies a list he has already been keeping.',
+      },
+      {
+        theme: 33,
+        idea: 'The rule: “The chief characteristic of this long-standing habit is that a small, sometimes quite trifling cause is enough to change for the worse or even completely destroy any good outer or inner tempo of ordinary existence.”',
+        plain: 'A small, sometimes quite trifling cause is enough. Beelzebub states the habit as a rule with a threshold, and the threshold is the finding.',
+      },
+      {
+        theme: 33,
+        idea: 'And the qualification on the word good: “good, that is, in the objective sense of the word.” Beelzebub defines his own adjective before anyone can misread it.',
+        plain: 'In the objective sense. The qualifier appears throughout the book and here it protects the sentence from being read as a conventional moral judgement.',
+      },
+      {
+        theme: 33,
+        idea: 'And the promise about the details: “Certain details of the arising of the trivial cause that led to the distortion of the true explanations and indications of this genuine Messenger from Above, Saint Buddha, may provide you with excellent material for a better sensing and understanding of the strangeness of the psyche of those three-brained beings.”',
+        plain: 'The trivial cause is worth the space, Beelzebub says, because it teaches what the psyche is. The material is the point, not the anecdote.',
+      },
+      {
+        theme: 33,
+        idea: 'And the commitment: “And so I shall speak of this at length and explain the exact sequence in which this peculiar practice arose and was manifested there, bringing about a certain sad misunderstanding, particularly in evidence today.”',
+        plain: 'At length, and the exact sequence. Beelzebub promises both a length and an order, and delivers the order in the next themes.',
+      },
+      {
+        theme: 34,
+        idea: 'When the misunderstanding was cleared up: “I must tell you that I cleared up this misunderstanding long after the period to which my present tale refers, namely, during my sixth descent there.”',
+        plain: 'Long after, and during the sixth descent. Beelzebub dates the clarification to a later journey, which is why the chapter can report the true version at all.',
+      },
+      {
+        theme: 34,
+        idea: 'And the reason it became necessary: “when it became necessary, in connection with a question concerning the saintly Ashiata Shiemash, about whom I shall soon tell you, to investigate a certain fact about the activities of that genuine Messenger from Above, Saint Buddha.”',
+        plain: 'In connection with a question about Ashiata Shiemash. One Messenger’s biography produced evidence about another’s, and Beelzebub says the connection was investigative rather than thematic.',
+      },
+      {
+        theme: 34,
+        idea: 'And the finding, which is the turn of the chapter: “As it turned out, the source of the lamentable misunderstanding was, unfortunately, certain authentic words spoken by Saint Buddha himself.”',
+        plain: 'Unfortunately. The word carries Beelzebub’s whole position: the corruption was not a fabrication by later beings but a misreading of something genuine.',
+      },
+      {
+        theme: 34,
+        idea: 'The setting: “One day while instructing some of his closest initiates, Saint Buddha spoke in very precise terms about a means for the possible destruction in their nature of the consequences of the properties of the organ kundabuffer, transmitted to them by heredity.”',
+        plain: 'In very precise terms, and to his closest initiates. Beelzebub establishes that the words were precise and the audience small, which is what makes the later diffusion so consequential.',
+      },
+      {
+        theme: 34,
+        idea: 'The words themselves: “One of the best means of rendering ineffective the predisposition in your nature to crystallize the consequences of the properties of the organ kundabuffer is intentional suffering; and the greatest intentional suffering can be obtained in our presences by compelling ourselves to endure the displeasing manifestations of others toward ourselves.”',
+        plain: 'In our presences — that is, among beings like themselves. The clause is in the original, and the whole subsequent history of the teaching turns on it being dropped.',
+      },
+      {
+        theme: 34,
+        idea: 'And how the words travelled: “This explanation of Saint Buddha, along with other definite indications of his, were circulated among the ordinary beings there through his closest initiates; and after he had undergone the process of the sacred rascooarno, it began to pass from generation to generation.”',
+        plain: 'Through his closest initiates, then from generation to generation. Beelzebub traces the transmission chain explicitly, because the chain is where the loss occurred.',
+      },
+      {
+        theme: 35,
+        idea: 'The error: “the beings of the second and third generations after Saint Buddha began to wiseacre and superwiseacre about this counsel of his. As a result, the very definite notion became fixed in their presence and also passed from generation to generation that this endurance could be produced only in solitude.”',
+        plain: 'A very definite notion, and fixed. The notion that endurance requires solitude became definite. Beelzebub does not describe a vague misunderstanding; the error became fixed and hereditary, which is why it survived for centuries.',
+      },
+      {
+        theme: 35,
+        idea: 'And the failure Beelzebub names: “Here the strangeness of the psyche of your favorites showed itself, as it still does today, in their failure to grasp the obvious fact—obvious, that is, to any more or less sane Reason.”',
+        plain: 'As it still does today. Beelzebub refuses to treat the error as historical, and the standard he invokes is a more or less sane Reason rather than a scripture.',
+      },
+      {
+        theme: 35,
+        idea: 'And the fact they missed: “that in advising them to practice that kind of endurance, the divine teacher, Saint Buddha, meant of course that they should do so while continuing to exist among beings like themselves.”',
+        plain: 'Meant of course. Beelzebub uses the phrase to mark how little inference was required — the words in our presences were already there, and the inference was one step.',
+      },
+      {
+        theme: 36,
+        idea: 'What the endurance was for: “by frequently producing this sacred being-actualization toward the displeasing manifestations of others, there might be evoked in them what are called trentroodianos or, as they would say, the chemico-physical results.”',
+        plain: 'Trentroodianos, glossed as chemico-physical results. Beelzebub gives the technical term and the ordinary one, and the mechanism is stated in material language rather than moral language.',
+      },
+      {
+        theme: 36,
+        idea: 'And what those results engender: “those being-data necessary for the arising of one of the three holy forces of the sacred being-Triamazikamno.”',
+        plain: 'One of the three holy forces. Beelzebub does not say which, and the next card does — the precision is deliberate rather than omitted.',
+      },
+      {
+        theme: 36,
+        idea: 'And the direction of the force: “And in beings, this holy force always becomes affirming toward all the denying properties already present in them.”',
+        plain: 'Always becomes affirming toward all the denying properties already present. The force does not remove the denying properties; it turns affirming toward them, which is a different operation.',
+      },
+      {
+        theme: 36,
+        idea: 'The consequence: “And so, for the sake of this famous suffering of theirs, many of the three-centered beings of that planet, either singly or in groups—that is, with others who thought as they did—began to withdraw from the society of their fellow beings.”',
+        plain: 'Singly or in groups. Beelzebub gives both forms of withdrawal, and the groups are defined by agreement rather than by institution.',
+      },
+      {
+        theme: 36,
+        idea: 'And the institution: “They even founded special colonies for this purpose where, although existing together, they nevertheless arranged everything so as to produce this endurance of theirs in solitude.”',
+        plain: 'Although existing together … in solitude. Beelzebub quotes the contradiction exactly, because the contradiction is the result of the misreading.',
+      },
+      {
+        theme: 36,
+        idea: 'And the name it produced: “It was then that their famous monasteries first came into existence, which continue down to the present day.”',
+        plain: 'First came into existence, and continue down to the present day. An institution founded on a dropped clause outlived the teaching that produced it.',
+      },
+      {
+        theme: 37,
+        idea: 'And the purpose the beings assigned: “and where certain of your favorites go, as they say, to save their souls.”',
+        plain: 'As they say. Beelzebub reports the stated purpose in the beings’ own words and attaches no gloss, which is more damning than any commentary would be.',
+      },
+      {
+        theme: 37,
+        idea: 'The situation when Beelzebub arrived: “when I first visited Pearl-land, most of the three-brained beings were, as I said before, followers of the religion based upon the supposedly exact counsels and indications of Saint Buddha.”',
+        plain: 'Supposedly exact. The word supposedly is Beelzebub’s and it does all the work: the counsels were exact when given and are not exact as transmitted.',
+      },
+      {
+        theme: 37,
+        idea: 'And the quality of the belief: “and their faith in this religion was unshakable.”',
+        plain: 'Unshakable. Beelzebub records the strength of the faith as a fact, and the reader is left to connect it to the fact that the faith is about a teaching nobody can trace back.',
+      },
+      {
+        theme: 38,
+        idea: 'Beelzebub’s first position: “At the outset of my study of the doctrinal subtleties of that religion, I was still uncertain just how to make use of it to attain my aim.”',
+        plain: 'Still uncertain. Beelzebub admits a period of uncertainty rather than presenting himself as knowing from the start, and the admission is in the middle of a sentence about study.',
+      },
+      {
+        theme: 38,
+        idea: 'And the turning point: “But when in the course of my investigations I happened to clarify for myself a particular notion shared by all the followers of that religion, which again was based upon a misunderstanding of certain words actually uttered by Saint Buddha.”',
+        plain: 'Again. Beelzebub marks the second misunderstanding of the same kind, and the phrase actually uttered is his emphasis — the words are genuine, the reading is not.',
+      },
+      {
+        theme: 38,
+        idea: 'And the decision: “I at once decided how to act through this peculiar havatviernoni, or religion, of theirs.”',
+        plain: 'At once, and through their religion. The method is the same one he announced at the beginning of the chapter; what changed is that he now had a lever.',
+      },
+      {
+        theme: 39,
+        idea: 'The teaching as actually given, first part: “Each of the three-centered beings existing on the various planets of our Great Universe, and of course on the Earth also, must in reality be nothing other than a particle of that Most Great Greatness which is the All-Embracing of all that exists.”',
+        plain: 'Nothing other than a particle. Beelzebub quotes the statement in full, and the emphasis is on particle rather than on part — a unit with a boundary.',
+      },
+      {
+        theme: 39,
+        idea: 'And the location of the foundation: “and the foundation of this Most Great Greatness is there Above, the better to embrace the essence of everything existing.”',
+        plain: 'There Above, and the reason is functional: the better to embrace. Beelzebub quotes the purpose clause exactly.',
+      },
+      {
+        theme: 39,
+        idea: 'The emanation and the coating: “This Most Great Foundation of the All-Embracing of everything existing constantly emanates throughout the whole of the Universe, and on the planets it coats from its particles certain three-centered beings.”',
+        plain: 'Constantly emanates, and coats from its particles. The verb is the same coating verb the book uses for the higher being-bodies, and Beelzebub does not distinguish them here.',
+      },
+      {
+        theme: 39,
+        idea: 'And the condition: “who have attained in their common presence the capacity to have their own functioning of the two fundamental cosmic laws of the sacred Heptaparaparshinokh and the sacred Triamazikamno.”',
+        plain: 'Their OWN functioning of both laws. Beelzebub quotes the condition exactly, and the two laws are named — which makes the next card’s omission measurable.',
+      },
+      {
+        theme: 39,
+        idea: 'And the result: “so that these particles form a definite unit, in which alone divine Objective Reason has the possibility of becoming concentrated and fixed.”',
+        plain: 'In which alone. Beelzebub keeps the word alone, because the unit is the precondition and not merely the container.',
+      },
+      {
+        theme: 39,
+        idea: 'And the purpose of the whole design: “so that when these particles of the Great All-Embracing return, now spiritualized by divine Reason, and reblend with the Prime Source of the All-Embracing, they should compose that Whole.”',
+        plain: 'Return, reblend, compose. Three verbs in the direction of the process, and Beelzebub keeps the sequence the teaching gave rather than restating it in his own order.',
+      },
+      {
+        theme: 40,
+        idea: 'And the address to the beings themselves: “You, three-centered beings of the planet Earth, endowed with the possibility of acquiring your own functioning of both fundamental sacred laws, have also the full possibility of coating in yourselves this most sacred particle.”',
+        plain: 'The full possibility. Beelzebub quotes the claim at its strongest, and the endowed with marks the possibility as given rather than earned.',
+      },
+      {
+        theme: 40,
+        idea: 'And the name given to the result: “And this Great All-Embracing of all things embraced is called Holy Prana.”',
+        plain: 'The name is given in the same breath as the teaching. Beelzebub sets it apart as its own line, because the name is the element later generations turned into a noun.',
+      },
+      {
+        theme: 40,
+        idea: 'What the contemporaries did: “This precise explanation of Saint Buddha was well understood by his contemporaries, and many of them began to strive with eagerness to absorb and to coat in their presences the particles of this Most Great Greatness.”',
+        plain: 'Well understood, and many. Beelzebub says the explanation was understood by its audience, which is a strong claim about the original transmission.',
+      },
+      {
+        theme: 40,
+        idea: 'And the aim they took: “and afterward by this means to make manifest divine Objective Reason.”',
+        plain: 'By this means. The sequence is coating, then making Reason manifest — and the omission that follows is the deletion of the first step.',
+      },
+      {
+        theme: 40,
+        idea: 'The first sentence of the teaching: “Each of the three-centered beings existing on the various planets of our Great Universe, and of course on the Earth also, must in reality be nothing other than a particle of that Most Great Greatness which is the All-Embracing of all that exists.”',
+        plain: 'Nothing other than a particle. Beelzebub quotes the statement in full, and the emphasis falls on particle rather than on part — a unit with a boundary.',
+      },
+      {
+        theme: 41,
+        idea: 'Beelzebub’s verdict on the version: “although Saint Buddha had supposedly said that a being already has within himself at his arising a particle of the Most Great Greatness, my detailed investigations quite clearly showed me that he could never possibly have said that.”',
+        plain: 'Could never possibly have said that. Beelzebub states the impossibility in the strongest form available to him, and grounds it in detailed investigations rather than in authority.',
+      },
+      {
+        theme: 41,
+        idea: 'And the evidence, which is exact rather than general: “as my investigations quite definitely showed, when he happened on one occasion to be with his devoted disciples in the locality of Senkoo-ori, what he actually said was as follows.”',
+        plain: 'In the locality of Senkoo-ori. Beelzebub supplies a place, an audience, and a quoted version — the apparatus of evidence, not of assertion.',
+      },
+      {
+        theme: 41,
+        idea: 'The version actually given: “If this most sacred Prana is crystallized in you, with the conscious or unconscious participation of your I, you must without fail bring the perfecting of the individual Reason of this totality of most sacred atoms to the required gradation.”',
+        plain: 'If this most sacred Prana IS crystallized in you. The original is conditional and the later version is declarative, and Beelzebub has now placed the two sentences side by side.',
+      },
+      {
+        theme: 41,
+        idea: 'And the warning attached to it: “otherwise this most holy coating, changing from one exterior coating to another, will suffer and languish eternally.”',
+        plain: 'Will suffer and languish eternally. Beelzebub quotes the threat in full, because the threat is what the declarative version deleted.',
+      },
+      {
+        theme: 42,
+        idea: 'The second witness: “Here it is interesting to recall that the beings of that planet were given the same warning by another Sacred Individual, also a genuine Messenger from Above, Saint Kirmininasha.”',
+        plain: 'The SAME warning. Beelzebub introduces a second Messenger because the first warning was independently confirmed, and he marks that Individual as genuine.',
+      },
+      {
+        theme: 42,
+        idea: 'And the words: “Blessed is he that hath a soul, blessed also is he that hath none, but grief and sorrow are the lot of him who hath in himself only its conception.”',
+        plain: 'Only its conception. Beelzebub quotes the beatitude exactly and does not gloss it, having already given his readers the apparatus to read it.',
+      },
+      {
+        theme: 42,
+        idea: 'Note the structure of the three clauses: having a soul is blessed, having none is blessed, and having only the CONCEPTION is the lot of grief. The intermediate case is the worst, and it is the case the beings had made for themselves.',
+        plain: 'The middle case is the worst case. Beelzebub lets the quotation make the argument, having said he would not gloss it.',
+      },
+      {
+        theme: 43,
+        idea: 'Beelzebub’s decision: “Here in Pearl-land, just as in the city of Gob, I first invented an addition to their religious teaching, and then began to spread this invention of mine by every possible means.”',
+        plain: 'Invented, and by every possible means. Beelzebub names his own action as invention, and the reference back to the city of Gob shows the method is his standard one.',
+      },
+      {
+        theme: 43,
+        idea: 'And the invention’s content, first half: “I spread the idea that the most sacred Prana, of which our divine teacher Saint Buddha had spoken, is already present not only in us men but in all beings that arise and exist on our planet Earth.”',
+        plain: 'Not only in us men. Beelzebub widens the claim, and the widening is what makes the invention look like a development of the teaching rather than a departure from it.',
+      },
+      {
+        theme: 43,
+        idea: 'And its second half: “I said that a particle of that Most Great All-Embracing, the most sacred Prana, settles from the moment of its arising in every form of being on every scale.”',
+        plain: 'On every scale, from the moment of its arising. Both conditions the original had removed are restored by Beelzebub — but in the opposite direction.',
+      },
+      {
+        theme: 43,
+        idea: 'And the enumeration: “whether breeding on the surface of the planet, in its waters, or in the atmosphere.”',
+        plain: 'Surface, waters, atmosphere. Beelzebub gives the three habitats in order, and the enumeration is what makes the invention practical rather than merely philosophical.',
+      },
+      {
+        theme: 43,
+        idea: 'And Beelzebub’s own unease: “I regret to have to say here, my boy, that more than once I was constrained to emphasize that these words came from the lips of Saint Buddha himself.”',
+        plain: 'Constrained, and regret. Beelzebub admits that the attribution to the Messenger was forced on him and that he resents the necessity — the most candid sentence he allows himself about his own method.',
+      },
+      {
+        theme: 44,
+        idea: 'The first converts: “Several beings of that country with whom I had established friendly relations, and who were the first I persuaded to accept my invention, believed in it immediately without question.”',
+        plain: 'Immediately without question. Beelzebub does not soften the fact that the invention was believed without examination, and he had established the relationships first.',
+      },
+      {
+        theme: 44,
+        idea: 'And what they did with it: “and from then on very effectively helped me—unconsciously of course—to spread this invention of mine.”',
+        plain: 'Unconsciously of course. Beelzebub marks the assistance as unconscious, which is the same distinction he applies to every being he enlists.',
+      },
+      {
+        theme: 44,
+        idea: 'And the result: “Here, too, my friends went about, zealously and passionately proving to their fellows that this was just so and could not possibly be otherwise.”',
+        plain: 'Proving that this was just so and could not possibly be otherwise. Beelzebub quotes the certainty of the converts, and the phrasing is identical to the certainty of the beings he is criticizing.',
+      },
+      {
+        theme: 44,
+        idea: 'And the speed: “In short, my second invention brought about the desired results in Pearl-land more rapidly than I could have expected.”',
+        plain: 'More rapidly than I could have expected. Beelzebub reports the success honestly and without approval, and the word invention is his own.',
+      },
+      {
+        theme: 45,
+        idea: 'The result he wanted: “Owing simply to my invention, your favorites so changed their essence-relations with beings of other forms that they not only ceased to destroy their existence for their famous sacrificial offerings.”',
+        plain: 'Owing simply to my invention. Beelzebub takes full credit for a change in behaviour, and the word simply refers to the mechanism rather than to its ease.',
+      },
+      {
+        theme: 45,
+        idea: 'And the further result: “but even began very sincerely, with the whole of their being, to regard them as beings like themselves.”',
+        plain: 'Very sincerely, with the whole of their being. Beelzebub acknowledges the sincerity of the change, and the sincerity is what makes the next development possible rather than absurd.',
+      },
+      {
+        theme: 45,
+        idea: 'And the turn: “If only they had stopped at this point, all would have been well.” Beelzebub uses the conditional to mark the one place where the story could have ended without comedy.',
+        plain: 'If only they had stopped. Beelzebub identifies the point at which the change was sufficient, and the reader already knows it was not reached.',
+      },
+      {
+        theme: 45,
+        idea: 'And the reason it did not: “but here, just as in the country of Maralpleicie, they soon fell into their habit of wiseacring and began to manifest many comical aspects of their havatviernoni.”',
+        plain: 'Just as in the country of Maralpleicie. Beelzebub cross-references another country, and the repetition of the habit is presented as a property of the species.',
+      },
+      {
+        theme: 46,
+        idea: 'And the measure of time: “For instance, within a few of their months after I began spreading my invention, at almost every step you could see, when strolling down the street in the city of Kaiamon, beings walking on what are called stilts.”',
+        plain: 'Within a few of their months. The interval between the invention and the absurdity is measured in the beings’ months, and the measurement is the argument.',
+      },
+      {
+        theme: 46,
+        idea: 'The first manifestation, and the stated reason: “And they walked on stilts so as not to risk crushing some insect or other, a little being just like themselves, as they now believed.”',
+        plain: 'Just like themselves, as they now believed. Beelzebub attributes the belief to the invention in the same sentence as the behaviour it produced.',
+      },
+      {
+        theme: 46,
+        idea: 'And the second: “Many were afraid to drink water that had not been freshly drawn from a spring or stream, fearing that tiny beings might have fallen into it and that without seeing them they would unwittingly swallow these poor little creatures like themselves.”',
+        plain: 'Unwittingly swallow. The precaution is aimed at an unintended act, and Beelzebub lets the description stand as evidence of a logic followed to its end.',
+      },
+      {
+        theme: 46,
+        idea: 'And the third: “Many took the precaution of wearing what are called veils lest the poor little beings existing in the air should accidentally enter their mouths or noses.”',
+        plain: 'Existing in the air. Beelzebub keeps the beings’ own category of air-beings, and the enumeration of three precautions is enough to establish the pattern.',
+      },
+      {
+        theme: 46,
+        idea: 'And the summary: “And so on and so forth.” Beelzebub stops enumerating at the third example, and the phrase is his.',
+        plain: 'And so on and so forth. Beelzebub does not need more examples, and the flatness of the phrase is itself the commentary.',
+      },
+      {
+        theme: 47,
+        idea: 'The institutions: “From that time on, in the city of Kaiamon and its outskirts, and throughout Pearl-land, societies began to spring up whose aim was to protect defenseless beings of various forms.”',
+        plain: 'Defenseless beings of various forms. Beelzebub reports the aim as the beings stated it, and the societies are presented as a development of the invention rather than a survival of the old teaching.',
+      },
+      {
+        theme: 47,
+        idea: 'And their reach: “both those existing among them and those they called wild.”',
+        plain: 'And those they called wild. The category includes beings nobody had met, which is why the invention could be applied without limit.',
+      },
+      {
+        theme: 47,
+        idea: 'And the rules: “In all these societies there were rules prohibiting not only the destruction of these beings for sacrificial offerings, but also the use of their planetary bodies for first being-food.”',
+        plain: 'First being-food. Beelzebub extends the prohibition from sacrifice to ordinary diet, which is the practical content of the whole invention.',
+      },
+      {
+        theme: 48,
+        idea: 'Beelzebub’s judgement, and the interjection that precedes it: “Eh-h-h-h-hkh . . . my boy!” The sound comes before the verdict, and Beelzebub allows himself the sound.',
+        plain: 'Eh-h-h-h-hkh. Beelzebub interrupts his own narrative with an exhalation addressed to Hassein, and it is one of the most human sounds in the book.',
+      },
+      {
+        theme: 48,
+        idea: 'And the verdict: “Owning to the strangeness of their psyche, the intentional suffering and conscious labor specially actualized for them by that Sacred Individual, Saint Buddha, who had been coated with a planetary presence like their own, have ever since hovered in vain over this planet.”',
+        plain: 'Hovered in vain. Beelzebub says the intentional suffering produced no result at all over the whole period, and the verb is the exact one: not wasted, but hovering.',
+      },
+      {
+        theme: 48,
+        idea: 'And the qualification: “without producing any of the real results that could have been lawfully expected.”',
+        plain: 'Could have been lawfully expected. The expectation was legitimate; what failed was the beings. Beelzebub uses lawfully for the second time in the chapter, and it always carries weight.',
+      },
+      {
+        theme: 49,
+        idea: 'What was produced instead: “but they have engendered only all kinds of pseudo teachings, like those existing there today bearing the names of occultism, theosophy, spiritualism, psychoanalysis, and so on.”',
+        plain: 'The names are given as the ones existing there today, and Beelzebub closes the list with and so on rather than completing it.',
+      },
+      {
+        theme: 49,
+        idea: 'And what those teachings are for: “which, now as before, are simply means for obscuring their psyche, already obscured enough without this.”',
+        plain: 'Already obscured enough without this. Beelzebub states the function plainly, and the phrase already obscured enough is his verdict on the whole history.',
+      },
+      {
+        theme: 50,
+        idea: 'The extent of the loss: “Needless to say, of the truths indicated by Saint Buddha himself absolutely nothing has survived and reached the beings of the present time.”',
+        plain: 'Absolutely nothing. Beelzebub states the loss in absolute terms, and the needless to say marks that the statement requires no argument.',
+      },
+      {
+        theme: 50,
+        idea: 'And the exception, which is the next theme’s subject: “Half of one of the words he used did, however, manage to reach the contemporary beings of that unparalleled planet.”',
+        plain: 'Half of one of the words. Beelzebub introduces the exception as a piece of trivia that turns out to be evidence, and the word unparalleled is applied to the planet rather than to the word.',
+      },
+      {
+        theme: 51,
+        idea: 'What Buddha had explained: “Among other things, Saint Buddha explained to the beings of Pearl-land how, and in what part of the bodies of their ancestors, the famous organ kundabuffer had been implanted.”',
+        plain: 'How, and in what part. Two questions, and Beelzebub gives the answer to both in the following themes.',
+      },
+      {
+        theme: 51,
+        idea: 'And the agent: “He told them that the Angel Looisos had by a special means made this organ grow at the lower extremity of that brain.”',
+        plain: 'The Angel Looisos, and by a special means. Beelzebub names the agent without describing the method, and keeps the vagueness of the original.',
+      },
+      {
+        theme: 51,
+        idea: 'And the location: “that Nature had placed in their ancestors as well as in them, along the back, in what is called the spinal column.”',
+        plain: 'In what is called the spinal column. Beelzebub gives the ordinary name after the description, and the phrase as well as in them marks the organ’s presence in both generations.',
+      },
+      {
+        theme: 52,
+        idea: 'What remained after the properties were removed: “Saint Buddha added, as I also made clear, that, although the properties of this organ had been entirely destroyed in their ancestors, its material formation had remained.”',
+        plain: 'The properties gone, the material formation left. Beelzebub restates the distinction in the terms the chapter has been using, and the cross-reference to himself is brief.',
+      },
+      {
+        theme: 52,
+        idea: 'And the transmission: “at the lower extremity of this brain and having been transmitted from generation to generation had also reached them.”',
+        plain: 'Transmitted from generation to generation. The formation is hereditary in the same way the predisposition is, and Beelzebub gives both mechanisms the same description.',
+      },
+      {
+        theme: 52,
+        idea: 'And the condition attached: “But this material formation,” he said, “now has no significance whatsoever and can be completely destroyed in the course of time, if your being-existence proceeds as is becoming to three-centered beings.”',
+        plain: 'In the course of time, and if. Beelzebub quotes both the timescale and the condition, and the two are why the beings changed both.',
+      },
+      {
+        theme: 53,
+        idea: 'The first change, and Beelzebub marks it as usual: “However, when they began wiseacring and inventing all sorts of forms of their famous suffering, they also played one of their usual tricks with the name of this organ.”',
+        plain: 'One of their usual tricks. Beelzebub presents the renaming as part of a repertory rather than as an isolated act.',
+      },
+      {
+        theme: 53,
+        idea: 'The coincidence they exploited: “To begin with, as the root of the second half of this name happened to coincide with a word that in the language of that time meant reflection.”',
+        plain: 'The root happened to coincide with a word meaning reflection. Beelzebub states the coincidence and nothing more, and the coincidence is the whole mechanism.',
+      },
+      {
+        theme: 53,
+        idea: 'And the reasoning: “and as they had thought up a means for destroying this material formation rapidly—and not in the course of time, as Saint Buddha had advised them—they also wiseacred about this word with their bob-tailed Reason.”',
+        plain: 'Rapidly, and not in the course of time. Beelzebub names the alteration precisely: the timescale was shortened because the beings had found a faster method.',
+      },
+      {
+        theme: 53,
+        idea: 'And the conclusion they reached: “Of course when this organ was in action, its name must have contained the root of the word for reflection, but since we are destroying even its material basis the name should now end with a word whose root means former.”',
+        plain: 'The name should now end with. Beelzebub reproduces the reasoning as a piece of philology, and the bob-tailed Reason is presented as competent at exactly this kind of thing.',
+      },
+      {
+        theme: 53,
+        idea: 'And the result: “And as the word for former in their language was then pronounced lina, they changed the second half of this name, and instead of kundabuffer, they obtained the word kundalina.”',
+        plain: 'Then pronounced lina. Beelzebub gives the contemporary pronunciation, which is why the substitution worked and why it survives.',
+      },
+      {
+        theme: 54,
+        idea: 'The survival: “Thus it was that half of the word kundabuffer survived and, passing down from generation to generation, finally reached your contemporary favorites.”',
+        plain: 'Half of the word. Beelzebub states the mechanism of survival exactly: a name persists after the thing it names has been removed.',
+      },
+      {
+        theme: 54,
+        idea: 'And the accompaniment: “accompanied of course by a thousand and one different explanations.”',
+        plain: 'Of course. Beelzebub expects the explanations to outnumber the fact, and the phrase is idiomatic rather than numerical.',
+      },
+      {
+        theme: 54,
+        idea: 'And the modern equivalent: “Even the present-day learned beings have a name made up of abstruse Latin roots for that part of the spinal marrow.”',
+        plain: 'Abstruse Latin roots. Beelzebub reaches forward to contemporary terminology and marks it as learned rather than understood.',
+      },
+      {
+        theme: 54,
+        idea: 'What was built on the half word: “Today the whole of so-called Hindu philosophy is based on this famous kundalina.”',
+        plain: 'So-called, and based on. Beelzebub’s quotation marks around so-called are the only qualification he allows, and the base is a half word.',
+      },
+      {
+        theme: 54,
+        idea: 'And the accretions: “and around the word itself exist thousands of occult sciences, secret and revealed, which explain absolutely nothing.”',
+        plain: 'Secret and revealed, and explain absolutely nothing. Beelzebub gives the two kinds and then the verdict, and the verdict matches the one he gave the pseudo teachings.',
+      },
+      {
+        theme: 55,
+        idea: 'And the exact sciences: “And as for the way in which the significance of that part of the spinal marrow is defined by contemporary terrestrial beings, learned in what are called the exact sciences, that, my dear boy, is a profound mystery.”',
+        plain: 'Learned in what are called the exact sciences. Beelzebub extends the same treatment to the sciences that do not include philosophy, and the address my dear boy marks the shift in tone.',
+      },
+      {
+        theme: 55,
+        idea: 'And the phrase Beelzebub chooses for it: a profound mystery. Not an error, not a loss, and not a secret kept on purpose.',
+        plain: 'Beelzebub withholds the accusation of deception. The definition is not wrong in the way a false teaching is wrong; it is simply unknown to the people who rely on it.',
+      },
+      {
+        theme: 56,
+        idea: 'The verdict expanded: “And it became a mystery because several centuries ago this definition suddenly, without rhyme or reason, entered the favorite mole of the famous Scheherazade.”',
+        plain: 'Entered the favorite mole of the famous Scheherazade. Beelzebub offers a reason for the mystery, and the reason is a fantasy rather than an explanation — which is the joke.',
+      },
+      {
+        theme: 56,
+        idea: 'And the precision of the image: “which that incomparable Arabian fantasist chanced to have on the right side of her adorable navel.”',
+        plain: 'The right side of her adorable navel. Beelzebub gives the exact location, and the specificity is the point: the definition has a place, and it is not in a book.',
+      },
+      {
+        theme: 56,
+        idea: 'And the preservation: “And there this scientific explanation has been preserved intact down to the present day.”',
+        plain: 'Preserved intact. Beelzebub says the explanation has not been distorted — it has simply been kept, unexamined, in a place nobody looks.',
+      },
+      {
+        theme: 57,
+        idea: 'The satisfaction: “When I was quite convinced that I had succeeded so easily in destroying, perhaps for a long time, that terrible practice of sacrificial offerings among the beings of this group.”',
+        plain: 'So easily, and perhaps for a long time. Beelzebub reports both his satisfaction and its limit, and the word perhaps attaches to the duration rather than to the success.',
+      },
+      {
+        theme: 57,
+        idea: 'The decision: “I decided to stay in Pearl-land no longer, but to return to the Sea of Beneficence and rejoin our ship Occasion.”',
+        plain: 'Rejoin our ship Occasion. Beelzebub names the ship for the first time since the journey out, and the destination is the same one he had declined at the start.',
+      },
+      {
+        theme: 57,
+        idea: 'The alternative considered: “We were just ready to leave when the idea suddenly occurred to me not to return to the Sea of Beneficence by the way we had come, but by another route quite unusual for those days.”',
+        plain: 'The idea suddenly occurred. Beelzebub does not present the change of route as planned, and the phrase quite unusual for those days marks the period rather than the route.',
+      },
+      {
+        theme: 57,
+        idea: 'And the chapter’s last word: “That is to say, I decided to return through the region later called Tibet.” Beelzebub names the destination by a name it did not yet have.',
+        plain: 'Later called Tibet. The chapter ends with the same device that began it — a name given afterward — and the reader is left to supply the connection to the rest of the book.',
       },
     ],
   },

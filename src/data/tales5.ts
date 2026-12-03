@@ -11298,60 +11298,1462 @@ export const tales5: Chapter[] = [
     label: 'Chapter 44',
     part: 'Third Book',
     title: 'In the Opinion of Beelzebub, Man’s Understanding of Justice Is for Him in the Objective Sense an Accursed Mirage',
-    gist: 'Beelzebub examines justice: what it really is, why human ideas of justice are a mirage, and why people destroy one another in its name.',
+    gist: 'Beelzebub’s account of the idea of Good and Evil — traced to a single being on Atlantis, to the work he engraved on marble, and to the turmoils it caused on the Holy Planet Purgatory.',
     themes: [
       {
-        title: 'What justice is',
-        summary: 'Objective and impartial, the same for all beings.',
+        title: 'The promise, and the question',
+        summary: 'The tale closes with a question Beelzebub has held back to the last.',
       },
       {
-        title: 'The human version',
-        summary: 'Justice shaped by self-interest, fear and the wish for revenge.',
+        title: 'The basis of all their religions',
+        summary: 'The idea Beelzebub calls the basis of all their religions, and its consequences.',
       },
       {
-        title: 'The mirage',
-        summary: 'Why it is called accursed: it is used to justify destruction.',
+        title: 'To go back: the fifth flight',
+        summary: 'A short stay on Earth, and the reason Beelzebub left it early.',
       },
       {
-        title: 'What would be needed',
-        summary: 'A real sense of justice requires objective conscience.',
+        title: 'The cherub, and the command concerning me',
+        summary: 'A command sent from Above, and the labours it credited.',
+      },
+      {
+        title: 'The punishment reduced',
+        summary: 'The sentence no longer includes his posterity.',
+      },
+      {
+        title: 'The sons at the Center',
+        summary: 'Two posts, filled on arrival, by beings already prepared.',
+      },
+      {
+        title: 'Pooloodjistius, and the observatory',
+        summary: 'The learned being who shared the exile, and the proposal he made.',
+      },
+      {
+        title: 'The educator, and the conditions',
+        summary: 'A second request, and the work it opened up.',
+      },
+      {
+        title: 'Enlightened their Reason',
+        summary: 'Concentrations, their places, and their reciprocal influence.',
+      },
+      {
+        title: 'Two sons, and their favorite fields',
+        summary: 'One drawn to the Sun Absolute, one to the planet Earth.',
+      },
+      {
+        title: 'Etherograms, and the toolookhtertzinek',
+        summary: 'A promise made at a blessing, and the instrument that carried it.',
+      },
+      {
+        title: 'The blessed beings begin to ponder',
+        summary: 'Righteous souls following the observations begin to think.',
+      },
+      {
+        title: 'The indignant righteous souls',
+        summary: 'What the pondering led to, and the way it saturated a planet.',
+      },
+      {
+        title: 'The fifty chosen candidates',
+        summary: 'Fifty righteous souls, and what made them eligible.',
+      },
+      {
+        title: 'The finding: two diametrically opposite factors',
+        summary: 'The result of long and complicated research.',
+      },
+      {
+        title: 'The idea dominates by responsible age',
+        summary: 'Crystallized in preparatory age, dominant by responsible age.',
+      },
+      {
+        title: 'The first resolution: a Messenger from Above',
+        summary: 'A petition laid at the feet of the Maker Creator.',
+      },
+      {
+        title: 'The second resolution: Remorse of Conscience',
+        summary: 'The part of the resolution about a terrestrial being’s highest part.',
+      },
+      {
+        title: 'The turmoil that broke out',
+        summary: 'What followed the carrying of the resolution.',
+      },
+      {
+        title: 'The next step, and its condition',
+        summary: 'An investigation to find the being responsible.',
+      },
+      {
+        title: 'Makary Kronbernkzion',
+        summary: 'The name, and the fact that his highest part was already on the holy planet.',
+      },
+      {
+        title: 'The plea to mitigate the sentence',
+        summary: 'A second resolution, based on the same principles.',
+      },
+      {
+        title: 'Creator Endlessness consented',
+        summary: 'He thought for only a moment.',
+      },
+      {
+        title: 'Why the command was merciful',
+        summary: 'The hope that the beings would realize their errors themselves.',
+      },
+      {
+        title: 'He cannot confirm this categorically',
+        summary: 'An admission made to his direct substitute.',
+      },
+      {
+        title: 'The material, and the verdict',
+        summary: 'What the research produced, and the opinion it supported.',
+      },
+      {
+        title: 'The aged being of the tribe',
+        summary: 'A source, and the relationship that made him available.',
+      },
+      {
+        title: 'The sacred process of elmooarno',
+        summary: 'The sacred process, and the beings who produced it.',
+      },
+      {
+        title: 'The data at his arising',
+        summary: 'Conditions, result, and the standard he was measured against.',
+      },
+      {
+        title: 'The scientific career, and the Society of Akhldanns',
+        summary: 'Achievements, and the membership they earned.',
+      },
+      {
+        title: 'The clear vision of his own nullity',
+        summary: 'A realization, and the grief that followed it.',
+      },
+      {
+        title: 'Conscious labor and intentional suffering',
+        summary: 'The conviction, and the manner of carrying it out.',
+      },
+      {
+        title: 'The boolmarshano',
+        summary: 'The work engraved on marble, and its title.',
+      },
+      {
+        title: 'What a boolmarshano is',
+        summary: 'A translation, a copy, and a reading.',
+      },
+      {
+        title: 'The original, and the copies',
+        summary: 'The original honoured, copied, and distributed.',
+      },
+      {
+        title: 'The seven copies',
+        summary: 'Made from chirniano tusks, and assigned to cathedrals.',
+      },
+      {
+        title: 'The continent of Grabontzi',
+        summary: 'A small continent, and the one now called Africa.',
+      },
+      {
+        title: 'The copy that was spared',
+        summary: 'What entered the planet, and what did not.',
+      },
+      {
+        title: 'Beneath the rums, for thirty centuries',
+        summary: 'Beneath the rums, covered with kashiman.',
+      },
+      {
+        title: 'The Filnooanzi and the Plitazoorali',
+        summary: 'Holes dug for water, and a discovery valued as material.',
+      },
+      {
+        title: 'Divided into halves',
+        summary: 'Conquest, pillage, commandeering, and indemnities.',
+      },
+      {
+        title: 'The Egyptian half, and the Persian king',
+        summary: 'A sacred relic, and a clean sweep.',
+      },
+      {
+        title: 'The Aisorian priest at Urmia',
+        summary: 'A shapeless mass of ivory, and an alabaster copy.',
+      },
+      {
+        title: 'The other half, and the trouble',
+        summary: 'Gone down not far beneath the surface.',
+      },
+      {
+        title: 'The copper-mines pretext',
+        summary: 'Measures taken to prevent suspicion.',
+      },
+      {
+        title: 'Turkestan, and the deciphering',
+        summary: 'Both halves together, and the work of reading them.',
+      },
+      {
+        title: 'The first of the three forces',
+        summary: 'Arising from the Prime Source, and flowing out by momentum.',
+      },
+      {
+        title: 'The second force',
+        summary: 'What the first becomes when it strives to reblend.',
+      },
+      {
+        title: 'Good, Evil, passive and active',
+        summary: 'The terms, and what they were made to symbolize.',
+      },
+      {
+        title: 'The third force',
+        summary: 'The result of the clash, and the reconciling principle.',
+      },
+      {
+        title: 'Beelzebub’s opinion crystallized',
+        summary: 'Different from the conclusion of the righteous dwellers.',
+      },
+      {
+        title: 'Not to blame for the form',
+        summary: 'A verdict repeated, and the distinction it rests on.',
+      },
+      {
+        title: 'A determining factor, and objective sources',
+        summary: 'The fantastic notion, and the convictions it engendered.',
+      },
+      {
+        title: 'The conviction that causes are not in themselves',
+        summary: 'What crystallizes, and the alternative it refuses.',
+      },
+      {
+        title: 'The being-world-view with diverse aspects',
+        summary: 'What ceases to crystallize, and what forms instead.',
+      },
+      {
+        title: 'They base all questions without exception',
+        summary: 'Questions of every kind, and the list Beelzebub gives.',
+      },
+      {
+        title: 'To conclude all I have said',
+        summary: 'A transition, and a promise of approximation.',
+      },
+      {
+        title: 'The tribe, and the notion that they were immortal',
+        summary: 'A notion current only among the particularly naive.',
+      },
+      {
+        title: 'The emigration, and the comical story',
+        summary: 'What began when most of the tribe left the planet.',
+      },
+      {
+        title: 'Armanatoorga, and the first teaching',
+        summary: 'A priest, and the teaching he built on the idea.',
+      },
+      {
+        title: 'Angels and devils',
+        summary: 'Who could be seen, who could not, and why.',
+      },
+      {
+        title: 'The rumor that the tribe were devils',
+        summary: 'An explanation offered by beings who had heard tales.',
+      },
+      {
+        title: 'The real names, passed down',
+        summary: 'Names acquiring a significance they were never given.',
+      },
+      {
+        title: 'The devil as an invisible somebody',
+        summary: 'The being the imagination constructed, and its obligations.',
+      },
+      {
+        title: 'Self-calming: the inner evil god',
+        summary: 'What they do not suspect, and what has dominion.',
+      },
+      {
+        title: 'Lucifer’s publicity',
+        summary: 'The one consolation Beelzebub allows himself.',
+      },
+      {
+        title: 'The leitoochanbros, and Karatas',
+        summary: 'An interruption, and the sphere becoming visible.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub says that human beings have no real understanding of justice.',
-        plain: 'They have a word for it, and a strong feeling about it, but the thing itself is missing.',
+        idea: 'The opening: “Now it seems to me, my dear future substitute, after all I have related to you and all you have taken in concerning the three-brained beings breeding on the planet Earth, that the moment has come to speak about the question to which I promised to devote myself at the end of all these tales of mine.”',
+        plain: 'The question was promised, and Beelzebub marks the moment as arrived. The address future substitute fixes who the account is for.',
       },
       {
         theme: 0,
-        idea: 'Objective justice is impartial: it is the same for all beings.',
-        plain: 'It does not depend on who is judging, or on which side they are on. It is a fact, like a mathematical relation.',
+        idea: 'And the subject: “I wish to speak about that maleficent idea so widespread among your favorites, to which I referred, as you will remember, when I spoke about the chief ’stumbling block’ in their psyche.”',
+        plain: 'The idea is not new to Hassein; it was named earlier as the chief stumbling block. Beelzebub is keeping a promise rather than introducing a topic.',
       },
       {
         theme: 1,
-        idea: 'Human justice is shaped by self-interest, fear and the desire for revenge.',
-        plain: 'People call it justice when it goes their way. They call it a crime when it goes against them.',
+        idea: 'And its status among the religions: “that idea which has become the basis of all their religions, the idea of ’Good’ and ’Evil.’”',
+        plain: 'The basis of all their religions. Beelzebub does not say the idea appears in some religions; he says it underlies all of them.',
       },
       {
         theme: 1,
-        idea: 'The same act is a crime in one place and a virtue in another.',
-        plain: 'This is the clearest sign that the idea is being shaped by something other than the act itself.',
+        idea: 'And the connection he draws: “on account of this maleficent idea prevailing among the terrestrial three-brained beings, great events or, as I would express it in the words of your favorites, ’turmoils,’ recently occurred on the Holy Planet Purgatory.”',
+        plain: 'Turmoils on another planet. Beelzebub translates the beings’ word for them into his own and back again in the same sentence.',
+      },
+      {
+        theme: 1,
+        idea: 'And the agents: “and their involuntary cause happened to be certain members of your ’hernasdjinsa’ or, as one would say on the Earth, your ’genealogical tree.’”',
+        plain: 'Involuntary. The members of Beelzebub’s own genealogical tree caused the turmoils without intending to, and the word involuntary is doing real work here.',
       },
       {
         theme: 2,
-        idea: 'The mirage is accursed because people destroy one another in its name.',
-        plain: 'The feeling of being in the right is the most dangerous feeling there is. It removes every hesitation.',
+        idea: 'The preparation Beelzebub announces: “To help you to picture better and assimilate more easily what I intend to explain to you, I must first of all go back to certain long-past events, which at first glance have nothing in common with this idea.”',
+        plain: 'At first glance have nothing in common. Beelzebub warns that the digression looks unrelated, and the warning is accurate: the next section is a family history.',
       },
       {
         theme: 2,
-        idea: 'The chapter connects the false idea of justice with war.',
-        plain: 'Every war is fought in the name of justice. That is what makes it possible for ordinary people to take part in it.',
+        idea: 'And the aside: “And so . . . I have already told you that on my fifth flight to the surface of your planet, I stayed only a short time and soon returned home to the planet Mars.”',
+        plain: 'The ellipsis is Beelzebub’s own, and it marks the seam between the present question and the background he must supply first.',
       },
       {
         theme: 3,
-        idea: 'A real sense of justice would require objective conscience, which is buried.',
-        plain: 'This is why the work on conscience is not a side issue. It is the foundation of any real justice among human beings.',
+        idea: 'The reason for the short stay: “This was because my friends notified me from the Center that there would shortly appear on the planet Mars one of the cherubim close to our All-Embracing Endlessness, with some command that concerned me.”',
+        plain: 'A command that concerned him. Beelzebub left the Earth early because a cherub was being sent to Mars with news for him.',
+      },
+      {
+        theme: 3,
+        idea: 'And the command’s content: “The command given him from Above concerning me was that, owing to my conscious labors to bring about results for the common-cosmic welfare.”',
+        plain: 'Conscious labors. The credit is for labours carried out consciously, which is the same qualification Beelzebub attaches to every real attainment.',
+      },
+      {
+        theme: 3,
+        idea: 'And the result named: “labors that had led to the abolition of the practice of ’sacrificial offerings’ among the three-brained beings who have taken your fancy.”',
+        plain: 'The abolition of sacrificial offerings. This is the achievement Beelzebub claims for himself, and it is the same one he engineered on the planet Earth in an earlier part of these tales.',
+      },
+      {
+        theme: 4,
+        idea: 'And the second ground: “and also owing to the personal petition of His Conformity, the Angel Looisos, before our Common Father Endlessness.”',
+        plain: 'The Angel Looisos petitioned personally. Beelzebub names the intercessor, and the name is the same one attached to the implanting of the organ kundabuffer.',
+      },
+      {
+        theme: 4,
+        idea: 'And the effect: “the punishment for my personal transgression was reduced in the sense that thenceforward it would no longer include my posterity.”',
+        plain: 'No longer include my posterity. The reduction is not in Beelzebub’s own sentence but in its extension to his children.',
+      },
+      {
+        theme: 4,
+        idea: 'And what followed: “So from then on my children, that is, your father and your uncle Tooilan, could return to the Center whenever they wished, and there, in the bosom of our Common Father, fulfill their obligations.”',
+        plain: 'Your father and your uncle Tooilan. Beelzebub identifies Hassein’s own relatives by name, and the obligation is described as fulfilled in the bosom of the Common Father.',
+      },
+      {
+        theme: 5,
+        idea: 'And their arrival: “After this event, so important for our family, my sons soon left the planet Mars and returned to the Center where, on their arrival, already having great knowledge in certain fields of Objective Science.”',
+        plain: 'Already having great knowledge. The sons were not posted somewhere to be trained; they arrived trained, and the training is the subject of the next themes.',
+      },
+      {
+        theme: 5,
+        idea: 'And the first post: “Your father was immediately assigned to the post of ’zirlikner’ on one of the parts of the surface of our dear Karatas, and gradually became worthy of assuming the responsibility of chief zirlikner of all the three-brained beings on our planet.”',
+        plain: 'Zirlikner, and then chief zirlikner of the whole planet. Beelzebub marks the rise as gradual and as earned by worthiness rather than by right.',
+      },
+      {
+        theme: 5,
+        idea: 'And the second: “And your uncle Tooilan, as I have already told you, was then enrolled as one of the assistants to the director of the etherogram station on the Holy Planet Purgatory.”',
+        plain: 'The etherogram station on Purgatory. The post places Tooilan at the centre from which Beelzebub’s notes would later be broadcast.',
+      },
+      {
+        theme: 5,
+        idea: 'And the reason the posts were available: “which, then as now, has an etherogram connection with almost all the planets of our Great Universe.”',
+        plain: 'Then as now. Beelzebub notes the connection’s permanence, which is why the broadcast of his notes was possible across so many worlds.',
+      },
+      {
+        theme: 6,
+        idea: 'The connection that made it possible: “among those who shared my exile from its very beginning was the chief zirlikner of our planet Karatas, the still young but already very learned Pooloodjistius.”',
+        plain: 'Shared my exile from its very beginning. The bond is dated to the start of the punishment, and Pooloodjistius is described as young but already very learned.',
+      },
+      {
+        theme: 6,
+        idea: 'And his position: “who, after our all-gracious pardon, was considered worthy to be, and still is today, an assistant to the Great Observer of the movements of all the concentrations of the Megalocosmos.”',
+        plain: 'Still is today. Beelzebub reports the post as current, which anchors the whole account in a cosmos that has not changed while the beings have.',
+      },
+      {
+        theme: 6,
+        idea: 'And the proposal: “when I began to organize my observatory on the planet Mars, the learned Pooloodjistius proposed that I should take him as inspector and manager of this new establishment.”',
+        plain: 'He proposed himself. Beelzebub records that the arrangement began with Pooloodjistius’s own proposal rather than with an assignment.',
+      },
+      {
+        theme: 6,
+        idea: 'And the qualification: “as he was a very great expert on the location of all large and small cosmic concentrations as well as an authority on the laws governing their reciprocal maintenance.”',
+        plain: 'Reciprocal maintenance. The expertise is in the laws of mutual upkeep, which is the trogoautoegocratic process applied to cosmic concentrations.',
+      },
+      {
+        theme: 6,
+        idea: 'And the result: “And from then on, this great, learned Pooloodjistius resided in my house on the planet Mars.”',
+        plain: 'Resided in my house. The professional arrangement became a household one, which is what made the next step possible.',
+      },
+      {
+        theme: 7,
+        idea: 'And the second request: “Later, when the results of my active principle arose and were formed to corresponding age, I asked this learned Pooloodjistius also to undertake the duty of ’oskianotsner’ or, as your favorites would say, ’educator’ of my children.”',
+        plain: 'Oskianotsner, glossed as educator. Beelzebub gives the technical term and the contemporary equivalent, as he does throughout.',
+      },
+      {
+        theme: 7,
+        idea: 'And the readiness: “He consented with great readiness, because, existing there under unusual conditions, he had no possibility of using his many-sided learning to his satisfaction.”',
+        plain: 'No possibility of using his learning. The educator wanted the post for himself, and Beelzebub says so plainly rather than presenting it as a sacrifice.',
+      },
+      {
+        theme: 7,
+        idea: 'And what the post gave him: “this proposal of mine opened what is called a ’wide field of activity’ for him.”',
+        plain: 'A wide field of activity, in quotation marks. Beelzebub marks the phrase as the beings’ own, and the irony is available to the reader.',
+      },
+      {
+        theme: 7,
+        idea: 'And the work: “he devoted himself entirely to the creation of appropriate inner and outer conditions that would permit my sons to take in impressions furthering the crystallization in themselves of the being-data required for a responsible existence.”',
+        plain: 'Inner and outer conditions. Teaching is presented as the arrangement of conditions for crystallization, not as the transmission of content.',
+      },
+      {
+        theme: 8,
+        idea: 'And the attachment: “Your father and your uncle Tooilan soon became so attached to him that they never left his side, even when he was fulfilling his principal duties at the observatory.”',
+        plain: 'Never left his side. The learning happened through attachment rather than through curriculum, which is why Beelzebub records it.',
+      },
+      {
+        theme: 8,
+        idea: 'And the content: “the good Pooloodjistius constantly enlightened their Reason and gave them practical explanations about observing various concentrations, the methods of studying their reciprocal influence, and the significance of these influences themselves.”',
+        plain: 'Enlightened their Reason. The object of teaching is the Reason, and the method is practical explanation about observation.',
+      },
+      {
+        theme: 8,
+        idea: 'And the specific instruction: “He explained to them how, and for what purpose, a definite cosmic concentration occupies a certain place.”',
+        plain: 'How, and for what purpose. Beelzebub keeps the two questions together: position and function, neither without the other.',
+      },
+      {
+        theme: 8,
+        idea: 'And the result: “there were crystallized in the common presence of my results not only the data required for every responsible three-brained being, but also many data for the recognition and direct perception of true information about cosmic concentrations.”',
+        plain: 'Direct perception. Beelzebub credits the education with giving his sons immediate perception, not merely information about concentrations.',
+      },
+      {
+        theme: 9,
+        idea: 'And the divergence: “By the way, it was just at this period that in each of my sons a subjective interest was gradually formed in what would become their favorite fields of observation and study.”',
+        plain: 'Subjective interest, and gradually formed. Beelzebub marks the specialisation as built up over time rather than innate.',
+      },
+      {
+        theme: 9,
+        idea: 'And the first: “Your father, for example, liked to observe and study the reciprocal influence and maintenance of cosmic concentrations situated in the spheres nearest to the Prime Source, the Most Most Holy Sun Absolute.”',
+        plain: 'Nearest to the Prime Source. The father’s interest runs toward the origin of everything; the uncle’s runs toward a planet in a remote corner.',
+      },
+      {
+        theme: 9,
+        idea: 'And the second: “while your uncle Tooilan manifested a special interest in observations of the planet Earth and the process of existence of the three-brained beings breeding there.”',
+        plain: 'A special interest in the planet Earth. This is the interest that puts Beelzebub’s notes into the hands of the beings who will act on them.',
+      },
+      {
+        theme: 9,
+        idea: 'And Beelzebub’s own share: “It was partly due to me that this interest was aroused in him because, during my investigations of the psyche of your favorites, when I happened to be occupied with something else, I often entrusted him with keeping notes of all the changes which took place among them.”',
+        plain: 'Partly due to me. Beelzebub accepts a share of the cause, and the mechanism is ordinary: the son kept notes while his father was busy with something else.',
+      },
+      {
+        theme: 9,
+        idea: 'And the request at the blessing: “your uncle Tooilan, as I was giving him my blessing, begged me to keep him periodically informed about my observations and study of the strange psyche of the biped beings of the planet Earth.”',
+        plain: 'At a blessing. The request is made in a family setting, and Beelzebub records the setting rather than only the content.',
+      },
+      {
+        theme: 10,
+        idea: 'And the keeping of the promise: “From the time I learned of the permanent place of their existence and the posts of which they had been found worthy, I sent to Tooilan every quarter of our year, as I had promised, an exact copy of all my notes.”',
+        plain: 'Every quarter of our year, and an exact copy. Beelzebub specifies both the interval and the fidelity, and marks the whole as a promise kept.',
+      },
+      {
+        theme: 10,
+        idea: 'And the duration: “Many years had passed since I began sending these etherograms to Tooilan, and I never knew what became of them until the day I was informed about those turbulent events on the planet Purgatory.”',
+        plain: 'I never knew what became of them. Beelzebub sent the notes for years without knowing their fate, and the ignorance is the condition of what follows.',
+      },
+      {
+        theme: 10,
+        idea: 'And the governor’s interest: “the high governor of the Holy Planet Purgatory, His All-Quarters Maintainer the Arch-Cherub Helkgematios, happening to learn that one of the assistant directors of the etherogram station, Tooilan, periodically received long etherograms from his father in the solar system Ors.”',
+        plain: 'Happening to learn. The chain of events starts with a governor’s curiosity, and Beelzebub gives the full title before the name.',
+      },
+      {
+        theme: 10,
+        idea: 'And the request: “expressed the wish to be made acquainted with their contents It turned out that he not only became much interested in them himself, but even requested your uncle Tooilan to reproduce their contents regularly.”',
+        plain: 'Much interested in them himself. The governor’s interest is personal before it is official, and Beelzebub keeps the two apart.',
+      },
+      {
+        theme: 10,
+        idea: 'And the instrument: “on the ’toolookhtertzinek’—which is to a certain degree similar to what is called on Earth the ’radio’.”',
+        plain: 'To a certain degree similar. Beelzebub allows the comparison to radio and then limits it, which is more accurate than identifying the two.',
+      },
+      {
+        theme: 10,
+        idea: 'And the audience: “so that some of the ’highest being-bodies’ dwelling on the holy planet might, if they wished, by way of relaxation, listen to this information about the psyche of those peculiar three-brained beings.”',
+        plain: 'By way of relaxation. The observations of Earth beings were entertainment, and Beelzebub states the purpose without comment.',
+      },
+      {
+        theme: 11,
+        idea: 'And the consequence: “Whenever he received etherograms from me he reproduced their contents on the common planetary ’toolookhtertzinek,’ and in this way all those righteous souls dwelling on the holy planet were kept informed.”',
+        plain: 'All those righteous souls. The broadcast reached a whole planet’s population, and the word common marks the instrument as planetary rather than private.',
+      },
+      {
+        theme: 11,
+        idea: 'And the beginning of the thought: “From then on, certain of the highest being-bodies on the holy planet, who were following all my observations very attentively, began to ponder on this strange psyche.”',
+        plain: 'Began to ponder. Beelzebub marks the start of the whole affair as a beginning of pondering, not as a decision.',
+      },
+      {
+        theme: 11,
+        idea: 'And the first conclusion: “This pondering of the blessed highest being-bodies led them to understand that something was wrong with the psyche of the three-brained beings of the planet Earth.”',
+        plain: 'Something was wrong. The conclusion is minimal and correct, and Beelzebub presents it as the seed of everything that follows.',
+      },
+      {
+        theme: 11,
+        idea: 'And the next step: “and they even became suspicious about the origin of this ’something wrong’; and ultimately many of them became seriously indignant at what first seemed to them to be an injustice from Above.”',
+        plain: 'First seemed to them. Beelzebub inserts the qualifier, because the indignation was based on an appearance rather than on a finding.',
+      },
+      {
+        theme: 12,
+        idea: 'And the spread: “The more these indignant ’righteous souls’ shared their impressions with others, the greater their number became.”',
+        plain: 'The more they shared, the greater their number. Beelzebub describes a contagion with a stated mechanism rather than a crowd that simply grew.',
+      },
+      {
+        theme: 12,
+        idea: 'And the saturation: “so that everywhere in the ’zarooariakhs,’ that is, the ’towns’ and ’villages’ of the holy planet, they thought and deliberated among themselves only about this.”',
+        plain: 'Only about this. An entire planet’s public deliberation reduced to one subject, and Beelzebub gives the local word for the settlements.',
+      },
+      {
+        theme: 13,
+        idea: 'And the decision: “The result of it all was that the inhabitants of the holy planet chose fifty righteous souls to undertake a Joint investigation.”',
+        plain: 'Fifty, and joint. The investigation is collective by design, and the number is given because it is the size of the body that acts.',
+      },
+      {
+        theme: 13,
+        idea: 'And its object: “to find out the true reason why such an absurdity existed in the psyche of the three-brained beings of the planet Earth.”',
+        plain: 'The true reason. The fifty were sent to find a cause, and Beelzebub uses the word absurdity for what they were investigating.',
+      },
+      {
+        theme: 13,
+        idea: 'And the harm named: “preventing all possibility of self-perfecting for the ’highest being-part’ which, for various reasons, sometimes arises in certain of these beings also.”',
+        plain: 'For various reasons, sometimes, in certain of these beings. Beelzebub keeps three qualifiers on a statement that could easily have been exaggerated.',
+      },
+      {
+        theme: 13,
+        idea: 'And the eligibility: “The chosen fifty righteous souls were precisely those who had already become worthy to be candidates for returning to the Most Holy Source of everything existing.”',
+        plain: 'Precisely those. The investigation was entrusted to beings about to leave, which gives their finding a weight the beings themselves attach to it.',
+      },
+      {
+        theme: 13,
+        idea: 'And the governor’s support: “His All-Quarters Maintainer, the Arch-Cherub Helkgematios, the governor of the holy planet, not only sanctioned the choice of these fifty blessed souls but, by his own all-gracious decision, expressed the desire to help them.”',
+        plain: 'Sanctioned, and then wanted to help. Beelzebub separates the governor’s authority from his personal wish, and marks the second as his own decision.',
+      },
+      {
+        theme: 14,
+        idea: 'And the finding: “when these fifty candidates for the Sun Absolute undertook their investigations, it became evident to them, after long and complicated research.”',
+        plain: 'Long and complicated research. Beelzebub does not pretend the method was quick, and the phrase prepares the reader for the finding’s simplicity.',
+      },
+      {
+        theme: 14,
+        idea: 'And the finding itself: “that the fundamental cause of all the abnormalities in the psyche of the three-brained beings arising on this planet was a very definite concept, now rooted in them.”',
+        plain: 'A very definite concept, and rooted. The cause is not a condition or an organ but a concept, which is why the chapter treats ideas as causes.',
+      },
+      {
+        theme: 14,
+        idea: 'And the concept stated: “that there exist, as it were, outside the essence of beings, two diametrically opposite factors—the principle of Good and the principle of Evil—which are the instigators of all their good and bad manifestations.”',
+        plain: 'Outside the essence of beings, and as instigators. Both halves matter: the factors are placed outside, and they are made responsible for manifestations.',
+      },
+      {
+        theme: 14,
+        idea: 'Note what the finding does not say. It does not say the idea is false; it says the beings have placed it outside themselves and made it the instigator of their actions.',
+        plain: 'The error is placement and attribution, not invention. Beelzebub lets the wording carry the distinction without arguing it.',
+      },
+      {
+        theme: 15,
+        idea: 'And the timescale: “they further established that this universally disseminated and maleficent idea, the data for which are gradually crystallized in each of these beings during their formation in preparatory age.”',
+        plain: 'During formation in preparatory age. The idea is not taught later in life; its data crystallize while the being is still being formed.',
+      },
+      {
+        theme: 15,
+        idea: 'And the dominance: “already dominates their common psyche by the time they reach responsible age, so that on the one hand, it becomes a means of calming themselves and justifying all their manifestations.”',
+        plain: 'A means of calming themselves and justifying. The idea’s first function is self-justification, and Beelzebub names both halves of it.',
+      },
+      {
+        theme: 15,
+        idea: 'And the second half: “on the other, it is the fundamental factor impeding the possibility arising in certain of them for the perfecting of their highest being-part.”',
+        plain: 'The fundamental factor impeding. The idea does two things at once: it calms, and it blocks. Beelzebub gives both in one sentence.',
+      },
+      {
+        theme: 16,
+        idea: 'And the deliberation: “they began to hold meetings and conferences everywhere, in all the ’zarooariakhs,’ to try by collective effort to reach some decision.”',
+        plain: 'By collective effort. The holy planet’s method is deliberation, and Beelzebub reports it without endorsing or mocking it.',
+      },
+      {
+        theme: 16,
+        idea: 'And the procedure: “after long deliberations and complicated ’balloting’ by the righteous souls of each zarooariakh, as well as between different zarooariakhs.”',
+        plain: 'Complicated balloting, at two levels. Beelzebub keeps the quotation marks on balloting, and the double level of voting is part of the comedy.',
+      },
+      {
+        theme: 16,
+        idea: 'And the resolution, first part: “First, to lay a petition at the feet of our Maker Creator that He in His Providence send to the three-brained beings of the planet Earth a Messenger from Above.”',
+        plain: 'A petition at the feet. The requested remedy is a Messenger, and the petition is framed as asking for Providence rather than demanding it.',
+      },
+      {
+        theme: 16,
+        idea: 'And the qualification on the Messenger: “with all the data corresponding to such Reason as could enable him to find on the spot a possibility of uprooting this idea.”',
+        plain: 'On the spot. The Messenger must be able to act where he stands, which excludes any remedy that waits for another world.',
+      },
+      {
+        theme: 17,
+        idea: 'And the resolution, second part: “inasmuch as the appearance on the Earth of so maleficent an idea was, and still is, the fundamental cause of the terrible fate of all the sacred highest being-parts arising there.”',
+        plain: 'Was, and still is. Beelzebub keeps the tense extension from the resolution, because the beings have not stopped producing the idea.',
+      },
+      {
+        theme: 17,
+        idea: 'And the request: “to venture with contrition to ask of our Common Father not to allow the highest being-part of that terrestrial three-brained being who was to blame for the arising of that idea to be taken on to the holy planet.”',
+        plain: 'To venture with contrition. The beings know they are asking for something severe, and Beelzebub records their own word for the manner of asking.',
+      },
+      {
+        theme: 17,
+        idea: 'And the extent of the request: “even if this highest being-body is perfected to the required gradation of Sacred Reason, but to doom it to exist eternally on the planet ’Remorse of Conscience.’”',
+        plain: 'Eternally, and even if perfected. The request overrides merit, and Beelzebub quotes the condition exactly.',
+      },
+      {
+        theme: 18,
+        idea: 'And the effect: “the dwellers on the holy planet had no sooner adopted this resolution than such a ’turmoil,’ as I expressed it, broke out there.”',
+        plain: 'No sooner adopted than. Beelzebub marks the immediacy, and refers back to his own word turmoil rather than adopting theirs.',
+      },
+      {
+        theme: 18,
+        idea: 'And the lasting effect: “that even now, not one of the Sacred Individuals who knows this epic story can recall it without shuddering.”',
+        plain: 'Even now, and without shuddering. Beelzebub testifies to the episode’s effect on beings who were not there, which is his evidence for its magnitude.',
+      },
+      {
+        theme: 19,
+        idea: 'And the next step: “As soon as the resolution was carried, it was decided, on the initiative of the fifty chosen candidates for the Sun Absolute, to undertake to find out just which terrestrial three-brained being.”',
+        plain: 'On the initiative of the fifty. The same body that found the cause undertook to find the being, and Beelzebub notes who initiated it.',
+      },
+      {
+        theme: 19,
+        idea: 'And the further condition: “having perhaps his highest being-part already formed in him—was responsible for the arising on your planet of this maleficent idea.”',
+        plain: 'Having perhaps his highest being-part already formed. Beelzebub keeps the beings’ own uncertainty, and the hedge is in the resolution itself.',
+      },
+      {
+        theme: 20,
+        idea: 'And the answer: “According to this inquiry, it turned out that the three-brained being who gave the first impulse toward the crystallizing of that maleficent idea was a certain Makary Kronbernkzion.”',
+        plain: 'The first impulse, not the whole act. The inquiry found who started it, and Beelzebub’s later argument turns on that distinction.',
+      },
+      {
+        theme: 20,
+        idea: 'And his status: “whose highest being-part, perfected to the required gradation of Reason, was found worthy to go and was already dwelling on the holy planet.”',
+        plain: 'Already dwelling on the holy planet. The being was inside the community about to judge him, which is what made the judgement possible at all.',
+      },
+      {
+        theme: 20,
+        idea: 'And the rank: “and was even considered as one of the first candidates to be taken on to the Most Most Holy Sun Absolute.”',
+        plain: 'One of the first candidates. Beelzebub states the rank precisely, because the severity of the sentence depends on it.',
+      },
+      {
+        theme: 21,
+        idea: 'And the reaction: “As I afterward heard, when this became generally known, a ’groan,’ so to say, went up over the entire holy planet, and not a single righteous soul there could think about this terrible fact without remorse.”',
+        plain: 'A groan, so to say. Beelzebub marks the sound as figurative and dates his knowledge to afterward, which is careful reporting.',
+      },
+      {
+        theme: 21,
+        idea: 'And the duration: “For nearly a quarter of a year they did nothing but debate this unprecedented calamity back and forth.”',
+        plain: 'Nothing but debate. A quarter of a year of a holy planet’s entire attention, and Beelzebub gives the interval rather than describing the debate.',
+      },
+      {
+        theme: 21,
+        idea: 'And the machinery: “in each zarooariakh commissions and subcommissions of every kind again set to work to find a way out of the extraordinary situation that had arisen.”',
+        plain: 'Commissions and subcommissions of every kind. Beelzebub’s phrase is dry, and the institutions reproduce themselves.',
+      },
+      {
+        theme: 21,
+        idea: 'And the second resolution: “To sustain the first common planetary resolution that was passed concerning the highest part of Makary Kronbernkzion, but to lay at the feet of His All-Gracious Endlessness the plea of all the dwellers on the holy planet to mitigate that terrifying sentence.”',
+        plain: 'To sustain, but to mitigate. The beings did not reverse their first decision; they asked for the punishment to be softened, and Beelzebub quotes both verbs.',
+      },
+      {
+        theme: 22,
+        idea: 'And the hearing: “And so, at the next appearance on the holy planet of our All-Gracious Creator Endlessness, this request was laid at His feet.”',
+        plain: 'At the next appearance. The petition waits for an occasion, and Beelzebub marks the waiting.',
+      },
+      {
+        theme: 22,
+        idea: 'And the answer: “It is said that our Creator Endlessness thought for only a moment, and then graciously consented to command this deserving soul to continue to exist on the holy planet until the future results of his evil deed were fully known.”',
+        plain: 'Thought for only a moment. Beelzebub reports the brevity, and the consent is conditional on the results being fully known — a condition with no stated end.',
+      },
+      {
+        theme: 22,
+        idea: 'Note what the consent does not do. It does not repeal the sentence; it defers it, and makes its outcome depend on beings who are not consulted.',
+        plain: 'The sentence is deferred rather than repealed. The highest part still exists on the holy planet, and Beelzebub says so in the next theme.',
+      },
+      {
+        theme: 23,
+        idea: 'And the reasoning attributed: “our Common Father evidently gave this merciful command because He hoped that these beings would perhaps finally realize their errors themselves.”',
+        plain: 'Evidently, and perhaps. Beelzebub marks both the inference and the hope as uncertain, which is unusual precision from him.',
+      },
+      {
+        theme: 23,
+        idea: 'And the condition: “and begin to exist as is becoming to three-centered beings And in that case there would be no need to inflict this terrible punishment.”',
+        plain: 'As is becoming to three-centered beings. The condition is a change in the beings, not in the sentence, and Beelzebub quotes it exactly.',
+      },
+      {
+        theme: 23,
+        idea: 'And the description of Makary: “who, without yielding to adverse conditions independent of himself and much stronger than his possibilities, and struggling mercilessly with his own inevitable denying principle, had been able to perfect himself.”',
+        plain: 'Much stronger than his possibilities. Beelzebub states the disproportion plainly, and the word mercilessly applies to the struggle with his own denying principle.',
+      },
+      {
+        theme: 23,
+        idea: 'And the threshold: “to a degree that permitted him to attain the threshold of the Principle of everything existing in the Universe.”',
+        plain: 'The threshold. Not the Principle itself, but the threshold of it — and Beelzebub keeps the distinction.',
+      },
+      {
+        theme: 23,
+        idea: 'And the consequence: “Owing to the command given by our All-Gracious Creator, the highest part of this poor Makary Kronbernkzion still exists on the holy planet and his future now depends exclusively on the three-brained beings who have taken your fancy.”',
+        plain: 'Depends exclusively on the beings. The fate of a perfected being was made contingent on those it was sent to help, and Beelzebub uses the word poor.',
+      },
+      {
+        theme: 24,
+        idea: 'The pause: “After rather a long pause Beelzebub continued.” The narrative marks its own silence before the next statement.',
+        plain: 'A long pause. Beelzebub interrupts his own tale to note that he stopped, which prepares the admission that follows.',
+      },
+      {
+        theme: 24,
+        idea: 'And the source of the news: “The information about all these events first reached me during my sixth descent to the surface of your planet, and of course I became very interested in it all.”',
+        plain: 'Of course. Beelzebub assumes the reader expects his interest, and dates the information to the sixth descent.',
+      },
+      {
+        theme: 24,
+        idea: 'And the investigation: “began in my turn to make a detailed investigation on the spot of this distressing story connected with the terrestrial three-brained beings.”',
+        plain: 'On the spot. Beelzebub investigates where the events happened, as he says he does with everything.',
+      },
+      {
+        theme: 24,
+        idea: 'And the admission: “First of all, my boy, I consider it necessary to tell you sincerely—just you, who will be my direct substitute—that although all the righteous dwellers on the holy planet reached the conclusion by various most elaborate methods that the fundamental cause of all the abnormalities of the psyche of your favorites has always been, and still is, this maleficent idea, I myself cannot confirm this categorically.”',
+        plain: 'I myself cannot confirm this categorically. Beelzebub contradicts a finding reached by fifty candidates for the Sun Absolute, and addresses Hassein as his direct substitute.',
+      },
+      {
+        theme: 24,
+        idea: 'And the qualification he does allow: “It cannot be denied, however, that this fantastic idea played a large part in the progressive ’dilution’ of the psyche of these unfortunates.”',
+        plain: 'Played a large part. Beelzebub rejects the word fundamental and keeps a large part, which is a smaller claim than the one under discussion.',
+      },
+      {
+        theme: 25,
+        idea: 'And the material: “When I became interested in these events, and began to carry out my investigations to reconstruct the history of the arising and formation of the individuality of this Makary Kronbernkzion, many impressions were deposited in me.”',
+        plain: 'Reconstruct the history of the individuality. Beelzebub’s object is a single being’s formation, and the impressions are described as deposited.',
+      },
+      {
+        theme: 25,
+        idea: 'And the verdict: “This special research of mine clearly showed me that although he was indeed the first to use the terms ’Good’ and ’Evil,’ he was not to blame that these words later acquired such a maleficent sense.”',
+        plain: 'The first to use the terms, and not to blame. Beelzebub separates the coinage from the corruption, and the separation is the chapter’s argument.',
+      },
+      {
+        theme: 26,
+        idea: 'And the promise: “Now, my boy, if I initiate you into the history of the arising and process of existence of Makary Kronbernkzion, corresponding data will perhaps be crystallized in you for an approximate representation.”',
+        plain: 'Corresponding data will crystallize in you. Beelzebub states his method: the account is meant to produce data in the reader, not merely information.',
+      },
+      {
+        theme: 26,
+        idea: 'And the method: “whenever I met a qualified individual I inquired about anything that might throw light on one aspect or another of the individuality of this Makary Kronbernkzion.”',
+        plain: 'Whenever I met a qualified individual. Beelzebub collected testimony opportunistically, and the phrase qualified individual sets the standard.',
+      },
+      {
+        theme: 26,
+        idea: 'And the first source: “among the first individuals I met who could give me some information on this subject was an aged being of our tribe who turned out to be very helpful.”',
+        plain: 'An aged being of our tribe. The source is an insider, and Beelzebub flags the relationship before the content.',
+      },
+      {
+        theme: 26,
+        idea: 'And the relationship: “This aged being I am speaking of was none other than the uncle of that young being of our tribe on whose account I had to descend to this planet of yours for the first time.”',
+        plain: 'The uncle of the being on whose account. Beelzebub connects the source to his own first descent, which is why the account was available to him.',
+      },
+      {
+        theme: 26,
+        idea: 'And the posting: “and who afterward became the governor of all the beings of our tribe who were exiled to that system Ors.”',
+        plain: 'Governor of the exiles. The aged being rose to govern the same population Beelzebub was studying.',
+      },
+      {
+        theme: 26,
+        idea: 'And the dating: “This aged being existed on the continent of Atlantis at just the same period when Makary Kronbernkzion also existed there.”',
+        plain: 'At just the same period. The testimony is contemporaneous rather than traditional, which is the value of the source.',
+      },
+      {
+        theme: 27,
+        idea: 'And the origin: “this terrestrial three-brained being named Makary Kronbernkzion arose on the continent of Atlantis as the result of the sacred process of ’elmooarno’ between two terrestrial beings of different sex.”',
+        plain: 'Elmooarno, and between beings of different sex. Beelzebub names the process and the condition without euphemism.',
+      },
+      {
+        theme: 27,
+        idea: 'And who had just reached it: “who had just reached responsible age.”',
+        plain: 'Just reached responsible age. The producers were themselves at the threshold, and Beelzebub states it as a fact about the couple.',
+      },
+      {
+        theme: 28,
+        idea: 'And the conditions: “Since this couple had a healthy heredity in every respect, and the external conditions of ordinary being-existence on that continent were still relatively normal.”',
+        plain: 'Healthy heredity, and relatively normal conditions. Two conditions, both stated as relative rather than absolute.',
+      },
+      {
+        theme: 28,
+        idea: 'And the result: “the result of this sacred process, that is, this ’son’ of theirs later called Makary Kronbernkzion, received in his presence from his very arising and during his early childhood almost the same data required for a future responsible being.”',
+        plain: 'From his very arising. Beelzebub places the acquisition of data at birth and through early childhood, and uses almost.',
+      },
+      {
+        theme: 28,
+        idea: 'And the standard: “as every keschapmartnian three-brained being possesses at his arising everywhere else on all the other planets of our Great Megalocosmos.”',
+        plain: 'Everywhere else on all the other planets. Makary was formed to the normal cosmic standard, which is why his case matters.',
+      },
+      {
+        theme: 29,
+        idea: 'And the parental aim: “his producers or, as is said there, his ’parents,’ wished to prepare their result to become a responsible being with a ’scientific’ career.”',
+        plain: 'As is said there. Beelzebub marks parents and the scientific career as local expressions, and the quotation marks are his.',
+      },
+      {
+        theme: 29,
+        idea: 'And the guides: “and as they happened to find qualified guides for him, when he reached responsible age he became a very good scientist—good of course for the planet Earth.”',
+        plain: 'Good of course for the planet Earth. Beelzebub praises the science and then limits the praise, and the limitation is the joke.',
+      },
+      {
+        theme: 29,
+        idea: 'And the recognition: “On account of his scientific achievements he was soon even considered worthy to become a full member of the learned Society of Akhldanns.”',
+        plain: 'Full member. Beelzebub gives the society its name and the rank it conferred, and the word even marks the speed.',
+      },
+      {
+        theme: 30,
+        idea: 'And the turn: “During the process of his responsible existence, devoted entirely to science, he came one day to a clear vision of his own significance and sincerely realized his nullity.”',
+        plain: 'Came one day, and sincerely. Beelzebub marks both the suddenness and the sincerity, and the two words describe a scientific career ending in a private result.',
+      },
+      {
+        theme: 30,
+        idea: 'And the grief: “From then on, with sore grief, he meditated seriously on this realization.”',
+        plain: 'With sore grief. The vision of nullity is not liberating for Makary; Beelzebub says it produced grief, and the grief produces the next step.',
+      },
+      {
+        theme: 30,
+        idea: 'And the result: “the result of his meditations was that in every part of his entire presence the hope began to arise, and finally the conviction was definitely fixed in him.”',
+        plain: 'In every part of his entire presence. Beelzebub scales the conviction to the whole presence, and marks it as finally fixed.',
+      },
+      {
+        theme: 31,
+        idea: 'And the conviction: “that conscious labor and intentional suffering could transform him from a nothing into a ’something.’”',
+        plain: 'From a nothing into a something. Beelzebub quotes the transformation in the beings’ own terms, and the pair nothing/something is the whole claim.',
+      },
+      {
+        theme: 31,
+        idea: 'And the manner: “So he then began to labor consciously, without mercy toward his denying part, intentionally creating conditions to oppose it.”',
+        plain: 'Without mercy toward his denying part. Beelzebub describes the method accurately and without approval, and the phrase is the basis of everything that follows.',
+      },
+      {
+        theme: 31,
+        idea: 'And the field: “Moreover he carried out these conscious labors and created these intentional conditions particularly in relation to his manifestations and perceptions in the field of the duties he had assumed as a responsible being, that is to say, in his scientific investigations.”',
+        plain: 'In his scientific investigations. The labours were applied to the work he was already doing, not to some separate spiritual exercise.',
+      },
+      {
+        theme: 31,
+        idea: 'And the outcome: “It was just during that period of his existence that he understood certain cosmic truths.”',
+        plain: 'Certain cosmic truths. Beelzebub does not say which, and the vagueness is deliberate: the chapter is about the terms, not the content.',
+      },
+      {
+        theme: 32,
+        idea: 'And the motive: “since in him, as in most of the three-brained beings of that period, data were still being crystallized for engendering the being-impulse called ’love of kind.’”',
+        plain: 'Love of kind, and still being crystallized. Beelzebub attributes the publication to an impulse that was not yet fully formed, and includes most beings of the period.',
+      },
+      {
+        theme: 32,
+        idea: 'And the decision: “he decided, in order to share the truths he had discovered with other beings around him similar to himself, to engrave on marble.”',
+        plain: 'Engrave on marble. Beelzebub gives the material, which is why the work survives and why the chapter can describe its fate.',
+      },
+      {
+        theme: 32,
+        idea: 'And the work: “a ’boolmarshano’ entitled ’The Affirming and Denying Influences on Man.’”',
+        plain: 'The Affirming and Denying Influences on Man. Beelzebub gives the title exactly, and the title is the whole argument of the work.',
+      },
+      {
+        theme: 33,
+        idea: 'And the gloss: “A ’boolmarshano’ on the continent of Atlantis was what terrestrial contemporary beings have replaced by what they call a ’book.’”',
+        plain: 'Replaced by what they call a book. Beelzebub translates the Atlantis term into the contemporary one and marks the replacement.',
+      },
+      {
+        theme: 33,
+        idea: 'And the survival: “Later, during my sixth descent there, I had the opportunity of seeing with my own eyes an exact copy of that boolmarshano made out of the tusks of what are called ’chirniano.’”',
+        plain: 'With my own eyes. Beelzebub claims direct observation of a copy, and names the material chirniano.',
+      },
+      {
+        theme: 33,
+        idea: 'And the reading: “and of deciphering it in some detail.”',
+        plain: 'In some detail. Beelzebub qualifies his own reading, which is why he promises a full account later rather than giving it here.',
+      },
+      {
+        theme: 34,
+        idea: 'And the interest: “It will be very interesting and instructive for you to learn how this copy of the boolmarshano that had been engraved by Makary Kronbernkzion with his own hand, a copy which I deciphered during my last sojourn on your planet, remained intact until the contemporary epoch.”',
+        plain: 'Interesting and instructive. Beelzebub frames the next section as instructive, and the object is the copy’s survival rather than its content.',
+      },
+      {
+        theme: 34,
+        idea: 'And the original’s fate: “When the original of that boolmarshano was completed, and approved with sincere admiration by the other learned members of the Society of Akhldanns, it was placed in the center of the ’main cathedral’.”',
+        plain: 'Sincere admiration, and the centre of the main cathedral. Beelzebub records the reception and the placement, and both are honorary.',
+      },
+      {
+        theme: 34,
+        idea: 'And the spread: “Since the contents of this boolmarshano began to interest an ever-increasing number of the beings of that period, the leaders of the society decided to make several copies.”',
+        plain: 'Ever-increasing number. The copies were made because of demand, and Beelzebub gives the cause and the decision in one sentence.',
+      },
+      {
+        theme: 34,
+        idea: 'And the distribution: “put one in the center of each of their cathedrals then existing in other cities on the continent of Atlantis, as well as on other continents.”',
+        plain: 'On other continents. The distribution was continental, which is why the work could survive on more than one landmass.',
+      },
+      {
+        theme: 35,
+        idea: 'And the number: “For this purpose, seven very exact copies of it were made from the tusks of ’chirniano.’”',
+        plain: 'Seven, and very exact. Beelzebub gives the number and the fidelity, and the material is the same as the original’s.',
+      },
+      {
+        theme: 35,
+        idea: 'And one of them: “One of these copies, as my ’spipsychoonalnian investigations’ showed, was then assigned to the cathedral of a small continent named ’Sinkraga.’”',
+        plain: 'Spipsychoonalnian investigations. Beelzebub names the method by which he later identified the copy’s location, and the method is not ordinary.',
+      },
+      {
+        theme: 35,
+        idea: 'And the neighbour: “which lay not far from the continent of Grabontzi.”',
+        plain: 'Not far from Grabontzi. Beelzebub fixes the small continent’s position relative to the one whose modern name he is about to give.',
+      },
+      {
+        theme: 36,
+        idea: 'And the identification: “As for the continent of Grabontzi or, as it is now called, ’Africa.’”',
+        plain: 'Or, as it is now called, Africa. Beelzebub gives the modern name, and the parenthesis is the device the whole book runs on.',
+      },
+      {
+        theme: 36,
+        idea: 'And the difference: “it did not entirely disappear within the depths of the planet, but suffered the same fate as other still existing continents, for instance Asia.”',
+        plain: 'Did not entirely disappear. Beelzebub distinguishes Grabontzi’s fate from Atlantis’s, and the difference decides which copy survived.',
+      },
+      {
+        theme: 36,
+        idea: 'And the mechanism: “certain parts of it were engulfed, and in their place others rose from beneath the waters and became joined to the remaining parts, forming the continent as it is at the present time.”',
+        plain: 'Engulfed, and in their place others rose. Beelzebub describes the same process on both sides, and the joining produces the present continent.',
+      },
+      {
+        theme: 37,
+        idea: 'And the timing: “It seems that this copy of the boolmarshano had only just been brought to the continent of Grabontzi to be sent on to the cathedral for which it was intended.”',
+        plain: 'Only just been brought. Beelzebub marks the copy as in transit, which is why it was not in the cathedral when the catastrophe came.',
+      },
+      {
+        theme: 37,
+        idea: 'And the escape: “because this copy was on a part of the surface of the continent of Grabontzi that happened to be spared, it did not enter within the planet.”',
+        plain: 'Happened to be spared. Beelzebub gives no reason for the sparing, and the chance is the explanation.',
+      },
+      {
+        theme: 38,
+        idea: 'And the burial: “After this terrible event, the work of the ’pending saint’ Makary Kronbernkzion lay for a long time beneath the rums and was gradually covered with ’kashiman.’”',
+        plain: 'Beneath the rums, and covered with kashiman. Beelzebub gives both the position and the covering, and marks the saint as pending.',
+      },
+      {
+        theme: 38,
+        idea: 'And the interval: “It was only about thirty centuries later, when your favorites had again multiplied and a process of reciprocal destruction had broken out.”',
+        plain: 'About thirty centuries. Beelzebub gives the interval, and the discovery happens during a war rather than during a search.',
+      },
+      {
+        theme: 39,
+        idea: 'And the communities: “between the communities called ’Filnooanzi’ and ’Plitazoorali.’”',
+        plain: 'Filnooanzi and Plitazoorali. Beelzebub names both communities and does not translate the names.',
+      },
+      {
+        theme: 39,
+        idea: 'And the discovery: “the beings belonging to the community of Filnooanzi, while digging holes in the hope of finding drinking water for themselves and their camels, came across this copy and dug it out.”',
+        plain: 'For themselves and their camels. The work of Reason was found by people looking for water, and Beelzebub includes the camels.',
+      },
+      {
+        theme: 39,
+        idea: 'And the valuation: “this discovery of theirs, which was valued by the beings of the Earth of that period only as rare material.”',
+        plain: 'Only as rare material. Beelzebub states the valuation flatly, and the word only carries the judgement.',
+      },
+      {
+        theme: 40,
+        idea: 'And the peace: “when the beings of these two communities had concluded, as has become the custom there, what they call a ’friendly peace.’”',
+        plain: 'As has become the custom there. Beelzebub marks the custom, and the quotation marks around friendly peace are his.',
+      },
+      {
+        theme: 40,
+        idea: 'And the division: “divided everything they had acquired during this process by various means also customary there—which they term ’conquest,’ ’pillage,’ ’commandeering,’ ’indemnities,’ and so on.”',
+        plain: 'The beings’ own four terms. Beelzebub lists them as the beings define them, and the list is the commentary.',
+      },
+      {
+        theme: 40,
+        idea: 'And the result: “this discovery of theirs, which was valued by the beings of the Earth of that period only as rare material, was divided into halves, and each community took for itself one half of this really great creation.”',
+        plain: 'Divided into halves. Beelzebub uses really great creation, and the division is into two physical halves of one work.',
+      },
+      {
+        theme: 41,
+        idea: 'And the first half: “One of the halves of this copy, passing from one group to another for various reasons, finally, after seven centuries, fell into the hands of the Egyptian high priests.”',
+        plain: 'After seven centuries. Beelzebub gives the interval, and the destination is a priesthood.',
+      },
+      {
+        theme: 41,
+        idea: 'And the transformation: “This strange and singular combination of several chirniano tusks, by now incomprehensible to them, became a sacred relic.”',
+        plain: 'Incomprehensible to them, and became a sacred relic. Beelzebub states both facts together: the meaning was gone and the reverence remained.',
+      },
+      {
+        theme: 41,
+        idea: 'And the end of that: “existed there as such until the period when the Persian king about whom I once told you went there with his hordes and made a ’clean sweep,’ as is said, of that unfortunate Egypt.”',
+        plain: 'A clean sweep, as is said. Beelzebub marks the phrase as reported, and the reference back is to an earlier tale.',
+      },
+      {
+        theme: 41,
+        idea: 'And the journey: “Then this same half of the copy of the boolmarshano happened to be sent to the continent of Asia and, passing from hand to hand, came by inheritance from his grandfather.”',
+        plain: 'By inheritance from his grandfather. The relic travels by inheritance rather than by study, and Beelzebub gives the route.',
+      },
+      {
+        theme: 42,
+        idea: 'And the possession: “into the possession of that Aisorian priest at whose house I saw it for the first time in the middle of my sixth descent there.”',
+        plain: 'At whose house I saw it. Beelzebub places himself in the chain of custody, and dates the sighting to the sixth descent.',
+      },
+      {
+        theme: 42,
+        idea: 'And the search: “Having learned in this way that half of the copy of the original boolmarshano created by Makary Kronbernkzion was in the possession of an Aisorian priest, and that this priest existed on the continent of Asia in the locality called ’Urmia.’”',
+        plain: 'Urmia. Beelzebub gives the locality, and the prior knowledge came from the spipsychoonalnian means described earlier.',
+      },
+      {
+        theme: 42,
+        idea: 'And the object: “he did indeed possess what he called a large ’shapeless mass of ivory’ that he considered very ancient and valuable.”',
+        plain: 'Shapeless mass of ivory. Beelzebub gives the priest’s own description, and the priest’s valuation is of antiquity and value rather than content.',
+      },
+      {
+        theme: 42,
+        idea: 'And the refusal: “Although after a brief discussion he agreed to show it to me, he was unwilling to sell it at any price.”',
+        plain: 'At any price. Beelzebub reports the refusal without judgement, and the object was valued as a relic rather than as a text.',
+      },
+      {
+        theme: 42,
+        idea: 'And the solution: “at the end of several days of talk and persuasion, he allowed me to make an alabaster copy of it which I took away with me.”',
+        plain: 'An alabaster copy, after several days. Beelzebub does not take the original; he copies it, and the interval is given.',
+      },
+      {
+        theme: 43,
+        idea: 'And the second half: “As for the second half, I soon found out where it was by the same method, but I had a great deal of trouble and bother to obtain it.”',
+        plain: 'By the same method. Beelzebub used the same means for both halves, and the trouble was practical rather than informational.',
+      },
+      {
+        theme: 43,
+        idea: 'And the depth: “Although, as I said, this second half had not yet had time to enter deeply into the planet, it had gone too far down to be recovered by ordinary means.”',
+        plain: 'Too far down for ordinary means. Beelzebub distinguishes ordinary from extraordinary recovery, and the distinction is the reason for the next measures.',
+      },
+      {
+        theme: 43,
+        idea: 'And the obstacle: “But the main trouble was that it was located near a center populated by your favorites.”',
+        plain: 'The main trouble. Beelzebub ranks the obstacles, and the presence of beings comes above the depth.',
+      },
+      {
+        theme: 43,
+        idea: 'And the precaution: “I therefore had to foresee everything and take all suitable measures in advance to prevent any of them from learning, or even suspecting, anything about it.”',
+        plain: 'Or even suspecting. Beelzebub’s aim is to prevent suspicion, not merely knowledge, and the phrase foresee everything sets the standard.',
+      },
+      {
+        theme: 44,
+        idea: 'And the first measure: “Among the measures I took was the purchase from various large and small proprietors of plots of land round about the given place.”',
+        plain: 'From various large and small proprietors. Beelzebub buys from both kinds of owner, and the variety is what prevents pattern.',
+      },
+      {
+        theme: 44,
+        idea: 'And the second: “and I had it dug exclusively by foreign laborers, under the pretext of sinking a shaft for what are called ’copper mines.’”',
+        plain: 'A pretext of copper mines. Beelzebub gives the cover story, and the exclusivity of the labour force is part of the plan.',
+      },
+      {
+        theme: 45,
+        idea: 'And the assembly: “After I had found by these means both halves of the copy of the creation of the ’pending saint’ Makary Kronbernkzion.”',
+        plain: 'Both halves. Beelzebub restates the achievement, and the phrase pending saint returns for the second time.',
+      },
+      {
+        theme: 45,
+        idea: 'And the place: “I took them to a city in the country now called ’Turkestan,’ which was at that period the chief place of my existence.”',
+        plain: 'Now called Turkestan. Beelzebub gives the modern name and marks the city as his own base at the time.',
+      },
+      {
+        theme: 45,
+        idea: 'And the work: “began deciphering the inscriptions and signs engraved on the boolmarshano, setting forth the scientific thesis by Makary Kronbernkzion under the title of ’The Affirming and Denying Influences on Man.’”',
+        plain: 'Inscriptions and signs. Beelzebub distinguishes the two kinds of marking, and repeats the title for the third time.',
+      },
+      {
+        theme: 45,
+        idea: 'And the promise: “When we return home, I will try to recall and tell you as nearly as possible word for word the whole contents of this great work.”',
+        plain: 'Word for word, and when we return home. Beelzebub defers the full contents to a later telling, and the promise is conditional on recall.',
+      },
+      {
+        theme: 45,
+        idea: 'And the limit he sets: “but meanwhile I will expound to you only that part of the text in which Makary Kronbernkzion employed for the first time the idea of Good and Evil.”',
+        plain: 'Only that part. Beelzebub restricts himself to the passage that concerns the chapter’s subject, and says so.',
+      },
+      {
+        theme: 45,
+        idea: 'And what the terms symbolized: “by which he symbolized the forces which are the basis for the formation of the presence, as well as of the formation of the stream of successive states, of every relatively independent cosmic arising.”',
+        plain: 'The stream of successive states. Beelzebub gives the full object of the symbolism, and the terms stand for forces rather than for morals.',
+      },
+      {
+        theme: 46,
+        idea: 'The first force: “It is evident that we men, like all units existing in the Universe, are formed and always consist of the same three independent forces, by means of which the process of reciprocal maintenance of everything existing is actualized.”',
+        plain: 'Three independent forces, and reciprocal maintenance. Beelzebub quotes the opening of the thesis, and the forces are the means by which everything maintains everything.',
+      },
+      {
+        theme: 46,
+        idea: 'And the first: “The first of these forces continually arises from causes appearing within the Prime Source itself from the effect of the pressure of new arisings.”',
+        plain: 'From the pressure of new arisings. The cause of the first force is the arrival of more things, and Beelzebub uses the word pressure.',
+      },
+      {
+        theme: 46,
+        idea: 'And its motion: “and, issuing from it by momentum, flows out of that Prime Source.”',
+        plain: 'Issuing by momentum. The first force moves outward because it has spent nothing yet, and Beelzebub gives the mechanism rather than the name.',
+      },
+      {
+        theme: 47,
+        idea: 'And the second: “The second universal force is what this first force becomes when, after having spent the momentum it had, it strives to reblend with the source of its arising.”',
+        plain: 'What this first force becomes. Beelzebub is careful: the second force is not a second thing but the first thing changed by expenditure.',
+      },
+      {
+        theme: 47,
+        idea: 'And the law: “according to the fundamental cosmic law ’the effects of a cause must always re-enter the cause.’”',
+        plain: 'The effects of a cause must always re-enter the cause. Beelzebub quotes the law as a law, and the direction is backward.',
+      },
+      {
+        theme: 47,
+        idea: 'And their independence: “In the general process of reciprocal maintenance, these two forces are entirely independent, and in their manifestations always and in everything keep their own properties.”',
+        plain: 'Entirely independent, and keep their own properties. Beelzebub denies that the two forces blend or cancel, and the always and in everything is emphatic.',
+      },
+      {
+        theme: 47,
+        idea: 'And the difference of direction: “The first of these two fundamental forces, the one that is always compelled to manifest outside the source of its arising, must constantly involve.”',
+        plain: 'Compelled to manifest outside. Beelzebub marks the compulsion, and the verb involve is the first half of the pair he is about to complete.',
+      },
+      {
+        theme: 47,
+        idea: 'And the second half: “and the second, on the contrary, in striving to reblend with the cause of its arising, must always and in everything evolve.”',
+        plain: 'On the contrary, and must always and in everything evolve. Involve and evolve are the two verbs, and Beelzebub sets them against each other.',
+      },
+      {
+        theme: 48,
+        idea: 'And the identification of Good: “Since the first of these three independent forces arises from vivifying actions proceeding in the very foundation of the Cause of everything that exists.”',
+        plain: 'Vivifying actions, and the very foundation. Beelzebub traces the first force to the foundation of the Cause, which is why it can be called Good.',
+      },
+      {
+        theme: 48,
+        idea: 'And the reason: “and thus receives in its presence the germ of that same power of manifesting vivifyingness, it may be considered as ’Good.’”',
+        plain: 'It may be considered as Good. Beelzebub keeps the conditional, because the term is a consideration rather than a property.',
+      },
+      {
+        theme: 48,
+        idea: 'And the definition of Evil: “that is, as a factor for the actualizing of the backward-flowing effects, which in relation to this first force can and must be considered as ’Evil.’”',
+        plain: 'In relation to this first force. Evil is defined relationally: it is the backward flow seen from the standpoint of the forward flow, and Beelzebub quotes can and must.',
+      },
+      {
+        theme: 48,
+        idea: 'And the passivity: “Moreover, the first force, as it is manifested from inevitable and compelling causes arising in the Prime Source itself, can from this point of view be considered as passive.”',
+        plain: 'Inevitable and compelling, and passive. Beelzebub derives the passivity from the causes, and the phrase from this point of view limits it again.',
+      },
+      {
+        theme: 48,
+        idea: 'And the activity: “The second, backward-flowing force, because it must constantly resist, in order to have the possibility of re-entering its cause, or at least of withstanding the contrary flow of the first, passive force, which has received its momentum from the Prime Source, must be regarded as active.”',
+        plain: 'Must constantly resist. The second force is active because re-entry requires resistance, and Beelzebub gives the reason rather than the label.',
+      },
+      {
+        theme: 48,
+        idea: 'And the resistance described: “or at least of withstanding the contrary flow of the first, passive force, which has received its momentum from the Prime Source.”',
+        plain: 'At least of withstanding. Beelzebub allows a weaker form of resistance, and the parenthetical about momentum ties the second force back to the first.',
+      },
+      {
+        theme: 49,
+        idea: 'And the third: “And as for the third universal force, this is nothing but the result of the clash, everywhere and in everything, of these two fundamental, descending and ascending independent forces.”',
+        plain: 'Nothing but the result of the clash. Beelzebub reduces the third force to an interaction, and the directions descending and ascending are his.',
+      },
+      {
+        theme: 49,
+        idea: 'And its status: “Although this third independent force is only the result of the first two fundamental forces, it is nevertheless the spiritualizing and reconciling principle of every cosmic formation.”',
+        plain: 'Only the result, and nevertheless the principle. Beelzebub holds both halves together: derivative in origin, primary in function.',
+      },
+      {
+        theme: 49,
+        idea: 'And the reason: “because it arises and must exist in them as a presence as long as there exist the results of diverse unusual mutual resistances occurring between the two fundamental forces.”',
+        plain: 'As long as there exist the results of diverse unusual mutual resistances. The third force persists exactly as long as the resistance does.',
+      },
+      {
+        theme: 49,
+        idea: 'And the direction of the flows: the two fundamental forces are described as “flowing in entirely opposite direction.”',
+        plain: 'Entirely opposite directions. Beelzebub closes the passage on the opposition, which is what makes the reconciliation possible rather than trivial.',
+      },
+      {
+        theme: 50,
+        idea: 'And the conclusion: “And so, my boy, it was in this sense and in this meaning that the terms ’Good’ and ’Evil’ were used for the first time by that unfortunate Makary Kronbernkzion.”',
+        plain: 'In this sense and in this meaning, and the word unfortunate. Beelzebub restates the original sense and adds the pity in the same sentence.',
+      },
+      {
+        theme: 50,
+        idea: 'And the sources: “Thanks to his boolmarshano and to other data elucidated by me on the spot, my own personal opinion was crystallized in me.”',
+        plain: 'Elucidated by me on the spot. Beelzebub grounds his opinion in the work itself and in his own investigation, and calls it personal.',
+      },
+      {
+        theme: 50,
+        idea: 'And the contrast: “and was entirely different from the conclusion reached by the righteous dwellers on the holy planet as a result of their investigations.”',
+        plain: 'Entirely different. Beelzebub sets his opinion against the holy planet’s finding without disparaging the finding’s method.',
+      },
+      {
+        theme: 50,
+        idea: 'And the qualification on that method: “which though perhaps wisely conducted were not direct.”',
+        plain: 'Perhaps wisely conducted, and not direct. Beelzebub allows the wisdom and denies the directness, and the two words do all the work.',
+      },
+      {
+        theme: 51,
+        idea: 'And the repetition: “I repeat, although the idea of external Good and Evil arose there for the first time owing to the individuality of this Makary Kronbernkzion, in my opinion he was not to blame.”',
+        plain: 'I repeat. Beelzebub states the same verdict twice in one chapter, which is how he marks a conclusion he wants fixed.',
+      },
+      {
+        theme: 51,
+        idea: 'And the form it took: “for its taking such a maleficent form.”',
+        plain: 'Such a maleficent form. Beelzebub separates the arising of the idea from the form it took, and the form is the object of the blame he declines to assign.',
+      },
+      {
+        theme: 52,
+        idea: 'And the research: “However it may have been, my boy, the detailed and impartial research I made on the spot brought to light the following.”',
+        plain: 'Detailed and impartial. Beelzebub claims both qualities for his own research, and the phrase however it may have been concedes the previous dispute.',
+      },
+      {
+        theme: 52,
+        idea: 'And the determining factor: “When that idea had gradually taken on this maleficent form, it became for the psyche of your favorites what is called a ’determining factor’ for the crystallization of data.”',
+        plain: 'A determining factor, in quotation marks. Beelzebub borrows the beings’ technical term and applies it to an idea rather than to a condition.',
+      },
+      {
+        theme: 52,
+        idea: 'And the notion: “in their common presence for the fantastic notion that there exist, as it were, outside of them objective sources of ’Good’ and ’Evil’ which act upon their essence.”',
+        plain: 'Outside of them, and acting upon their essence. Beelzebub states the notion precisely: the sources are placed outside and given causal power.',
+      },
+      {
+        theme: 53,
+        idea: 'And the consequence: “From then on, other peculiar data began to be crystallized in their general psyche—at first spontaneously and later owing to their strange consciousness.”',
+        plain: 'At first spontaneously and later owing to their strange consciousness. Beelzebub splits the process into an early automatic phase and a later conscious one.',
+      },
+      {
+        theme: 53,
+        idea: 'And the conviction: “which engender the conviction, through automatic being-associations, that the causes of all their manifestations, both good and bad, are not to be found in themselves.”',
+        plain: 'Automatic being-associations. Beelzebub names the mechanism by which the conviction arises, and the conviction is about location.',
+      },
+      {
+        theme: 53,
+        idea: 'And the alternative refused: “in their own criminal essence-egoism, but in some external influence not depending on them at all.”',
+        plain: 'Criminal essence-egoism. Beelzebub states what is being displaced, and the displacement is from an inner cause to an outer one.',
+      },
+      {
+        theme: 54,
+        idea: 'And the harm: “The fundamental harm ensuing from this fantastic idea for all these unfortunates is that, thanks as always to the abnormal conditions of ordinary being-existence established by them themselves, data cease to be crystallized in them.”',
+        plain: 'The fundamental harm. Beelzebub uses fundamental here, where he declined it for Makary’s blame, and the object is the beings rather than the being.',
+      },
+      {
+        theme: 54,
+        idea: 'And what ceases: “for engendering what is called a ’being-world-view with diverse aspects.’”',
+        plain: 'A being-world-view with diverse aspects. Beelzebub quotes the term exactly, and the diversity of aspects is the thing that stops forming.',
+      },
+      {
+        theme: 54,
+        idea: 'And what forms instead: “and instead of this a ’world-view’ is formed in them based exclusively on that maleficent idea of external Good and Evil.”',
+        plain: 'Based exclusively. Beelzebub marks the exclusivity, and the replacement world-view is narrower than the one it displaced.',
+      },
+      {
+        theme: 55,
+        idea: 'And the present state: “And indeed at the present time, your favorites base all questions without exception—those about ordinary being-existence as well as those about self-perfecting.”',
+        plain: 'Without exception. Beelzebub extends the claim to ordinary existence and to self-perfecting, and the phrase without exception covers both.',
+      },
+      {
+        theme: 55,
+        idea: 'And the list: “and about ’philosophies’ and ’sciences’ of every kind, and of course their innumerable ’religious teachings,’ not to mention their notorious ’morals,’ ’politics,’ ’laws,’ ’ethics,’ and so on.”',
+        plain: 'The list runs from philosophies to ethics. Beelzebub includes the sciences and the religions in the same sentence, and marks both as quotation-marked.',
+      },
+      {
+        theme: 55,
+        idea: 'And the verdict: “exclusively on that fantastic and for them in the objective sense pernicious idea.”',
+        plain: 'In the objective sense. Beelzebub adds the qualifier he uses throughout, and the word pernicious is his rather than a moral judgement.',
+      },
+      {
+        theme: 56,
+        idea: 'And the transition: “And now, my boy, to conclude all I have said about this idea, I shall tell you how the beings of our tribe, who were exiled on that peculiar planet, involuntarily became participants.”',
+        plain: 'To conclude all I have said. Beelzebub signals the end of the argument and the start of the closing story, and involuntarily returns.',
+      },
+      {
+        theme: 56,
+        idea: 'And the promise: “then you will, I am sure, obtain an almost exact representation of that famous notion of your favorites about ’Good’ and ’Evil.’”',
+        plain: 'An almost exact representation. Beelzebub promises approximation rather than precision, and the word almost is deliberate.',
+      },
+      {
+        theme: 57,
+        idea: 'And the background: “I have already told you that in the beginning, many beings of our tribe happened to exist on that planet and to mix with the ancestors of these favorites of yours.”',
+        plain: 'Happened to exist, and mixed. Beelzebub recalls earlier material and marks the mixing as ordinary rather than remarkable.',
+      },
+      {
+        theme: 57,
+        idea: 'And the absence of the story: “I must remark that in those days there was absolutely no intimation of this tragicomic story which I am about to tell you.”',
+        plain: 'Tragicomic. Beelzebub names the genre of his own story, and the word tragicomic is the most compressed judgement in the chapter.',
+      },
+      {
+        theme: 57,
+        idea: 'And the one exception: “unless it was in the fact that shortly before our tribe left that planet, a notion appeared and was current among the beings there, but only among the particularly naive.”',
+        plain: 'Only among the particularly naive. Beelzebub limits the notion to the naive, and the limitation is a diagnosis of the audience.',
+      },
+      {
+        theme: 57,
+        idea: 'And the notion: “that the beings of our tribe were ’immortal.’”',
+        plain: 'Immortal. The beings concluded that Beelzebub’s tribe did not die, and Beelzebub quotes the word as their inference.',
+      },
+      {
+        theme: 57,
+        idea: 'And the reason: “This notion no doubt appeared because the beings of our tribe had a duration of existence much longer than theirs, and hence instances of the sacred rascooarno among us were rare.”',
+        plain: 'No doubt, and rare. Beelzebub explains the inference by a difference of duration, and the sacred process was simply uncommon among his people.',
+      },
+      {
+        theme: 57,
+        idea: 'And the possibility: “And it may even be that in that period this sacred process did not chance to occur to any of our tribe.”',
+        plain: 'Did not chance to occur to any. Beelzebub allows that no member of the tribe died in that period, and the word chance removes intention.',
+      },
+      {
+        theme: 57,
+        idea: 'And the plain statement: “I repeat that, aside from what I have just said, nothing special took place while our tribe was existing among them.”',
+        plain: 'Nothing special took place. Beelzebub denies any other cause, and the repetition marks the denial as considered.',
+      },
+      {
+        theme: 58,
+        idea: 'And the departure: “But afterward, when for certain reasons the desire was expressed from Above that as few as possible of the beings of our tribe should exist on that planet.”',
+        plain: 'For certain reasons. Beelzebub does not say what the reasons were, and the desire came from Above rather than from the tribe.',
+      },
+      {
+        theme: 58,
+        idea: 'And the result: “most of us emigrated to other planets of the same system, with scarcely any of our beings remaining among your favorites.”',
+        plain: 'Scarcely any remaining. Beelzebub gives the scale of the emigration, and it is the departure that makes the rumour possible.',
+      },
+      {
+        theme: 58,
+        idea: 'And the beginning: “It was only then that this comical story began there, in which, even now, the real names of certain beings of our tribe are involved.”',
+        plain: 'Only then. Beelzebub dates the story to the departure, and the real names are still involved even now.',
+      },
+      {
+        theme: 59,
+        idea: 'And the first teacher: “Soon after our beings departed from that planet, a certain Armanatoorga, who existed in the epoch when the Tikliamishian civilization was flourishing.”',
+        plain: 'Armanatoorga, and the Tikliamishian civilization. Beelzebub gives the name and dates him to a named civilization.',
+      },
+      {
+        theme: 59,
+        idea: 'And his standing: “and who was by profession a priest—and even regarded by others as one of the ’learned priests’—was the first to build up a whole ’religious teaching’ on this maleficent idea.”',
+        plain: 'The first to build up a whole religious teaching. Beelzebub credits Armanatoorga with the construction, and records his reputation among others.',
+      },
+      {
+        theme: 59,
+        idea: 'And the content: “In that ’religious teaching’ of his he explained, among other things, that certain invisible spirits dwelling among them spread ’external’ good and evil.”',
+        plain: 'External, in quotation marks. Beelzebub marks the word as the teaching’s own, and the spirits are the agents of the spread.',
+      },
+      {
+        theme: 59,
+        idea: 'And the compulsion: “and compelled men to take in and manifest this ’good’ and this ’evil.’”',
+        plain: 'Compelled men to take in and manifest. Beelzebub gives both the taking in and the manifesting, and the compulsion is the teaching’s claim.',
+      },
+      {
+        theme: 60,
+        idea: 'And the naming: “The spirits that were spreaders of ’good’ were called ’angels,’ and those that were spreaders of ’evil’ were called ’devils.’”',
+        plain: 'Spreaders, not makers. Beelzebub keeps the teaching’s own verbs: the spirits spread rather than create, and the names follow from the function.',
+      },
+      {
+        theme: 60,
+        idea: 'And the invisibility of the angels: “The ’angels,’ bearers or spreaders of ’good’—that is, of the most high and most divine—being themselves also high and divine, could never be seen or sensed by men.”',
+        plain: 'Could never be seen or sensed. Beelzebub quotes the impossibility, and the reason given is the angels’ own divinity.',
+      },
+      {
+        theme: 60,
+        idea: 'And the visibility of the devils: “But the ’devils,’ on the contrary, being of the lowest origin, that is, coming from the ’bottomless pit,’ could be seen by men.”',
+        plain: 'On the contrary, and the bottomless pit. Beelzebub gives the teaching’s own location for the devils, in quotation marks.',
+      },
+      {
+        theme: 60,
+        idea: 'And the explanation for not seeing them: “And if men did not actually see the ’devils,’ this was only because of the devils’ ’suggestion.’”',
+        plain: 'Only because of the devils’ suggestion. Beelzebub reports the teaching’s own escape clause, and the word suggestion is quoted.',
+      },
+      {
+        theme: 60,
+        idea: 'And the inversion: “and hence the more ’righteous’ people became, the more visible were the ’devils’ to their organs of sight.”',
+        plain: 'The more righteous, the more visible. Beelzebub quotes the inversion exactly, and it reverses every ordinary expectation about virtue and perception.',
+      },
+      {
+        theme: 61,
+        idea: 'And the rumour: “When this new religious teaching became widely known, certain of your favorites, learning from the tales of their ancestors.”',
+        plain: 'Learning from the tales of their ancestors. Beelzebub grounds the rumour in inherited stories, and the beings were certain of their ancestors.',
+      },
+      {
+        theme: 61,
+        idea: 'And the content: “of the existence among them in former times of supposedly immortal beings who had suddenly disappeared, decided to spread the rumor that these beings were obviously those very ’devils.’”',
+        plain: 'Supposedly immortal, and obviously. Beelzebub marks both words: the immortality was supposed, and the identification was called obvious.',
+      },
+      {
+        theme: 61,
+        idea: 'And the explanation offered: “who, foreseeing the arising of a true religious teaching and fearing that people would perhaps find them out, made themselves invisible.”',
+        plain: 'Fearing that people would perhaps find them out. Beelzebub gives the devils’ motive, and the fear is of being found out rather than of harm.',
+      },
+      {
+        theme: 61,
+        idea: 'And the conclusion drawn: “but, in fact, continued to exist among them.”',
+        plain: 'In fact. Beelzebub quotes the rumour’s own affirmation, and the beings concluded that the tribe had never left at all.',
+      },
+      {
+        theme: 62,
+        idea: 'And the consequence for the names: “It was then that the real names of certain members of our tribe, which also chanced to reach the beings of the epoch when this religious teaching appeared.”',
+        plain: 'Chanced to reach. Beelzebub marks the transmission of the names as chance, and the names were real names of real beings.',
+      },
+      {
+        theme: 62,
+        idea: 'And the acquisition: “acquired a quite special significance and were passed down from generation to generation even to your contemporary favorites.”',
+        plain: 'Passed down to your contemporary favorites. Beelzebub extends the chain to the present, and the significance was acquired rather than intended.',
+      },
+      {
+        theme: 62,
+        idea: 'And what they do with them: “They continue to associate these names with all kinds of fantastic ’roles’ which, according to their imagination, are the attributes.”',
+        plain: 'According to their imagination. Beelzebub locates the roles in the imagination, and the word attributes marks them as assigned properties.',
+      },
+      {
+        theme: 62,
+        idea: 'And the organization: “of those clans of devil-beings, organized as it were by our Creator Himself, and sent to their planet to mock them.”',
+        plain: 'Organized by our Creator, and sent to mock them. Beelzebub reports the beings’ belief that the devils were dispatched deliberately, and the mockery is the purpose.',
+      },
+      {
+        theme: 63,
+        idea: 'And the summary: “In short, in the imagination of these three-brained freaks of our Megalocosmos, a devil is an invisible ’somebody’ who dwells among them on their planet.”',
+        plain: 'Three-brained freaks. Beelzebub’s term for the beings is unflattering, and the devil is defined as an invisible somebody dwelling among them.',
+      },
+      {
+        theme: 63,
+        idea: 'And the command: “at the command of our Creator All-Maintainer for certain of His aims.”',
+        plain: 'For certain of His aims. Beelzebub does not say what the aims are, and the beings assume there are some.',
+      },
+      {
+        theme: 63,
+        idea: 'And the obligation: “These devils are obliged to suggest to men-beings, by every sort of truth and falsehood.”',
+        plain: 'By every sort of truth and falsehood. Beelzebub includes truth among the devils’ instruments, and the phrase is the teaching’s own.',
+      },
+      {
+        theme: 63,
+        idea: 'And the compulsion: “and to compel them to manifest at every step, those innumerable ’villainies’ that have already become, as it were, a particularity of their presence.”',
+        plain: 'A particularity of their presence. Beelzebub says the villainies have become characteristic, and the quotation marks around villainies are his.',
+      },
+      {
+        theme: 64,
+        idea: 'And what they miss: “Not one of them, of course, suspects that if villainies of all kinds go on among them, it is only because, by existing unworthily.”',
+        plain: 'Not one of them, of course. Beelzebub states the universal blindness, and the word of course marks it as expected rather than lamented.',
+      },
+      {
+        theme: 64,
+        idea: 'And the cause: “they permit the formation in them of their inner ’evil god’ I called ’self-calming,’ which has absolute dominion over the whole of their psyche.”',
+        plain: 'Self-calming. Beelzebub names the inner evil god himself, and the phrase absolute dominion is his rather than the teaching’s.',
+      },
+      {
+        theme: 64,
+        idea: 'And the necessity: “and for which alone this idea of ’external’ good and evil is necessary.”',
+        plain: 'For which alone. Beelzebub reduces the whole idea of external Good and Evil to a service performed for one inner property, and the word alone closes the list.',
+      },
+      {
+        theme: 65,
+        idea: 'And the consolation: “At all events, this fantastic idea of theirs brought considerable publicity to our incomparable Lucifer for the praise and glory of his name.”',
+        plain: 'At all events. Beelzebub draws a conclusion that is less about the beings than about Lucifer, and the word incomparable is applied to him.',
+      },
+      {
+        theme: 65,
+        idea: 'And the comparison: “for nowhere in the Universe are his talents so praised and glorified as by these favorites of yours.”',
+        plain: 'Nowhere in the Universe. Beelzebub claims the beings praise Lucifer’s talents more than any other beings do, and the comparison is cosmic.',
+      },
+      {
+        theme: 66,
+        idea: 'And the interruption: “At this point in Beelzebub’s tales, one of the ship’s attendants entered that part of the cosmic ship Karnak where the conversations were taking place.”',
+        plain: 'The cosmic ship Karnak. Beelzebub names the ship, and the interruption breaks the tale in the middle of a conclusion.',
+      },
+      {
+        theme: 66,
+        idea: 'And the gesture: “and gave Beelzebub a leitoochanbros, and on leaving, he turned to everyone and joyfully announced.”',
+        plain: 'A leitoochanbros, and joyfully. Beelzebub receives a drink and the attendant addresses the whole company, and the joy is recorded.',
+      },
+      {
+        theme: 66,
+        idea: 'And the announcement: “that the reflections of the sphere of the planet Karatas were already visible.”',
+        plain: 'The reflections of the sphere of Karatas. The tale ends on a navigation event, and the home planet becomes visible as the account of Good and Evil closes.',
       },
     ],
   },
