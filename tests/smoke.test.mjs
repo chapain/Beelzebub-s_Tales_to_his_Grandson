@@ -151,6 +151,32 @@ check(
 for (let i = 0; i < ch34slides + 2; i++) await key('ArrowRight');
 check('chapter 34 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 43: rebuilt from the war material ---
+const ch43 = tales5.find((c) => c.id === 'tales-43');
+check('chapter 43 exists', !!ch43);
+const ch43slides = ch43.themes.length + ch43.cards.length;
+check('chapter 43 has 27 themes', ch43.themes.length === 27, ch43.themes.length + ' themes');
+check('chapter 43 has 223 cards', ch43.cards.length === 223, ch43.cards.length + ' cards');
+check(
+  'every chapter 43 card points at a real theme',
+  ch43.cards.every((c) => c.theme >= 0 && c.theme < ch43.themes.length),
+);
+check(
+  'every chapter 43 theme has at least one card',
+  ch43.themes.every((_, ti) => ch43.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 43 themes are balanced',
+  Math.max(...ch43.themes.map((_, ti) => ch43.cards.filter((c) => c.theme === ti).length)) <= 17,
+);
+await go('#/read/tales/43');
+check(
+  'chapter 43 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch43.themes.length}`) && text().includes(`1 / ${ch43slides}`),
+);
+for (let i = 0; i < ch43slides + 2; i++) await key('ArrowRight');
+check('chapter 43 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
