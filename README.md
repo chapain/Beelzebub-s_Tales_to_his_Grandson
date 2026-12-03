@@ -55,6 +55,8 @@ The build uses a relative base path, so `dist/` can be hosted from any folder or
 
 After `vite build`, `scripts/inject-sw.mjs` writes the list of built files into `dist/sw.js`. The service worker is only registered in production builds, so `npm run dev` never caches anything.
 
+The manifest deliberately has no `id`. A relative `id` such as `./` is resolved against the origin of `start_url`, not the app's folder, so two apps hosted under the same domain (for example two GitHub Pages project sites) would share one identity and Chrome would mix up their names, icons and content. Without an `id`, the identity is `start_url`, which is unique per app.
+
 ## Project layout
 
 ```
