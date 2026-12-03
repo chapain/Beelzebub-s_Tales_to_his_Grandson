@@ -582,6 +582,62 @@ check(
 for (let i = 0; i < ch19slides + 2; i++) await key('ArrowRight');
 check('chapter 19 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 27: rebuilt from the Ashiata Shiemash material ---
+const { tales4: t4c } = await server.ssrLoadModule('/src/data/tales4.ts');
+const ch27 = t4c.find((c) => c.id === 'tales-27');
+check('chapter 27 exists', !!ch27);
+const ch27slides = ch27.themes.length + ch27.cards.length;
+check('chapter 27 has 65 themes', ch27.themes.length === 65, ch27.themes.length + ' themes');
+check('chapter 27 has 174 cards', ch27.cards.length === 174, ch27.cards.length + ' cards');
+check(
+  'every chapter 27 card points at a real theme',
+  ch27.cards.every((c) => c.theme >= 0 && c.theme < ch27.themes.length),
+);
+check(
+  'every chapter 27 theme has at least one card',
+  ch27.themes.every((_, ti) => ch27.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 27 themes are balanced',
+  Math.max(...ch27.themes.map((_, ti) => ch27.cards.filter((c) => c.theme === ti).length)) <= 10,
+);
+check(
+  'chapter 27 titles are unique',
+  new Set(ch27.themes.map((t) => t.title)).size === ch27.themes.length,
+);
+check(
+  'chapter 27 carries the Djoolfapal through-line',
+  ch27.cards.some((c) => c.idea.includes('Djoolfapal')) &&
+    ch27.cards.some((c) => c.idea.includes('Tchaftantoori')) &&
+    ch27.cards.some((c) => c.idea.includes('Heeshtvori')) &&
+    ch27.cards.some((c) => c.idea.includes('Poundoliro')),
+);
+check(
+  'chapter 27 keeps the kundabuffer and egoism material',
+  ch27.cards.some((c) => c.idea.includes('kundabuffer')) &&
+    ch27.cards.some((c) => c.idea.includes('transapalnian')) &&
+    ch27.cards.some((c) => c.idea.includes('being-obligolnian strivings')) &&
+    ch27.cards.some((c) => c.idea.includes('essence-power')),
+);
+check(
+  'chapter 27 keeps the remorse-of-conscience passage',
+  ch27.cards.some((c) => c.idea.includes('teskooano')) &&
+    ch27.cards.some((c) => c.idea.includes('remorse of conscience')) &&
+    ch27.cards.some((c) => c.idea.includes('Trogoautoegocrat')) &&
+    ch27.cards.some((c) => c.idea.includes('priest-state')),
+);
+await go('#/read/tales/27');
+check(
+  'chapter 27 view shows its title',
+  text().includes('The Organization for Man\u2019s Existence Created by the Very Saintly Ashiata Shiemash'),
+);
+check(
+  'chapter 27 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch27.themes.length}`) && text().includes(`1 / ${ch27slides}`),
+);
+for (let i = 0; i < ch27slides + 2; i++) await key('ArrowRight');
+check('chapter 27 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));

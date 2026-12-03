@@ -9,55 +9,1139 @@ export const tales4: Chapter[] = [
     label: 'Chapter 27',
     part: 'First Book',
     title: 'The Organization for Man’s Existence Created by the Very Saintly Ashiata Shiemash',
-    gist: 'The practical measures Ashiata Shiemash took: two brotherhoods, initiates sent out to many countries, and the question of conscience made the centre of ordinary life.',
+    gist: 'After pondering on Mount Vezniama, Ashiata Shiemash goes not back to Babylon but to Djoolfapal, where he finds two initiated men already at work and founds with them the Heeshtvori Brotherhood. The chapter traces the statute, the thirty-five novices, the first priests, and what disappeared of its own accord within ten terrestrial years — and then why it all came back.',
     themes: [
       {
-        title: 'Two brotherhoods',
-        summary: 'The Tchaftantouri and the Heeshtvori, and the different tasks they were given.',
+        title: 'The journey to Djoolfapal',
+        summary: 'He does not go back to Babylon. He goes straight to the capital of Kurlandtech.',
       },
       {
-        title: 'The Heeshtvori',
-        summary: 'A name that defines a son of God as one who acquires conscience in himself \u2014 founded in the city of Djoolfapal.',
+        title: 'The Tchaftantoori Brotherhood',
+        summary: 'A name that signifies ’To be—or not to be at all,’ and the two who founded it.',
       },
       {
-        title: 'The spread of the work',
-        summary: 'Initiates were sent to other countries to found similar brotherhoods.',
+        title: 'Poundoliro and Sensiminiriko',
+        summary: 'Two genuine initiates whose highest parts were already coated to completion.',
       },
       {
-        title: 'The result',
-        summary: 'For a time, conscience became a living question for a great many people.',
+        title: 'The suspicion',
+        summary: 'Something very undesirable had been acquired, and could not be removed from within.',
+      },
+      {
+        title: 'The monks of Djoolfapal',
+        summary: 'Where the two initiates found beings answering to their aim.',
+      },
+      {
+        title: 'Enlightening without new factors',
+        summary: 'The condition Ashiata Shiemash imposed on his own teaching.',
+      },
+      {
+        title: 'The rules and the statutes',
+        summary: 'The word used for the rules, and the brotherhood those rules produced.',
+      },
+      {
+        title: 'The Heeshtvori Brotherhood',
+        summary: 'A name that is a definition rather than a title.',
+      },
+      {
+        title: 'The idea sent out with the brethren',
+        summary: 'Data crystallized in the subconscious, manifested from Above.',
+      },
+      {
+        title: 'Monks first, then the city',
+        summary: 'The order in which the preaching was done.',
+      },
+      {
+        title: 'Thirty-five novices',
+        summary: 'What the preaching selected, and what was done with them.',
+      },
+      {
+        title: 'One of their years',
+        summary: 'The duration of the enlightening, and what came of it.',
+      },
+      {
+        title: 'The statute for an all-rights-possessing brother',
+        summary: 'An ability, and a hundred beings convinced to perfection.',
+      },
+      {
+        title: 'The first priests',
+        summary: 'Who was first given the name, and why that matters.',
+      },
+      {
+        title: 'The word ’priest’ in two senses',
+        summary: 'Confessors, and those who arouse gratitude.',
+      },
+      {
+        title: 'Immediate satisfactions, destined to be paid for later',
+        summary: 'The phrase, and what it names.',
+      },
+      {
+        title: 'The data atrophy',
+        summary: 'What those satisfactions do to the data put into their presence.',
+      },
+      {
+        title: 'First-degree initiates',
+        summary: 'Chosen, set apart, and enlightened separately.',
+      },
+      {
+        title: 'Great initiates',
+        summary: 'The first to be called by this name.',
+      },
+      {
+        title: 'Ashiata’s renewals',
+        summary: 'All the principles of Being renewed, and the name they carry.',
+      },
+      {
+        title: 'The Representative of the Creator',
+        summary: 'The source of Conscience, and why it is called by that name.',
+      },
+      {
+        title: 'Where the sorrow comes from',
+        summary: 'The struggle constantly proceeding in the Universe.',
+      },
+      {
+        title: 'Are and must be only suffering',
+        summary: 'The statement, and the reason given for it.',
+      },
+      {
+        title: 'Two complexes of functioning',
+        summary: 'The planetary body, and the higher being-bodies coated within it.',
+      },
+      {
+        title: 'Desires and nondesires',
+        summary: 'The two results, and how they are always sensed.',
+      },
+      {
+        title: 'Who increases His sorrow',
+        summary: 'The distinction, drawn in a single sentence.',
+      },
+      {
+        title: 'Scarcely three years',
+        summary: 'The speed of the change, and what almost all of them began to strive for.',
+      },
+      {
+        title: 'The great initiates sent out',
+        summary: 'Instructions, and the one who stayed behind to guide.',
+      },
+      {
+        title: 'Working upon themselves',
+        summary: 'What they were trying to transfer, and into what.',
+      },
+      {
+        title: 'The consequences of the kundabuffer',
+        summary: 'Personal and hereditary, and the second aim named with them.',
+      },
+      {
+        title: 'The question of Conscience predominated',
+        summary: 'In waking consciousness and in the passive-instinctive state.',
+      },
+      {
+        title: 'The barest indications',
+        summary: 'Those who had not tasted the impulse, and what they did anyway.',
+      },
+      {
+        title: 'Within ten terrestrial years',
+        summary: 'Two forms of abnormally established existence disappeared of their own accord.',
+      },
+      {
+        title: 'State organizations',
+        summary: 'The first to disappear, and what the word covered.',
+      },
+      {
+        title: 'Castes and classes',
+        summary: 'The second, and why Beelzebub thought it mattered more.',
+      },
+      {
+        title: 'The basis of egoism',
+        summary: 'What the assigning of castes crystallized, and in whom alone.',
+      },
+      {
+        title: 'A property inherent exclusively',
+        summary: 'In the whole of the Universe, in three-brained beings only.',
+      },
+      {
+        title: 'Soon after the second transapalnian perturbation',
+        summary: 'The date, the heredity, and the promise to explain later.',
+      },
+      {
+        title: 'Mullah Nasr Eddin’s saying',
+        summary: 'Every real happiness arising from some real unhappiness.',
+      },
+      {
+        title: 'Two localizations',
+        summary: 'Individual initiatives issuing from two different places at once.',
+      },
+      {
+        title: 'The loss of sincerity',
+        summary: 'What the duality cost first, and what was taught in its place.',
+      },
+      {
+        title: 'The manuals of ’bon ton’',
+        summary: 'Compiled by candidate-hasnamusses, and followed without daring.',
+      },
+      {
+        title: 'Driven back within',
+        summary: 'Where conscience is found by the time they are grown up.',
+      },
+      {
+        title: 'The escape from degeneration',
+        summary: 'Why the data for Conscience survived when Faith, Hope and Love did not.',
+      },
+      {
+        title: 'The measures they take',
+        summary: 'What happens the moment the data begins to manifest.',
+      },
+      {
+        title: 'A Unique All-Autocratic Ruler',
+        summary: 'What egoism took the place of, and what it made of Conscience.',
+      },
+      {
+        title: 'The secondary impulses',
+        summary: 'The list, and when it was already fully crystallized.',
+      },
+      {
+        title: 'They disappeared, and arose again',
+        summary: 'Two periods, and the condition that marked each.',
+      },
+      {
+        title: 'Why the castes exist',
+        summary: 'Understood only after detailed research, and the question it answered.',
+      },
+      {
+        title: 'The data are still crystallized',
+        summary: 'In the subconscious, even in the beings of the present time.',
+      },
+      {
+        title: 'A real misery',
+        summary: 'What it cost him to watch them through the teskooano from the planet Mars.',
+      },
+      {
+        title: 'Remorse of conscience',
+        summary: 'What a moral shock does to the associations, and what it radiates.',
+      },
+      {
+        title: 'Experts at squashing it',
+        summary: 'The isms, and the skill they represent.',
+      },
+      {
+        title: 'Exclusive regard for their own welfare',
+        summary: 'The rule they always followed, and the arithmetic that follows from it.',
+      },
+      {
+        title: 'As toward a Unique Common Creator',
+        summary: 'The new manner of behaving, and the measure of respect.',
+      },
+      {
+        title: 'Masters ceased to deprive their slaves',
+        summary: 'And power-possessing beings relinquished unmerited rights.',
+      },
+      {
+        title: 'Chiefs from essence-power',
+        summary: 'From difference of age and essence-power, not by inheritance or election.',
+      },
+      {
+        title: 'The five being-obligolnian strivings',
+        summary: 'Transubstantiated in themselves, as everywhere in the Universe.',
+      },
+      {
+        title: 'Objective attainments',
+        summary: 'Perceptible to others, and what the others did about it.',
+      },
+      {
+        title: 'Sacred law, followed with joy',
+        summary: 'And the contrast Beelzebub draws with bayonets and lousy cells.',
+      },
+      {
+        title: 'Reciprocal destruction ceased',
+        summary: 'On the continent of Asia, and only occasionally elsewhere.',
+      },
+      {
+        title: 'The death rate fell',
+        summary: 'And the birth rate fell by at least a fifth.',
+      },
+      {
+        title: 'The law of the equilibration of vibrations',
+        summary: 'Practically demonstrated, and the mechanism named.',
+      },
+      {
+        title: 'A welfare unprecedented',
+        summary: 'Created by conscious labors, and then destroyed by the same beings.',
+      },
+      {
+        title: 'The surviving inscriptions',
+        summary: 'What reached contemporary beings, and the name they invented for it.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Ashiata Shiemash created two brotherhoods to carry out his work.',
-        plain: 'They were the Tchaftantoori \u2014 whose name signifies \u201cTo be\u2014or not to be at all\u201d, founded five of their years before Ashiata Shiemash arrived, by two genuine initiates named Poundoliro and Sensiminiriko \u2014 and the Heeshtvori. Each had its own task, and both were guided by him.',
+        idea: 'The journey itself takes one clause and it is the only travel in the chapter: he went straight to Djoolfapal. No stop, no return, no detour — the plan he had drawn up on Mount Vezniama is executed without interruption.',
+        plain: 'Beelzebub does not describe the road. The chapter is about what was organized in a city, and the journey to it is a single clause inside a longer sentence.',
+      },
+      {
+        theme: 0,
+        idea: 'The frame is Beelzebub’s research, not memory: “My research and investigations also made clear to me that after the Very Saintly Ashiata Shiemash had pondered on Mount Vezniama and had drawn up in his mind a definite plan for his further most saintly activities, he did not return to the city of Babylon but went straight to the city of ’Djoolfapal,’ the capital of a country then called ’Kurlandtech’ situated in the middle of the continent of Asia.”',
+        plain: 'The whole chapter is presented as the result of investigation. Beelzebub says so before he says anything else, and the claim of exactness rests on research rather than on inheritance.',
+      },
+      {
+        theme: 0,
+        idea: 'Note what the sentence rules out. He had pondered on Mount Vezniama and drawn up a plan, and the plan did not include going back to Babylon. The detour is not incidental; it is the first fact of the chapter.',
+        plain: 'The omission is the information. A man with a definite plan who does not return to the capital has chosen somewhere else, and the chapter will spend sixty-odd themes explaining why.',
       },
       {
         theme: 1,
-        idea: 'The name Heeshtvori signifies: \u201cOnly he will be called and become the son of God who acquires in himself Conscience.\u201d',
-        plain: 'The definition is the teaching. It is not enough to be called a son of God; a person has to acquire conscience as a fact of their own being. The brotherhood was founded in the city of Djoolfapal, capital of a country then called Kurlandtech, in the middle of the continent of Asia.',
+        idea: 'The first thing he does on arrival: “On arriving there, he first of all entered into relations with the brethren of the ’Tchaftantoori Brotherhood,’ which had its place of existence not far from that city, and whose name signified ’To be—or not to be at all.’”',
+        plain: 'The name is the first thing recorded, and it is a name that signifies a question about existence rather than a doctrine. Beelzebub gives the signification immediately.',
+      },
+      {
+        theme: 1,
+        idea: 'And the date of its founding: “This brotherhood was founded five of their years before the arrival of the Very Saintly Ashiata Shiemash on the initiative of two terrestrial three-brained beings who had become genuine ’initiates’ according to the principles existing before the ’Ashiatan’ epoch.”',
+        plain: 'Five of their years before, and founded by terrestrial beings rather than by him. Ashiata Shiemash arrives to find an organization already standing.',
+      },
+      {
+        theme: 1,
+        idea: 'Note the qualifier on the founders’ initiation: they had become genuine initiates “according to the principles existing before the ’Ashiatan’ epoch.” The principles they were initiated under are not the principles that follow.',
+        plain: 'The clause does real work. It marks a boundary between two sets of principles, and the chapter is about the second set.',
       },
       {
         theme: 2,
-        idea: 'Great initiates were sent from these brotherhoods to other countries and towns.',
-        plain: 'They were given instructions to organize similar brotherhoods wherever people were ready for them.',
+        idea: 'The two names: “One of these two terrestrial beings who had become genuine initiates was named Poundoliro and the other, Sensiminiriko.”',
+        plain: 'Two names, given plainly and without biography. Beelzebub supplies what he has and does not pad it.',
+      },
+      {
+        theme: 2,
+        idea: 'And their state: “in the common presences of both of these genuine terrestrial initiates their highest being-parts had already been coated to the gradation called ’completion,’ and that, during their further existence, they had time to perfect these highest parts of theirs to the required gradation of sacred Objective Reason.”',
+        plain: 'Coated to completion, and then perfected further to Objective Reason. The two stages are named in order, and the second is described as taking time.',
+      },
+      {
+        theme: 2,
+        idea: 'And where they are now: “thus today, their perfected highest being-parts have become worthy to have, and in fact do have, the place of their existence on the Holy Planet Purgatory.”',
+        plain: 'Beelzebub says they in fact do have that place. The claim is stated as fact, not as hope, and the phrase in fact do have is his.',
       },
       {
         theme: 3,
-        idea: 'The question of conscience began to predominate, especially in Asia.',
-        plain: 'It was no longer a matter for priests alone. Ordinary people began to ask what was right and what was wrong in their own lives.',
+        idea: 'The discovery that started everything: “there arose and was continuously sensed the suspicion, which later became a conviction, that owing to some obviously nonlawful causes, ’something very undesirable’ for them had been acquired and was functioning in their general organization.”',
+        plain: 'A suspicion that later became a conviction. Beelzebub records the sequence, and the wording — something very undesirable — is the source’s own, in quotation marks.',
       },
       {
         theme: 3,
-        idea: 'People worked on themselves under guidance in order to bring conscience into ordinary consciousness.',
-        plain: 'The aim was to remove the consequences of the Kundabuffer, both those acquired personally and those inherited, and to take part in diminishing the sorrow of the common Father.',
+        idea: 'And the crucial clause: “moreover, it was impossible for this very ’undesirable something’ to be removed simply by means of the data present within them.”',
+        plain: 'The impossibility is the whole reason the next step happens. Whatever is wrong cannot be fixed from inside the being that has it.',
       },
       {
         theme: 3,
-        idea: 'For a time, human life came to resemble the life of beings on other worlds.',
-        plain: 'This is the measure of what was achieved. The change was real, and it was the result of deliberate organization.',
+        idea: 'The conclusion they drew: “They therefore decided to seek out some other beings like themselves who were striving for the same aim, so that they could try together to rid themselves of this very ’undesirable something.’”',
+        plain: 'Together. The word is doing the work: two beings could not do it alone, so they went looking for others with the same aim.',
+      },
+      {
+        theme: 4,
+        idea: 'Where they looked: “They soon found beings corresponding to this aim among the ’monks’ dwelling in places called ’monasteries,’ of which there were many at that period in the environs of the city of Djoolfapal. And with these monks whom they had chosen they founded the said brotherhood.”',
+        plain: 'The monks, and the monasteries around Djoolfapal. Beelzebub glosses monastery as a place called a monastery, which tells you the word was already foreign to his readers.',
+      },
+      {
+        theme: 4,
+        idea: 'And the state of the brotherhood when Ashiata Shiemash arrived: the brethren “were already working on that abnormal functioning of their psyche which they themselves had observed.”',
+        plain: 'They had already begun. Ashiata Shiemash did not start the work; he joined a work already under way, by people who had diagnosed their own condition.',
+      },
+      {
+        theme: 5,
+        idea: 'The word Beelzebub uses for the whole method is enlightening: he enlightened the Reason of the Tchaftantoori brethren, of the thirty-five novices, and of the first-degree initiates separately. One verb, three audiences, and a different content each time.',
+        plain: 'The repetition is deliberate. Enlightening is not a single event in the chapter but a practice applied to groups of different readiness, and the same verb covers all three.',
+      },
+      {
+        theme: 5,
+        idea: 'The condition he imposed on his own teaching: “he began to enlighten their Reason by means of objectively true ideas, and to guide their being-impulses in such a way that they could sense these truths without the least participation either of the undesirable factors already abnormally crystallized in their presence, or of any new factors that might arise from the results of external perceptions.”',
+        plain: 'Two exclusions, and the second is the harder one. Not only the old crystallized factors, but also any new factors arising from perceptions received through abnormally established forms of ordinary being-existence.',
+      },
+      {
+        theme: 5,
+        idea: 'Note the verb. He did not tell them what to conclude; he enlightened their Reason and guided their being-impulses so that they could sense the truths themselves. The method is described as guidance, not instruction.',
+        plain: 'The distinction matters because the chapter’s whole argument is that the data must become active in a being rather than be handed to it.',
+      },
+      {
+        theme: 6,
+        idea: 'What he was doing while discussing his suppositions with them: “the Very Saintly Ashiata Shiemash was occupied with drawing up the ’rules’ or, as is also said there, the ’statutes’ for the brotherhood.”',
+        plain: 'Beelzebub gives both words and notes that the second is how it is also said there. The work is legislative, and the chapter says so.',
+      },
+      {
+        theme: 6,
+        idea: 'And what the rules produced: “which, in association with the brethren he had already initiated, he founded in the city of Djoolfapal, and which was later called the ’Heeshtvori Brotherhood.’”',
+        plain: 'The new brotherhood is founded in association with the old brethren, not instead of them. The continuity is explicit.',
+      },
+      {
+        theme: 7,
+        idea: 'The Heeshtvori Brotherhood is named once, at the moment of its founding, with its signification attached. Beelzebub never repeats the definition at length; he lets the members’ titles carry the rest of the chapter.',
+        plain: 'The name is stated once, completely, and then left to work. That is the pattern of the whole chapter: a definition given early and tested later by what the beings actually did.',
+      },
+      {
+        theme: 7,
+        idea: 'The name, and it is a definition rather than a title: “a name signifying ’Only he will be called and become the son of God who acquires in himself Conscience.’”',
+        plain: 'The name of the brotherhood is a condition. To be called a son of God you must acquire conscience in yourself — and the verb is acquire, which implies work.',
+      },
+      {
+        theme: 7,
+        idea: 'Note the structure of the sentence: he will be called AND become. Beelzebub reproduces both, and the order is the point — the calling follows the acquiring rather than replacing it.',
+        plain: 'The chapter returns to this twice, once in the idea sent out with the brethren and once in the statute for the all-rights-possessing brother.',
+      },
+      {
+        theme: 8,
+        idea: 'The task given to the former brethren: “the Very Saintly Ashiata Shiemash sent these same brethren to various places and entrusted them, under his general guidance, with the task of spreading the idea that in the ’subconscious’ of all men there are crystallized and always present the data manifested from Above for engendering in them the divine impulse of genuine Conscience.”',
+        plain: 'Crystallized and always present. The data are not potential and not rare; they are there in everyone, and the problem is elsewhere.',
+      },
+      {
+        theme: 8,
+        idea: 'And the second half of the idea: “that only he who acquires the ’ableness’ to let the action of these data participate in the functioning of that consciousness in which he passes his everyday existence has, in an objective sense, the honest right to be called and really to be a genuine son of our Common Father Creator of all that exists.”',
+        plain: 'The ableness to let the data participate. Not to produce them, not to deserve them — to let them act. Beelzebub uses the word ableness rather than ability, and keeps it.',
+      },
+      {
+        theme: 8,
+        idea: 'Note the two hedges in that sentence: in an objective sense, and really. Beelzebub is distinguishing the objective fact from the claim, and he does it inside the quoted definition.',
+        plain: 'The definition is precise about where the right lies. It is not conferred and it is not inherited; it is acquired, and it can be checked objectively.',
+      },
+      {
+        theme: 9,
+        idea: 'The order of the preaching: “These brethren preached this objective truth at first chiefly among the monks of the many monasteries in the environs of Djoolfapal, and later among the ordinary inhabitants of the city.”',
+        plain: 'Monasteries first, then the city. Beelzebub gives the sequence and the reason is implicit: the monks already had the data and the vocabulary.',
+      },
+      {
+        theme: 9,
+        idea: 'And the word Beelzebub uses for the content: objective truth. Not doctrine, not revelation — the same adjective he used for the ideas with which he enlightened the Reason of the Tchaftantoori brethren.',
+        plain: 'The adjective is consistent throughout the chapter, and it is doing the same work each time: something that can be checked rather than believed.',
+      },
+      {
+        theme: 10,
+        idea: 'The first result of the preaching: “As a result of their preaching they first of all selected thirty-five serious and well-prepared what are called ’novices’ for this Heeshtvori Brotherhood that they had founded in the city of Djoolfapal.”',
+        plain: 'Thirty-five, and the criteria are given: serious and well-prepared. Beelzebub supplies the number and the standard, and neither is rounded.',
+      },
+      {
+        theme: 10,
+        idea: 'And what was done with them: “the Very Saintly Ashiata Shiemash, while continuing to enlighten the minds of the former brethren of the Tchaftantoori Brotherhood, also undertook, with the help of these brethren, to enlighten the Reason of those thirty-five ’novices.’”',
+        plain: 'Two groups taught at once, by the same men, with the older brethren doing the teaching. The chapter is describing a school, and it uses the words for one.',
+      },
+      {
+        theme: 11,
+        idea: 'The duration: “And so it continued for the whole of one of their years, and only after this did certain of the brethren of the former Tchaftantoori Brotherhood, as well as certain of the thirty-five ’novices,’ gradually prove worthy to become what are called ’all-rights-possessing brethren’ of this first Heeshtvori Brotherhood.”',
+        plain: 'A whole year, and then only certain of them. Beelzebub records both the duration and the attrition, and the word gradually covers the difference.',
+      },
+      {
+        theme: 11,
+        idea: 'Note the phrase prove worthy. The chapter does not say they were appointed or examined; it says they proved worthy, which is a different claim about how the standard was met.',
+        plain: 'The wording keeps the achievement on the side of the candidate. Beelzebub is careful throughout not to make the brotherhood the source of the merit.',
+      },
+      {
+        theme: 12,
+        idea: 'The statute, and its first requirement: “any one of them could become an ’all-rights-possessing brother’ of the Heeshtvori Brotherhood only when, in addition to the attainment of certain other also foreseen objective merits, he could bring himself—in the sense of the ’ableness consciously to direct the functioning of his own psyche’—to the state of knowing how to convince to perfection a hundred other beings.”',
+        plain: 'Two requirements: other foreseen objective merits, and the ableness consciously to direct the functioning of his own psyche. The second is the one Beelzebub quotes in full.',
+      },
+      {
+        theme: 12,
+        idea: 'And what he had to prove to them: “to prove to them first that the factor for the impulse of Objective Conscience exists in man, and second how this impulse must be manifested in order that he may respond to the real sense and aim of his existence.”',
+        plain: 'First that the factor exists, second how it must be manifested. The order is logical rather than rhetorical: existence before method.',
+      },
+      {
+        theme: 12,
+        idea: 'And the multiplication built into the requirement: “moreover, so to convince them that each of these others, in his turn, would acquire in himself the necessary ’intensity of ableness’ to convince no fewer than a hundred others also.”',
+        plain: 'A hundred, each of a hundred. The statute is written so that success compounds, and Beelzebub quotes the compound rather than the round number.',
+      },
+      {
+        theme: 13,
+        idea: 'The first priests were therefore not a clerical caste but a teaching qualification. Beelzebub establishes the order of the words before using any of them again: all-rights-possessing brother first, priest second.',
+        plain: 'The sequence matters because the chapter later shows what happened to the word itself when the work was destroyed — and to the word initiate with it.',
+      },
+      {
+        theme: 13,
+        idea: 'Who got the name first: “It was those who became worthy to be such ’all-rights-possessing brethren’ of the Heeshtvori Brotherhood who were first given the name of ’priest.’”',
+        plain: 'The name priest is older than the word’s modern sense, and the chapter establishes that before using it again sixty themes later.',
+      },
+      {
+        theme: 13,
+        idea: 'And the warning that follows: “afterward, when all the results of his saintly labors were destroyed, this word ’priest,’ as well as the word ’initiate’ about which I have already told you, was used and continues to be used by your favorites down to the present time in two quite different senses.”',
+        plain: 'Two words, two senses each, and the destruction of the work is given as the reason. Beelzebub flags the ambiguity before he exploits it.',
+      },
+      {
+        theme: 14,
+        idea: 'The first sense: “In one sense the word ’priest’ was and still is commonly used—but only in certain places—for unimportant separate groups of those professionals existing there whom everybody now calls ’confessors’ or ’clergymen.’”',
+        plain: 'Beelzebub’s judgement is in the word unimportant, and he attaches it to the groups rather than to the individuals in them.',
+      },
+      {
+        theme: 14,
+        idea: 'And the second sense: “the word ’priest’ was used and still is used to designate those beings who, by their pious existence and by the merits of their deeds performed for the good of those around them, stand out so much from the rank and file of the ordinary three-brained beings there that whenever they remember them there arises in their presence the process called ’gratitude.’”',
+        plain: 'The test is not office or learning but a process that arises in other people: gratitude. Beelzebub defines the second sense by its effect on those who remember the man.',
+      },
+      {
+        theme: 15,
+        idea: 'The true idea that began to spread: “there began to spread among the ordinary beings of the city of Djoolfapal and its environs the true idea that in the common presence of men-beings all the data exist for the manifestation of the divine impulse of Conscience, but that this divine impulse does not take part in their general consciousness.”',
+        plain: 'The idea is not that the data are missing. It is that they are present and do not take part — which is a harder thing to accept and a easier thing to check.',
+      },
+      {
+        theme: 15,
+        idea: 'And the phrase that names the obstacle: certain manifestations bring “various ’immediate satisfactions, destined to be paid for later,’” together with numerous material advantages.',
+        plain: 'Beelzebub quotes the phrase whole, including the second half. The satisfactions are immediate; the payment is deferred. That is the whole economic structure of the problem.',
+      },
+      {
+        theme: 15,
+        idea: 'And the foresight that made the idea spread: “This true information began to spread thanks chiefly to the ideally wise foresight of the Very Saintly Ashiata Shiemash, which obliged, as I have already told you, each one striving to become an ’all-rights-possessing brother’ of the Heeshtvori Brotherhood to attain, in addition to many definite self-earned ’merits,’ the ’ableness’ to bring the three separate spiritualized and associating parts of a further hundred three-brained beings there to sense the divine impulse of Conscience.”',
+        plain: 'The statute is the reason the idea spread. Because every candidate had to bring a hundred others to sense the impulse, the teaching could not stay inside the brotherhood.',
+      },
+      {
+        theme: 15,
+        idea: 'Note the number in that sentence: the three separate spiritualized and associating parts of a further hundred. The hundred are not counted as units; they are counted as three-part presences.',
+        plain: 'Beelzebub keeps the cosmology inside the statistic. The same being is described three ways in one phrase, and the phrase is about organization.',
+      },
+      {
+        theme: 16,
+        idea: 'And what the satisfactions do: “nevertheless gradually atrophy the data put into their presence by Nature for evoking in other beings around them, without distinction of ’brain system,’ the objective impulse of divine Love.”',
+        plain: 'Atrophy — not opposition, not suppression. The data wear out through disuse, and Beelzebub keeps a medical verb rather than a moral one.',
+      },
+      {
+        theme: 16,
+        idea: 'Note the scope of the clause without distinction of brain system. The data are for evoking divine Love in other beings around them, of any form, and the atrophy therefore damages relations with everything outside the being.',
+        plain: 'The clause is short and it widens the harm considerably. Beelzebub places it inside the sentence rather than adding a commentary.',
+      },
+      {
+        theme: 17,
+        idea: 'The choosing: “the Very Saintly Ashiata Shiemash himself then set about choosing from among the ’all-rights-possessing brothers’ those who had begun, consciously by their Reason and unconsciously by their feelings, to sense this divine impulse in their subconscious.”',
+        plain: 'Consciously by their Reason and unconsciously by their feelings. Both channels are named, and the impulse is located in the subconscious — where the chapter says the data always are.',
+      },
+      {
+        theme: 17,
+        idea: 'And the conviction required: “and who were fully convinced that by certain efforts upon themselves this divine being-impulse might become and remain forever an inseparable part of their ordinary consciousness.”',
+        plain: 'Might become and remain forever. The aim is not a temporary experience but a permanent change of state, and Beelzebub quotes both verbs.',
+      },
+      {
+        theme: 17,
+        idea: 'What he did with them: “And those who had sensed and become aware of this divine impulse of Conscience, and who were called ’first-degree initiates,’ he set apart, and he began to enlighten their Reason separately concerning ’objective truths’ which up till then had been quite unknown to the three-brained beings of that planet.”',
+        plain: 'Set apart, and enlightened separately, about truths that had been unknown on the planet until then. The separation is for content, not for rank.',
+      },
+      {
+        theme: 18,
+        idea: 'And the name: “And it was these ’first-degree initiates’ whom he had set apart from the others who were the first to be called ’great initiates.’”',
+        plain: 'The first-degree initiates were the first to be called great initiates. Beelzebub keeps the two names distinct and says which came first.',
+      },
+      {
+        theme: 18,
+        idea: 'Note that the great initiates are defined by what was explained to them, not by what they achieved: it was to them “that the Very Saintly, now Most Saintly, Ashiata Shiemash then explained in detail, among other things, what this being-impulse of Objective Conscience is, and how factors for its manifestation arise in the presence of three-brained beings.”',
+        plain: 'The titles change — Very Saintly, now Most Saintly — and the content is a description of factors. Beelzebub reports the promotion and the syllabus in the same breath.',
+      },
+      {
+        theme: 19,
+        idea: 'And the general renewal: “You should note that at that time all the principles of Being of the initiated beings there were renewed by the Very Saintly Ashiata Shiemash and later came to be called ’Ashiata’s renewals.’”',
+        plain: 'All the principles of Being, renewed — and the name they carry is his. Beelzebub tells Hassein to note it, which marks the sentence as worth remembering.',
+      },
+      {
+        theme: 19,
+        idea: 'The chapter does not list the renewals. It says they were all of the principles of Being, that they were renewed, and what they came to be called, and then moves on to a single explanation.',
+        plain: 'The omission is worth noticing. A list would have been the easy way to make the passage sound substantial; Beelzebub gives the fact and the name instead.',
+      },
+      {
+        theme: 20,
+        idea: 'Note the hedge inside the title: the source of manifestation of genuine Conscience is sometimes called the Representative of the Creator. Beelzebub reports a usage rather than conferring an office.',
+        plain: 'The word sometimes is his, and it keeps the title descriptive. A being appointed to an office belongs to a brotherhood; a source cannot be appointed to anything.',
+      },
+      {
+        theme: 20,
+        idea: 'The explanation, given in Shiemash’s own words: “The factors for the being-impulse of Objective Conscience arise in three-brained beings from the localization in their presence of particles of the emanations of the sorrow of our All-Loving and Long-Suffering, Endless Creator, that is why the source of manifestation of genuine Conscience in three-centered beings is sometimes called the Representative of the Creator.”',
+        plain: 'Conscience arises from particles of the emanations of the sorrow of the Creator. That is why its source is called the Representative of the Creator — a title earned by origin, not by office.',
+      },
+      {
+        theme: 21,
+        idea: 'And the consequence Beelzebub draws from the two sources: the struggle is between complexes of quite opposite origin, which is why it cannot be ended by removing one side. Remove the planetary body and nothing is coated; remove the higher being-bodies and nothing is actualized.',
+        plain: 'The chapter never proposes removing either complex. The struggle is the mechanism, and Beelzebub has already said the impulse manifests only through it.',
+      },
+      {
+        theme: 21,
+        idea: 'And the origin of the sorrow: “And this sorrow is formed in our All-Maintaining Common Father from the struggle constantly proceeding in the Universe between joy and sorrow.”',
+        plain: 'The sorrow is not arbitrary and it is not a punishment. It is formed by a struggle that proceeds constantly, and the word constantly is doing the work.',
+      },
+      {
+        theme: 22,
+        idea: 'The statement, and it is the hardest sentence in the chapter: “In all the three-centered beings of our entire Universe without exception, including us men, owing to the data crystallized in our common presence for engendering in us the divine impulse of Conscience, all of us and the whole of our essence in its very foundation are and must be only suffering.”',
+        plain: 'Beelzebub puts himself and men inside the without exception. The statement is not about human suffering in particular; it is a consequence of having the data at all.',
+      },
+      {
+        theme: 22,
+        idea: 'And the reason given at once: “And we must be suffering, because this being-impulse can come to its full manifestation in us only through the constant struggle between two quite opposite complexes of functioning issuing from two sources of quite opposite origin.”',
+        plain: 'The impulse can come to full manifestation only through constant struggle. Suffering is not the price of the impulse; it is the condition of its arising.',
+      },
+      {
+        theme: 23,
+        idea: 'The two complexes, named: “namely between the processes of the functioning of our planetary body and the parallel processes of the functionings arising progressively from the coating and perfecting of our higher being-bodies within this planetary body of ours.”',
+        plain: 'One complex is the body’s own functioning; the other is the parallel functioning of the higher being-bodies being coated within it. The word parallel is exact and Beelzebub keeps it.',
+      },
+      {
+        theme: 23,
+        idea: 'And what the two produce between them: “which processes in their totality actualize every kind of Reason in three-centered beings.”',
+        plain: 'In their totality. Neither complex alone actualizes any kind of Reason; the totality does. That is why the struggle cannot be shortened.',
+      },
+      {
+        theme: 24,
+        idea: 'The consequence for men on Earth: “Consequently, like all three-centered beings of our Great Universe, we men existing on the Earth, owing to the presence in us also of the factors for engendering the divine impulse of Objective Conscience, must always inevitably struggle with the two quite opposite functionings arising and proceeding in our common presence.”',
+        plain: 'Must always inevitably struggle. Beelzebub stacks the modals — must, always, inevitably — and then says the struggle is with functionings inside one’s own presence.',
+      },
+      {
+        theme: 24,
+        idea: 'And the two names for the results: “the results of which are always sensed by us either as desires or as nondesires.”',
+        plain: 'Desires and nondesires, and the word is sensed rather than thought. Beelzebub classifies every result of the struggle under two heads, and the heads are felt.',
+      },
+      {
+        theme: 25,
+        idea: 'The distinction, drawn in a single sentence: “only he who consciously assists the process of this inner struggle, and consciously assists the nondesires to prevail over the desires, behaves in accordance with the Being of our Common Father Creator Himself.”',
+        plain: 'Consciously assists — twice. The merit is not in winning the struggle but in assisting one side of it consciously, and the word is repeated because the repetition is the requirement.',
+      },
+      {
+        theme: 25,
+        idea: 'And the other half: “whereas he who consciously assists the contrary only increases His sorrow.”',
+        plain: 'The same consciousness, pointed the other way. Beelzebub does not distinguish the two men by what they know; he distinguishes them by which side they assist.',
+      },
+      {
+        theme: 26,
+        idea: 'The speed of the change: “scarcely three years passed before all the ordinary beings of the city of Djoolfapal and its environs, and even of many countries of the continent of Asia, not only knew that this divine being-impulse of genuine Conscience existed in them.”',
+        plain: 'Scarcely three years, and the knowledge is not only that the impulse exists but that it could take part in their ordinary waking consciousness.',
+      },
+      {
+        theme: 26,
+        idea: 'And the second half, which is the surprising one: “but what is more, almost all of them began to strive and to exert themselves in order to become priests of the Heeshtvori Brotherhood, many branches of which were founded at that period on the continent of Asia.”',
+        plain: 'Almost all of them began to strive to become priests. The ambition runs toward the office that teaches, not toward the office that rules — and Beelzebub says almost all rather than all.',
+      },
+      {
+        theme: 26,
+        idea: 'And the structure that resulted: “each one functioning almost independently.” The branches were many, and their separate functioning is stated as a fact about them rather than as a problem.',
+        plain: 'What allowed the work to spread faster than any central authority could have was exactly this: each branch functioning almost independently. Beelzebub notes it without commenting.',
+      },
+      {
+        theme: 27,
+        idea: 'The sending out is described as a sequence rather than a commission: the work in Djoolfapal had to be finally established before the great initiates were sent. Beelzebub does not say the brotherhood dispatched anyone.',
+        plain: 'The distinction is between a movement that spread and an organization that deployed. Beelzebub’s wording keeps it on the side of the first.',
+      },
+      {
+        theme: 27,
+        idea: 'The method of spread: “When the common work of the brotherhood founded in the city of Djoolfapal had finally been established, the Very Saintly Ashiata Shiemash began to send the aforementioned great initiates with appropriate instructions to organize similar brotherhoods in other countries and towns of the continent of Asia.”',
+        plain: 'The condition is explicit: the work in Djoolfapal had to be finally established before anyone was sent. The spread followed stability, not the other way round.',
+      },
+      {
+        theme: 27,
+        idea: 'And what he did himself: “while he himself remained in Djoolfapal, and from there he guided the activities of these helpers of his.”',
+        plain: 'He stayed. The guidance is described as coming from one place, and the word helpers is Beelzebub’s, not a title.',
+      },
+      {
+        theme: 28,
+        idea: 'The result, stated with Beelzebub’s own astonishment: “However it may have been, my boy, it turned out that almost all your favorites, those strange three-brained beings, wished and began to strive with all their spiritualized being-parts to have divine Objective Conscience in their ordinary waking consciousness.”',
+        plain: 'However it may have been. Beelzebub admits he cannot account for it, and then reports the fact: almost all of them wished for it with all their spiritualized being-parts.',
+      },
+      {
+        theme: 28,
+        idea: 'And what the working consisted of: “most of the beings of Asia of that time began to work upon themselves under the guidance of initiates and priests of the Heeshtvori Brotherhood, in order to transfer into their ordinary consciousness the results of the data present in their subconscious.”',
+        plain: 'Work upon themselves, under guidance, to transfer results from the subconscious into ordinary consciousness. The direction of travel is the whole teaching in one sentence.',
+      },
+      {
+        theme: 29,
+        idea: 'The first aim, and it is double: “to have the possibility of completely removing from themselves, perhaps forever, the consequences of the properties of the organ kundabuffer, maleficent not only for them personally but also for subsequent generations to whom these properties would pass by heredity.”',
+        plain: 'Perhaps forever, and not only for them personally. The hereditary clause is what makes the aim cosmic rather than personal, and Beelzebub keeps the hedge perhaps.',
+      },
+      {
+        theme: 29,
+        idea: 'And the second aim: “and, on the other hand, to have the possibility of consciously taking part in diminishing the sorrow of our Common Endless Father.”',
+        plain: 'Diminishing the sorrow — the same sorrow that conscience arises from. The being who acquires conscience takes a part in reducing its cause.',
+      },
+      {
+        theme: 30,
+        idea: 'The state of ordinary life: “Owing to all this, at that period, particularly on the continent of Asia, the question of Conscience began to predominate during the ordinary process of being-existence of your favorites, both in the state of waking consciousness and in the passive-instinctive state.”',
+        plain: 'Both states are named. The question predominated not only while they were awake but in the passive-instinctive state as well, which is a stronger claim than it looks.',
+      },
+      {
+        theme: 30,
+        idea: 'Note that the question predominated rather than occupied. Beelzebub does not say the question of Conscience became the only concern; he says it came to predominate during ordinary being-existence.',
+        plain: 'The distinction preserves the ordinary. People still ate, worked and quarrelled; the question simply came first among them.',
+      },
+      {
+        theme: 31,
+        idea: 'The hardest case, and Beelzebub gives it separately: “Even those three-brained beings of that time in whose presence the taste of this divine impulse had not yet been transubstantiated, and who in their very strange consciousness, proper to them alone, had only the barest indications about this being-impulse which could be present in them as well.”',
+        plain: 'Even those who had not tasted it. The phrase proper to them alone is Beelzebub’s, and it is not affectionate — he is describing a consciousness no other being has.',
+      },
+      {
+        theme: 31,
+        idea: 'And what they did: “also tried to manifest themselves in everything according to these indications.” The barest indications were enough to act on, and they acted on them in everything.',
+        plain: 'In everything. Beelzebub records the effort of the least-endowed without irony, and the word even at the head of the sentence carries the weight.',
+      },
+      {
+        theme: 32,
+        idea: 'The result, with a number attached: “The upshot of it all was that within ten terrestrial years there had disappeared of their own accord the two chief forms of abnormally established ordinary being-existence there.”',
+        plain: 'Ten terrestrial years, and of their own accord. Beelzebub gives both the duration and the absence of compulsion, and the second is the remarkable part.',
+      },
+      {
+        theme: 32,
+        idea: 'And what flowed from those two forms: “from which flowed and continue to flow most of the maleficent causes that increasingly prevent the establishment of conditions for at least a normal outer being-existence for your unfortunate favorites.”',
+        plain: 'Flow and continue to flow. Beelzebub shifts tense inside one sentence, because the causes did not disappear with the forms.',
+      },
+      {
+        theme: 33,
+        idea: 'The first form: “In the first place, their division into numerous communities, with various forms of organization for external and even internal existence which they call state organizations, disappeared of itself.”',
+        plain: 'External and even internal existence. The word even is Beelzebub’s, and it marks the scope: the organizations reached inside the beings as well as between them.',
+      },
+      {
+        theme: 33,
+        idea: 'Note the phrase disappeared of itself. No abolition is mentioned anywhere in the chapter, and Beelzebub does not imply one.',
+        plain: 'The absence of a decree is the point. Two structures ended because the beings changed, which is the only kind of change the chapter argues is durable.',
+      },
+      {
+        theme: 34,
+        idea: 'The second form: “and, in the second place, there also disappeared in the same way those various what are called castes or classes that had long before been established in these numerous communities of theirs.”',
+        plain: 'In the same way, and long before. The castes were older than the communities that contained them, and they went the same way.',
+      },
+      {
+        theme: 34,
+        idea: 'And Beelzebub’s own judgement, marked as such: “In my opinion, it was the second of these two chief forms of abnormally established ordinary being-existence, namely, the assigning of each other to different classes or castes, that had become, as you will surely understand for yourself later, the basis for the gradual crystallization in the common presence of your favorites of a particular psychic property.”',
+        plain: 'In my opinion. Beelzebub flags the sentence as his own inference rather than as something he investigated, and the inference is the pivot of the next six themes.',
+      },
+      {
+        theme: 35,
+        idea: 'And its name and history: “This unique property was formed in them soon after the second transapalnian perturbation and, gradually developing and becoming stronger in them, passed from generation to generation by heredity, until it reached contemporary beings as a lawful and inseparable part of their general psyche, and this particular property they call egoism.”',
+        plain: 'Lawful and inseparable. Beelzebub uses the word lawful of egoism, and he means it: it arrived by law, through heredity, and it is now part of the psyche rather than a habit in it.',
+      },
+      {
+        theme: 35,
+        idea: 'The chain Beelzebub draws: assigning each other to castes became the basis for the crystallization of the property, the property then gave rise to factors for other secondary impulses, and those became the inevitable attributes of every being’s psyche.',
+        plain: 'Basis, then crystallization, then factors, then attributes. Four stages, and each is a different kind of statement — causal, temporal, generative, and statistical.',
+      },
+      {
+        theme: 36,
+        idea: 'Note the scope of the claim and its limit: the property is inherent exclusively in three-brained beings, but it is not unique to Earth. Beelzebub says in the whole of the Universe, which is a claim about a class of beings rather than about a planet.',
+        plain: 'The distinction is between three-brained beings and other forms. Earth is where the particular history happened; the class is what the chapter is describing.',
+      },
+      {
+        theme: 36,
+        idea: 'The property, and its uniqueness: “a particular psychic property that in the whole of the Universe is inherent exclusively in the presence of those three-brained beings.”',
+        plain: 'In the whole of the Universe, and exclusively. Beelzebub is not claiming Earth is unusual; he is claiming three-brained beings are.',
+      },
+      {
+        theme: 37,
+        idea: 'And the promise attached to it: “Sometime later, at an appropriate place in my further tales about the three-brained beings of the planet Earth, I will explain to you in detail how, thanks to the abnormal conditions of external being-existence established there, your favorites first began assigning each other to various castes.”',
+        plain: 'The promise is deferred to a place in further tales, and the cause is named in advance: abnormal conditions of external being-existence.',
+      },
+      {
+        theme: 37,
+        idea: 'And the interim answer: “But meanwhile you should know that the cause of the arising in their common presence of this unique property of egoism was that, owing as always to those abnormally established conditions, soon after the second transapalnian perturbation their general psyche became dual.”',
+        plain: 'Owing as always. The phrase is Beelzebub’s and it is dry: the same abnormal conditions, the same result, again.',
+      },
+      {
+        theme: 37,
+        idea: 'Note that the dual psyche is given as the cause of egoism rather than as a separate fact. The chapter does not say the beings became dual and were then egoistic; it says the duality produced the property.',
+        plain: 'The causal direction matters, because the rest of the chapter treats the duality as still present and still operative in contemporary beings.',
+      },
+      {
+        theme: 38,
+        idea: 'Where the question came from: “This became fully evident to me during my last sojourn on the surface of this planet of yours, when I began to be deeply interested in the legomonism concerning the deliberations of the Very Saintly Ashiata Shiemash entitled The Terror of the Situation.”',
+        plain: 'A legomonism about deliberations, entitled The Terror of the Situation. Beelzebub names the source text and the title, and says the evidence came from studying it.',
+      },
+      {
+        theme: 38,
+        idea: 'And the anomaly that concerned him: “the question arose in me of how and why those factors, obtained from the particles of the emanations of the sorrow of our Common Father Creator for the actualizing in their presence of the divine being-impulse of Objective Conscience, were crystallized just in their subconscious.”',
+        plain: 'Just in their subconscious. The word just is Beelzebub’s, and it marks the anomaly: of all places, there.',
+      },
+      {
+        theme: 38,
+        idea: 'And the saying the anomaly justifies: “This strange anomaly, by the way, fully justifies one of the numerous wise sayings of our highly esteemed, irreplaceable, and honorable Mullah Nasr Eddin, which states: Every real happiness for man can arise exclusively from some unhappiness—also real—which he has already experienced.”',
+        plain: 'The by the way is doing real work. A cosmic anomaly is illustrated with a folk saying, and Beelzebub lists the sayingsman’s titles — esteemed, irreplaceable, honorable — before quoting him.',
+      },
+      {
+        theme: 39,
+        idea: 'The mechanism of the duality: “on the one hand, various what are called individual initiatives issue from that localization in their presence which is always predominant during their waking existence and is nothing but the result of accidentally perceived impressions coming from their abnormal environment.”',
+        plain: 'Nothing but the result of accidentally perceived impressions. Beelzebub reduces the predominant localization to accident, and the word nothing but is his.',
+      },
+      {
+        theme: 39,
+        idea: 'And the other half: “on the other hand, various other individual initiatives simultaneously issue from that normal localization existing in the presence of every kind of being which they call the subconscious.”',
+        plain: 'Normal, and existing in the presence of every kind of being. The subconscious is not special to men; it is the one localization that is normal, and the beings are the ones who made the other one predominant.',
+      },
+      {
+        theme: 39,
+        idea: 'And the consequence: “And because these individual initiatives issue from two different localizations, each of your favorites in his daily waking existence is, as it were, divided into two independent personalities.”',
+        plain: 'As it were, and independent personalities. Beelzebub hedges the division and then states its completeness: the two are independent, not merely different.',
+      },
+      {
+        theme: 40,
+        idea: 'The first loss: “Here it must be remarked that this duality was also the reason why their presence gradually lost that impulse, indispensable to three-brained beings, called sincerity.”',
+        plain: 'Indispensable to three-brained beings. Beelzebub classifies sincerity as a structural requirement rather than a virtue, which is why its loss is treated as damage.',
+      },
+      {
+        theme: 40,
+        idea: 'And the second loss, which is worse: “Later, the practice even took root among them of intentionally suppressing this being-impulse called sincerity.”',
+        plain: 'Intentionally. The first loss was gradual and the second was a practice — and Beelzebub marks the difference with the word even.',
+      },
+      {
+        theme: 40,
+        idea: 'And what replaced it: “now, from the day of their arising or, as they say, from the day of their birth, these three-brained beings are accustomed by their producers—or, as they say, their parents—to an entirely contrary impulse, namely deceit.”',
+        plain: 'Producers and parents, arising and birth. Beelzebub gives the technical word and then the common one, and the pair is deliberate: the impulse is contrary, not merely weaker.',
+      },
+      {
+        theme: 41,
+        idea: 'And the name given to the teaching: “To teach and influence their children how to be insincere with others and deceitful in everything has become so ingrained in the beings of the planet Earth of the present time that they even consider this their duty toward their children, and they describe this conduct by the famous word education.”',
+        plain: 'The famous word education. Beelzebub puts the judgement and the label in the same sentence, and the word famous is not complimentary.',
+      },
+      {
+        theme: 41,
+        idea: 'And the content of the teaching: “They educate their children never to be able and never to dare to do as the conscience present in them instinctively directs, but only to do what is prescribed in the manuals of bon ton usually compiled by various candidate-hasnamusses.”',
+        plain: 'Never to be able and never to dare. Two prohibitions, one about capacity and one about nerve — and the authority is a manual compiled by a candidate for a rank the being does not yet hold.',
+      },
+      {
+        theme: 41,
+        idea: 'And the result: “by the time these children grow up and become responsible beings, they already manifest themselves and act automatically just as they were taught during their formation, just as was suggested to them, and just as they were wound up—in short, just as they were educated.”',
+        plain: 'Wound up. Beelzebub uses a mechanical verb for the formation, and then lists three ways of saying the same thing before reducing them to in short.',
+      },
+      {
+        theme: 42,
+        idea: 'Where conscience ends up: “Thanks to all this, the conscience that might be in the consciousness of the beings of that planet is, from their earliest infancy, gradually driven back within, so that by the time they are grown up this conscience is found only in what they call their subconscious.”',
+        plain: 'Driven back within, from their earliest infancy. The verb is passive in sense and active in agent: something is doing the driving, and the chapter has just named it.',
+      },
+      {
+        theme: 42,
+        idea: 'And the consequence for the data: “And the functioning of the aforementioned data for engendering in their presence this divine impulse of Conscience gradually ceased long ago to participate in that consciousness under the direction of which their waking existence flows.”',
+        plain: 'Ceased long ago. Beelzebub gives no date and does not need one; the point is that the cessation is old enough to be invisible.',
+      },
+      {
+        theme: 43,
+        idea: 'And the reason this matters cosmically: “the crystallization in their common presence of the divine manifestation issuing from Above, forming the data for the arising of this sacred being-impulse, takes place only in their subconscious, which has ceased to participate in the process of their ordinary daily existence.”',
+        plain: 'Only in their subconscious, which has ceased to participate. The place where the data are stored is the same place that stopped acting — and Beelzebub presents this as the explanation of an anomaly, not as a misfortune.',
+      },
+      {
+        theme: 43,
+        idea: 'And the escape: “so that these data have escaped the degeneration undergone by all the other sacred being-impulses that they also ought to have in their presence, namely, the impulses of Faith, Hope, and Love.”',
+        plain: 'Escaped the degeneration undergone by all the other sacred being-impulses. Faith, Hope and Love degenerated; Conscience did not, because it was pushed somewhere the degeneration could not reach.',
+      },
+      {
+        theme: 44,
+        idea: 'What happens when the data begins to surface: “if, for some reason or other, the action of the divine data crystallized in their presence for this being-impulse begins to manifest itself in certain of them from their subconscious, and strives to participate in the functioning of their abnormally formed ordinary consciousness, then no sooner are they aware of this than they at once take all sorts of measures to avoid it.”',
+        plain: 'No sooner are they aware of this than they at once take all sorts of measures. Beelzebub does not say the measures are conscious planning; he says they are taken at once.',
+      },
+      {
+        theme: 44,
+        idea: 'And the reason, which is the sentence that explains the whole chapter: “because in the conditions now prevailing there it has become impossible for anyone to exist with the functioning in his presence of this divine impulse of genuine Objective Conscience.”',
+        plain: 'Impossible for anyone to exist with it. The obstacle is not temptation but conditions: under the prevailing arrangement, a being cannot survive with that impulse active.',
+      },
+      {
+        theme: 45,
+        idea: 'The throne, and what took it: “when the data arose in the common presence of your favorites for engendering this peculiar being-impulse of egoism, this unique property—evolving gradually and giving rise to factors for other, also peculiar, but secondary being-impulses—took the place of a Unique All-Autocratic Ruler in their general organization.”',
+        plain: 'Took the place of a Unique All-Autocratic Ruler. Beelzebub does not say the beings dethroned anything; he says egoism filled a seat that was there. The comparison is to the cosmos, not to a government.',
+      },
+      {
+        theme: 45,
+        idea: 'And the consequence: “not only every manifestation of that divine being-impulse of Conscience but even the faintest stirring of that impulse became a hindrance to the actions of this All-Autocratic Ruler.”',
+        plain: 'Even the faintest stirring. Beelzebub escalates from manifestation to stirring, and the Ruler is opposed to both — which is why the data were diverted rather than destroyed.',
+      },
+      {
+        theme: 45,
+        idea: 'And the diversion: “when your favorites felt obliged, consciously or unconsciously, always and in everything, to prevent the sacred impulse from taking part in the functioning of that consciousness under the control of which it had become proper for them to pass their waking existence, the action of those divine data was gradually, as it were, diverted from the functioning of their ordinary consciousness and participated only in the functioning of their subconscious.”',
+        plain: 'Consciously or unconsciously, always and in everything. Beelzebub covers both modes of the prevention, and the word diverted is his, in quotation marks in the source.',
+      },
+      {
+        theme: 46,
+        idea: 'The list is called secondary for a reason: Beelzebub says egoism gave rise to factors for these other impulses, so they are derived rather than primary. The primary property is one, and the secondary ones are many.',
+        plain: 'One cause, many effects — and Beelzebub keeps the two levels separate instead of treating the list as a description of the beings as a whole.',
+      },
+      {
+        theme: 46,
+        idea: 'The list, and it is given whole: “several other exceptionally peculiar being-impulses, now existing there under the names of cunning, envy, hate, hypocrisy, contempt, haughtiness, servility, slyness, ambition, duplicity, and so on and so forth.”',
+        plain: 'Ten names and then and so on and so forth. Beelzebub lists ten and signals that the list is not exhaustive, which is more honest than pretending to have finished it.',
+      },
+      {
+        theme: 46,
+        idea: 'And their status before Ashiata Shiemash: “These exceptionally peculiar properties of their psyche which I have just named, utterly unbecoming to three-brained beings, were already fully crystallized in the presence of most of your favorites, and had become the inevitable attributes of the psyche of every one of them long before the period of the Very Saintly Ashiata Shiemash.”',
+        plain: 'Fully crystallized, and inevitable attributes of every one of them, long before. The chapter is careful to say the properties predate the work — they are not what the work produced.',
+      },
+      {
+        theme: 47,
+        idea: 'The first disappearance: “when the new forms of existence, intentionally created by Ashiata Shiemash himself, began to be fixed and to flow automatically in the process of their being-existence, these strange psychic properties entirely disappeared from the presence of most of the three-brained beings there.”',
+        plain: 'Fixed and to flow automatically. The condition is that the new forms had become habitual; while they were still effortful, the properties had not gone.',
+      },
+      {
+        theme: 47,
+        idea: 'And the second appearance: “Later, however, when they themselves destroyed all the results of the very saintly labors of this Essence-Loving Ashiata Shiemash, these same maleficent psychic properties gradually arose again in all of them.”',
+        plain: 'The same properties, and in all of them rather than most. Beelzebub notices the change of quantifier and does not comment on it.',
+      },
+      {
+        theme: 47,
+        idea: 'And where they are now: “and, in the contemporary three-brained beings there, they are the foundation of the whole of their essence.”',
+        plain: 'The foundation of the whole of their essence. Not a feature of the beings but the ground they stand on — which is why the chapter treats restoration, not reform, as the only option.',
+      },
+      {
+        theme: 48,
+        idea: 'The question the research answered: “And it was only after my detailed research and investigations had made all this clear to me, that I understood why there arose and still exists that division of themselves into various classes or castes which has such maleficent consequences for them.”',
+        plain: 'Arose and still exists. Beelzebub ties the origin to the present tense in one verb pair, and the understanding came only after the research, not before.',
+      },
+      {
+        theme: 48,
+        idea: 'Note the order of the chapter’s claims. The castes are explained by egoism, egoism by the dual psyche, and the dual psyche by two localizations of individual initiative — each step evidenced before the next is asserted.',
+        plain: 'The chain runs backwards through time and forwards through causes, and Beelzebub never asserts a link he has not just described.',
+      },
+      {
+        theme: 49,
+        idea: 'The finding about the present: “Later detailed investigations also showed me very definitely and clearly that in that consciousness which they call the subconscious, even in the beings of the present time the data for the acquisition in their presence of this fundamental divine impulse of Conscience do indeed continue to be crystallized.”',
+        plain: 'Do indeed continue to be crystallized. The emphasis is Beelzebub’s, and it is aimed at a conclusion the reader would not expect: nothing was lost.',
+      },
+      {
+        theme: 49,
+        idea: 'And the consequence: “and hence to be present during the whole of their existence.” The data are present for the whole of a being’s existence, including beings who never encounter the work at all.',
+        plain: 'The whole of their existence. The availability is constant; only the participation varies. That is the chapter’s answer to anyone who thinks the impulse is gone.',
+      },
+      {
+        theme: 49,
+        idea: 'And the independent confirmation: “The fact that these data for the divine being-impulse are still crystallized and that their manifestations continue to participate in the process of their being-existence was further confirmed, apart from the aforesaid investigations, by the difficulty I frequently had on account of it during my observations of them from the planet Mars.”',
+        plain: 'Confirmed by a difficulty. Beelzebub offers an obstacle in his own observation as evidence, which is a stronger kind of proof than an argument and a less convenient one.',
+      },
+      {
+        theme: 50,
+        idea: 'The difficulty, stated plainly: “although I could freely observe the existence proceeding on the surface of the other planets of that solar system through my teskooano on the planet Mars without any difficulty whatsoever, my observations of the process of existence of your favorites was at times a real misery.”',
+        plain: 'A real misery. Beelzebub compares the ease of observing other planets with the difficulty of observing this one, and the comparison is the evidence.',
+      },
+      {
+        theme: 50,
+        idea: 'And the cause: “owing to the special coloration of the atmosphere of the planet Earth.” The atmosphere of the planet is coloured by something the beings radiate, and the colour interferes with sight.',
+        plain: 'The being-function of sight is hindered by the planet’s own atmosphere. Beelzebub will say in a moment what puts the colour there.',
+      },
+      {
+        theme: 51,
+        idea: 'What is in it: “from time to time there appear in the presence of this atmosphere large quantities of those crystallizations which are frequently radiated from the presence of these favorites of yours when they are moved by the particular inner impulse which they call remorse of conscience.”',
+        plain: 'Radiated when they are moved by remorse of conscience. The colour of the sky over the Earth is, on Beelzebub’s account, the residue of a feeling the beings would rather not have.',
+      },
+      {
+        theme: 51,
+        idea: 'And the mechanism: “when they happen to receive and experience some kind of moral shock, the associations proceeding in them from impressions previously perceived—associations that consist mainly, as I have already told you, of various kinds of rubbish—almost always become changed, calmed, and even for a time entirely cease.”',
+        plain: 'Rubbish, and Beelzebub says so again, referring the reader back to an earlier statement. A moral shock does not add information; it quiets the noise.',
+      },
+      {
+        theme: 51,
+        idea: 'And what the quieting allows: “there automatically takes place in the common presence of these three-brained beings there a combination of functioning that frees the data present in their subconscious for the manifestation of the divine impulse of Objective Conscience and temporarily allows it to participate in the functioning of their ordinary consciousness.”',
+        plain: 'Automatically, and temporarily. The impulse is not summoned; it is released, and the release is short. Beelzebub keeps both adverbs.',
+      },
+      {
+        theme: 51,
+        idea: 'And the result in the atmosphere: “it is the totality of these radiations that gives the atmosphere of your planet that special coloration which hinders the being-function of sight from penetrating freely through it.”',
+        plain: 'The totality of these radiations. Not the remorse alone but everything mixed with it — and Beelzebub says mixed with other radiations earlier in the same passage.',
+      },
+      {
+        theme: 52,
+        idea: 'The skill: “these favorites of yours, particularly the contemporary ones, have become experts in preventing this inner impulse of theirs called remorse of conscience from lingering long in their common presence.”',
+        plain: 'Experts. Beelzebub uses the word of a competence the beings have acquired, and he specifies contemporary ones — the skill is recent enough to be a development.',
+      },
+      {
+        theme: 52,
+        idea: 'And how: “No sooner do they begin to sense a twinge or even the slightest prick of the arising of the functioning in them of this being-impulse than they immediately squash it, whereupon this impulse, not yet quite formed in them, promptly subsides.”',
+        plain: 'A twinge, or even the slightest prick. Beelzebub scales the stimulus down to the minimum and then shows the response is proportionally immediate.',
+      },
+      {
+        theme: 52,
+        idea: 'And the means invented for it: “For squashing the first stirring of any remorse of conscience in themselves, they have even invented some very effective special means which now exist there under the names of alcoholism, cocainism, morphinism, nicotinism, onanism, monkism, Athenianism, and others with names also ending in ism.”',
+        plain: 'The list ends with names also ending in ism, and Beelzebub calls the means very effective. The effectiveness is not in doubt; the target is.',
+      },
+      {
+        theme: 53,
+        idea: 'The rule the beings always followed: “these three-brained beings arising and existing on the planet Earth, both before and after the period of the very saintly activities of Ashiata Shiemash, have always striven to organize their welfare during the process of their ordinary existence exclusively for them themselves.”',
+        plain: 'Both before and after, and always. Beelzebub places the rule outside the Ashiatan epoch entirely, which is why the epoch is described as an interruption.',
+      },
+      {
+        theme: 53,
+        idea: 'And the arithmetic that follows from it: “as in general there never is, nor can there be on any of the planets of our Great Universe enough of everything required for the equal external welfare of everyone, irrespective of what are called objective merits, the result is that the prosperity of some is always built on the adversity of others.”',
+        plain: 'Never is, nor can there be. Beelzebub makes the insufficiency a law of every planet rather than a fault of this one, and the consequence follows without blame attached to individuals.',
+      },
+      {
+        theme: 53,
+        idea: 'And what the rule crystallized: “It is this exclusive regard for their own personal welfare that has gradually crystallized in their psyche the quite peculiar and unprecedented properties I cited such as cunning, contempt, hate, servility, lying, flattery, and so on.”',
+        plain: 'Quite peculiar and unprecedented. Beelzebub marks these properties as without parallel, which is a stronger claim than the earlier list made.',
+      },
+      {
+        theme: 53,
+        idea: 'And the double damage: “which, on the one hand, are factors for outer manifestations unbecoming to three-brained beings, and on the other are causes of the gradual destruction of all those inner possibilities, placed in them by Great Nature, of becoming particles of the whole of the Reasonable Whole.”',
+        plain: 'Particles of the whole of the Reasonable Whole. The same phrase as Beelzebub’s own stated aim, and here it is what the properties destroy.',
+      },
+      {
+        theme: 54,
+        idea: 'The blending, and the comparison it produced: “when the results of the very saintly labors of the Essence-Loving Ashiata Shiemash had begun to blend with the processes of both their inner and outer being-existence, and when thanks to this the data for the divine impulse of Conscience, surviving in their ‘subconscious,’ shared more and more in the functioning of their ‘waking consciousness,’ then their being-existence, both personal and in their relations with others, began to proceed on this planet almost as it does on the other planets of our Great Universe on which three-brained beings exist.”',
+        plain: 'Almost as it does on the other planets. The measure of the achievement is not virtue but normality: Earth began to run like the rest of the populated Universe.',
+      },
+      {
+        theme: 54,
+        idea: 'And the new manner of behaving: “These favorites of yours then began to behave toward one another as toward the manifestations, differing only in degree, of a Unique Common Creator.”',
+        plain: 'Manifestations differing only in degree. Beelzebub uses a cosmological formula for ordinary manners, and the formula is what makes the next sentence possible.',
+      },
+      {
+        theme: 54,
+        idea: 'And the measure of respect: “showed respect for one another only according to the merits personally attained by means of being-partkdolgduty, that is, by means of personal conscious labor and intentional suffering.”',
+        plain: 'Only according to the merits personally attained. Beelzebub glosses the technical term immediately, and the gloss is conscious labour and intentional suffering.',
+      },
+      {
+        theme: 55,
+        idea: 'The two forms that ceased: “That is why, during that period there ceased to exist those two chief maleficent forms of their ordinary existence, namely, their division into separate independent communities and the division of themselves within these communities into different castes or classes.”',
+        plain: 'The same two forms named at theme thirty-two, here given their cause. Beelzebub states the effect first and the mechanism later, which is how he has handled results throughout.',
+      },
+      {
+        theme: 55,
+        idea: 'And the new self-conception: “At that time also, all the three-brained beings on your planet began to consider themselves and to consider those like them simply as beings bearing in themselves particles of the emanations of the sorrow of our Common Father Creator.”',
+        plain: 'Simply as beings bearing in themselves particles. The word simply does the work: no rank, no office, only the particle and what it came from.',
+      },
+      {
+        theme: 55,
+        idea: 'And the consequence for slavery: “the consequence was that masters ceased to deprive their slaves of freedom, and power-possessing beings of their own accord relinquished their unmerited rights.”',
+        plain: 'Of their own accord. Beelzebub does not describe a liberation; he describes a relinquishment, and the difference is that nothing was taken back afterwards.',
+      },
+      {
+        theme: 55,
+        idea: 'And what they had realized: “having realized and felt by conscience that they exercised these rights and occupied these positions not for the common welfare but only for the satisfaction of their various personal weaknesses, such as vanity, self-love, self-calming, and so on.”',
+        plain: 'Realized and felt by conscience. Both channels again, as with the first-degree initiates — and the weaknesses named are the ones that masquerade as virtue.',
+      },
+      {
+        theme: 56,
+        idea: 'What continued: “Of course, at that period there also continued to be all kinds of chiefs, directors, and specialist-advisors.” Beelzebub anticipates the objection before it is made.',
+        plain: 'Of course. The sentence exists to prevent a misreading: the absence of castes was not the absence of authority.',
+      },
+      {
+        theme: 56,
+        idea: 'And the basis: “they occupied these positions chiefly from difference of age and from what is called essence-power, instead of through hereditary right or by election, as was the case both before and after this blissful Ashiatan epoch and is the case today.”',
+        plain: 'Before and after, and is the case today. Beelzebub brackets the epoch with the same arrangement on both sides of it, and the word blissful is his.',
+      },
+      {
+        theme: 56,
+        idea: 'And how it happened: “All these chiefs, directors, and advisors then became such of themselves, in the lawful course of events, in accordance with the objective merits they personally acquired, which could be sensed as real by all the beings around them.”',
+        plain: 'Sensed as real by all the beings around them. The merit was not self-declared and not certified by an institution; it was perceptible, which is why the word objective keeps recurring.',
+      },
+      {
+        theme: 57,
+        idea: 'The method, and it is universal: “All the beings of that planet then began to work in order to have in their consciousness this divine function of genuine Conscience, and for this purpose, as everywhere in the Universe, they transubstantiated in themselves what are called the being-obligolnian strivings of which there are five.”',
+        plain: 'As everywhere in the Universe. The five strivings are not an Earth institution; Beelzebub places them outside any one planet before listing them.',
+      },
+      {
+        theme: 57,
+        idea: 'The first two: “The first striving to have in one’s ordinary being-existence everything satisfying and really necessary for the planetary body. The second striving to have a constant and unflagging instinctive need to perfect oneself in the sense of Being.”',
+        plain: 'The first is about the body and is qualified by really necessary. The second is about a need that is constant and unflagging, and it is instinctive rather than deliberate.',
+      },
+      {
+        theme: 57,
+        idea: 'The third and fourth: “The third the conscious striving to know ever more and more about the laws of world-creation and world-maintenance. The fourth the striving, from the beginning of one’s existence, to pay as quickly as possible for one’s arising and individuality, in order afterward to be free to lighten as much as possible the sorrow of our Common Father.”',
+        plain: 'Pay as quickly as possible for one’s arising, so as to be free afterward to lighten the sorrow. The fourth striving is the one that connects the whole list back to the emanations of theme twenty-one.',
+      },
+      {
+        theme: 57,
+        idea: 'And the fifth: “the striving always to assist the most rapid perfecting of other beings, both those similar to oneself and those of other forms, up to the degree of the sacred Mart-fotai, that is, up to the degree of self-individuality.”',
+        plain: 'Up to the degree of self-individuality. The fifth striving extends to beings of other forms, and Beelzebub glosses the technical term rather than assuming it.',
+      },
+      {
+        theme: 58,
+        idea: 'The attainments: “During this period, when every terrestrial three-centered being existed and worked consciously upon himself in accordance with these five strivings, many of them, thanks to this, soon reached objective attainments perceptible to others.”',
+        plain: 'Every being worked, and many reached attainments. Beelzebub does not claim universal success; he claims universal effort and perceptible results in many.',
+      },
+      {
+        theme: 58,
+        idea: 'And what the others did: “The objective attainments of these beings of course attracted the attention of all those around them, who thereupon made those who had attained these merits stand out from their midst and paid them every kind of respect.”',
+        plain: 'Made them stand out from their midst. The distinction is imposed by the group rather than claimed by the individual, and Beelzebub says thereupon — as a consequence, not a ceremony.',
+      },
+      {
+        theme: 58,
+        idea: 'And the motive of the group: “joyfully trying to merit the attention of these outstanding beings and to receive their indications and counsel as to how they likewise could perfect themselves.”',
+        plain: 'Joyfully trying to merit the attention. The direction of the seeking is the reverse of honour-seeking: they want the outstanding being’s counsel, not their own standing.',
+      },
+      {
+        theme: 59,
+        idea: 'How a chief arose: “These outstanding beings, in their turn, then began to make the one with the highest attainments among themselves stand out, and this outstanding being, without hereditary or other right, automatically became the chief of them all.”',
+        plain: 'Without hereditary or other right, and automatically. Beelzebub closes off both alternatives in one clause and then states the result as automatic.',
+      },
+      {
+        theme: 59,
+        idea: 'And the reach: “corresponding to his recognition as chief, his directions were widely circulated not only on neighboring parts of the surface of your planet but also on other continents and islands.”',
+        plain: 'Recognition first, circulation after. The order is the opposite of the modern arrangement, and Beelzebub states it as sequence.',
+      },
+      {
+        theme: 59,
+        idea: 'And the quality of obedience: “At that period the counsel and guidance and, in general, every word of these chiefs became sacred law for all the three-brained beings there, and were followed with devotion and joy.”',
+        plain: 'Every word, and with devotion and joy. Beelzebub does not idealise it into unanimity; he says every word was treated as sacred law, which is a statement about weight rather than about agreement.',
+      },
+      {
+        theme: 59,
+        idea: 'And the contrast, which is the point of the whole passage: “these strange favorites of yours now carry out the various commands and injunctions of their chiefs and, as they call them, kings, only from fear of what are called bayonets and lousy cells, of which there are a great many at the disposal of these chiefs and kings.”',
+        plain: 'Bayonets and lousy cells. Beelzebub gives the two instruments in the beings’ own words and then adds that there are a great many at disposal — the quantity is what makes the fear sufficient.',
+      },
+      {
+        theme: 60,
+        idea: 'The manifestation addressed: “The results of the very saintly labors of Ashiata Shiemash also had definite repercussions on that terrible manifestation peculiar to the psyche of your favorites, namely, their irresistible urge periodically to destroy each other’s existence.”',
+        plain: 'Definite repercussions. Beelzebub does not claim a cure; he claims a definite effect on a manifestation he has already called terrible and peculiar.',
+      },
+      {
+        theme: 60,
+        idea: 'And the extent: “The process of reciprocal destruction established there, ensuing from that terrible particularity of their psyche, entirely ceased on the continent of Asia, and took place only occasionally on those large and small territories of that planet of yours that were far away from this continent.”',
+        plain: 'Entirely ceased on one continent, occasionally elsewhere. Beelzebub gives the geographic limit rather than implying a universal end.',
+      },
+      {
+        theme: 60,
+        idea: 'And the reason for the limit: “where, because of the great distance, the influence of the initiates and priests could not reach and be transubstantiated in the presence of the beings breeding on these parts of the surface of your planet.”',
+        plain: 'Could not reach and be transubstantiated. The influence had to be transubstantiated in the beings themselves; distance prevented the second half of that, and the chapter says so without blame.',
+      },
+      {
+        theme: 61,
+        idea: 'The result Beelzebub calls the most astonishing: “not only did the duration of the existence of these unfortunates become a little more normal—that is to say, it began to increase, while what they call the death rate fell.”',
+        plain: 'A little more normal. Beelzebub hedges the improvement with a little, and then explains his own hedge with that is to say.',
+      },
+      {
+        theme: 61,
+        idea: 'And the second half, which is the surprising one: “but at the same time the number of results for the continuation of their species diminished, that is, their birth rate, as they say, also fell by at least a fifth.”',
+        plain: 'At least a fifth. Beelzebub gives a figure and a floor, and the fall in the birth rate accompanies the fall in the death rate rather than following from it.',
+      },
+      {
+        theme: 62,
+        idea: 'The law demonstrated: “Thereby there was practically demonstrated one of the cosmic laws called the law of the equilibration of vibrations, that is, vibrations arising from the evolution and involution of the cosmic substances required for the Most Great Omnicosmic Trogoautoegocrat.”',
+        plain: 'Practically demonstrated. Beelzebub distinguishes practical demonstration from proof, and the law concerns the cosmic substance required by the Trogoautoegocrat.',
+      },
+      {
+        theme: 62,
+        idea: 'And the mechanism: “as their existence became approximately normal for three-centered beings, they also began to radiate from themselves vibrations corresponding more closely to the requirements of Great Nature, thanks to which, Nature had less need of those vibrations that are obtained from the destruction of the existence of beings.”',
+        plain: 'Less need of those vibrations obtained from destruction. The beings did not abstain from killing out of principle; they stopped needing to, and the chapter is explicit that this is the mechanism.',
+      },
+      {
+        theme: 62,
+        idea: 'And the deferment: “You will also fully understand this cosmic law of the equilibration of vibrations when at the proper time I explain to you in detail, as I have so often promised, all the fundamental cosmic laws.”',
+        plain: 'As I have so often promised. Beelzebub acknowledges the pattern of deferral rather than pretending this is the first time, and the promise is for all the fundamental laws.',
+      },
+      {
+        theme: 63,
+        idea: 'The summary of the whole achievement: “It was just in this way, my boy, and in this sequence, that there was gradually created, thanks to the conscious labors of the Very Saintly Ashiata Shiemash, a welfare unprecedented for your favorites.”',
+        plain: 'In this way, and in this sequence. Beelzebub insists on the order, because the order is the argument: each result was the condition of the next.',
+      },
+      {
+        theme: 63,
+        idea: 'And the feeling it caused: “but to the infinite sorrow of all more or less consciously thinking individuals of all gradations of Reason.” The qualification more or less consciously thinking is Beelzebub’s, and it sets a low bar deliberately.',
+        plain: 'More or less consciously thinking. Beelzebub does not require initiates for the sorrow; he requires only that a being think at all, however imperfectly.',
+      },
+      {
+        theme: 63,
+        idea: 'And what happened: “shortly after the departure from this planet of the Very Saintly Ashiata Shiemash, these unfortunates themselves, as had become proper to them with regard to every good attainment of their ancestors, totally destroyed it all.”',
+        plain: 'As had become proper to them. Beelzebub does not call it exceptional; he calls it the pattern, and the word ancestors points backwards to the destruction of the inheritance described elsewhere.',
+      },
+      {
+        theme: 63,
+        idea: 'And the scale of the erasure: “and thus it was they destroyed and swept away from the face of their planet all that beneficence, so that even the rumor has failed to reach contemporary beings that once upon a time such bliss existed.”',
+        plain: 'Even the rumor has failed to reach. Not the records — the rumor. Beelzebub distinguishes information from hearsay, and says the second kind did not survive.',
+      },
+      {
+        theme: 64,
+        idea: 'What is surviving here is not knowledge but inscription. Beelzebub separates the stages in one sentence: the inscriptions survived, the information they contain is partial, and the name built on it is a construction.',
+        plain: 'Object, information, name — three stages, and the chapter’s subject is how much of a fact can survive the loss of the practice that produced it.',
+      },
+      {
+        theme: 64,
+        idea: 'What did survive: “Certain inscriptions, however, which have survived from ancient times and have reached contemporary beings, contain some information that there once existed on their planet a special kind of state organization, at the head of which were beings of the highest attainments.”',
+        plain: 'Inscriptions, and the fact recorded is the head of the organization rather than its purpose. The survivors kept the shape and lost the reason.',
+      },
+      {
+        theme: 64,
+        idea: 'And the name invented: “And on the basis of this information, the contemporary beings have merely invented a name for this state organization, they call it a priest-state, and let it go at that.”',
+        plain: 'Merely invented, and let it go at that. Beelzebub’s two phrases carry the whole judgement: the name is a construction, and the matter is dropped.',
+      },
+      {
+        theme: 64,
+        idea: 'And the chapter’s last sentence: “But what this priest-state was, and why it existed is it not all the same to contemporary beings of the planet Earth what ancient savages did!”',
+        plain: 'The exclamation point is in the source. Beelzebub ends not with a conclusion but with a question addressed to Hassein, and the comparison is to how the present treats the ancient past.',
+      },
+      {
+        theme: 64,
+        idea: 'Note where the chapter stops. It does not return to Ashiata Shiemash, to the brotherhoods, or to the five strivings. It ends on the beings who invented a word and let it go at that — which is the same verdict the chapter passed on the isms.',
+        plain: 'The ending is about forgetting rather than about the work. Beelzebub’s subject in the last theme is not what was achieved but what was done with the fact of it.',
       },
     ],
   },

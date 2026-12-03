@@ -1749,3 +1749,129 @@ a 13-assertion chapter 19 block; `npm run build` 541 ms.
 Deck total is now **4,372 cards**. Chapters still above 1,200 book characters
 per card: **11**, needing about **305** more cards. Worst first: 27, 21, 44, 32,
 20, 18, 22, 1, 46, 26, 17.
+
+---
+
+## Round 14 — chapter 27, "The Order of Existence Created for Men by the Very Saintly Ashiata Shiemash"
+
+Chapter 27 was the next worst: **40,146 book characters on 6 cards**, 6,691 per
+card. The six cards named the two brotherhoods, the thirty-five novices and the
+result, and nothing else. It is now **65 themes and 174 cards**, 231 characters
+per card.
+
+### What the chapter actually says
+
+The chapter opens with a research claim, not a memory: *"My research and
+investigations also made clear to me that after the Very Saintly Ashiata
+Shiemash had pondered on Mount Vezniama … he did not return to the city of
+Babylon but went straight to the city of 'Djoolfapal,' the capital of a country
+then called 'Kurlandtech.'"* There he finds an organization already standing —
+the **Tchaftantoori Brotherhood**, whose name signifies *"To be—or not to be at
+all,"* founded five years earlier by **Poundoliro** and **Sensiminiriko**, two
+terrestrial beings whose highest being-parts *"had already been coated to the
+gradation called 'completion'"* and now have their place of existence on the
+Holy Planet Purgatory.
+
+What those two had discovered is the hinge of the chapter: *"owing to some
+obviously nonlawful causes, 'something very undesirable' for them had been
+acquired and was functioning in their general organization and … it was
+impossible for this very 'undesirable something' to be removed simply by means
+of the data present within them."* Hence the monks, hence the brotherhood, and
+hence Ashiata Shiemash — who *"began to enlighten their Reason by means of
+objectively true ideas … without the least participation either of the
+undesirable factors already abnormally crystallized in their presence, or of any
+new factors that might arise from the results of external perceptions."*
+
+The **Heeshtvori Brotherhood** takes its name from a definition: *"Only he will
+be called and become the son of God who acquires in himself Conscience."* The
+statute for an all-rights-possessing brother requires *"the 'ableness
+consciously to direct the functioning of his own psyche'"* and the ability to
+convince to perfection a hundred other beings, *"each of these others, in his
+turn, … to convince no fewer than a hundred others also."* Those who proved
+worthy were *"first given the name of 'priest'"* — a word Beelzebub then
+disambiguates, since it now means both confessors and beings who arouse
+*'gratitude.'*
+
+### The argument about why it does not work
+
+Conscience does not take part in ordinary consciousness because certain
+manifestations bring *"various 'immediate satisfactions, destined to be paid
+for later,'"* and *"gradually atrophy the data put into their presence by
+Nature."* Shiemash’s own explanation of the impulse: *"The factors for the
+being-impulse of Objective Conscience arise in three-brained beings from the
+localization in their presence of particles of the emanations of the sorrow of
+our All-Loving and Long-Suffering, Endless Creator, that is why the source of
+manifestation of genuine Conscience … is sometimes called the Representative of
+the Creator."* And the conclusion he draws: *"all of us and the whole of our
+essence in its very foundation are and must be only suffering"* — because the
+impulse *"can come to its full manifestation in us only through the constant
+struggle between two quite opposite 'complexes of functioning.'"* The criterion
+is then stated in one sentence: *"only he who consciously assists … the
+'nondesires' to prevail over the 'desires,' behaves in accordance with the Being
+of our Common Father Creator Himself, whereas he who consciously assists the
+contrary only increases His sorrow."*
+
+### Ten years, and then the reversal
+
+Scarcely three years passed before almost all the beings of Asia *"began to
+strive … in order to become priests of the Heeshtvori Brotherhood."* Within ten
+terrestrial years two forms of abnormally established existence *"disappeared
+of their own accord"*: state organizations, and castes. Beelzebub’s own
+inference follows — casting each other into castes had become *"the basis for
+the gradual crystallization"* of a property *"in the whole of the Universe …
+inherent exclusively in the presence of those three-brained beings,"* which they
+call **egoism**. The dual psyche, the loss of **sincerity**, the teaching of
+deceit under the famous word *education*, the manuals of *bon ton* compiled by
+*candidate-hasnamusses*, and conscience driven back into the subconscious all
+follow — and with them the reason the data for Conscience *"escaped the
+degeneration undergone by all the other sacred being-impulses … Faith, Hope,
+and Love."*
+
+Then the passage Beelzebub offers as independent evidence: observing them
+through the **teskooano** from Mars was *"at times a real misery, owing to the
+special coloration of the atmosphere of the planet Earth,"* because remorse of
+conscience radiates crystallizations that colour the sky. The beings *"have
+become experts"* at squashing the first prick of it, and have invented means
+*"under the names of 'alcoholism,' 'cocainism,' 'morphinism,' 'nicotinism,'
+'onanism,' 'monkism,' 'Athenianism,' and others with names also ending in
+'ism.'"*
+
+### What it produced, and what became of it
+
+While the new forms of existence flowed automatically, the properties
+*"entirely disappeared"*; when the beings destroyed the work, they *"gradually
+arose again in all of them"* and are now *"the foundation of the whole of their
+essence."* In the good period masters ceased to deprive slaves of freedom,
+chiefs arose *"without hereditary or other right"* from difference of age and
+*'essence-power,'* the five *being-obligolnian strivings* were
+transubstantiated, reciprocal destruction *"entirely ceased on the continent of
+Asia,"* the death rate fell and the birth rate fell *"by at least a fifth"* —
+*"practically demonstrated"* the law of the equilibration of vibrations.
+
+And then: *"as had become proper to them with regard to every good attainment
+of their ancestors, totally destroyed it all … so that even the rumor has failed
+to reach contemporary beings that once upon a time such bliss existed."* What
+survived were inscriptions recording *"a special kind of 'state organization,'"*
+for which contemporary beings *"have merely invented a name … a 'priest-state,'
+and let it go at that."* The chapter ends with an exclamation point: *"is it not
+all the same to contemporary beings of the planet Earth what 'ancient savages'
+did!"*
+
+### Checks
+
+`pcheck.py 27` → 149 quote-bearing cards OK, **0 BAD**. `chk.py 27` → proper
+nouns none, non-verbatim quotes 0, numerals none. `tsc -p` clean. 65 unique
+titles, 65 unique summaries, max 5 cards per theme, no empty theme, every theme
+title keyword present in its own cards’ `idea:` text. `npm test` ALL PASS with a
+13-assertion chapter 27 block; `npm run build` 563 ms.
+
+Two process notes worth recording. First, the card files were written against a
+theme list that was revised after them, so five themes carried cards belonging
+to their neighbours; the title-keyword alignment check caught all thirteen
+mismatches, which neither `pcheck` nor `tsc` can see. Second, the generator now
+sorts cards by theme index before emitting, so card order no longer depends on
+the order the files were written in.
+
+Deck total is now **4,540 cards**. Chapters still above 1,200 book characters
+per card: **10**, needing about **272** more. Worst first: 21, 44, 32, 20, 18,
+22, 1, 46, 26, 17.
