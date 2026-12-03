@@ -8250,7 +8250,7 @@ export const tales4: Chapter[] = [
       },
       {
         title: 'Turkeyness',
-        summary: '“To throw away their own good customs… merely because they do not exist elsewhere.”',
+        summary: '“But to throw away their own good customs for the sole reason that they do not exist among the beings of France whose example they follow—this is indeed genuine ‘turkeyness.’”',
       },
     ],
     cards: [
@@ -9077,7 +9077,7 @@ export const tales4: Chapter[] = [
     n: 35,
     label: 'Chapter 35',
     part: 'Second Book',
-    title: 'A Change in the Appointed Course of the Falling of the Transspace Ship Karnak',
+    title: 'A Change in the Appointed Course of Falling of the Intersystem Ship Karnak',
     gist: 'The captain asks whether to divert to the Holy Planet Purgatory, and Beelzebub adds a second request — a stop on Deskaldino, home of his first educator — which the captain says will be very hard to grant.',
     themes: [
       {

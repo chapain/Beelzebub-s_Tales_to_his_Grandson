@@ -8529,7 +8529,7 @@ export const tales5: Chapter[] = [
       {
         theme: 49,
         idea: 'Medical remedies are the most harmful vibrations there are.',
-        plain: 'This is the chapter’s echo of the pharmacist material in chapter 40: the remedies that are supposed to heal produce the worst effect of anything tested.',
+        plain: 'This is the chapter’s echo of the pharmacist material in chapter 31: the remedies that are supposed to heal produce the worst effect of anything tested.',
       },
       {
         theme: 50,
@@ -9626,7 +9626,7 @@ export const tales5: Chapter[] = [
       {
         theme: 13,
         idea: 'The disease scare. About five years ago “such a spell of depression that even alcohol had scarcely any effect on me”; he began “fretting about my health almost like a hysterical woman.”',
-        plain: 'Local specialists found nothing, so he consulted “the leading specialists in the whole of Europe… regardless of cost” — affordable because “owing to the World War, transportation had broken down everywhere and the price of commodities had gone sky high, and our firm, having very large stocks of dried fruit in all our warehouses, had made considerable profits that year.”',
+        plain: 'Local specialists found nothing, so he decided to have a consultation “here in Paris, regardless of cost, with the leading specialists in the whole of Europe” — affordable because “owing to the World War, transportation had broken down everywhere and the price of commodities had gone sky high, and our firm, having very large stocks of dried fruit in all our warehouses, had made considerable profits that year.”',
       },
       {
         theme: 13,
@@ -10952,7 +10952,7 @@ export const tales5: Chapter[] = [
       {
         theme: 19,
         idea: 'Beelzebub notes the scale, and the instrument they used.',
-        plain: '“This time the custom was adopted on a larger scale than it had been when, at the request of the Angel Looisos, I had descended there to do what I could to eradicate it among the three-brained beings… the members of this new society, ‘The Earth Is Only for Men,’ carried out their task chiefly through what are called the ‘clergy’ of the religion founded upon the teaching of Saint Muhammad.”',
+        plain: '“From the beginning, the members of this new society, ‘The Earth Is Only for Men,’ carried out their task chiefly through what are called the ‘clergy’ of the religion founded upon the teaching of Saint Muhammad” — and the scale grew: “This time the custom was adopted on a larger scale than it had been when, at the request of the Angel Looisos, I had descended there to do what I could to eradicate it among the three-brained beings.”',
       },
       {
         theme: 19,
