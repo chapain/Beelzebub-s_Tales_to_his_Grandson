@@ -1947,53 +1947,342 @@ export const meetings: Chapter[] = [
     gist: 'A childhood friend who became a mining engineer. As boys they nearly killed each other over a girl; as men they travelled together, and Karpenko died of wounds received on an expedition.',
     themes: [
       {
-        title: 'The rivalry',
-        summary: 'Two boys and a girl, and a competition that nearly cost them their lives.',
+        title: 'Piotr Karpenko',
+        summary: 'A friend of childhood who became a prominent mining engineer by real achievement and not by diploma.',
       },
       {
-        title: 'The friendship',
-        summary: 'The vow they made after the bombardment.',
+        title: 'Kars, and the reason for leaving',
+        summary: 'Both real authorities gone, a dream of the Archdeacon’s Choir, and news that his name had come up at the artillery range.',
       },
       {
-        title: 'The death',
-        summary: 'Wounded on an expedition, and gone before anyone could stop it.',
+        title: 'The rival',
+        summary: 'A vodka manufacturer’s son, a sister of thirteen, a guitar, and the beginning of the jealousy of rivals.',
+      },
+      {
+        title: 'The bell-tower club',
+        summary: 'A temporary wooden structure under the bells, where the choir-boys smoked, told anecdotes and prepared lessons.',
+      },
+      {
+        title: 'The duel with cannon',
+        summary: 'A joke that turned into a plan: lie between the guns and the targets and see which of them is still alive at dusk.',
+      },
+      {
+        title: 'The range',
+        summary: 'Two shell-holes a hundred yards apart, seconds fishing by the river, and a cover story agreed in advance.',
+      },
+      {
+        title: 'The firing',
+        summary: 'What he experienced when the shells began to fly and burst over his head, remembered as if it were only yesterday.',
+      },
+      {
+        title: 'After',
+        summary: 'Waking to find the rival bleeding, the hatred of the day before turning into pity, and a chair made of arms.',
+      },
+      {
+        title: 'Reunion, and the Seekers of Truth',
+        summary: 'Letters on every Saint’s-day, a stable converted into a laboratory, and the excavations at Ani.',
+      },
+      {
+        title: 'The avalanche',
+        summary: 'Crossing a steep mountain-pass, a large avalanche buried them all, and two of them were already dead.',
+      },
+      {
+        title: 'Maps',
+        summary: 'The argument that a map of an uninhabited region is worse than none, and the sketch that proved it.',
+      },
+      {
+        title: 'The word fakir',
+        summary: 'An empty word with an automatic action on Europeans, and what the same people actually call such men.',
+      },
+      {
+        title: 'The old ez-ezounavouran',
+        summary: 'Ninety-eight years old, a former chief of artillery of the Emir of Afghanistan, with a bear that brought him food.',
+      },
+      {
+        title: 'The end',
+        summary: 'Samsanov’s buffers, a second day on the river, exchanged shots, and a wound that killed two years later.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Piotr Karpenko was a friend from the author’s youth and a mining engineer.',
-        plain: 'He was practical, capable and loyal. The author describes him as one of the people who helped him in his work.',
+        idea: 'Who he was: “THIS CHAPTER WILL BE DEVOTED to Piotr Karpenko, friend of my childhood, who later became, by his own real achievements and not merely by diploma, a prominent mining engineer, and who is now deceased. . . . May he attain the Kingdom of Heaven”',
+        plain: 'A friend of childhood who later became, by his own real achievements and not merely by diploma, a prominent mining engineer, and who is now deceased.',
       },
       {
         theme: 0,
-        idea: 'As boys they were rivals for the attention of a young girl.',
-        plain: 'The rivalry became so intense that they agreed to settle it under real artillery fire, each trying to show more courage than the other.',
+        idea: 'The plan for the chapter: “It will be sufficient, I think, for portraying all the aspects of the individuality of Piotr Karpenko, and also for fulfilling my aim in this series of my writings, namely, that the reader should obtain instructive and really useful material, if I begin this chapter by describing the circumstances in which our first inner intimacy arose, and then relate several incidents which occurred on one of our expeditions, during which there befell, by the will of fate, the misfortune which led to his premature death”',
+        plain: 'Beginning with the circumstances in which the inner intimacy arose, then relating the incidents of one expedition, during which the misfortune occurred that led to his premature death.',
       },
       {
         theme: 0,
-        idea: 'They risked their lives together in a live bombardment.',
-        plain: 'The experience was absurd and nearly fatal. It taught them both how easily a competition can become a death trap.',
+        idea: 'The aim: “the reader should obtain instructive and really useful material, if I begin this chapter by describing the circumstances in which our first inner intimacy arose, and then relate several incidents which occurred on one of our expeditions, during which there befell, by the will of fate, the misfortune which led to his premature death. This dose friendship of ours began when we were still boys. I will describe what happened in as much detail as possible, the more so as this may very well throw light on certain aspects of the psyche of young scamps in general, some of whom may later grow up to be unusual men”',
+        plain: 'The aim is instructive and really useful material, and the story may throw light on the psyche of young scamps, some of whom may later grow up to be unusual men.',
       },
       {
         theme: 1,
-        idea: 'After that they became close friends and vowed never to do anything so foolish again.',
-        plain: 'The foolishness was not the courage but the motive. They had been competing for the sake of being seen.',
+        idea: 'Deprived of both teachers: “We were living in the town of Kars and at that time I was one of the choir-boys of the fortress cathedral. I must say first of all that, after my teacher Bogachevsky had left Kars and my first tutor, Dean Borsh, had gone away on leave of absence owing to illness, I was deprived of both of these men who were real authorities for me; and as there was also talk in my family about the possibility of returning to Alexandropol in the near future, I no longer wished to remain in Kars and began to think about going to Tiflis, where I had dreamed for a long time of joining what was called the Archdeacon’s Choir—a proposal which had often been made to me and which was very nattering to my youthful self-love”',
+        plain: 'Deprived of Bogachevsky and Dean Borsh, both real authorities, and no longer wishing to remain in Kars, with a dream of joining the Archdeacon’s Choir in Tiflis.',
       },
       {
         theme: 1,
-        idea: 'The lesson they learned was that competition is often silly and not worth the risk.',
-        plain: 'Most rivalry is about the opinion of other people. When you see that clearly, the rivalry loses its power.',
+        idea: 'The news: “Panting for breath, he told me that he had accidentally overheard a discussion between the commandant of the fortress, General Fadeef, and the chief of the mounted police about the arrest and cross-examination of several persons in connection with an affair relating to the artillery range, and my name had been mentioned as having possibly been mixed up in it. This news greatly alarmed me because I had, as is said, something on my conscience in connection with the artillery range, so, wishing to avoid any awkward possibilities, I decided not to delay my departure but to leave Kars the very next day”',
+        plain: 'An army clerk reporting an overheard discussion between the commandant and the chief of mounted police, in which the author’s name had been mentioned.',
+      },
+      {
+        theme: 1,
+        idea: 'The factor formed: “This incident of the artillery range, through which a factor was formed in my psyche for engendering remorse of conscience, and on account of which I hurriedly made my departure, was the cause of my intimate friendship with Piotr Karpenko”',
+        plain: 'The incident formed a factor in the psyche for engendering remorse of conscience, and was the cause of the intimate friendship with Karpenko.',
       },
       {
         theme: 2,
-        idea: 'Karpenko later joined the author on an expedition.',
-        plain: 'He was the practical one, the engineer who could make things work in impossible conditions.',
+        idea: 'The friend: “At that particular time I had a number of friends of my own age as well as others many years older. Among the former was one very agreeable boy, the son of a vodka manufacturer. His name was Riaouzov or Riaïzov, I do not remember which. He often used to invite me to his house and occasionally I would drop in without invitation. His parents spoiled him a great deal. He had his own separate room where we could prepare our lessons in comfort. On his writing-table there was almost always a plateful of freshly baked pies of flaky pastry, of which I was then very fond”',
+        plain: 'A very agreeable boy, the son of a vodka manufacturer, spoiled by his parents, with a separate room for lessons and a plateful of freshly baked pies.',
       },
       {
         theme: 2,
-        idea: 'He was wounded in an encounter with local tribes, and died of his wounds.',
-        plain: 'His death showed the author how quickly a life can be cut short, and how little warning there is.',
+        idea: 'The romance: “But what was perhaps most important was that he had a sister about twelve or thirteen years old, who often came to his room when I happened to be there. A friendship sprang up between us and, without noticing it, I fell in love with her. It seemed that she also was not indifferent to me. In short, a silent romance began between us”',
+        plain: 'A sister of about twelve or thirteen who often came to the room, and a silent romance began without his noticing it.',
+      },
+      {
+        theme: 2,
+        idea: 'Karpenko: “Another friend of mine, the son of an artillery officer, also used to come there. And he, like us, was studying at home in order to enter some school, as he had not been admitted to the cadet corps, having been found a little deaf in one ear. This was Piotr Karpenko”',
+        plain: 'A friend studying at home to enter some school, not admitted to the cadet corps for being found a little deaf in one ear.',
+      },
+      {
+        theme: 2,
+        idea: 'The two rivals: “So here we were, both in love with this girl, and little by little, so to say, the jealousy of rivals began to flame in us. Once after evening service in the cathedral, where this breaker of hearts was also present, I thought out some plausible excuse and asked the choir-master’s permission to leave a little early, as I wished to meet her as she went out and accompany her home. At the doors of the cathedral I found myself face to face with my rival. Although hate for one another raged in both of us, we escorted our ‘lady’ home like chivalrous knights. But after we had left her I could no longer restrain myself and, picking a quarrel over something or other, I gave him a sound thrashing”',
+        plain: 'Both in love with the same girl, the jealousy of rivals beginning to flame, and after escorting her home like chivalrous knights, a quarrel and a sound thrashing.',
+      },
+      {
+        theme: 3,
+        idea: 'The club: “At that time there was no real bell-tower in the grounds of the fortress cathedral. It was just then being built and the bells were hung in a temporary wooden structure with a high roof, rather like an octagonal sentry-box. The space between the roof and the beams on which the bells hung was our ‘club’ where we met almost every day, and, sitting astride the beams or on the narrow ledge around the walls under the roof, we smoked, told anecdotes and even prepared our lessons. Later, when the permanent stone bell-tower was completed and the bells put in, this temporary one was presented by the Russian government to the new Greek church being built at that time, and there, it seems, it continues to serve as a bell-tower”',
+        plain: 'No real bell-tower yet, the bells hung in a temporary wooden structure, and the space between roof and beams was the club where they met almost every day.',
+      },
+      {
+        theme: 3,
+        idea: 'The visitors: “Besides the regular members of the club, I found there my friend Petia from Alexandropol, who had come to Kars on a visit. He was the son of Kerensky, a postal-telegraph inspector who was later one of the officers killed in the Russo-Japanese war. There was also a boy from the Greek quarter of Kars nicknamed Fekhi, whose real name was Korkhanidi, and who later became the author of many school-books. He had brought home-made Greek halva as a present from his aunt to us choir-boys, whose singing had often affected her to the depths of her soul”',
+        plain: 'A friend from Alexandropol, the son of a postal-telegraph inspector later killed in the Russo-Japanese war, and a boy from the Greek quarter who later wrote many school-books.',
+      },
+      {
+        theme: 3,
+        idea: 'The harangue: “Soon after, Piotr Karpenko arrived with his eyes bandaged, accompanied by two other Russian boys, not members of the club. He came up to me demanding an explanation for my having insulted him the day before. Being one of those youths who read a good deal of poetry and love to express themselves in high-faluting language, he delivered a lengthy harangue which he brought to an abrupt close with the following categorical declaration: ‘The earth is too small for both of us; hence one of us must die”',
+        plain: 'Arriving with his eyes bandaged and demanding an explanation, he closed a lengthy harangue with the categorical declaration that the earth is too small for both of them.',
+      },
+      {
+        theme: 3,
+        idea: 'The debate: “But when my friends began to reason with me, saying that only people who have not yet been touched at all by contemporary culture, as, for instance, Kurds, square accounts in this manner, and that respectable people have recourse to more civilized methods, my pride began to assert itself; and in order not to be called uneducated or cowardly, I entered into a serious discussion of this incident. After a lengthy dispute, called by us a debate, during which it turned out that several of the boys present were on my side and several on the side of my rival—and which debate at times developed into a deafening din and brought us perilously near to throwing each other down from the top of the bell-tower”',
+        plain: 'Reasoned with that only uncultured peoples square accounts in this manner, his pride asserting itself, and a debate that at times became a deafening din.',
+      },
+      {
+        theme: 4,
+        idea: 'The difficulty: “Then the question arose, where to obtain weapons? Neither pistols nor swords were to be had anywhere and the situation became very perplexing. All our emotions, which a moment before had reached the limits of excitement, were suddenly concentrated on how to find a way out of the difficulty which had arisen. Among the company was a friend of mine, a boy named Tourchaninov, who had a very squeaky voice and whom we all considered a very comical fellow”',
+        plain: 'Neither pistols nor swords to be had anywhere, and the situation perplexing, among a company including a boy with a very squeaky voice.',
+      },
+      {
+        theme: 4,
+        idea: 'The proposal: “What are you laughing at, you silly devils!’ he retorted. ‘It’s quite possible to use cannon for your purpose. There’s only one drawback. You’ve decided that one of you must die, but in a duel with cannon both of you might die. If you consent to take such a risk, then to carry out my proposal is the easiest thing in the world”',
+        plain: 'If it is difficult to get pistols it is easy to get cannon, with the drawback that in a duel with cannon both of you might die.',
+      },
+      {
+        theme: 4,
+        idea: 'The plan: “What he proposed was that we should both go to the artillery range where firing practice was held, lie down and hide somewhere between the guns and the targets and await our doom. Whichever of us should be hit by a random shell would be the one fated to die”',
+        plain: 'Go to the range, lie down and hide between the guns and the targets, and whichever was hit by a random shell would be the one fated to die.',
+      },
+      {
+        theme: 4,
+        idea: 'The range: “We all knew the artillery range very well. It was not far away in the mountains encircling the town. It was a fairly large tract of land, from six to nine miles square, which it was absolutely forbidden to enter at certain times of the year, during firing practice, and which was strictly guarded on all sides. We often went there, chiefly at night, at the instigation of two big boys named Aivazov and Denisenko, who had a certain authority over us, to collect, or more truly to steal, the copper parts of the used shells and the scraps of lead which lay scattered about after the shells had burst, and which we later sold by weight for a good price. Although it was strictly forbidden to collect, let alone sell, the remnants of the shells, we nevertheless contrived to do so by taking advantage of moonlight nights and of those times when the guards were less vigilant”',
+        plain: 'A tract of six to nine miles square, forbidden at certain times and strictly guarded, which they often entered at night to steal copper and lead from used shells.',
+      },
+      {
+        theme: 5,
+        idea: 'The stipulations: “According to the stipulations of the ‘seconds’, who were Kerensky and Korkhanidi on my side, and on the side of my rival the two strange boys whom he had brought along with him, we were to go to the artillery range early in the morning before the firing began, and at approximately one hundred yards from the targets lie down at a certain distance from each other in some large shell-hole where no one could see us, and remain there until dusk; whichever one was still alive by then could leave and go where he wished. The seconds also decided to remain all day near the range, by the banks oft he river Kars Chai, and in the evening to look for us in our holes to find out the result of the duel”',
+        plain: 'To go early before the firing, lie in separate shell-holes about a hundred yards from the targets, and remain until dusk, whichever was still alive then free to leave.',
+      },
+      {
+        theme: 5,
+        idea: 'The cover story: “If it should turn out that one or both of us were merely wounded, then they would do the necessary; and if it should turn out that we had been killed, they would then spread the tale that we had gone to collect copper and lead, not knowing that there would be firing that day, and so had been ‘wiped out”',
+        plain: 'The seconds were to spread the tale that they had gone to collect copper and lead, not knowing there would be firing, and so had been wiped out.',
+      },
+      {
+        theme: 6,
+        idea: 'Not a joke: “So far everything had seemed rather a joke, but when the firing began it was anything but a joke. I do not know either the form or the sequence in which the subjective experiencings and mental associations of my rival flowed, but I do know what proceeded in me as soon as the firing started. What I experienced and felt when the shells began to fly and burst over my head, I remember now as if it were only yesterday. At the beginning I was completely stupefied, but soon the intensity of feeling which flooded through me, and the force of logical confrontation of my thought increased to such an extent that, at each moment, I thought and experienced more than during an entire twelvemonth”',
+        plain: 'Not a joke once the firing began, and at each moment thinking and experiencing more than during an entire twelvemonth.',
+      },
+      {
+        theme: 6,
+        idea: 'The whole sensation of myself: “Simultaneously, there arose in me for the first time the ‘whole sensation of myself, which grew stronger and stronger, and a clear realization that through my thoughtlessness I had put myself in a situation of almost certain annihilation, because at that moment my death seemed inevitable”',
+        plain: 'For the first time the whole sensation of himself, and a clear realization that through thoughtlessness he had put himself in a situation of almost certain annihilation.',
+      },
+      {
+        theme: 6,
+        idea: 'The terror: “Instinctive fear in face of this inevitability so took possession of my entire being that surrounding realities seemed to disappear, leaving only an unconquerable living terror. I remember I tried to make myself as small as possible and to take shelter behind a ridge in the ground, so as to hear nothing and think about nothing”',
+        plain: 'Surrounding realities seemed to disappear, leaving only an unconquerable living terror, and he tried to make himself as small as possible behind a ridge.',
+      },
+      {
+        theme: 6,
+        idea: 'The trembling: “The trembling which began in the whole of my body reached such a frightful intensity that it was as if each tissue vibrated independently, and, in spite of the roaring of the guns, I very distinctly heard the beating of my heart, and my teeth chattered so hard that it seemed as if at any moment they would break”',
+        plain: 'Each tissue seemed to vibrate independently, he heard his own heart beating in spite of the roaring, and his teeth chattered as if they would break.',
+      },
+      {
+        theme: 6,
+        idea: 'The data formed: “I will remark here, by the way, that in my opinion it was owing to this incident in my youth that there first arose in my individuality certain data—which later took definite form, thanks to various conscious actions upon me on the part of certain normally educated people—data which have always prevented me from being perturbed by life questions in which exclusively my own egoistic interests were at stake, and from acknowledging or experiencing any but authentic fears, while on the other hand, they have enabled me, without being carried away or deluded, to understand the fear of another and to enter into his position”',
+        plain: 'Owing to this incident certain data arose which always prevented him from being perturbed by questions of purely egoistic interest, and enabled him to enter into another’s position.',
+      },
+      {
+        theme: 7,
+        idea: 'Time: “I do not remember how long I lay there in this state; I can only say that in this case, as always and in everything, our most supreme, inexorable Sovereign, Time, did not fail to assert his rights, and I began to grow accustomed to my ordeal as well as to the roar of the cannon and the bursting of the shells round me. Little by little the tormenting thoughts of the possibility of my sad end began to disappear. Although as usual the firing was broken up into several periods, it was impossible to escape during the intervals, chiefly because of the danger of falling into the hands of the guards. There was nothing to be done but to keep lying there quietly. After eating some lunch I even, without knowing it, fell asleep”',
+        plain: 'Time, the supreme inexorable Sovereign, did not fail to assert his rights, and he grew accustomed to the ordeal, then ate his lunch and fell asleep without knowing it.',
+      },
+      {
+        theme: 7,
+        idea: 'The pity: “When I was fully awake and realized clearly the reasons for my being in that place, I first assured myself with great joy that I was safe and sound, and it was only when this egoistic gladness of mine had subsided that I suddenly remembered and began to feel concerned about my comrade in misfortune. So creeping quietly out of my hole and taking a good look round, I went over to the place where he should have been. Seeing him lying there motionless, I was very frightened, though I thought and was even quite sure that he was asleep; but when I suddenly noticed blood on his leg, I completely lost my head, and all the hatred of the day before turned into pity”',
+        plain: 'First joy at being safe, then concern for the comrade in misfortune, and seeing blood on his leg all the hatred of the day before turned into pity.',
+      },
+      {
+        theme: 7,
+        idea: 'The chair: “Suddenly by some kind of tacit agreement, we made a chair of our arms and carried Karpenko to the river. We stopped at the ruins of an old brick factory and there, having hurriedly made an improvised bed out of some of our clothes and laid Karpenko on it, we began to examine the wound”',
+        plain: 'By tacit agreement they made a chair of their arms and carried him to the river, where an improvised bed was made and the wound examined.',
+      },
+      {
+        theme: 7,
+        idea: 'The surgeon: “The assistant surgeon soon arrived in his buggy and we explained to him that the accident had occurred while we were collecting copper, not knowing that the firing would take place. Having examined the wound, he said that it was not dangerous and that the fainting was due to loss of blood. In fact, when he administered a whiff of smelling salts, the patient immediately came to himself. We of course begged the assistant surgeon not to tell anyone how the accident had happened, since it would certainly get us into great trouble because of the strict orders against trespassing on the firing-range. As soon as Karpenko came to, he looked round at everyone present; and when, resting his gaze on me longer than on the others, he smiled, something moved within me and I was overcome with remorse and pity”',
+        plain: 'The surgeon said the wound was not dangerous and the fainting due to loss of blood, and when the author’s gaze rested on him longest, something moved within him.',
+      },
+      {
+        theme: 8,
+        idea: 'The letters: “Soon after his recovery his parents took him to Russia, where later he passed his examinations and was admitted to some technical institute. For several years after this incident I did not see Karpenko, but regularly on each of my Saint’s-days and birthdays I received a long letter from him, in which he usually began by describing his inner and outer life in detail and went on to ask my opinion on a long list of questions which interested him, chiefly on religious subjects”',
+        plain: 'Taken to Russia and admitted to a technical institute, and for years sending a long letter on each Saint’s-day and birthday, describing his inner and outer life and asking opinions.',
+      },
+      {
+        theme: 8,
+        idea: 'The stable laboratory: “I had gone to Alexandropol that summer in order to carry out, in solitude and without being disturbed, certain practical experiments relating to questions which particularly interested me then, concerning the influence of the vibrations of sound on various types of human beings as well as on other forms of life. The day he arrived I had lunch with him, and suggested that he should accompany me to the large stable which I had converted into an original kind of laboratory, where I used to spend every afternoon”',
+        plain: 'Practical experiments on the influence of the vibrations of sound on various types of human beings and other forms of life, in a large stable converted into a laboratory.',
+      },
+      {
+        theme: 8,
+        idea: 'Ani: “At the end or the summer several members of our recently formed group, the Seekers of Truth, joined me in Alexandropol with the object of going to make some excavations among the ruins of Ani, the ancient capital of Armenia. On this expedition Karpenko joined us for the first time, and, being in contact for several weeks with various members of our group, he was gradually drawn into the sphere of the questions which interested us”',
+        plain: 'Members of the recently formed group of Seekers of Truth joined for excavations among the ruins of Ani, the ancient capital of Armenia, and Karpenko joined them for the first time.',
+      },
+      {
+        theme: 9,
+        idea: 'The avalanche: “From the start we had encountered great difficulties. In our journey up the north-western slopes of the Himalayas, while crossing a steep mountain-pass, a large avalanche buried us all in snow and ice. With much effort all but two of us extricated ourselves from beneath the snow. Although we dug out the two others as fast as we could, they were already dead. One of them was Baron X, an ardent occultist; the other, our guide, Karakir Khaïnu”',
+        plain: 'A large avalanche buried them all in snow and ice; all but two extricated themselves, and the two dug out were already dead — Baron X, an ardent occultist, and the guide.',
+      },
+      {
+        theme: 9,
+        idea: 'The loss: “By this misfortune we lost not only one of our good friends, but also a guide who knew the locality very well. By the way, it must be said that the entire region between the Hindu Kush mountains and the great Himalayan range, where this accident took place, is a maze of narrow, intersecting gorges, the most bewildering of all the formations of similar cataclysmic origin on the surface of our planet over which we ever had to wander”',
+        plain: 'They lost a good friend and a guide who knew the locality very well, in a region described as a maze of narrow intersecting gorges.',
+      },
+      {
+        theme: 10,
+        idea: 'The question: “Did they not have map or compass?’ every reader will doubtless ask. How not? We had them and even more than necessary, but in fact, it would be fortunate for travellers if these so-called maps of uninhabited regions did not exist”',
+        plain: 'They had maps and more than necessary, but it would be fortunate for travellers if maps of uninhabited regions did not exist.',
+      },
+      {
+        theme: 10,
+        idea: 'Khormanoupka: “A map, as my friend Yelov used to say, is called in a certain language by the word khormanoupka, which means ‘wisdom’, and ‘wisdom’ in that language is characterized as follows: ‘Mental proof that twice two makes seven and a half, minus three and a little bit of something”',
+        plain: 'A map is called by a word meaning ‘wisdom’, and wisdom is characterized as mental proof that twice two makes seven and a half, minus three and a little bit of something.',
+      },
+      {
+        theme: 10,
+        idea: 'The warm clothes: “For example, let us say that, according to the indications of the map, you will have to cross the next day over a high elevation where of course you expect to find it cold. At night while packing your baggage, you take out your warm clothes and other things for protection against the cold and put them aside. Tying up all the remaining things into packs and loading them on your animals—horses, yaks or whatever they are—you put the warm things on top of the packs in order to have them ready as soon as they should be needed. Well then, it almost always turns out that the next day, in spite of the indications of the map, you have to go down through valleys and lowlands, and that instead of the cold you expected, there is such a heat that you want to take off literally all your clothes. And as the warm things are neither packed up nor fastened tightly on the backs of the animals, they slip and shift at every step, disturbing the balance and bothering not only the animals but also the travellers themselves. And what it means to have to repack on the way, he alone can understand who has had to do it, even if only once, on a long day’s journey over the mountains”',
+        plain: 'The map promises a cold pass, the warm clothes go on top of the packs, and instead there is heat — so the loads shift and everything must be repacked on the way.',
+      },
+      {
+        theme: 10,
+        idea: 'The visit: “These contemporary maps are what they are, evidently because they are prepared by methods such as I myself once witnessed. It was when I was travelling with several members of the group, Seekers of Truth, through the Pamirs, past the Alexander III Peak. At that time the headquarters of the surveyors from the Turkestan Military Topographic Department was located in one of the valleys near this peak. The chief surveyor was a certain colonel, a good friend of one of our travelling companions, and because of this we made a special visit to their camp. The colonel had several young staff officers with him as assistants. They welcomed us with great joy as they had been living for several months in places where, for hundreds of miles, there was scarcely a single living soul”',
+        plain: 'A visit to the headquarters of the Turkestan Military Topographic Department near Alexander III Peak, where the colonel and his young staff officers had months of solitude.',
+      },
+      {
+        theme: 10,
+        idea: 'The sketch: “When we had finished eating and the Kara-Kirghiz had gone back to his camp, I looked at the drawing which the officer had made and saw that he had put everything that the old man had described not behind the mountain as the latter had indicated, but in front of it. I pointed out this discrepancy to him and it appeared that the officer had confused ‘in front of with ‘behind’ as in that language the words ‘behind’ and ‘in front of’, bou-ti and pou-ti, are almost the same”',
+        plain: 'The old man said the cave of Iskander was behind a snow-capped summit, and the officer had drawn it in front of it.',
+      },
+      {
+        theme: 10,
+        idea: 'The reason: “I pointed out this discrepancy to him and it appeared that the officer had confused ‘in front of with ‘behind’ as in that language the words ‘behind’ and ‘in front of’, bou-ti and pou-ti, are almost the same, and to someone who does not know this language well they sound almost alike”',
+        plain: 'The words ‘behind’ and ‘in front of’ sound almost the same in that language, and to someone who does not know it well they are indistinguishable when spoken quickly.',
+      },
+      {
+        theme: 11,
+        idea: 'The digression: “As I have happened to use the word ‘fakir’, I do not consider it superfluous to digress a little in order to throw some light on this famous word. It is, indeed, one of the many empty words which, on account of the incorrect meaning given them, particularly in recent times, has an automatic action upon all contemporary Europeans and has become one of the chief causes of the progressive dwindling of their thinking capacity”',
+        plain: 'One of the many empty words which, through the incorrect meaning given it, has an automatic action on Europeans and is a chief cause of the dwindling of their thinking capacity.',
+      },
+      {
+        theme: 11,
+        idea: 'Fakhr: “Fakir, or more correctly fakhr, has as its root the Turkoman word meaning ‘beggar’, and among almost all the peoples of the continent of Asia whose speech is derived from ancient Turkoman”',
+        plain: 'From the Turkoman word meaning ‘beggar’, it has come down through Asia with the meaning of swindler or cheat.',
+      },
+      {
+        theme: 11,
+        idea: 'Lourie: “One is this word ‘fakir’ and the other is lourie. The former is the word used for a cheat or swindler who uses his guile to take advantage of others by way of their religiousness, while the latter is applied to someone who simply takes advantage of their stupidity. The name lourie, by the way, is given to all gypsies, both as a people and as individuals. Generally speaking, gypsies are found among all other peoples and everywhere lead a nomadic life. They are chiefly engaged in dealing in horses, tinkering, in singing at feasts, fortune-telling and kindred occupations. They usually make their camps near populated places and deceive naive townspeople and villagers by every kind of cunning. Consequently the word lourie, denoting the gypsy people, has from long ago come to be used in Asia for every person, regardless of race, who is a swindler or a cheat”',
+        plain: 'Fakir for a cheat who takes advantage of religiousness, lourie for one who takes advantage of stupidity — and lourie is the name given to all gypsies.',
+      },
+      {
+        theme: 11,
+        idea: 'Ez-ezounavouran: “For conveying the meaning which Europeans wrongly ascribe to the word ‘fakir’, several words are employed among Asiatic peoples, the most widely used being ez-ezounavouran, which comes from the Turkoman spoken language and means ‘he who beats himself”',
+        plain: 'The word actually used is ez-ezounavouran, meaning he who beats himself, that is, one working on himself for the salvation of his soul.',
+      },
+      {
+        theme: 11,
+        idea: 'The Berlin beggar: “I did have the good fortune recently to see a genuine fakhr, in the sense used by people of the continent of Asia, only not in India or any of those countries where Europeans think they live, but in the very heart of Europe, in the city of Berlin”',
+        plain: 'A genuine fakhr in the Asian sense seen not in India but in Berlin — a legless cripple in a German soldier’s uniform turning a musical-box with half its notes missing.',
+      },
+      {
+        theme: 12,
+        idea: 'The conventions: “It is interesting to remark that the psyche of the people inhabiting these regions is totally different from that of Europeans. Among the latter, almost always what is in the thoughts is on the tongue. Among Asiatics this is not the case—the duality of the psyche is highly developed. Any person of these regions, however polite and friendly he may be outwardly, may none the less inwardly hate you and be thinking out all kinds of harm for you. Many Europeans who have lived among Asiatics for decades without understanding this particularity of theirs, and who judge them according to themselves, always lose a great deal as a result of this and create many misunderstandings which might have been avoided. These people of Asia are full of pride and self-love. Each of them, irrespective of his position, demands from everyone a certain attitude towards himself as a person. Among them the main thing is kept in the background, and one must lead up to it as if it were just by the way; if not, at the best, they will for instance direct you to the right when your road lies to the left”',
+        plain: 'Among Europeans what is in the thoughts is on the tongue; among Asiatics the duality of the psyche is highly developed, and the main thing must be led up to as if by the way.',
+      },
+      {
+        theme: 12,
+        idea: 'The approach: “Therefore, when we approached this man, we did not begin by asking him what we wanted to know. God forbid that we should do so before observing the necessary conventions. After sitting down beside him, we spoke of the beauty of the scenery and told him that we were there for the first time, asked how the surrounding conditions suited him, and so on. And only much later I remarked as if in passing: ‘We need such and such wood for a certain purpose, but we are not able to find it anywhere around here.’ He replied that he greatly regretted that he did not know where it could be found, as he had only been in the neighbourhood a short time, but that a certain respected old man, who was his teacher, might know”',
+        plain: 'They did not begin with the question but spoke of the beauty of the scenery, and only much later remarked as if in passing that they could not find the wood.',
+      },
+      {
+        theme: 12,
+        idea: 'The bear: “All of a sudden there was a sound from near by—the kind that makes a man shiver from head to foot. The old man calmly turned his head, and with his old voice called out in a special way. Then, out of the bushes, in all its beauty and strength, emerged a huge grey bear, carrying something in its mouth. As it came nearer to us, the old man called out again, and the bear, looking at us with glittering eyes, moved slowly towards him and laid the thing it was carrying at his feet—then turned round and lumbered back into the bushes. We were, in the full sense of the word, stupefied, and the trembling which took possession of our bodies was so strong that our teeth were chattering. The old man explained to us in a kindly voice that the bear was a good friend of his who sometimes brought him djungari1 And it was this that the bear had laid at his feet”',
+        plain: 'A sound that makes a man shiver from head to foot, then a huge grey bear emerged and laid what it was carrying at the old man’s feet — djungari, its friend’s provision.',
+      },
+      {
+        theme: 12,
+        idea: 'The advice: “He listened to us with great attention and, after thinking a little, said that the stream by whose banks we had stopped was a tributary of the river Chitral, which flows into the river Kabul, which in its turn flows into the Indus. There were many roads, he told us, leading out of that region, but they were all long and arduous. If we were able to travel as we had planned, and if we were fortunate enough to avoid the banks inhabited by people who were not at all friendly to strangers, then our plan would be the best that could be devised”',
+        plain: 'The stream feeds the Chitral, which feeds the Kabul, which feeds the Indus; the roads out are long, but the raft plan is the best that could be devised.',
+      },
+      {
+        theme: 12,
+        idea: 'The wood: “As for the kind of wood we were seeking, he thought it was not at all suitable, and that the best wood for the purpose would be Cornelian cherry, and added that there was a dell to the left of the path by which we had come where thick clumps of these trees grew”',
+        plain: 'The wood they sought was not suitable at all; the best would be Cornelian cherry, and there was a dell to the left of the path where thick clumps grew.',
+      },
+      {
+        theme: 12,
+        idea: 'Vitvitskaia: “Seeing her bandage, the old man asked what the trouble was. We explained and, calling her to him, the old man closely examined the swelling. He told Vitvitskaia to lie on her back, and he then began to massage the swelling in various ways, at the same time whispering certain words. We were all indescribably amazed when, after twenty minutes of massage, Vitvitskaia’s enormous swelling began to disappear before everyone’s eyes, and after a further twenty minutes absolutely nothing remained of it”',
+        plain: 'After twenty minutes of massage the enormous swelling began to disappear, and after a further twenty minutes absolutely nothing remained of it.',
+      },
+      {
+        theme: 12,
+        idea: 'The kidney trouble: “He too was greatly astonished and, bowing deeply before the old man, humbly entreated him to relieve him of an attack, from which he had been suffering acutely the last few days, of his long established kidney trouble. The ez-ezounavouran asked him for various details of his illness, and immediately sent off one of his pupils, who soon returned with the root of a certain small shrub. Giving this root to the professor, the old man said: ‘You must take one part of this root with two parts of the bark of the fig-tree, which you can find almost everywhere; boil them well together and, every other day for two months, drink a glassful of this liquid before going to sleep”',
+        plain: 'One part of a shrub’s root with two parts of fig-tree bark, boiled together, and a glassful every other day for two months before going to sleep.',
+      },
+      {
+        theme: 12,
+        idea: 'The history: “In the course of the conversation we learned that he had formerly been a top-bashi, or chief of artillery, of the Emir of Afghanistan, the grandfather of the then reigning Emir, and that, when he was sixty years old, he was wounded in a rebellion of Afghans and Baluchis against some European power, after which he returned to his native Khorasan. When he had completely recovered from his wounds, he no longer wished to return to his post as he was getting on in years, but decided to devote the rest of his life to the salvation of his soul”',
+        plain: 'Formerly a top-bashi, or chief of artillery, of the Emir of Afghanistan, wounded at sixty in a rebellion, and afterwards devoting the rest of his life to the salvation of his soul.',
+      },
+      {
+        theme: 13,
+        idea: 'The results: “Here, I will merely touch upon the results of the healing by this venerable man, which I verified by inquiries over many years. From that time on Vitvitskaïa never had a recurrence or even any of the symptoms of the malady from which she had been suffering. Professor Skridlov did not know how to express his gratitude towards the old man who had cured him, probably for ever, of the sufferings which had tortured him for twelve years. And as for Yelov, a month later his trachoma was gone”',
+        plain: 'Verified by inquiries over many years: Vitvitskaia never had a recurrence, Skridlov was cured of twelve years of kidney trouble, and Yelov’s trachoma was gone a month later.',
+      },
+      {
+        theme: 13,
+        idea: 'The raft: “Early in the morning of the fourth day the improvised raft was launched into the river and, boarding it, we began to move downstream. At first our peculiar craft could not always move with the current alone, and at some places we had to push it, and at others even carry it, but the deeper the river became, the easier it was for the raft to move by itself, and at times, in spite of its load, it would fly along like one possessed. We could not say that we felt completely secure, particularly when the raft passed through narrow places and collided against rocks, but later, when we were convinced of its sturdiness and of the efficacy of the device thought out by the engineer Samsanov, we were quite at ease and even began to crack jokes”',
+        plain: 'Launched on the fourth day, pushed and carried at first, then flying along like one possessed once the river deepened, with Samsanov’s bourdiouks as buffers.',
+      },
+      {
+        theme: 13,
+        idea: 'Karpenko: “The second day of our trip down the river, we exchanged shots with a band of natives, who evidently belonged to one of the tribes living on the banks. During the firing Piotr Karpenko was seriously wounded, and died two years later, while still quite young, in one of the towns of Central Russia”',
+        plain: 'Exchanged shots with a band of natives on the second day; Piotr Karpenko was seriously wounded during the firing and died two years later, while still quite young.',
       },
     ],
   },
