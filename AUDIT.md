@@ -2072,3 +2072,93 @@ characters against 23 cards). It is rebuilt in full: **26 themes / 462 cards**,
 - `npm test` — ALL PASS.
 - `cov.py` — 7,123 cards over 48 chapters; **every chapter is now at or under
   the 1,052-characters-per-card floor**, so no chapter needs more cards.
+
+## Round 18 — depth rebuilds, then the `plain:`/`idea:` correction
+
+### Accuracy fixes (commit `14e5527`)
+
+`qcheck.py` classified every curly-double quotation of 20+ characters in the
+deck as VERBATIM / ELISION / BROKEN against `google_drive/text/beelzebub.txt`.
+Before: 6,446 V + 308 E + **3 BROKEN**. After: 6,450 V + 308 E + **0 BROKEN**.
+
+- ch. 34 summary (`tales4.ts:8253`), ch. 42 card (`tales5.ts:9629`),
+  ch. 43 card (`tales5.ts:~10955`) — broken quotations repaired.
+- ch. 41 card (`tales5.ts:8532`) cross-referenced the pharmacist material to
+  "chapter 40"; the only chapter containing *pharmacist* is **ch. 31**. Corrected.
+- ch. 35 ship name (`tales4.ts:9080`) read "Transspace Ship Karnak"; the source
+  has **0** hits for *transspace*. Corrected to "Intersystem Ship Karnak".
+- Verified correct as-is: ch. 47 "Angel Looisos", ch. 2 "Messenger… chapter 25",
+  ch. 14 "Which is chapter 15".
+
+### Depth rebuilds
+
+Thirteen thin chapters rebuilt to the full pipeline (thematic breakdown, every
+card quoting verbatim, `plain:` original commentary only):
+
+| ch | before | after | commit |
+|---|---|---|---|
+| 9  | 10 cards | 54 | `a8bc377` |
+| 5  | 8  | 20 | `5a2b0b6` |
+| 8  | 11 | 18 | `5e8aa8f` |
+| 13/14/35 | 31/27/30 | as listed | `516b074` |
+| 4  | 21 | 35 | `16de49e` |
+| 12 | 17 | 49 | `16de49e` |
+| 25 | 20 | 55 | `dafba82` |
+| 10 | 26 | 70 | `88f6688` |
+| 2  | 25 | 54 | (prologue, 7 themes) |
+| 15 | 40 | 79 | (12 themes, anchor-extracted) |
+
+Chapter 15 introduced a better method: quotes are pulled from the source by
+unique `(start, end)` anchors rather than typed, so verbatim accuracy is
+structural. `/tmp/mk15.py` + `/tmp/t15.py` + `/tmp/l15.py` + `/tmp/s15.py`.
+
+### The correction: quotes were in the wrong field
+
+The "90% quoted" figure reported up to this point counted a quotation in
+*either* field. Split by field the deck was far worse:
+
+| | before | after |
+|---|---|---|
+| verbatim quote in `idea:` | 3,888 (52%) | **6,306 (85%)** |
+| verbatim quote in `plain:` | 2,419 | **1** |
+| quoted in both fields | 269 | 269 |
+| no quote at all | 848 | 848 |
+
+Eighteen chapters had every card built backwards — a topical sentence in
+`idea:` and the verbatim source quotation in `plain:`, where only original
+commentary belongs. Fixed in two commits:
+
+- ch. 48 (203 cards) — hand-authored lead-ins.
+- ch. 34, 37, 38, 40, 43 (1,002 cards) and ch. 6, 11, 16, 24, 30, 31, 33, 36,
+  39, 41, 45, 47 (1,172 cards) — lead-in derived mechanically from the
+  existing topical sentence via `/tmp/lead.py`, applied by `/tmp/move.py`.
+
+`/tmp/cards.py` is the shared parser/writer; note it must allow `\s*` after
+`idea:` and `plain:` because some chapters put the string on the next line.
+
+### Verification
+
+- `chk.py` over **all 48 chapters**: proper nouns **none**, not verbatim **0**,
+  numbers **none** — 0 chapters with any open flag.
+- `npx tsc --noEmit -p tsconfig.json` — clean.
+- Density: every chapter is at or under the 1,052-source-characters-per-card
+  floor (thinnest is ch. 42 at 1,037).
+
+### Still open
+
+1,117 cards (15% of the deck) are not yet in the target layout, and neither
+can be fixed mechanically:
+
+- **848 cards with no quotation at all** (`idea:` a topical sentence, `plain:`
+  commentary). Worst: ch. 39 (176), ch. 24 (104), ch. 41 (98), ch. 20 (97),
+  ch. 31 (52). A trial of automatic matching from `plain:` commentary back to a
+  source sentence succeeded for only 3/97 on ch. 20 and 79/176 on ch. 39, so
+  these need genuine authoring rather than a script.
+- **269 cards quoted in both fields.** Worst: ch. 42 (212), ch. 30 (13),
+  ch. 39 (12), ch. 47 (8). Stripping the outer quotes out of `idea:` to make a
+  `plain:` was tried and **rejected** — it leaves dangling fragments such as
+  "travelling from Paris — .". These need `plain:` rewritten by hand.
+
+`meetings.ts` (11 chapters, 77 cards) and `life.ts` (8 chapters, 55 cards)
+remain near-total paraphrase — 3 quoted cards each — and no checker exists for
+either source text.
