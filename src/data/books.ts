@@ -7,7 +7,7 @@ export const BOOKS: BookMeta[] = [
     title: "Beelzebub's Tales to His Grandson",
     subtitle: 'An Objectively Impartial Criticism of the Life of Man',
     blurb:
-      'Forty-eight chapters in which Beelzebub, an exiled being from another world, tells his grandson the real history of the Earth and of its inhabitants. It is written to break the reader’s inherited certainties, and it is hard on purpose.',
+      'Forty-eight chapters in which Beelzebub, a being from another world once exiled to ours, tells his grandson the real history of the Earth and of its inhabitants during a long voyage to a cosmic conference. It is written to break the reader’s inherited certainties, and it is hard on purpose.',
     firstPublished: 1950,
   },
   {
@@ -25,7 +25,7 @@ export const BOOKS: BookMeta[] = [
     title: 'Life Is Real Only Then, When “I Am”',
     subtitle: 'A prologue, five talks and an unfinished essay',
     blurb:
-      'The practical side of the work: why Gurdjieff went back to America in 1930, five talks to his students there, and an unfinished essay on the outer and inner world of man.',
+      'The practical side of the work: five talks given in New York from 1930, compiled from the typescripts preserved by two of his students, and an unfinished essay on the outer and inner world of man that breaks off mid-sentence.',
     firstPublished: 1975,
   },
 ];
