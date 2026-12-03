@@ -3256,7 +3256,7 @@ export const tales4: Chapter[] = [
       {
         theme: 33,
         idea: 'What the inventions accomplished is stated as a reduction of effort: “thanks to them, the discharge of that ’being-duty’ has gradually become, for your contemporary favorites, the ’merest trifle.’”',
-        plain: 'Before the inventions it was arduous and “they had to spend a good deal of toil and sweat on it.” Now it is the merest trifle.',
+        plain: 'Before the inventions it was arduous and.',
       },
       {
         theme: 33,
@@ -3769,7 +3769,7 @@ export const tales4: Chapter[] = [
         theme: 0, idea: 'The chapter does not open with Beelzebub. It opens with Ahoon, who is listening “as attentively as his grandson Hassein.”', plain: 'Ahoon has been on the planet Earth; he saw everything Beelzebub is describing. Beelzebub tells him that sitting open-mouthed is not enough.',
       },
       {
-        theme: 0, idea: 'Ahoon’s own answer is modest, and funny: “After your subtly psychological tales about all these muddle-heads, what can I add with my stories?”', plain: 'Then he borrows Beelzebub’s style wholesale, down to “entire expressions,” and admits that their “foolish capers nearly always evoked the being-impulse of amazement in one or another of my spiritualized parts.”',
+        theme: 0, idea: 'Ahoon’s own answer is modest, and funny: “After your subtly psychological tales about all these muddle-heads, what can I add with my stories?”', plain: 'Then he borrows Beelzebub’s style wholesale, down to “entire expressions,” and admits that their.',
       },
       {
         theme: 0, idea: 'Ahoon says Beelzebub has left out the single most: “you scarcely even mentioned one factor which, perhaps more than any other, has contributed to this during recent centuries.”', plain: 'Ahoon says Beelzebub has left out the single most important factor of recent centuries.',
@@ -3778,10 +3778,10 @@ export const tales4: Chapter[] = [
         theme: 0, idea: 'The factor is named exactly: “You yourself were present, as I well remember, at the arising of that factor during our stay in Babylon.”', plain: 'It is “that factor which has since become definitely maleficent for the contemporary beings there and which they themselves call ‘art.’”',
       },
       {
-        theme: 0, idea: 'Beelzebub’s reply is generous rather than defensive: “Thank you, old man, for reminding me of this.”', plain: 'He admits the omission but adds that “in all probability, in the course of my later tales… I would have remembered in due time what you have just reminded me about.” Then he decides to tell it now.',
+        theme: 0, idea: 'Beelzebub’s reply is generous rather than defensive: “Thank you, old man, for reminding me of this.”', plain: 'He admits the omission but adds that.',
       },
       {
-        theme: 0, idea: 'The stakes are stated in one sentence: art is “one of those automatically acting data.”', plain: 'The full sentence is worth reading slowly — “the totality of which gradually and almost imperceptibly, yet very surely, converts these unhappy favorites of yours — beings who have in their presence all the possibilities for becoming particles of a part of divinity — merely into what is called ‘live meat.’”',
+        theme: 0, idea: 'The stakes are stated in one sentence: art is “one of those automatically acting data.”', plain: 'The full sentence is worth reading slowly.',
       },
       {
         theme: 0, idea: 'The chapter has two halves: “The first fact explains how and why I came to be a witness of those events… and the second is related to the earlier circumstances which, in their turn, were the origin of these events.”', plain: 'So the chapter has two halves, and Beelzebub says so before starting.',
@@ -3793,7 +3793,7 @@ export const tales4: Chapter[] = [
         theme: 1, idea: 'He found the school by accident: “all reports and scientific discussions would be conducted only in the local and Hellenic languages.”', plain: 'He found the school by accident, on a signboard.',
       },
       {
-        theme: 1, idea: 'He joined under a false name, “passing myself off as a foreign learned being.”', plain: 'It was easy, because he already knew one of the members, who “took me for a learned being like himself.” He went regularly “chiefly to talk with those learned members who were familiar with the Hellenic language I needed to practice.”',
+        theme: 1, idea: 'He joined under a false name, “passing myself off as a foreign learned being.”', plain: 'It was easy, because he already knew one of the members, who.',
       },
       {
         theme: 1, idea: 'The second fact is about a small group that kept apart: “drawn by that famous question of the ‘soul.’”', plain: 'The second fact is about a small group that kept apart from everyone.',
@@ -3952,7 +3952,7 @@ export const tales4: Chapter[] = [
         theme: 9, idea: 'The message is the reordered sequence itself: “And it was just in these deviations from the lawful sequence of sensations that they inserted what they wished to transmit.”', plain: 'The message is the reordered sequence itself.',
       },
       {
-        theme: 10, idea: 'Wednesday’s subject sounds domestic: “the study of the combinations of different colors.”', plain: 'The objects brought were not pictures on walls but things people use: “all sorts of objects for domestic use made of very durable colored materials, such as ‘carpets,’ ‘fabrics,’ and ‘chinkrooaries,’ that is, drawings in various colors on skins specially tanned to last many centuries.”',
+        theme: 10, idea: 'Wednesday’s subject sounds domestic: “the study of the combinations of different colors.”', plain: 'The objects brought were not pictures on walls but things people use.',
       },
       {
         theme: 10, idea: 'The subjects drawn were the planet itself: “On these objects were drawn, or embroidered in many-colored threads, various scenes of nature on that planet and different forms of beings breeding there.”', plain: 'The subjects drawn were the planet itself.',
@@ -4198,7 +4198,7 @@ export const tales4: Chapter[] = [
         theme: 19, idea: 'Beelzebub allows that the imitation is at least faithful: “The three-brained beings of contemporary civilization quite frequently assemble in considerable numbers in these theaters of theirs to observe and presumably to study the various prepared manifestations of their ‘artists,’… just as in Babylon the other learned members of the club… studied the demonstrations of the learned beings of the group of the mysterists.”', plain: 'Beelzebub allows that the imitation is at least faithful in one respect.',
       },
       {
-        theme: 20, idea: 'Beelzebub announces a detour: “Here, I think, it will do no harm to comment upon the misunderstanding connected with the word ‘artist.’”', plain: 'The word did not arrive empty. It arrived “just as a distant echo of a word formerly used,” and the original word is worth knowing.',
+        theme: 20, idea: 'Beelzebub announces a detour: “Here, I think, it will do no harm to comment upon the misunderstanding connected with the word ‘artist.’”', plain: 'The word did not arrive empty. It arrived.',
       },
       {
         theme: 20, idea: 'The members of the club were called: “This word was formed from distinct roots of words then in use, which in contemporary times would signify ‘right’ and ‘essence.’ If someone was called that, it meant that he ‘rightly sensed the essence.’”', plain: 'The members of the club were called “Orpheist,” and they adopted the name themselves.',
@@ -7014,7 +7014,7 @@ export const tales4: Chapter[] = [
         theme: 3, idea: 'So he left Turkestan — “concerning which there were fixed and will always be preserved in my common presence data for pleasant memories” — and went to Egypt.', plain: 'The towns of Turkestan with their “chaikhanas” and their delicious fragrant teas were replaced by the cities of their “famous” Europe with their “cafés” serving a “black liquid”, made of nobody knows what. He chose Egypt because it was at that period an ideal place for resting, and settled in the city called “Cairo”.',
       },
       {
-        theme: 4, idea: 'Then, mid-tale, Beelzebub stops: “it has gradually dawned on me, and my whole being has finally become aware, that I committed an unpardonable error in the course of my tales.”', plain: 'The error was this: he had told Hassein that not one of the achievements of the beings of past generations had ever reached the beings of subsequent generations. “Well, I am now aware that I made a mistake about this.”',
+        theme: 4, idea: 'Then, mid-tale, Beelzebub stops: “it has gradually dawned on me, and my whole being has finally become aware, that I committed an unpardonable error in the course of my tales.”', plain: 'The error was this: he had told Hassein that not one of the achievements of the beings of past generations had ever reached the beings of subsequent generations.',
       },
       {
         theme: 4, idea: 'He explains why he missed it: “gradually became coated into a definite awareness”', plain: 'He explains why he missed it. The emanations of joy that arose in him at the moment of his pardon by the Omnipotent All-Just Creator Endlessness, and of His gracious permission to return to the bosom of his first arising, prevented him from absorbing the impression with enough intensity.',

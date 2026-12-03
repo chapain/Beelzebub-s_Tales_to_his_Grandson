@@ -2447,7 +2447,7 @@ export const tales3: Chapter[] = [
         theme: 23, idea: 'The human victims, and who brought them: “in the last case, the strong usually brought the less strong to be sacrificed: a father, for instance, brought his son; a husband his wife; an elder brother his younger brother, and so on.”', plain: 'A father brought his son; a husband his wife; an elder brother his younger brother. Beelzebub lists the relations without commentary.',
       },
       {
-        theme: 23, idea: 'And the majority: “for the most part the victims were ’slaves,’ who were usually what are called ’captives,’ in other words, beings of a conquered community which had lost its importance through the action of the law of ’Solioonensius’; that is, in a period when the tendency to reciprocal destruction was intensified in the presence of your favorites.”', plain: 'The victims were mostly slaves and captives from conquered communities, “which had lost its importance through the action of the law of Solioonensius.” Beelzebub names the law and then glosses it.',
+        theme: 23, idea: 'And the majority: “for the most part the victims were ’slaves,’ who were usually what are called ’captives,’ in other words, beings of a conquered community which had lost its importance through the action of the law of ’Solioonensius’; that is, in a period when the tendency to reciprocal destruction was intensified in the presence of your favorites.”', plain: 'The victims were mostly slaves and captives from conquered communities.',
       },
       {
         theme: 23, idea: 'The continuity, stated without softening: “This custom of ’pleasing their gods’ by destroying the existence of other beings is still followed on your planet, though not on the same scale as when these abominations were perpetrated on the continent of Ashhark.”', plain: 'Still followed, though not on the same scale. The chapter refuses to treat the custom as historical.',
@@ -8167,7 +8167,7 @@ export const tales3: Chapter[] = [
       {
         theme: 53,
         idea: 'And the mechanism by which it works: “’Each part of this allegorical figure arouses in every member of our society, in the three independently associating parts of his common presence, that is, in the body, in the thoughts, and in the feelings, a shock calling forth corresponding associations for the separate realizations which, in their totality, alone make it possible for us to rid ourselves little by little of the maleficent factors present in every one of us, both those factors transmitted by heredity and those we have ourselves acquired, which gradually engender within us undesirable impulses, as a consequence of which we are not what we might be.’”',
-        plain: 'A shock in body, thoughts and feelings, calling forth associations. The maleficent factors are both inherited and acquired, and the result of them is stated as “we are not what we might be.”',
+        plain: 'A shock in body, thoughts and feelings, calling forth associations. The maleficent factors are both inherited and acquired, and the result of them is stated as.',
       },
       {
         theme: 53,
