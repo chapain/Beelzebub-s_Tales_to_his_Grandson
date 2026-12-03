@@ -1578,320 +1578,452 @@ export const tales2: Chapter[] = [
     title: 'Beelzebub’s First Descent to the Planet Earth',
     gist:
       'The first descent, and it is not a triumphal one. Beelzebub is asked to come because a young kinsman of his tribe on Earth made a wager with King Appolis and lost. The chapter is a comedy of errors with a body count: a naive countryman tells a king to his face that his methods are unconscionable, they sign an agreement with their blood, the countryman undertakes to make up any shortfall in the treasury, and the subjects — in whom the consequences of kundabuffer have just crystallized — stop paying and begin pilfering. What follows is the first recorded revolution, and the elders of his tribe save the king by arranging in advance who will take the blame.',
+
     themes: [
       {
-        title: 'The request',
-        summary:
-          'Kinsmen from Mars come to his house. They have tried to settle it themselves and failed. He agrees at once, because the affair may concern the whole of his tribe.',
+        title: 'The first descent, and its cause',
+        summary: 'Beelzebub states the reason for his first descent plainly: a young kinsman of his tribe on Earth has got mixed up in a very stupid affair. Kinsmen come to his house, he tries to help from Mars, and only descends when distance proves useless.',
       },
       {
         title: 'The ship Occasion',
-        summary:
-          'The ship on which all his tribe were transported to that solar system, left for their use in interplanetary communication, based on Mars, its supreme command entrusted to him from Above.',
+        summary: 'The ship that carried his whole tribe to this solar system, left for their use in interplanetary communication, based on Mars, with its supreme command entrusted to him from Above. It is the same ship that now carries him down.',
       },
       {
-        title: 'Samlios and King Appolis',
-        summary:
-          'The capital of the largest community on the planet, its king, and the one property of kundabuffer that had by then thoroughly crystallized in some of his subjects.',
+        title: 'Atlantis, and the city of Samlios',
+        summary: 'The landing place is a continent that will later disappear entirely from the planet. From there he goes straight to Samlios, capital of the largest community on Earth, and learns the details of the affair on the spot.',
       },
       {
-        title: 'The wager',
-        summary:
-          'An agreement set down on paper and signed with blood, in which a young being undertakes to run a kingdom and to pay for it out of his own pocket.',
+        title: 'The wager, and the king’s methods',
+        summary: 'A friendly visit turns into a wager when the countryman objects to the king’s methods. King Appolis is conscientious about his own obligations but must govern subjects in whom the consequences of kundabuffer have crystallized.',
       },
       {
-        title: 'The elders’ plan',
-        summary:
-          'Two meetings, one of them without the king, and a decision to save one man by arranging in advance who would take the consequences.',
+        title: 'Obligations, and the ‘Arch-Cunning’',
+        summary: 'The organ kundabuffer no longer exists, but its consequences have crystallized: beings neglect obligations without remorse and comply only from fear. The king’s answer is intimidation, and his subjects nickname him behind his back.',
       },
       {
-        title: 'The first revolution',
-        summary:
-          'What they call a revolution, and the astonishing fact Beelzebub cannot explain: that such movements always destroy those who were beginning to free themselves.',
+        title: 'The confrontation, and the agreement',
+        summary: 'The countryman tells the king to his face that his conduct is unconscionable. The king does not lose his temper; he explains himself, and the two sign an agreement with their blood.',
       },
       {
-        title: 'How it ended',
-        summary:
-          'The king wept for, the countryman went home to Mars, and later became an excellent governor there.',
+        title: 'The new government, and the shortfall',
+        summary: 'The king governs exactly as indicated, and the results prove the opposite of what was expected. The subjects stop paying and steal back what was paid, and the countryman drains himself, then Earth, then Mars.',
+      },
+      {
+        title: 'The first meeting, and the king’s speech',
+        summary: 'A general meeting is called the same evening, and the king is invited. He speaks frankly, reproaches himself publicly, concedes the countryman may have higher Reason, and ends by surrendering his initiative.',
+      },
+      {
+        title: 'The elders, and the plan to divert',
+        summary: 'After the king leaves, elders work through the night and conclude unanimously that only a revert will do, and that it will set off a revolt. Their plan is to divert the fury from the king onto his government.',
+      },
+      {
+        title: 'Replacing the officials',
+        summary: 'The plan is accepted and put to the king, who agrees. There are not enough of his tribe on Earth, so the ship Occasion is sent to Mars, and all responsible posts are filled by beings of his tribe before the old code of laws is restored.',
+      },
+      {
+        title: 'The revolution, and what it destroyed',
+        summary: 'The restoration has its effect on the general psyche, discontent grows, and the impulse arises that they call revolution. It destroys accumulated wealth, hard-won knowledge, and the beings closest to freeing themselves.',
+      },
+      {
+        title: 'The king’s escape, and the end',
+        summary: 'Nobody lays a finger on the king, because the blame was placed on his government, and the revolutionaries even grieve for him. The old order is restored afterward, and the countryman returns to Mars.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea:
-          '“I descended to that planet Earth for the first time,” Beelzebub began, “on account of a young being of our tribe who had the misfortune to become seriously involved with a three-brained being there, and in consequence got himself mixed up in a very stupid affair.”',
-        plain:
-          'That is the whole reason for the first descent. Not a mission. A relative in trouble — and the sentence does not even finish without an interruption.',
+        idea: 'The reason stated: “I DESCENDED to that planet Earth for the first time,” Beelzebub began, “on account of a young being of our tribe who had the misfortune to become seriously involved with a three-brained being there, and in consequence got himself mixed up in a very stupid affair.”',
+        plain: 'The whole reason for the first descent is a relative in trouble, not a mission.',
       },
       {
         theme: 0,
-        idea:
-          'One day several beings of his tribe who were also dwelling on the planet Mars came to his house with a request.',
-        plain:
-          'One of their young kinsmen had emigrated to the planet Earth some 350 Martian years earlier, and recently had been the cause of an incident with very disagreeable consequences for all of them.',
+        idea: 'The visit: “One day several beings of our tribe, who were also dwelling on the planet Mars, came to my house with a request.”',
+        plain: 'The visitors come to his house rather than to any office, and they are kinsmen.',
       },
       {
         theme: 0,
-        idea:
-          'The kinsmen’s own words: “We, his kinsmen … at first intended to deal with this unpleasant situation by ourselves, with our own resources. But in spite of all our efforts and the measures we have taken, we have so far been unable to accomplish anything.”',
-        plain:
-          '“And now, being finally convinced that we are unable to settle this unpleasant affair alone, we venture to trouble you, Your Right Reverence, and beseech you to be kind enough not to withhold your wise advice as to how to find a way out of our unhappy situation.”',
+        idea: 'The report: “They told me that one of their young kinsmen had emigrated to the planet Earth some 350 Martian years earlier, and that recently he had been the cause of an incident with very disagreeable consequences for all of them.”',
+        plain: 'A kinsman emigrated 350 Martian years earlier and has now caused an incident.',
       },
       {
         theme: 0,
-        idea:
-          'From all they told him Beelzebub saw that this incident was disagreeable not only for the kinsmen of this young being but also quite possibly for all the beings of his tribe.',
-        plain:
-          '“So I could not do otherwise than undertake at once to help them settle this difficulty of theirs.” At first he tried to help without leaving Mars, but when certain that nothing effective could be done from so far away, he decided to descend.',
+        idea: 'The realization: “From all they told me I saw that this incident was disagreeable not only for the kinsmen of this young being but also quite possibly for all the beings of our tribe.”',
+        plain: 'He agrees at once because the affair may concern the whole tribe, not just one family.',
+      },
+      {
+        theme: 0,
+        idea: 'The first attempt: “At first I tried to help them without leaving the planet Mars, but when I became certain that it would be impossible to do anything effective from so far away, I decided to descend to the planet Earth and there, on the spot, to find some way out”',
+        plain: 'He tries to help from a distance first, and only descends when distance proves useless.',
+      },
+      {
+        theme: 0,
+        idea: 'The departure: “The very next day, taking with me everything that might be necessary, I flew there on the ship Occasion .”',
+        plain: 'The descent happens the very next day, and he takes everything he might need.',
       },
       {
         theme: 1,
-        idea:
-          'The very next day, taking with me everything that might be necessary, I flew there on the ship Occasion.',
-        plain:
-          'The Occasion was the ship on which all the beings of his tribe had been transported to that solar system, and it had been left for their use in interplanetary communication.',
+        idea: 'The ship’s identity: “I may remind you that the Occasion was the ship on which all the beings of our tribe were transported to that solar system and that it had been left for our use in interplanetary communication.”',
+        plain: 'The ship’s identity is a reminder, not an introduction, which tells us it matters elsewhere.',
       },
       {
         theme: 1,
-        idea: 'This ship was based on the planet Mars, and its supreme command had been entrusted to him from Above.',
-        plain:
-          '“And so it was on this ship Occasion that I made my first descent to the planet Earth.” The ship that carries the whole tale is introduced here, in the middle of an errand.',
+        idea: 'Its base and command: “This ship was based on the planet Mars, and its supreme command had been entrusted to me from Above .”',
+        plain: 'Its base and its command are both stated, and the command comes from Above.',
       },
       {
         theme: 1,
-        idea:
-          'On this first visit the ship landed on the shores of that very continent which later, during the second misfortune to this planet, disappeared entirely from its surface.',
-        plain:
-          'This continent was called “Atlantis,” and was then the principal place of existence for the three-brained beings of that planet, and likewise for most of his tribe.',
+        idea: 'The first descent: “And so it was on this ship Occasion that I made my first descent to the planet Earth.”',
+        plain: 'The same ship that carried his tribe to this solar system now carries him down.',
       },
       {
         theme: 2,
-        idea:
-          'Having disembarked, he went straight from the ship Occasion to the city named Samlios, where that unfortunate young being had the place of his existence.',
-        plain:
-          'Samlios was at that time a very big city and the capital of the largest community on the planet Earth. It was the dwelling place of the head of this large community, who was called King Appolis.',
+        idea: 'The landing place: “On this first visit of mine, our ship landed on the shores of that very continent which later, during the second misfortune to this planet, disappeared entirely from its surface”',
+        plain: 'The landing place is a continent that will later vanish from the planet entirely.',
       },
       {
         theme: 2,
-        idea:
-          'Before this incident their unfortunate countryman, being on friendly terms with the king, was often at his palace.',
-        plain:
-          'And one day, while visiting the king, in the course of conversation he made a “wager” that was the starting point of all that followed.',
+        idea: 'The continent: “This continent was called ‘Atlantis,’ and was then the principal place of existence for the three-brained beings of that planet, and likewise for most of our tribe.”',
+        plain: 'The continent is named, and it was the principal place of existence for both beings there and most of his tribe.',
       },
       {
         theme: 2,
-        idea:
-          'The community over which King Appolis reigned, and the city of Samlios, were at that period the greatest and richest on the Earth.',
-        plain:
-          'For the upkeep of all this wealth and grandeur the king naturally needed a great deal of what is called “money”, and for this exacted a great deal of labor from the ordinary beings of that community.',
+        idea: 'The disembarkation: “Having disembarked, I went straight from the ship Occasion to the city named ‘Samlios,’ where that unfortunate young being of our tribe who was the cause of this descent of mine had the place of his existence.”',
+        plain: 'He goes straight to the city where the troublemaking kinsman lives.',
       },
       {
         theme: 2,
-        idea:
-          'An important timing note: at the time of his first descent in person to this planet, the organ kundabuffer no longer existed in the three-brained beings who interest you.',
-        plain:
-          'But in some of them various consequences of the properties of that organ, so maleficent for them, had already begun to be crystallized. The organ is gone; its effects remain.',
+        idea: 'The city: “Samlios was at that time a very big city and the capital of the largest community on the planet Earth.”',
+        plain: 'The city is big and is the capital of the largest community on the planet.',
       },
       {
         theme: 2,
-        idea:
-          'In the period to which the tale refers, there had been thoroughly crystallized in a number of beings the consequence of one property which, while the organ kundabuffer itself was still functioning, had enabled them, without “remorse of conscience,” to neglect all their obligations.',
-        plain:
-          'Whether those obligations had been taken upon themselves voluntarily or imposed by a superior. And whenever they did carry out an obligation, it was done only from apprehension and fear of threats from outside.',
+        idea: 'The head of the community: “This city was the dwelling place of the head of this large community, who was called King Appolis”',
+        plain: 'The head of that community is named, and he is called a king.',
       },
       {
         theme: 2,
-        idea: '“And it was just this consequence, already crystallized in certain beings of that period, that was the cause of this whole affair.”',
-        plain:
-          'Not the king’s cruelty. Not the countryman’s idealism. A crystallized property in the subjects, doing exactly what it was built to do.',
+        idea: 'The involvement: “It was with King Appolis that our young, inexperienced countryman had become involved.”',
+        plain: 'The involvement is with the king himself, and the countryman is called inexperienced.',
       },
       {
         theme: 2,
-        idea:
-          'King Appolis, who was extremely conscientious himself about the obligations he had assumed to maintain the greatness of the community entrusted to him, did not spare either his own labor or wealth, while demanding the same from all his subjects.',
-        plain:
-          'Since the consequence had thoroughly crystallized in certain of his subjects, he had to employ every possible kind of “intimidation” and “threat” to extract from everyone all that was needed.',
-      },
-      {
-        theme: 2,
-        idea:
-          'His methods were so varied, and at the same time so reasonable, that even those of his subjects in whom these consequences had already been crystallized could not help respecting him.',
-        plain:
-          'Although they nicknamed him, of course behind his back, the “Arch-Cunning.”',
+        idea: 'The details: “And it was in Samlios that I learned all the details of the affair.”',
+        plain: 'Beelzebub learns the details on the spot rather than by report.',
       },
       {
         theme: 3,
-        idea:
-          'The methods seemed to their young countryman, for some reason or other, unjust, and he grew restive and indignant whenever he heard of some new device of the king’s for getting what was required.',
-        plain:
-          'So one day, while talking with King Appolis, his naive young countryman could no longer contain his indignation and told the king to his face what he thought of his “unconscionable” conduct toward his subjects.',
+        idea: 'The friendship: “It seems that before this incident our unfortunate countryman, being on friendly terms with the king, was often at his palace.”',
+        plain: 'The countryman was on friendly terms with the king and often at his palace.',
       },
       {
         theme: 3,
-        idea:
-          'The king did not fly into a temper, as usually happens on the planet Earth when somebody pokes his nose into what is none of his business, nor did he have him thrown out by the scruff of his neck.',
-        plain:
-          'Instead he even discussed the whole question with him and explained the reasons for his severity. They talked for a long time.',
+        idea: 'The conversation: “And one day, while visiting the king, in the course of conversation our young countryman made a ‘wager’ that was the starting point of all that followed.”',
+        plain: 'A single conversational wager is the starting point of everything that follows.',
       },
       {
         theme: 3,
-        idea:
-          'The outcome of their conversation was a “wager” — that is, they made an agreement, and set it down on paper, and each one signed it with his blood.',
-        plain:
-          'Among other things it was agreed that from then on the king would employ only the measures and means indicated by their countryman.',
+        idea: 'The community: “You must remember that the community over which King Appolis reigned, and the city of Samlios where he existed, were at that period the greatest and richest on the Earth.”',
+        plain: 'The community and its capital are the greatest and richest on the Earth at this period.',
       },
       {
         theme: 3,
-        idea:
-          'And in the event that his subjects failed to contribute all that was required of them according to custom, their countryman would be responsible; he pledged himself to procure for the treasury whatever was necessary for the maintenance and further expansion of the capital and the whole community.',
-        plain:
-          'That is the clause that ruins him. Beelzebub’s aside: “you know what the voluntary undertaking of an obligation means to one of our tribe, especially when signed with his blood.”',
+        idea: 'The upkeep: “For the upkeep of all this wealth and grandeur, King Appolis naturally needed a great deal of what is called ‘money,’ and for this exacted a great deal of labor from the ordinary beings of that community.”',
+        plain: 'Great wealth requires great labor, and the king exacts it from ordinary beings.',
       },
       {
         theme: 3,
-        idea:
-          'From the very next day the king did indeed fulfill most honorably the obligation he had assumed, and conducted the government exactly as their countryman indicated.',
-        plain:
-          'The results of this sort of government, however, very soon proved to be quite the opposite of those anticipated by their simpleton.',
+        idea: 'The organ kundabuffer: “Here I must remark that at the time of my first descent in person to this planet, the organ kundabuffer no longer existed in the three-brained beings who interest you. But in some of them various consequences of the properties of that organ, so maleficent for them, had already begun to be crystallized.”',
+        plain: 'The organ is gone but its consequences remain, and this is the chapter’s central mechanism.',
       },
       {
         theme: 4,
-        idea:
-          'The subjects of that community — chiefly, of course, those in whom the consequences of the properties of the organ kundabuffer had already been crystallized — not only stopped paying into the treasury what was required, but even began pilfering what had already been put in.',
-        plain:
-          'So the countryman, having undertaken to furnish whatever was needed, soon had to begin making up to the treasury all that was lacking.',
+        idea: 'The crystallized consequence: “In the period to which my tale refers, there had been thoroughly crystallized in a number of beings on that planet the consequence of one property which, while the organ kundabuffer itself was still functioning in them, had enabled them, without ‘remorse of conscience,’ to neglect all their obligations, whether taken upon themselves voluntarily or imposed by a superior.”',
+        plain: 'The crystallized consequence lets beings neglect obligations without remorse of conscience.',
       },
       {
         theme: 4,
-        idea:
-          'First he put in everything he had himself, then everything he could get from his kinsmen on the planet Earth. And when they had been drained dry, he turned to his kinsmen dwelling on the planet Mars.',
-        plain:
-          'But soon on the planet Mars also his sources ran dry, and still the treasury of the city of Samlios demanded more and yet more, and there was no end in sight.',
+        idea: 'The fear of outside threats: “Whenever they did carry out an obligation, it was done only from apprehension and fear of threats from outside.”',
+        plain: 'When they do comply, it is only from fear of outside threats, never from duty.',
       },
       {
         theme: 4,
-        idea: 'It was just then that all the kinsmen of this countryman became alarmed, and decided to appeal to him to help them out of their plight.',
-        plain:
-          'So when they arrived in Samlios he was met by all the beings of his tribe who had remained on that planet, both old and young.',
+        idea: 'The cause named: “And it was just this consequence, already crystallized in certain beings of that period, that was the cause of this whole affair.”',
+        plain: 'Beelzebub names the cause of the whole affair in a single clause.',
       },
       {
         theme: 4,
-        idea:
-          'That same evening they called a general meeting to take counsel together. To this first meeting they also invited King Appolis, with whom their elder countrymen had already had many talks with the same aim in view.',
-        plain:
-          'The king addressed them all: “Impartial friends! Personally, I am deeply sorry for what has happened … the machinery of government of my community, set in motion and established for centuries, is now radically changed. To revert to the old order is already impossible without provoking the wrath of most of my subjects.”',
+        idea: 'The king’s conscientiousness: “And so, my boy, King Appolis, who was extremely conscientious himself about the obligations he had assumed to maintain the greatness of the community entrusted to him, did not spare either his own labor or wealth, while demanding the same from all his subjects .”',
+        plain: 'The king is conscientious about his own obligations and demands the same from others.',
       },
       {
         theme: 4,
-        idea:
-          'King Appolis reproached himself bitterly in the presence of all of them, because he was also greatly to blame: “I ought to have foreseen what would happen, for I have existed longer in these conditions than my young adversary.”',
-        plain:
-          '“To tell the truth, it was unpardonable of me to take such a risk with a being who, though perhaps of much higher Reason than myself, is certainly less practiced than I am in affairs of this kind.”',
+        idea: 'The king’s necessity: “And since the mentioned consequence of the properties of the organ kundabuffer had by then, as I have just said, been thoroughly crystallized in certain of his subjects, he had to employ every possible kind of ‘intimidation’ and ‘threat’ to extract from everyone all that was needed to maintain the greatness of the community .”',
+        plain: 'Because the consequence has crystallized, the king must use intimidation and threat.',
       },
       {
         theme: 4,
-        idea:
-          'After the king had left, they decided to choose from among themselves several elderly experienced beings who, that very night, would weigh all the data and draw up a plan of action.',
-        plain:
-          'The rest then left, with the understanding that they would reassemble the next evening at the same place — but to this second meeting the king was not invited.',
-      },
-      {
-        theme: 4,
-        idea:
-          'The elders reported that they had pondered the affair the whole night through and come to the unanimous conclusion that there is no way out but to revert to the former conditions of government.',
-        plain:
-          'But they were all in agreement that a return to the former order would unquestionably set off a revolt among the citizens, and that this revolt would certainly be followed by all those consequences that have become inevitable on Earth in such circumstances.',
-      },
-      {
-        theme: 4,
-        idea:
-          'Many of the “power-possessing beings” of this community would suffer terribly and could even be completely destroyed; and above all it seemed impossible that King Appolis could escape such a fate.',
-        plain:
-          'So they deliberated further to find some means of diverting these unhappy consequences, if only from the king himself — because at the general meeting the previous evening he had been very frank and friendly with them, and they would all be extremely sorry if he had to suffer.',
-      },
-      {
-        theme: 4,
-        idea:
-          'After much deliberation they concluded that the king could be saved only if, during the expected revolt, the fury of his rebellious subjects could be diverted from his own person to those around him — that is, the members of his “government”.',
-        plain:
-          'But then the question arose: would those near the king be willing to take upon themselves the consequences? They came to the categorical conclusion that they would not, for they would surely be convinced that the king alone had been to blame.',
-      },
-      {
-        theme: 4,
-        idea:
-          'The decision, again unanimous: “To save at least King Appolis from such a disaster, we must, with his consent, replace all the beings now holding responsible posts with beings of our own tribe, and while this ‘mass psychosis’ is at its climax, each of them will have to take upon himself his share of the anticipated consequences.”',
-        plain:
-          'They sent one of their elders to put the plan before King Appolis, who agreed to it and renewed his promise to do everything according to their directions.',
-      },
-      {
-        theme: 4,
-        idea:
-          'They resolved to begin the very next day replacing all the officials with members of their tribe. But after two days it turned out that there were not enough beings of their tribe dwelling on the planet Earth to replace all the officials of that community.',
-        plain:
-          'So they at once sent the ship Occasion to bring some more of their beings from the planet Mars. Meanwhile King Appolis, guided by two of their elder beings, began under various pretexts to replace numbers of officials, at first in the city of Samlios.',
-      },
-      {
-        theme: 4,
-        idea:
-          'When the ship Occasion returned from the planet Mars several days later, similar replacements were made in the provinces, and soon everywhere in that community all the responsible posts were filled by beings of their tribe.',
-        plain:
-          'When all these changes had been made, King Appolis, still under the guidance of their elders, began to restore the former code of laws for the administration of the community.',
+        idea: 'The nickname: “His methods were so varied, and at the same time so reasonable, that even those of his subjects in whom these consequences had already been crystallized could not help respecting him, although they nicknamed him, of course behind his back, the ‘Arch-Cunning.”',
+        plain: 'His methods are varied and reasonable, and his subjects respect him while nicknaming him behind his back.',
       },
       {
         theme: 5,
-        idea:
-          'Almost from the first days, the restoration of the old order, as had been foreseen, began to have its effect upon the general psyche of the beings in whom the consequences of the properties of the maleficent organ kundabuffer had been thoroughly crystallized.',
-        plain:
-          'Discontent steadily increased until, not long after, that impulse arose among them which has become proper to the presence of the three-brained beings of that planet, and which from time to time inevitably moves them to start the process they now call “revolution.”',
+        idea: 'The indignation: “Well, my boy, the methods used by King Appolis to extract from his subjects what was necessary for maintaining the greatness of his community seemed to our young countryman, for some reason or other, unjust, and he grew restive and indignant whenever he heard of some new device of the king’s for getting what was required.”',
+        plain: 'The countryman grows restive and indignant at every new device of the king’s.',
       },
       {
         theme: 5,
-        idea:
-          'During this revolution they destroyed, as has also become proper to those three-brained phenomena of our Great Universe, a great deal of the wealth they had accumulated over the centuries, as well as much hard-won “knowledge,” which was lost forever.',
-        plain:
-          'And they likewise destroyed the existence of many of their fellow beings who had already chanced upon the means of freeing themselves from the consequences of the properties of the organ kundabuffer.',
+        idea: 'The confrontation: “And so one day, while talking with King Appolis, our naive young countryman could no longer contain his indignation and told the king to his face what he thought of his ‘unconscionable’ conduct toward his subjects .”',
+        plain: 'He tells the king to his face what he thinks, and Beelzebub calls him naive.',
       },
       {
         theme: 5,
-        idea:
-          'Here it is interesting to note one most astonishing and incomprehensible fact: during their subsequent revolutions almost all the three-brained beings there who fall into that psychosis, or at least the overwhelming majority, always destroy the existence particularly of those beings similar to themselves who happen to be more or less on the track of freeing themselves.',
-        plain:
-          'Beelzebub does not explain it. He calls it astonishing and incomprehensible, and moves on. It is the single darkest observation in the chapter, and it is left unaccounted for.',
+        idea: 'The king’s restraint: “The king did not fly into a temper, as usually happens on the planet Earth when somebody pokes his nose into what is none of his business, nor did he have him thrown out by the scruff of his neck Instead he even discussed the whole question with him and explained the reasons for his severi ty .”',
+        plain: 'The king does not lose his temper or have him thrown out; he explains his reasons.',
+      },
+      {
+        theme: 5,
+        idea: 'The wager: “They talked for a long time, and the outcome of their conversation was a ‘wager,’ that is, they made an agreement, and set it down on paper, and each one signed it with his blood.”',
+        plain: 'The agreement is set down on paper and signed with blood by both parties.',
+      },
+      {
+        theme: 5,
+        idea: 'The first clause: “Among other things, it was agreed that, from then on, the king would employ only the measures and means indicated by our countryman to obtain what was needed from his subjects.”',
+        plain: 'The king agrees to employ only the means the countryman indicates.',
+      },
+      {
+        theme: 5,
+        idea: 'The second clause: “And in the event that his subjects failed to contribute all that was required of them according to custom, our countryman would be responsible; and he pledged himself to procure for King Appolis’s treasury whatever was necessary for the maintenance and further expansion of the capital and the whole community.”',
+        plain: 'The countryman undertakes to make up any shortfall in the treasury himself.',
+      },
+      {
+        theme: 5,
+        idea: 'The king’s performance: “And so, my boy, from the very next day the king did indeed fulfill most honorably the obligation he had assumed in the agreement, and he conducted the government exactly as our young countryman indicated.”',
+        plain: 'The king fulfils the obligation honourably from the very next day.',
       },
       {
         theme: 6,
-        idea:
-          'While the process of their revolution was running its course, King Appolis retired to one of his summer palaces outside the city of Samlios. Nobody laid a finger on him.',
-        plain:
-          'Because their beings had prepared their propaganda so that the whole blame should be placed not upon the king but upon those around him — the members of his government. The plan worked exactly as designed.',
+        idea: 'The result: “The results of this sort of government, however, very soon proved to be quite the opposite of those anticipated by our simpleton.”',
+        plain: 'The results prove quite the opposite of what the countryman expected.',
       },
       {
         theme: 6,
-        idea:
-          'Moreover, the beings who had fallen into this psychosis even “grieved” for their king and pitied him, saying that this miserable revolution had broken out because their “poor king” had been surrounded by such disloyal and ungrateful subordinates.',
-        plain:
-          'The revolutionaries wept for the man they had overthrown, and blamed the people the elders had chosen to destroy in his place.',
+        idea: 'The subjects’ response: “The subjects of that community—chiefly, of course, those in whom the consequences of the properties of the organ kundabuffer had already been crystallized—not only stopped paying into the treasury what was required, but even began pilfering what had already been put in.”',
+        plain: 'Those with crystallized consequences stop paying and begin stealing back what was paid.',
       },
       {
         theme: 6,
-        idea:
-          'When the revolutionary psychosis had completely died down, King Appolis returned to Samlios and, again with the help of their elder beings, began replacing their countrymen with those of his former officials who were still alive, or with new ones appointed from among his subjects.',
-        plain:
-          'And when the king had reestablished his former policy, his subjects again began filling the treasury with money and obeying his commands, and the affairs of the realm once more settled down into the old established tempo.',
+        idea: 'The binding: “As our countryman had undertaken to furnish whatever was needed, even signing the agreement with his blood— and you know what the voluntary undertaking of an obligation means to one of our tribe, especially when signed with his blood—he soon had to begin making up to the treasury all that was lacking.”',
+        plain: 'He must make up the shortfall, because a voluntary obligation signed with blood binds.',
       },
       {
         theme: 6,
-        idea:
-          'As for their naive, unfortunate countryman who had been the cause of it all, it was so painful for him that he could no longer bear to remain on the planet that had proved so disastrous for him, and he returned with them to the planet Mars.',
-        plain:
-          '“And later he even became an excellent governor there for all the beings of our tribe.”',
+        idea: 'The draining: “First he put in everything he had himself, then everything he could get from his kinsmen on the planet Earth. And when they had been drained dry, he turned to his kinsmen dwelling on the planet Mars.”',
+        plain: 'He drains himself, then his kinsmen on Earth, then turns to Mars.',
       },
       {
         theme: 6,
-        idea:
-          'That is the end of the first descent: no message delivered, no civilization converted, one young being sent home in disgrace and one king quietly preserved by a mechanism he did not design.',
-        plain:
-          'What the chapter actually establishes is the pattern the rest of the book keeps returning to — that a whole community can be moved to destroy the people who arranged to be blamed for it, and grieve for the man they were protecting while they did it.',
+        idea: 'The exhaustion: “But soon on the planet Mars also his sources ran dry, and still the treasury of the city of Samlios demanded more and yet more, and there was no end in sight.”',
+        plain: 'Both sources run dry while the treasury keeps demanding more.',
+      },
+      {
+        theme: 6,
+        idea: 'The appeal: “It was just then that all the kinsmen of this countryman of ours became alarmed, and decided to appeal to me to help them out of their plight.”',
+        plain: 'The kinsmen become alarmed and appeal to him, which is how the chapter began.',
+      },
+      {
+        theme: 7,
+        idea: 'The reception: “So, my boy, when we arrived in the city of Samlios I was met by all the beings of our tribe who had remained on that planet, both old and young.”',
+        plain: 'He is met by all the beings of his tribe remaining on that planet.',
+      },
+      {
+        theme: 7,
+        idea: 'The meeting called: “That same evening we called a general meeting to take counsel together in order to find some way out of the situation.”',
+        plain: 'The meeting is called the same evening, and its aim is stated plainly.',
+      },
+      {
+        theme: 7,
+        idea: 'The invitation: “To this first meeting we also invited King Appolis, with whom our elder countrymen had already had many talks with the same aim in view.”',
+        plain: 'The king is invited to the first meeting but not to the second.',
+      },
+      {
+        theme: 7,
+        idea: 'The king’s opening: “Impartial friends! Personally, I am deeply sorry for what has happened and for all the trouble it has brought to those assembled here; and I am distressed in all my being that it is beyond my power to extricate you from the difficulties ahead.”',
+        plain: 'The king opens by saying he is sorry and cannot extricate them.',
+      },
+      {
+        theme: 7,
+        idea: 'The machinery changed: “You must know,’ the king continued, ‘that the machinery of government of my community, set in motion and established for centuries, is now radically changed. To revert to the old order is already impossible without provoking the wrath of most of my subjects.”',
+        plain: 'The machinery of government established for centuries is now radically changed.',
+      },
+      {
+        theme: 7,
+        idea: 'The admission: “Things have reached a point where by myself I am not able to undo what has been done without bringing on serious consequences, and therefore I beg you all, in the name of justice, to give me your help.”',
+        plain: 'He admits he cannot undo what has been done without serious consequences.',
+      },
+      {
+        theme: 7,
+        idea: 'The self-reproach: “I bitterly reproach myself,’ he added, ‘in the presence of all of you, because I am also greatly to blame for all these misfortunes.”',
+        plain: 'He reproaches himself publicly and admits he is greatly to blame.',
+      },
+      {
+        theme: 7,
+        idea: 'The reason for the blame: “And I am to blame because I ought to have foreseen what would happen, for I have existed longer in these conditions than my young adversary, your kinsman, with whom I made the agreement known to you all.”',
+        plain: 'His blame is failure to foresee, because he has existed longer in these conditions.',
+      },
+      {
+        theme: 7,
+        idea: 'The concession: “To tell the truth, it was unpardonable of me to take such a risk with a being who, though perhaps of much higher Reason than myself, is certainly less practiced than I am in affairs of this kind.”',
+        plain: 'He concedes the countryman may have higher Reason but less practice.',
+      },
+      {
+        theme: 7,
+        idea: 'The second plea: “Once more I beg all of you, and Your Right Reverence in particular, to forgive me and help me find a way out of this sad predicament.”',
+        plain: 'He asks forgiveness again, and singles out Beelzebub.',
+      },
+      {
+        theme: 7,
+        idea: 'The surrender: “As things are now, I can only do what you will indicate.”',
+        plain: 'The king ends by surrendering his initiative to the meeting.',
+      },
+      {
+        theme: 8,
+        idea: 'The elders chosen: “After King Appolis had left, we decided to choose from among ourselves several elderly experienced beings who, that very night, would weigh all the data and draw up a plan of action.”',
+        plain: 'After the king leaves, experienced elders are chosen to work through the night.',
+      },
+      {
+        theme: 8,
+        idea: 'The second meeting: “The rest of us then left, with the understanding that we would reassemble the next evening at the same place; but to this second meeting the king was not invited.”',
+        plain: 'The second meeting is held without the king, and the omission is noted.',
+      },
+      {
+        theme: 8,
+        idea: 'The report begins: “We pondered this lamentable affair the whole night through, and discussed it in all its details, and we have come to the unanimous conclusion that there is no way out but to revert to the former conditions of government.”',
+        plain: 'The elders’ unanimous conclusion is that the only way out is to revert.',
+      },
+      {
+        theme: 8,
+        idea: 'The inevitable revolt: “Further, we are all in agreement that a return to the former order would unquestionably set off a revolt among the citizens of the community, and that this revolt would certainly be followed by all those consequences that have become inevitable on Earth in such circumstances.”',
+        plain: 'A return to the former order will set off a revolt with consequences inevitable on Earth.',
+      },
+      {
+        theme: 8,
+        idea: 'The expected casualties: “And of course many of the “power-possessing beings” of this community would suffer terribly, and could even be completely destroyed; and above all it seems impossible that King Appolis could escape such a fate.”',
+        plain: 'The power-possessing beings would suffer and the king could not escape.',
+      },
+      {
+        theme: 8,
+        idea: 'The further deliberation: “We then deliberated further to find some means of diverting these unhappy consequences, if only from the king himself.”',
+        plain: 'They deliberate on diverting the consequences away from the king.',
+      },
+      {
+        theme: 8,
+        idea: 'The motive: “And we wished at all costs to succeed in this because at our general meeting yesterday evening King Appolis was very frank and friendly with us, and we should all be extremely sorry if he should have to suffer.”',
+        plain: 'The motive is personal: the king was frank and friendly with them.',
+      },
+      {
+        theme: 8,
+        idea: 'The conclusion: “After much deliberation, we finally concluded that the king could be saved only if, during the expected revolt, the fury of his rebellious subjects could be diverted from his own person to those around him, that is, the members of his “government.”',
+        plain: 'The plan is to divert the subjects’ fury from the king to his government.',
+      },
+      {
+        theme: 8,
+        idea: 'The objection: “But then the question arose would those near the king be willing to take upon themselves the consequences of all this? And we came to the categorical conclusion that they would not consent to this, for they would surely be convinced that the king alone had been to blame, and that therefore he should be the one to pay for it .”',
+        plain: 'Those around the king would refuse, convinced he alone is to blame.',
+      },
+      {
+        theme: 8,
+        idea: 'The final decision: “To save at least King Appolis from such a disaster, we must, with his consent, replace all the beings now holding responsible posts with beings of our own tribe, and while this “mass psychosis” is at its climax, each of them will have to take upon himself his share of the anticipated consequences.”',
+        plain: 'The final decision: replace the officials with his own tribe to take the blame.',
+      },
+      {
+        theme: 9,
+        idea: 'The acceptance: “When our representative had finished his report, after a brief exchange of views we decided unanimously to do just as the elder beings of our tribe had advised.”',
+        plain: 'The report is accepted unanimously after a brief exchange of views.',
+      },
+      {
+        theme: 9,
+        idea: 'The king’s agreement: “We then sent one of our elders to put the plan before King Appolis, who agreed to it and renewed his promise to do everything according to our directions .”',
+        plain: 'The king agrees and renews his promise to follow their directions.',
+      },
+      {
+        theme: 9,
+        idea: 'The resolution: “Whereupon we resolved to delay no longer, but to begin the very next day replacing all the officials with members of our tribe .”',
+        plain: 'They resolve to begin replacing officials the very next day.',
+      },
+      {
+        theme: 9,
+        idea: 'The shortage: “But after two days it turned out that there were not enough beings of our tribe dwelling on the planet Earth to replace all the officials of that community, so we at once sent the ship Occasion to bring some more of our beings from the planet Mars.”',
+        plain: 'There are not enough of his tribe on Earth, so the ship Occasion is sent to Mars.',
+      },
+      {
+        theme: 9,
+        idea: 'The pretexts: “Meanwhile King Appolis, guided by two of our elder beings, began under various pretexts to replace numbers of officials with our beings, at first in the city of Samlios.”',
+        plain: 'The king begins replacing officials under various pretexts, city first.',
+      },
+      {
+        theme: 9,
+        idea: 'The provinces: “And when, several days later, our ship Occasion returned from the planet Mars, similar replacements were made in the provinces, and soon everywhere in that community all the responsible posts were filled by beings of our tribe.”',
+        plain: 'When the ship returns, the provinces are done too, and all posts are filled.',
+      },
+      {
+        theme: 9,
+        idea: 'The restoration: “When all these changes had been made, King Appolis, still under the guidance of our elders, began to restore the former code of laws for the administration of the community.”',
+        plain: 'With the changes made, the former code of laws is restored.',
+      },
+      {
+        theme: 10,
+        idea: 'The effect: “Almost from the first days, the restoration of the old order, as had been foreseen, began to have its effect upon the general psyche of the beings in whom the mentioned consequences of the properties of the maleficent organ kundabuffer had been thoroughly crystallized.”',
+        plain: 'The restoration affects the general psyche of those with crystallized consequences.',
+      },
+      {
+        theme: 10,
+        idea: 'The impulse: “Discontent steadily increased until, not long after, that impulse arose among them which has become proper to the presence of the three-brained beings of that planet, and which from time to time inevitably moves them to start the process they now call ‘revolution.”',
+        plain: 'Discontent grows until the impulse arises that they call revolution.',
+      },
+      {
+        theme: 10,
+        idea: 'The destruction: “During this ‘revolution’ they destroyed—as has also become proper to those three-brained phenomena of our Great Universe—a great deal of the wealth they had accumulated over the centuries, as well as much hard-won ‘knowledge,’ which was lost forever. And they likewise destroyed the existence of many of their fellow beings who had already chanced upon the means of freeing themselves from the consequences of the properties of the organ kundabuffer.”',
+        plain: 'The revolution destroys accumulated wealth, hard-won knowledge, and the lives of beings freeing themselves.',
+      },
+      {
+        theme: 10,
+        idea: 'The astonishing fact: “Here it is interesting to note one most astonishing and incomprehensible fact, namely, that during their subsequent revolutions almost all the threebrained beings there who fall into that ‘psychosis,’ or at least the overwhelming majority, always destroy the existence particularly of those beings similar to themselves who happen to be more or less on the track of freeing themselves from the crystallized consequences of the properties of that maleficent organ kundabuffer which, unfortunately, their ancestors had possessed.”',
+        plain: 'The astonishing fact: in every revolution they destroy their own most advanced beings.',
+      },
+      {
+        theme: 11,
+        idea: 'The retreat: “So, my boy, while the process of their revolution was running its course, King Appolis retired to one of his summer palaces outside the city of Samlios.”',
+        plain: 'During the revolution the king retires to a summer palace.',
+      },
+      {
+        theme: 11,
+        idea: 'The safety: “Nobody laid a finger on him, because our beings had prepared their propaganda so that the whole blame should be placed not upon the king but upon those around him, that is, the members of his government.”',
+        plain: 'Nobody touches him because the blame was placed on his government.',
+      },
+      {
+        theme: 11,
+        idea: 'The grief: “Moreover, the beings who had fallen into this psychosis even ‘grieved’ for their king and pitied him, saying that this miserable revolution had broken out because their ‘poor king’ had been surrounded by such disloyal and ungrateful subordinates.”',
+        plain: 'The revolutionaries even grieve for their king and pity him.',
+      },
+      {
+        theme: 11,
+        idea: 'The return: “When the revolutionary psychosis had completely died down, King Appolis returned to Samlios and, again with the help of our elder beings, began replacing our countrymen with those of his former officials who were still alive, or with new ones appointed from among his subjects .”',
+        plain: 'After the psychosis dies down he returns and replaces the countrymen.',
+      },
+      {
+        theme: 11,
+        idea: 'The restoration of order: “And when the king had reestablished his former policy, his subjects again began filling the treasury with money and obeying their king’s commands, and the affairs of the realm once more settled down into the old established tempo”',
+        plain: 'The treasury fills again and the realm settles into the old tempo.',
+      },
+      {
+        theme: 11,
+        idea: 'The countryman’s end: “As for our naive, unfortunate countryman who had been the cause of it all, it was so painful for him that he could no longer bear to remain on the planet that had proved so disastrous for him, and he returned with us to the planet Mars.”',
+        plain: 'The countryman cannot bear to remain and returns to Mars.',
+      },
+      {
+        theme: 11,
+        idea: 'The last word: “And later he even became an excellent governor there for all the beings of our tribe.”',
+        plain: 'He later becomes an excellent governor on Mars, which is the chapter’s last word.',
       },
     ],
   },
