@@ -503,8 +503,8 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 2,
-        idea: 'The craze ended when an old and respected scholar claimed to prove by mathematics that perpetual motion is impossible.',
-        plain: 'People accepted the proof because they trusted the man, not because they understood the argument. Authority ended what argument could not.',
+        idea: 'The craze ended when a “quite demented” being — an “old dotard” who had somehow acquired a certain authority — proved by “calculations” known only to himself that it was absolutely impossible to invent perpetual motion.',
+        plain: 'Beelzebub tells it as a story, and the detail is the point: the greatest authority on the impossibility of perpetual motion was, by the beings’ own description, quite demented. Beelzebub adds that he does not know how it would all have ended otherwise.',
       },
       {
         theme: 3,
