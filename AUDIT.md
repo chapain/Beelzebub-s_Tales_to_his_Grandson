@@ -997,3 +997,145 @@ amperage but absolutely uniform vibration, and it lights the cave to this day.
 After chapter 41, **3,254 cards** are in the app and **15 chapters** remain
 above 1,200 book characters per card, needing about **435** more quote-verified
 cards. Worst first: 39, 29, 23, 19, 27, 21, 44, 32, 20, 18, 22, 1, 46, 26, 17.
+
+---
+
+## Round 10 — chapter 39, "The Holy Planet Purgatory"
+
+Chapter 39 was the worst-covered chapter in the book: 96,644 stripped book
+characters carried by 14 cards, 6,903 characters apiece. It is also the most
+systematic chapter Ouspensky has Beelzebub write — the one place where he stops
+narrating and starts teaching. It now carries **156 themes and 572 cards**, of
+which **397 carry verbatim quotations** from the chapter and every one of them
+checks against `beelzebub.txt`.
+
+The first draft of this chapter was wrong, and the error is worth recording.
+The second half was authored from recollection of an earlier read rather than
+from the text, and the quote verifier caught it: 130 of 217 quoted cards did
+not appear in the book. None of it was shipped. The chapter was re-read in
+full against `/tmp/ch39w.txt` and the fabricated half was discarded and
+rewritten. The lesson recorded here is the one this audit keeps having to
+learn: a quote verifier is not a formality, it is the only thing standing
+between the deck and invention.
+
+### What the chapter actually argues
+
+Hassein asks a single question — why does the Creator appear so often on
+Purgatory — and Beelzebub answers it by explaining everything, because the
+question cannot be answered otherwise.
+
+The world exists because of a shrinkage. The Sun Absolute was "almost
+imperceptibly, yet steadily, diminishing in volume," and the cause "was simply
+the 'Heropass,' that is, the flow of Time itself." The Megalocosmos is not a
+drama and not a test; it is an insurance mechanism, built to stop Time from
+consuming one concentration. The divine anxiety "concerning the wholeness of
+His eternal place of dwelling disappeared forever," and that is the only
+emotion in the entire cosmology the book describes as resolved.
+
+Everything else follows from two edits to the Law of Seven. One stopinder was
+lengthened — the *mechano-coinciding mdnelin*, which sits in the liver and can
+only be passed with help from outside. One was shortened — the *intentionally
+actualized mdnelin*, which now depends entirely on external input. And the
+fifth, *harnel-aoot*, "disharmonized … by itself, simply as a result of the
+change of the other two," producing an asymmetry with three conditions: noise
+yields only external results; absolute quiet keeps everything inside; and
+ordinary conditions split the result, losing half of it.
+
+The anatomy is the same law at human scale, and Beelzebub runs it twice — once
+cosmically, once anatomically — until the correspondence is exact. The head
+brain corresponds to the Protocosmos; the spinal marrow to the denying
+second-order suns; the solar plexus, which "Great Nature gradually dispersed"
+from what was once "an independent brain, localized in the region of what is
+called the 'breast,'" to the neutralizing force. Three forces, three
+localizations, three being-foods.
+
+The three foods are the practical centre of the chapter. The first is ordinary
+food and drink, and it is "composed almost exclusively of substances necessary
+for the maintenance of the existence of their coarse planetary body, which is a
+denying source." The second is air, which "could at the same time serve as the
+outer help required for the evolution of the substances of the 'first
+being-food.'" The third coats the highest being-body, and it "has never ceased
+to enter into them" — "only spontaneously, without any participation of their
+conscious intention." The Atlanteans named the second *amarloos*, "help for the
+moon," and the third *amarkhoodan*, "help for God."
+
+And then the sentence the whole book rests on: the ascent now "indispensably
+requires just that outside help which can be obtained in the presence of
+three-brained beings only through those factors … today we call them
+'conscious labor' and 'intentional suffering.'" Not the best means. The sole
+possible means — derived here from anatomy rather than recommended.
+
+### Purgatory itself
+
+The chapter's title is withheld for two thirds of its length, and when it
+arrives it is a tragedy rather than a doctrine. Before the *chootboglitanical
+period* the *Theomertmalogos* "was still in a pure state," and perfected beings
+went straight to the Source. Then each perfected highest being-body began to
+emanate "similarly to the Most Most Holy Sun Absolute, but in miniature," and
+when enough of them had assembled a *geneotriamazikamnian contact* was
+established. Success created the disaster. The emanations "had to be changed,"
+permanently, and a planet broke away from the solar system Khlartoomano — the
+planet now called Remorse of Conscience.
+
+Its vibrations crystallized into the coatings of beings still being made, so
+that "certain manifestations of the other parts of the being … began to enter
+and be assimilated in the composition of these higher parts." Beelzebub's word
+for this is *sins of the body of the soul*, and the verb he chooses is
+*assimilated* — the same word he uses for food. The sins are nourishment that
+should not have been there.
+
+The result is a being who "even if perfected to the required gradation of
+Objective Reason, ceased to correspond … to the conditions of existence in the
+sphere of the Most Most Holy Protocosmos." Perfection does not help. And
+attaining that gradation subjects them to *tetetzender*, which removes the
+possibility of free existence on ordinary planets. Up is closed by the sins;
+down is closed by the advancement. That is Purgatory, and the beings there are
+described throughout as unfortunate — Beelzebub never once says they did
+anything wrong.
+
+So the best planet in the Megalocosmos was reserved for them, with ten thousand
+springs, twelve thousand species of songbird, caves "made by Nature and some
+artificially," and *egolionopties* invented by the Archangel Herkission. All of
+it "is of no account" to them, because "they are always deeply absorbed in
+their intense work of purifying themselves from those undesirable elements
+which have entered their presences for reasons totally foreign to their
+individuality." They have "one single datum" of hope, and it "occasionally"
+engenders the impulse that they may become "a particle of" that Greatness.
+
+### The legomonisms, and the monks
+
+The last third is a history. Fragments about Purgatory survived the loss of
+Atlantis "intact," were carried through the Babylonian epoch "almost
+unchanged," and were then ruined by a psychosis "in their desire to find out at
+any cost whether they had a 'soul' and whether it was immortal" — two questions
+Beelzebub has just shown to be misconceived. *Paradise* meant "the magnificence
+and richness of that holy planet"; *hell* meant "that inner state experienced by
+the highest being-bodies who dwell there." Two words describing one planet from
+two angles became two places in two worlds. "The error is geometric."
+
+And the monks. The knowledge about *being-exioëhary* survived, "fragmentary,
+yet authentic," and omitted the method. The first generation arrived at nothing.
+The second found the condition — "exclusively on condition of the ceaseless
+fulfillment of being-partkdolgduty" — and four generations "did indeed attain
+the expected results." Then, "from the fourth generation on," the followers
+were "no longer followers from essence-conviction but from a property called
+'imitation.'" The practice continued unchanged. Only the reason stopped.
+
+What is left produces two physical results, and Beelzebub is merciless about
+both: *karatsiag*, or fat, so abundant that such monks "could give many points
+to" the animal "your favorites expressly overfeed in order to increase this fat
+in their planetary bodies, and this form of being they call 'pig'" — and, on
+the other side, "thin as a rail," with *poisoninoskirian vibrations* making the
+psyche "sharply dual," outer manifestations "for show" and inner ones the
+ordinary beings are "entirely incapable" of detecting. Bigots of the highest
+degree and expert cynics of the highest rank, in the same presence, "without
+the slightest contradiction." The Catholic monk who "proved conclusively" why
+one rather than the other obtains does so by reference to pimples, and Beelzebub
+reproduces the whole argument without adding a word.
+
+The chapter ends where it was interrupted: a ship's servant hands Beelzebub a
+*leitoochanbros*, he puts it to his ear, and the narrative stops mid-act.
+
+After chapter 39, **3,812 cards** are in the app and **14 chapters** remain
+above 1,200 book characters per card, needing about **330** more quote-verified
+cards. Worst first: 29, 23, 19, 27, 21, 44, 32, 20, 18, 22, 1, 46, 26, 17.

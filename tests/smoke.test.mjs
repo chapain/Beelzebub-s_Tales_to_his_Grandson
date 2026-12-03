@@ -384,6 +384,50 @@ check(
 for (let i = 0; i < ch41slides + 2; i++) await key('ArrowRight');
 check('chapter 41 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 39: rebuilt from the Purgatory material ---
+const ch39 = tales5.find((c) => c.id === 'tales-39');
+check('chapter 39 exists', !!ch39);
+const ch39slides = ch39.themes.length + ch39.cards.length;
+check('chapter 39 has 156 themes', ch39.themes.length === 156, ch39.themes.length + ' themes');
+check('chapter 39 has 572 cards', ch39.cards.length === 572, ch39.cards.length + ' cards');
+check(
+  'every chapter 39 card points at a real theme',
+  ch39.cards.every((c) => c.theme >= 0 && c.theme < ch39.themes.length),
+);
+check(
+  'every chapter 39 theme has at least one card',
+  ch39.themes.every((_, ti) => ch39.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 39 themes are balanced',
+  Math.max(...ch39.themes.map((_, ti) => ch39.cards.filter((c) => c.theme === ti).length)) <= 12,
+);
+check(
+  'chapter 39 titles are unique',
+  new Set(ch39.themes.map((t) => t.title)).size === ch39.themes.length,
+);
+check(
+  'chapter 39 carries the Purgatory through-line',
+  ch39.cards.some((c) => c.plain.includes('chootboglitanical period')) &&
+    ch39.cards.some((c) => c.plain.includes('teshgekdnel')) &&
+    ch39.cards.some((c) => c.plain.includes('geneotriamazikamnian contact')) &&
+    ch39.cards.some((c) => c.plain.includes('poisoninoskirian')),
+);
+check(
+  'chapter 39 keeps the three being-foods',
+  ch39.cards.some((c) => c.plain.includes('amarloos')) &&
+    ch39.cards.some((c) => c.plain.includes('amarkhoodan')) &&
+    ch39.cards.some((c) => c.plain.includes('conscious labor')),
+);
+await go('#/read/tales/39');
+check('chapter 39 view shows its title', text().includes('The Holy Planet “Purgatory”'));
+check(
+  'chapter 39 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch39.themes.length}`) && text().includes(`1 / ${ch39slides}`),
+);
+for (let i = 0; i < ch39slides + 2; i++) await key('ArrowRight');
+check('chapter 39 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));

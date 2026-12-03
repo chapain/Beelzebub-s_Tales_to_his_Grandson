@@ -2409,99 +2409,3493 @@ export const tales5: Chapter[] = [
     label: 'Chapter 39',
     part: 'Second Book',
     title: 'The Holy Planet “Purgatory”',
-    gist: 'The most systematic chapter in the book. To answer Hassein’s question about Purgatory, Beelzebub explains how the universe was created and is maintained, how the higher bodies are formed and fed, and what a human being can become.',
+    gist: 'Asked why the Creator appears so often on Purgatory, Beelzebub answers by explaining the whole machinery of the Universe — the two primordial laws, the three being-foods, and why every three-brained being is a miniature Megalocosmos — and then returns to the planet itself, and to what its inhabitants are doing there.',
     themes: [
       {
-        title: 'Why the question arises',
-        summary: 'Hassein asks why the highest being visits Purgatory so often, and the answer requires the whole cosmology.',
+        title: 'The question that opens the chapter',
+        summary: 'Hassein asks about the appearances, and Beelzebub hesitates.',
       },
       {
-        title: 'The creation and maintenance of the universe',
-        summary: 'The two fundamental laws, the scale of worlds, and the universe as one self-feeding system.',
+        title: 'Purgatory is the heart of the Universe',
+        summary: 'The place of concentration of all the final results.',
       },
       {
-        title: 'The higher being-bodies',
-        summary: 'The Kesdjan body and the soul, and the substance used to form them.',
+        title: 'The most unfortunate of “highest being-bodies”',
+        summary: 'They suffer as perhaps nothing else suffers.',
       },
       {
-        title: 'The food octave',
-        summary: 'Three kinds of food, and the transformation each requires.',
+        title: 'Why the Creator appears there',
+        summary: 'With no other possibility of helping, He goes to soothe them.',
       },
       {
-        title: 'The destiny of a human being',
-        summary: 'The period in which the higher bodies can be formed, and what happens after death.',
+        title: 'When Purgatory began to fulfill its aim',
+        summary: 'Long after the process of creation was finished.',
+      },
+      {
+        title: 'Before the chootboglitanical period',
+        summary: 'The highest being-bodies went directly to the Sun Absolute.',
+      },
+      {
+        title: 'The best, richest, and most beautiful planet',
+        summary: 'A radiance like the almacornian turquoise.',
+      },
+      {
+        title: 'Springs, songbirds, and caves',
+        summary: 'Ten thousand springs, twelve thousand species, and everything required.',
+      },
+      {
+        title: 'The egolionopties',
+        summary: 'Omnipresent platforms, invented by an angel.',
+      },
+      {
+        title: 'Why Hassein must know all this',
+        summary: 'Every responsible three-brained being will have to.',
+      },
+      {
+        title: 'The beginning, and the Heropass',
+        summary: 'Empty space, ethernokrilno, and a Sun Absolute that was shrinking.',
+      },
+      {
+        title: 'Autoegocrat: the original system',
+        summary: 'Forces functioning independently, without help from outside.',
+      },
+      {
+        title: 'Heptaparaparshinokh',
+        summary: 'A line that deflects at intervals and unites again at its ends.',
+      },
+      {
+        title: 'The seven stopinders',
+        summary: 'Seven points of deflection, and the distances between them.',
+      },
+      {
+        title: 'Triamazikamno',
+        summary: 'A new arising from the previously arisen, through the harnel-miatznel.',
+      },
+      {
+        title: 'The three holy forces',
+        summary: 'Affirming, denying, reconciling.',
+      },
+      {
+        title: 'Three forces under three names',
+        summary: 'The same three forces, under three names.',
+      },
+      {
+        title: 'From Autoegocrat to Trogoautoegocrat',
+        summary: 'Independent functioning made dependent on forces from outside.',
+      },
+      {
+        title: 'The altered stopinders',
+        summary: 'One lengthened, one shortened, one disharmonized.',
+      },
+      {
+        title: 'harnel-aoot, and its asymmetry',
+        summary: 'The fifth stopinder, and the three conditions it produces.',
+      },
+      {
+        title: 'Why Hassein must study these laws',
+        summary: 'They are the key to every second- and third-order law.',
+      },
+      {
+        title: 'semooniranoos, or impartiality',
+        summary: 'The divine property the laws make possible.',
+      },
+      {
+        title: 'Theomertmalogos, or Word-God',
+        summary: 'The Emanation of the Sun Absolute.',
+      },
+      {
+        title: 'The sequence of creation',
+        summary: 'Emanations acting on ethernokrilno, and concentrations taking form.',
+      },
+      {
+        title: 'Second-order suns, and Triamazikamno in space',
+        summary: 'The third force, the first, and the second.',
+      },
+      {
+        title: 'Third-order suns, or planets',
+        summary: 'Crystallizations of different densities, grouping around the suns.',
+      },
+      {
+        title: 'Evolution, involution, and active elements',
+        summary: 'What begins on the planets, and what it produces.',
+      },
+      {
+        title: 'Iraniranumange',
+        summary: 'The universal exchange of substances.',
+      },
+      {
+        title: 'The names of the cosmoses',
+        summary: 'Protocosmos, Deuterocosmos, Tritocosmos, microcosmos, tetartocosmos.',
+      },
+      {
+        title: 'The names of the radiations',
+        summary: 'Mentokifezoin, dynamoomzoin, photoinzoin, and the rest.',
+      },
+      {
+        title: 'The divine idea: tetartocosmoses that move',
+        summary: 'Automatic movement, and the administration of the enlarging world.',
+      },
+      {
+        title: 'The names of the seven crystallizations',
+        summary: 'Seven, and the number is the point.',
+      },
+      {
+        title: 'Souls, in the quotation marks of a translator',
+        summary: 'Beelzebub returns to the question he set aside.',
+      },
+      {
+        title: 'Seccruano: constant individual tension',
+        summary: 'Where conditions happen to be right, things can move by themselves.',
+      },
+      {
+        title: 'A help for Himself in the administration of the enlarging world',
+        summary: 'The world is growing, and the Source needs apparatuses.',
+      },
+      {
+        title: 'Everything localizes by the quality of its vibrations',
+        summary: 'The atmosphere is not a boundary but an organ.',
+      },
+      {
+        title: 'Two kinds of substance, from two sources',
+        summary: 'Both pass through the same apparatus.',
+      },
+      {
+        title: 'Mentokifezoin: the radiation of the sun',
+        summary: 'The first coating is made of sunlight, in his sense.',
+      },
+      {
+        title: 'Beings, which meant two-natured',
+        summary: 'The word is a technical term, not a compliment.',
+      },
+      {
+        title: 'Received directly from Word-God',
+        summary: 'The third coating is not crystallized; it is given.',
+      },
+      {
+        title: 'Rascooarno: the separation of the three-in-one',
+        summary: 'A being is three-in-one, and the sorting is the precondition.',
+      },
+      {
+        title: 'Two rise; one stays',
+        summary: 'The planetary body is left behind on the planet.',
+      },
+      {
+        title: 'Before, the second process was enough',
+        summary: 'And there was no third place for them to go.',
+      },
+      {
+        title: 'The objective terror',
+        summary: 'The body decomposes on a schedule that does not care.',
+      },
+      {
+        title: 'Teshgekdnel: searching for a similar two-natured arising',
+        summary: 'Not searching for a body, but for one that corresponds.',
+      },
+      {
+        title: 'The okipakhalevian substitution',
+        summary: 'Of the external part of the soul, not of the soul.',
+      },
+      {
+        title: 'Somewhat similar, as it were',
+        summary: 'Four names, one representation, and all of them a little right.',
+      },
+      {
+        title: 'Tenikdoa: the law of gravity',
+        summary: 'The highest part rises immediately after the first rascooarno.',
+      },
+      {
+        title: 'Retarnotoltoor',
+        summary: 'Both lower bodies are made of borrowed substances.',
+      },
+      {
+        title: 'Can never decompose',
+        summary: 'Three words, and they are the hinge of the chapter.',
+      },
+      {
+        title: 'Irankipaekh',
+        summary: 'A formation that can exist without any kesdjan body.',
+      },
+      {
+        title: 'It measures three things',
+        summary: 'Function, not merit.',
+      },
+      {
+        title: 'From absolute Firm Calm to Absolute Reason',
+        summary: 'The two endpoints are not good and evil.',
+      },
+      {
+        title: 'Three independent kinds, and the total expresses the degree',
+        summary: 'Being-duty is the condition of the whole.',
+      },
+      {
+        title: 'Objective Reason requires the highest part to be the initiating centre',
+        summary: 'Not merely present. Initiating.',
+      },
+      {
+        title: 'Okiartaitokhsa, and its condition',
+        summary: 'A much lower bar than the first kind.',
+      },
+      {
+        title: 'The third kind is habitual reaction to outside shocks',
+        summary: 'What almost every being on Earth runs on.',
+      },
+      {
+        title: 'Almost half-beings',
+        summary: 'Beelzebub puts his own planet in the same class.',
+      },
+      {
+        title: 'The last stopinder is in the Moon',
+        summary: 'Not in the centre of the planet.',
+      },
+      {
+        title: 'Two beings instead of one',
+        summary: 'Actavas and passavas; man and woman.',
+      },
+      {
+        title: 'A planet where it takes three',
+        summary: 'And all the angels come from there.',
+      },
+      {
+        title: 'Externally alike, entirely different within',
+        summary: 'Martna, spirna, and okina.',
+      },
+      {
+        title: 'Elmooarno, received simultaneously by three',
+        summary: 'And lived apart, each with intentional perceptions.',
+      },
+      {
+        title: 'At their very arising they already have all three being-bodies',
+        summary: 'That is the whole difference.',
+      },
+      {
+        title: 'No need of conscious labor and intentional suffering',
+        summary: 'On Modiktheo the two factors are unnecessary.',
+      },
+      {
+        title: 'The same apparatus, a different use of it',
+        summary: 'They still run the trogoautoegocrat exactly as before.',
+      },
+      {
+        title: 'The difference depends on where the ashagiprotoëhary is',
+        summary: 'One variable explains the difference between planets.',
+      },
+      {
+        title: 'Even the contemporary ones',
+        summary: 'No being on Earth has fallen below the level of the apparatuses.',
+      },
+      {
+        title: 'An exact similarity to the whole Megalocosmos',
+        summary: 'Not a likeness in some respects — and the difference is only one of scale.',
+      },
+      {
+        title: 'I don’t know which',
+        summary: 'Instinctive or automatic — and he cannot tell.',
+      },
+      {
+        title: 'The only true one',
+        summary: 'Of all their notions about cosmic truths.',
+      },
+      {
+        title: 'Aimnophnian mentation: perceptive being-logic',
+        summary: 'The proof is that they cannot explain it.',
+      },
+      {
+        title: 'That means . . . that means . . .',
+        summary: 'Beelzebub reproduces the halting exactly.',
+      },
+      {
+        title: 'A comb in the left vest pocket',
+        summary: 'Particularly of recent times.',
+      },
+      {
+        title: 'Babylon, and the learned beings',
+        summary: 'A passive state is what makes a fiction absorbable.',
+      },
+      {
+        title: 'Logicnestarian material',
+        summary: 'Material that passes for logic and is not.',
+      },
+      {
+        title: 'Bob-tailed notions',
+        summary: 'Said without commentary, which is worse.',
+      },
+      {
+        title: 'The head corresponds to the Protocosmos',
+        summary: 'And the cells correspond to perfected beings.',
+      },
+      {
+        title: 'The spinal marrow is the denying source',
+        summary: 'Denial in a man has the same cosmic function.',
+      },
+      {
+        title: 'A reconciling principle, localized',
+        summary: 'An independent brain in the region of the breast.',
+      },
+      {
+        title: 'The solar plexus is a dispersed brain',
+        summary: 'One organ, scattered over the whole body.',
+      },
+      {
+        title: 'Three sources, three forces, three foods',
+        summary: 'The same law at the same three points.',
+      },
+      {
+        title: 'A threefold being-food',
+        summary: 'And the chapter now takes each in turn.',
+      },
+      {
+        title: 'The first being-food is ordinary food and drink',
+        summary: 'From the ashagiprotoëhary, converted by their own planet.',
+      },
+      {
+        title: 'The second being-food is the air',
+        summary: 'From the sun and the other planets of the solar system.',
+      },
+      {
+        title: 'The third being-food coats the highest being-body',
+        summary: 'It comes from the same source as the first food.',
+      },
+      {
+        title: 'But alas',
+        summary: 'Beelzebub’s one moment of unguarded feeling.',
+      },
+      {
+        title: 'Have never ceased to enter into them',
+        summary: 'The supply is uninterrupted; only the intention is missing.',
+      },
+      {
+        title: 'Willy-nilly, they cannot help knowing about it',
+        summary: 'The only food they know about is the one they cannot stop thinking about.',
+      },
+      {
+        title: 'No need at all to disturb their ‘inner god,’ self-calming',
+        summary: 'Their own complacency, under a divine name.',
+      },
+      {
+        title: 'Atlantis, in its final period',
+        summary: 'They considered it the chief aim of their existence.',
+      },
+      {
+        title: 'Amarloos and amarkhoodan',
+        summary: 'Help for the moon, and help for God.',
+      },
+      {
+        title: 'Intentional contemplation, and it is the principal factor',
+        summary: 'Not a help. The principal factor.',
+      },
+      {
+        title: 'Unexpectednesses, and they are unique to this planet',
+        summary: 'Earth is the only place where beings are surprised.',
+      },
+      {
+        title: 'Many hundreds of active elements',
+        summary: 'The qualifier: the attitude is the variable.',
+      },
+      {
+        title: 'Seven classes, divided by affinity of vibrations',
+        summary: 'The taxonomy is a map of the Law of Seven.',
+      },
+      {
+        title: 'That true savior from the law-conformable action of the merciless Heropass',
+        summary: 'What destroys is the law working correctly.',
+      },
+      {
+        title: 'Particles that collide have no properties at all',
+        summary: 'A crystallization without properties is inert.',
+      },
+      {
+        title: 'The process begins in the mouth',
+        summary: 'Food begins to change the moment it enters.',
+      },
+      {
+        title: 'Being-protoëhary, and the fourth stopinder',
+        summary: 'The organ and the law coincide.',
+      },
+      {
+        title: 'Being-deuteroëhary, in the duodenum',
+        summary: 'One part for the body; one part continues.',
+      },
+      {
+        title: 'The lower mdnelin is in the liver',
+        summary: 'Autoegocrat turned into Trogoautoegocrat, inside one organ.',
+      },
+      {
+        title: 'To involve back',
+        summary: 'Everything crystallized up to that stage reverts.',
+      },
+      {
+        title: 'One substance, two jobs',
+        summary: 'Air does two jobs at once.',
+      },
+      {
+        title: 'Through the nose, transformed in the lungs',
+        summary: 'Astralnomian marks the second source.',
+      },
+      {
+        title: 'The air could have evolved alone. It does not',
+        summary: 'That is what help means here.',
+      },
+      {
+        title: 'Without any hindrance or any need of help coming from outside',
+        summary: 'The whole ascent, unaided — and then not.',
+      },
+      {
+        title: 'Being-tetartoëhary, in the two hemispheres',
+        summary: 'Half goes to the body; half goes up.',
+      },
+      {
+        title: 'Sianoorinam, which the favorites call the cerebellum',
+        summary: 'Even here he is describing a planetary body.',
+      },
+      {
+        title: 'Which is for them their most sacred possession',
+        summary: 'And Beelzebub says it without irony.',
+      },
+      {
+        title: 'The automatic justification of the sense and aim of the existence of all beings',
+        summary: 'Automatic, and applying to every being.',
+      },
+      {
+        title: 'It enters the higher intentionally actualizing mdnelin',
+        summary: 'The gate that was shortened.',
+      },
+      {
+        title: 'The sole possible means',
+        summary: 'Not the best means. The sole possible means.',
+      },
+      {
+        title: 'Masterfully perform with it various kinds of their manipulations',
+        summary: 'And the next card is not polite at all.',
+      },
+      {
+        title: 'Ever since your favorites ceased to actualize being-partkdolgduty',
+        summary: 'A datable cause, and a measurable consequence.',
+      },
+      {
+        title: 'Neither for self-perfecting nor for reproduction',
+        summary: 'Both uses have gone.',
+      },
+      {
+        title: 'With sadness',
+        summary: 'Beelzebub’s second unguarded moment.',
+      },
+      {
+        title: 'They regard the sacred act as a misfortune',
+        summary: 'And the reason is given plainly.',
+      },
+      {
+        title: 'Makers of angels',
+        summary: 'The opposite of what the phrase suggests.',
+      },
+      {
+        title: 'The most sacred of all divine sacraments',
+        summary: 'By beings of all natures, everywhere.',
+      },
+      {
+        title: 'Helping-God dianosks',
+        summary: 'A month before, old and young stop eating.',
+      },
+      {
+        title: 'A grandson praying for his grandfather’s work to end',
+        summary: 'And Beelzebub’s gentlest reply in the chapter.',
+      },
+      {
+        title: 'To which all my explanations have referred',
+        summary: 'A whole book’s worth of cosmology, announced in one sentence.',
+      },
+      {
+        title: 'Still actualizing the results fully corresponding to it',
+        summary: 'It was what they were made of, not what they had earned.',
+      },
+      {
+        title: 'The supply was contaminated, not the beings',
+        summary: 'The beings are described throughout as unfortunate.',
+      },
+      {
+        title: 'The geneotriamazikamnian contact',
+        summary: 'It was their success that created the disaster.',
+      },
+      {
+        title: 'Khlartoomano, and a planet that exists alone',
+        summary: 'Named at the present time, by nobody identified.',
+      },
+      {
+        title: 'Sins of the body of the soul',
+        summary: 'Not committed. Assimilated.',
+      },
+      {
+        title: 'Tetetzender, and what it does',
+        summary: 'The advancement is what traps them.',
+      },
+      {
+        title: 'The very best planet, reserved for free existence',
+        summary: 'He asked for the post, at his own wish.',
+      },
+      {
+        title: 'For reasons totally foreign to their individuality',
+        summary: 'The contamination came from a contact they did not choose.',
+      },
+      {
+        title: 'One single datum',
+        summary: 'Not certainty — an occasional impulse.',
+      },
+      {
+        title: 'Everyone knows except us',
+        summary: 'The exclusion is dated.',
+      },
+      {
+        title: 'Eagerly and even joyfully',
+        summary: 'The planetary body is not evil.',
+      },
+      {
+        title: 'Disputekrialnian friction',
+        summary: 'The friction is the machine.',
+      },
+      {
+        title: 'Oordekhplifata: it unites with whichever side has more',
+        summary: 'Not a judgment. A tally.',
+      },
+      {
+        title: 'Legomonisms about Purgatory',
+        summary: 'Preserved intact by survivors, by chance.',
+      },
+      {
+        title: 'London fou-fou-klé',
+        summary: 'Their ideals changed as easily as gloves.',
+      },
+      {
+        title: 'That beautiful theory',
+        summary: 'Two words, and a judgement marked as such.',
+      },
+      {
+        title: 'Paradise is the planet; hell is the state',
+        summary: 'The outside and the inside of one fact.',
+      },
+      {
+        title: 'They were still unable to help Him',
+        summary: 'Not punishment — the discovery that they cannot help.',
+      },
+      {
+        title: 'Half-consciously',
+        summary: 'The reverse of what is usually assumed.',
+      },
+      {
+        title: 'Hen’s laughter and castor oil',
+        summary: 'He is laughing with the hens.',
+      },
+      {
+        title: 'Thirty or thirty-five of their centuries',
+        summary: 'The catastrophe is what makes them see reality.',
+      },
+      {
+        title: 'Fragmentary, yet authentic',
+        summary: 'The condition of every teaching Beelzebub discusses.',
+      },
+      {
+        title: 'Simply by abstaining',
+        summary: 'The original enterprise was experimental.',
+      },
+      {
+        title: 'No longer followers from essence-conviction but from imitation',
+        summary: 'The reason stopped, not the practice.',
+      },
+      {
+        title: 'Monasteries and monks, with a traceable origin',
+        summary: 'A date, a cause, a mechanism, and a name.',
+      },
+      {
+        title: 'Never gives any sensible result',
+        summary: 'And the thought never enters the heads.',
+      },
+      {
+        title: 'It is … unjust to say',
+        summary: 'He corrects his own exaggeration mid-paragraph.',
+      },
+      {
+        title: 'Neither intentional nor automatic help',
+        summary: 'Fail at either gate and everything reverts.',
+      },
+      {
+        title: 'Karatsiag, or fat',
+        summary: 'Two products of one involution.',
+      },
+      {
+        title: 'They could give many points to … pig',
+        summary: 'The joke is exact and merciless.',
+      },
+      {
+        title: 'Bigots of the highest degree, and expert cynics of the highest rank',
+        summary: 'Both superlatives, in the same presence.',
+      },
+      {
+        title: 'Proved conclusively',
+        summary: 'Given without a word of comment.',
+      },
+      {
+        title: 'During my last sojourn on the planet Earth I became convinced',
+        summary: 'Not neutral. Worse.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Hassein asks why the highest being visits the Holy Planet Purgatory so often.',
-        plain: 'To answer, Beelzebub has to explain how the universe is built and what happens to a person after death.',
+        idea: 'The chapter opens after a visit, with a question.',
+        plain: '“After several ‘dianosks’ the cosmic ship Karnak left the holy planet, and again began to fall toward its final destination, namely, toward the planet which had been the place of Beelzebub’s arising and whither he was returning to finish his long existence.”',
+      },
+      {
+        theme: 0,
+        idea: 'And the description of that long existence, which is worth pausing on.',
+        plain: '“That long existence which, on account of certain definite circumstances, he had had to spend on various cosmic concentrations of our Great Universe, always under conditions very unfavorable for him personally, but which he nevertheless fulfilled, in the objective sense, quite meritoriously.”',
+      },
+      {
+        theme: 0,
+        idea: 'Hassein sits down at his grandfather’s feet and asks.',
+        plain: '“Grandfather, oh, dear Grandfather! Explain to me, please, why, as my Uncle Tooilan told me, does our All-Embracing, Uni-Being Autocrat Endlessness appear so often upon that holy planet where we have just been?”',
+      },
+      {
+        theme: 0,
+        idea: 'And Beelzebub’s hesitation, which is unusual and important.',
+        plain: '“At this question of his grandson, Beelzebub became thoughtful a little longer and with more concentration than usual, and then said slowly: ‘Yes, I do not know, my dear boy, with what to begin this time in order to answer this question of yours in such a form as would satisfy me also, since among the many other tasks I have set myself as regards your ‘oskiano,’ I decided to see that you should have at your present age a thorough knowledge and understanding concerning this holy planet.’”',
+      },
+      {
+        theme: 0,
+        idea: 'He cannot begin because the answer requires everything.',
+        plain: 'The question about one planet turns out to require the two fundamental cosmic laws, the whole history of the world’s creation, the anatomy of a three-brained being, and the history of the Earth’s initiates. That is the chapter.',
       },
       {
         theme: 1,
-        idea: 'The universe was created and is maintained according to two fundamental laws.',
-        plain: 'The Law of Three says that every phenomenon needs active, passive and neutralizing forces. The Law of Seven says that every process moves through seven steps and needs shocks to stay on course.',
+        idea: 'The first statement, and it is the largest claim in the book.',
+        plain: '“In any case, you must first of all be told that this holy planet, which is called ‘Purgatory,’ is the heart, as it were, and place of concentration of all the final results of the pulsation of everything that functions and exists in the whole of our Great Universe.”',
       },
       {
         theme: 1,
-        idea: 'The universe is one self-feeding system, the Trogoautoegocrat.',
-        plain: 'Every level takes in what the level above gives, transforms it, and passes something on to the level below.',
-      },
-      {
-        theme: 1,
-        idea: 'Worlds form a scale from the Absolute down to the Earth, each more limited than the one above.',
-        plain: 'The lower a world, the denser and more constrained it is. A being on a lower world has fewer possibilities and needs more help.',
+        idea: '“The heart, as it were.” Not the source — the heart.',
+        plain: 'Everything that exists in the Universe delivers its final results here. The planet is a circulatory organ of the whole.',
       },
       {
         theme: 2,
-        idea: 'Human beings are three-brained, and can develop higher bodies in addition to the physical one.',
-        plain: 'The second is the Kesdjan body, of a finer substance. The third, the soul, is finer still. Neither is given by nature.',
+        idea: 'And the reason the Creator appears so often.',
+        plain: '“Our Common Father Creator Endlessness appears there so often only because this holy planet is the place of existence of the most unfortunate of ‘highest being-bodies’ who obtained their coating on various planets of the whole of our Great Universe.”',
       },
       {
         theme: 2,
-        idea: 'The substance used to form them is Exioëhary, which is produced in the body.',
-        plain: 'How a person lives determines what becomes of it. It can be used for the higher bodies, or it can be wasted.',
+        idea: 'And the scale of their suffering.',
+        plain: '“The ‘highest being-bodies’ who have become worthy to dwell on this holy planet suffer as perhaps no one and nothing suffers in the whole of our Great Universe.”',
       },
       {
         theme: 2,
-        idea: 'Beelzebub points out that the terrestrial “monks” neither intentionally aid the further evolution of these substances nor remove them in the way foredesigned by Nature.',
-        plain: 'Substances that are neither consciously transformed nor removed in the normal way begin to “involve” in the being — and during that involution a transient substance is worked out with two kinds of action on the planetary body.',
+        idea: '“As perhaps no one and nothing suffers.”',
+        plain: 'Not the worst of beings. The highest ones. And the hedge — “perhaps” — is Beelzebub declining to overstate.',
       },
       {
         theme: 3,
-        idea: 'A person takes in three kinds of food, and each has to be transformed.',
-        plain: 'Ordinary food, the air we breathe, and impressions. The transformation of each depends on the quality of attention and presence brought to it.',
+        idea: 'And the reason for the appearances, which is the answer to Hassein’s question.',
+        plain: '“In view of this, our All-Loving, All-Merciful, and Absolutely Just Creator Endlessness, having no other possibility of helping these unfortunate ‘highest being-bodies,’ often appears there, so that by these appearances of His, He may soothe them, if only a little, in their terrible yet inevitable state of inexpressible anguish.”',
       },
       {
         theme: 3,
-        idea: 'Impressions are the most important food, because they can be taken in consciously.',
-        plain: 'Most impressions are absorbed mechanically and produce nothing lasting. Taken in with awareness, they become material for the higher bodies.',
+        idea: '“Having no other possibility of helping.”',
+        plain: 'The appearances are not judgment and not rescue. They are the only thing left that can be done, and it is to soothe.',
+      },
+      {
+        theme: 3,
+        idea: 'And the phrase that governs the whole chapter.',
+        plain: '“Terrible yet inevitable.” The state cannot be avoided and it cannot be ended by anyone else.',
       },
       {
         theme: 4,
-        idea: 'There is a period in life in which the higher bodies can still be formed.',
-        plain: 'The tale calls it the Choot-God-Litanical period. After it, the possibilities narrow, and what has not been done can no longer be done.',
+        idea: 'And the planet’s date.',
+        plain: '“This holy planet began to fulfill its aim long after the period of the flow of time when the process of ‘creation’ of the now-existing ‘world’ had been finished.”',
       },
       {
         theme: 4,
-        idea: 'After death, the higher bodies go to Purgatory for purification, if they have been formed.',
-        plain: 'Beelzebub describes the Holy Planet Purgatory as the “the heart, as it were, and place of concentration of all the final results of the pulsation of everything that functions and exists in the whole of our Great Universe”. It is not a place of punishment, but a place where what a person has built is completed.',
+        idea: 'So Purgatory is a later institution, not part of the original design.',
+        plain: 'The world was made, the work was finished, and only then did a necessity arise that required a new place.',
       },
       {
-        theme: 4,
-        idea: 'After the Choot-God-Litanical period, the higher being-parts lost their direct access to the Most Most Holy Sun Absolute.',
-        plain: 'The perfected higher being-parts then emanated “in miniature” and established the “Geneotriamazikamnian contact”, whose vibrations mixed with the sacred Theomertmalogos.',
+        theme: 5,
+        idea: 'The original route, and what changed it.',
+        plain: '“In the beginning, all the ‘highest being-bodies,’ like those who now have the place of their existence on this holy planet, went directly to our Most Most Holy Sun Absolute, but later, when that all-universal terrifying calamity which we call the ‘chootboglitanical period’ occurred in the Megalocosmos, similar ‘highest being-bodies,’ having lost the possibility of blending directly with our Most Most Holy Sun Absolute, began to dwell on this holy planet.”',
       },
       {
-        theme: 4,
-        idea: 'By that mixing the arisings ceased to correspond in the sphere of the Most Most Holy Protocosmos.',
-        plain: 'And so, by Divine Decree, the best planet was arranged in the Megalocosmos: the Holy Planet Purgatory, where the higher being-parts can still be completed.',
+        theme: 5,
+        idea: 'The chootboglitanical period is named here and explained much later.',
+        plain: 'It is the chapter’s hinge: before it, perfected beings went to the Source; after it, they could not, and somewhere had to be found for them.',
       },
       {
-        theme: 4,
-        idea: 'The chapter presents human destiny as a real possibility, not a consolation.',
-        plain: 'Everything depends on what a person does with the material they are given. The possibility is real, and so is the responsibility.',
+        theme: 5,
+        idea: 'And the consequence.',
+        plain: '“Only after this ‘chootboglitanical period’ did the necessity arise for that order of universal functioning which this Holy Planet Purgatory fulfills at the present time. And from then on, the whole surface of this holy planet was organized and adapted for these highest being-bodies as the place of their subsequent unavoidable existence.”',
+      },
+      {
+        theme: 5,
+        idea: '“Unavoidable.” No one is sent there.',
+        plain: 'The planet is not a punishment. It is what is left when the door that used to open has closed.',
+      },
+      {
+        theme: 6,
+        idea: 'And then Beelzebub smiles, and describes the planet.',
+        plain: 'Having said this, Beelzebub thought a little, and then with a slight smile continued: “Not only is this holy planet the center of concentration of the results of the functioning of all that exists, but it is now also the best, the richest, and the most beautiful of all the planets of our Universe.”',
+      },
+      {
+        theme: 6,
+        idea: 'The radiance, and the comparison he supplies.',
+        plain: '“When we were there, you probably noticed that we always saw and sensed that the entire space of our Great Universe or, as your favorites would say, the ‘whole sky,’ seemed to reflect a radiance recalling that of the famous and incomparable ‘almacornian turquoise.’ Its atmosphere is always as pure as the ‘phenomenal sakrooalnian crystal.’”',
+      },
+      {
+        theme: 6,
+        idea: 'And the general effect on anyone there.',
+        plain: '“Everywhere on that planet, each individual, with all his presence, senses everything around him ‘iskoloonitzinernly’ or, as your favorites would say, ‘blissfully-delightfully.’”',
+      },
+      {
+        theme: 6,
+        idea: 'A planet of perfect bliss, occupied by beings in anguish.',
+        plain: 'That contradiction is the chapter, and Beelzebub will resolve it at the end: the bliss “is of no account” to them.',
+      },
+      {
+        theme: 7,
+        idea: 'The inventory, and it is comic in its precision.',
+        plain: '“On that holy planet, as the well-informed say, of springs alone, both mineral and fresh, which in purity and clarity are unequaled on any other planet of our Universe, there are about ten thousand.”',
+      },
+      {
+        theme: 7,
+        idea: '“As the well-informed say.” Beelzebub cites a source for his tourism figures.',
+        plain: 'And the next number is larger: “From the whole of our Universe the most beautiful and melodious ‘songbirds’ are gathered there, of which, according to the experts, there are about twelve thousand species.”',
+      },
+      {
+        theme: 7,
+        idea: 'And the vegetation, for which he declines to find words.',
+        plain: '“And as for the surplanetary formations, such as ‘flowers,’ ‘fruits,’ ‘berries,’ and so on, words are inadequate. Suffice it to say that there are collected and acclimatized on this planet almost the whole ‘flora,’ ‘fauna,’ and ‘foscalia’ from all the planets of our Great Universe.”',
+      },
+      {
+        theme: 7,
+        idea: 'And the caves, which are where the inhabitants actually live.',
+        plain: '“Everywhere on that holy planet, in well-situated ‘gorges,’ there are convenient ‘caves’ of various interior forms, some made by Nature and some artificially, with striking views from their entrances. In these caves there is everything required for a blissful and serene existence, completely free from essence-anxiety in any part of the presence of a cosmic independent Individual, such as ‘highest being-bodies’ can become.”',
+      },
+      {
+        theme: 7,
+        idea: 'And they choose to live in them.',
+        plain: '“It is in these very caves that, by their own choice, those ‘highest being-bodies’ exist who, owing to their merits, come to this holy planet from the whole of our Great Universe to continue their existence.”',
+      },
+      {
+        theme: 8,
+        idea: 'And the transport.',
+        plain: '“In addition to all I have mentioned, they also have at their disposal the very best, most convenient, and most rapid ‘egolionopties’ or, as they are still sometimes called, ‘omnipresent platforms.’ These egolionopties move freely in all directions in the atmosphere of the holy planet, at any desired speed, even at the speed of falling of the second-order suns of our Universe.”',
+      },
+      {
+        theme: 8,
+        idea: 'And their inventor, who is named.',
+        plain: '“This system of egolionopty was, I believe, invented specially for this holy planet by the famous angel, now already Archangel Herkission.”',
+      },
+      {
+        theme: 8,
+        idea: 'An angel invented the transport, and the beings in anguish do not use it.',
+        plain: 'Beelzebub will say so explicitly a third of the way through. The amenities are there and irrelevant.',
+      },
+      {
+        theme: 9,
+        idea: 'And then he goes quiet again, and the listeners notice.',
+        plain: 'Having uttered these last words, Beelzebub suddenly became silent and again deeply thoughtful, and Hassein and Ahoon looked at him with surprise and interrogation.',
+      },
+      {
+        theme: 9,
+        idea: 'His reasoning, and it is the chapter’s justification.',
+        plain: '“I am just thinking that it would be very reasonable on my part if to this question of yours—why our Endlessness so often rejoices this holy planet with His appearance—I should answer in such a way that I could also explain, as I have several times promised you, about the fundamental cosmic laws by which our present world exists and is maintained, because it is only by taking these two questions together that you will have sufficient material for a full representation and a thorough understanding of this Holy Planet Purgatory, and at the same time learn more about the three-brained beings who interest you and who arise on the planet Earth.”',
+      },
+      {
+        theme: 9,
+        idea: 'And the reason Hassein cannot escape it.',
+        plain: '“I also now wish to give you as many clear and detailed explanations as possible concerning this holy planet, because sooner or later you will have to know about it, since every responsible three-brained being of our Universe, irrespective of the cause and the place of his arising and also of the form of his exterior coating, will ultimately have to know everything about this holy planet.”',
+      },
+      {
+        theme: 9,
+        idea: 'And what the knowledge is for.',
+        plain: '“And he must know all this in order to strive to exist in the direction corresponding to the sense and aim of existence—a striving which is the objective lot of every three-brained being in whom, for whatever reason, the germ arises for the coating of the ‘highest being-body.’”',
+      },
+      {
+        theme: 9,
+        idea: '“The germ arises.” Not everyone has it, and those who do are the ones who must know.',
+        plain: 'Which makes the next eighty pages of cosmology a piece of instruction addressed to one being who may or may not have the germ.',
+      },
+      {
+        theme: 10,
+        idea: 'And the history begins at the beginning.',
+        plain: '“In the beginning, when nothing yet existed and when the whole of our Universe was empty endless space, with the presence only of the prime-source cosmic substance ‘ethernokrilno,’ our Most Great and Most Most Holy Sun Absolute existed alone in all this empty space, and it was on this sole cosmic concentration that our Uni-Being Creator with His cherubim and seraphim had the place of His Most Glorious Being.”',
+      },
+      {
+        theme: 10,
+        idea: 'And the need arose.',
+        plain: '“It was just during this period of the flow of time that there appeared to our Creator All-Maintainer the imperative need to create our now-existing ‘Megalocosmos,’ that is, our ‘world.’”',
+      },
+      {
+        theme: 10,
+        idea: 'The cause, ascertained from a canticle.',
+        plain: '“We were privileged to learn from the third most sacred canticle of our cherubim and seraphim that our Omnipotent Creator once ascertained that the Sun Absolute, on which He dwelt with His cherubim and seraphim, was almost imperceptibly, yet steadily, diminishing in volume.”',
+      },
+      {
+        theme: 10,
+        idea: 'A god who notices his own shrinking, and reviews the laws.',
+        plain: '“As this fact ascertained by Him appeared very serious, He decided to review immediately all the laws which maintained the existence of that still unique cosmic concentration.”',
+      },
+      {
+        theme: 10,
+        idea: 'And the diagnosis.',
+        plain: '“During this review, it became clear to our Omnipotent Creator for the first time that the cause of this gradual diminishing of the volume of the Sun Absolute was simply the ‘Heropass,’ that is, the flow of Time itself.”',
+      },
+      {
+        theme: 10,
+        idea: 'The flow of Time is the antagonist of the whole book.',
+        plain: 'Not evil, and not punishment. Heropass is simply what happens, and it is “merciless” in the sense of being unconditional.',
+      },
+      {
+        theme: 10,
+        idea: 'And the conclusion Beelzebub draws.',
+        plain: '“Thereupon our Endlessness grew deeply thoughtful, for in His divine deliberations He had become clearly aware that if the action of the Heropass should continue to diminish the volume of the Sun Absolute, it would sooner or later bring about the complete destruction of this sole place of His Being.”',
+      },
+      {
+        theme: 10,
+        idea: 'And the fifth canticle, which supplies the resolution.',
+        plain: '“Furthermore, we were found worthy of learning, again from a sacred canticle of our cherubim and seraphim but this time the fifth sacred canticle, that after this divine ascertainment of His, our Endlessness devoted Himself entirely to finding some way of averting this inevitable end, ordained by the lawful commands of the merciless Heropass, and that, after long divine deliberations, He decided to create our now existing ‘Megalocosmos.’”',
+      },
+      {
+        theme: 10,
+        idea: 'The world is an insurance policy.',
+        plain: 'Not a drama and not a test. A mechanism built to stop Time from consuming one concentration. Everything else follows from that.',
+      },
+      {
+        theme: 11,
+        idea: 'And the system that was in place before.',
+        plain: '“To understand more clearly how our Endlessness decided to attain immunity from the maleficent action of the merciless Heropass and how He ultimately accomplished it, you must first know that before this the Most Most Holy Sun Absolute existed on the basis of the system called ‘Autoegocrat,’ according to which the inner forces that maintained the existence of this cosmic concentration had an independent functioning, not dependent on any forces coming from outside.”',
+      },
+      {
+        theme: 11,
+        idea: 'Autoegocrat: self-maintaining, from within.',
+        plain: 'And it rested on the two laws that still maintain everything: Heptaparaparshinokh and Triamazikamno.',
+      },
+      {
+        theme: 12,
+        idea: 'The first law, in the words of Objective Science.',
+        plain: '“The first of these fundamental primordial sacred cosmic laws, namely the law of Heptaparaparshinokh, is formulated by cosmic Objective Science in the following words: ‘The flow of forces follows a line that constantly deflects at specific intervals and unites again at its ends.’”',
+      },
+      {
+        theme: 12,
+        idea: 'That formulation is the law of seven, stated as a geometry.',
+        plain: 'A line, deflected at intervals, rejoining itself. It is the same law the book calls the Law of Seven everywhere else.',
+      },
+      {
+        theme: 13,
+        idea: 'And the mechanism.',
+        plain: '“According to this primordial sacred cosmic law, the line of the flow of forces has seven points of deflection or, as is otherwise said, seven ‘centers of gravity,’ and the distance between two consecutive points of deflection, or ‘centers of gravity,’ is called a ‘stopinder of the sacred Heptaparaparshinokh.’”',
+      },
+      {
+        theme: 13,
+        idea: 'Stopinders, and the number of them.',
+        plain: '“The complete process of this sacred law, acting through everything newly arising and existing, is always made up of seven stopinders.”',
+      },
+      {
+        theme: 13,
+        idea: 'Seven, always, through everything that arises.',
+        plain: 'Which is why the law can be checked on a violin string, on a harvest, and on a human being.',
+      },
+      {
+        theme: 14,
+        idea: 'And the second law.',
+        plain: '“And as regards the second fundamental primordial cosmic law, namely the sacred Triamazikamno, cosmic Objective Science formulates it in these terms: ‘A new arising from the previously arisen through the “harnel-miatznel,” the process of which is actualized thus: the higher blends with the lower in order together to actualize the middle, and thus to become either higher for the preceding lower or lower for the succeeding higher.’”',
+      },
+      {
+        theme: 14,
+        idea: 'The harnel-miatznel is the blending process, and it appears throughout the chapter.',
+        plain: 'Higher blends with lower to produce the middle, which then becomes either higher or lower for what comes next. It is how everything transforms into everything.',
+      },
+      {
+        theme: 15,
+        idea: 'And its three forces.',
+        plain: '“As I have already told you, this sacred Triamazikamno consists of three independent forces, which are called: the first, ‘surp-otheos’; the second, ‘surp-skiros’; the third, ‘surp-athanotos.’”',
+      },
+      {
+        theme: 15,
+        idea: 'And the names Objective Science uses, which are the useful ones.',
+        plain: '“Objective Science calls these three holy forces of the sacred Triamazikamno by the following names: the first, the ‘affirming force’ or the ‘pushing force’ or simply the ‘force plus’; the second, the ‘denying force’ or the ‘resisting force’ or simply the ‘force minus’; the third, the ‘reconciling force’ or the ‘equilibrating force’ or the ‘neutralizing force.’”',
+      },
+      {
+        theme: 15,
+        idea: 'Plus, minus, and the reconciliation of the two.',
+        plain: 'Three names for one process, and the third is the one that matters, because without it nothing new arises.',
+      },
+      {
+        theme: 16,
+        idea: 'And the parallel Beelzebub cannot resist drawing.',
+        plain: '“At this place in my explanations concerning the fundamental laws of ‘world-creation’ and ‘world-maintenance,’ it is interesting to note, by the way, that the three-brained beings of this planet that has taken your fancy, during the period before the consequences of the properties of the organ kundabuffer had been crystallized in their common presence, began to be aware of these three holy forces of the sacred Triamazikamno, which they named: the first, ‘God the Father’ the second, ‘God the Son’ and the third, ‘God the Holy Ghost.’”',
+      },
+      {
+        theme: 16,
+        idea: 'Three persons for three forces.',
+        plain: 'Three forces, three names, and the names were replaced by persons. Beelzebub states the equivalence flatly and moves on.',
+      },
+      {
+        theme: 16,
+        idea: 'And the prayers, which are the residue.',
+        plain: '“In various circumstances they expressed the hidden meaning of these forces and their longing to receive from them a beneficent effect for their own individuality by the following prayers: ‘Sources of divine rejoicings, revolts, and sufferings, direct your actions upon us. Holy Affirming, Holy Denying, Holy Reconciling, transubstantiate in me for my being.’ Or: ‘Holy God, Holy the Firm, Holy the Immortal, have mercy on us.’”',
+      },
+      {
+        theme: 16,
+        idea: '“Sources of divine rejoicings, revolts, and sufferings.”',
+        plain: 'The prayer names all three consequences of the three forces, including the ones nobody prays for. And “transubstantiate in me for my being” is the request that the whole book is about.',
+      },
+      {
+        theme: 17,
+        idea: 'And now the change.',
+        plain: '“In the beginning, as I have already told you, our Most Most Holy Sun Absolute was maintained solely by means of these two primordial sacred laws, but at that time these laws functioned quite independently without the help of any forces whatever coming from outside, and this system was called ‘Autoegocrat.’ And when our All-Maintaining Endlessness decided to change the principle of functioning of both these fundamental sacred laws, He made their hitherto independent functioning dependent on forces coming from outside.”',
+      },
+      {
+        theme: 17,
+        idea: 'And the consequence of needing external sources.',
+        plain: '“Since this new system of functioning of the forces which until then maintained the existence of the Most Most Holy Sun Absolute required the existence of corresponding sources outside the Sun Absolute, where such forces could arise and from which they could flow into the presence of the Most Most Holy Sun Absolute, our Almighty Endlessness was then compelled to create our existing Megalocosmos with all the cosmoses of different scales and the relatively independent cosmic formations contained in it, and since then the system for maintaining the existence of the Sun Absolute has been called ‘Trogoautoegocrat.’”',
+      },
+      {
+        theme: 17,
+        idea: '“Compelled.” The world was necessary, not desired.',
+        plain: 'And the new name means reciprocal feeding: everything maintains everything else, including the Source.',
+      },
+      {
+        theme: 17,
+        idea: 'And the greater change was in the first law.',
+        plain: '“Our Common Father Uni-Being Endlessness, having decided to change the principle of the maintenance of existence of that still unique cosmic concentration and sole place of His Most Glorious Being, first altered the functioning itself of these two primordial sacred laws, and He made the greater change in the law of the sacred Heptaparaparshinokh.”',
+      },
+      {
+        theme: 18,
+        idea: 'What the change consisted of.',
+        plain: '“This change in the functioning of the sacred Heptaparaparshinokh consisted in the alteration of what is called the ‘subjective action’ of three of its ‘stopinders.’ In one He lengthened the law-conformable duration, in another He shortened it, and in a third, disharmonized it.”',
+      },
+      {
+        theme: 18,
+        idea: 'One lengthened, one shortened, one broken. Three edits to a seven-part law.',
+        plain: 'And the third was not edited directly — it broke as a consequence.',
+      },
+      {
+        theme: 18,
+        idea: 'The first edit.',
+        plain: '“To provide the stopinder between the third and fourth ‘points of deflection’ with the required property of absorbing for its functioning the automatic inflow of all surrounding forces, He prolonged its duration. And this is the stopinder of the sacred Heptaparaparshinokh which is still called the ‘mechano-coinciding mdnelin.’”',
+      },
+      {
+        theme: 18,
+        idea: 'Prolonged, so that it can absorb everything around it.',
+        plain: 'The mechano-coinciding mdnelin is a gate left open longer than it needs to be, and it sits in the liver of every three-brained being.',
+      },
+      {
+        theme: 18,
+        idea: 'The second edit.',
+        plain: '“And the stopinder that He shortened is between the last ‘point of deflection’ and the beginning of a new cycle of the completing process of this sacred law. By this shortening, in order to facilitate the beginning of a new cycle, He predetermined that the functioning of this stopinder would depend solely upon the influx through that stopinder of external forces resulting from the action of that cosmic concentration itself in which the completing process of this primordial sacred law is flowing. And this stopinder of the sacred Heptaparaparshinokh is the one that is still called the ‘intentionally actualized mdnelin.’”',
+      },
+      {
+        theme: 18,
+        idea: 'Shortened, so a new cycle can begin quickly — and made dependent on external input.',
+        plain: 'The intentionally actualized mdnelin is the gate that requires work. It is where conscious labor and intentional suffering enter the system.',
+      },
+      {
+        theme: 19,
+        idea: 'And the third, which was not edited.',
+        plain: '“As regards the third stopinder which was changed in its subjective action and which is fifth in the series and called ‘harnel-aoot,’ its disharmony came about by itself, simply as a result of the change of the other two stopinders.”',
+      },
+      {
+        theme: 19,
+        idea: 'A collateral failure.',
+        plain: 'No one broke the fifth stopinder. Breaking the other two made it asymmetric, and asymmetry is disharmony.',
+      },
+      {
+        theme: 19,
+        idea: 'And the asymmetry, defined.',
+        plain: '“This disharmony of its subjective functioning, resulting from its ‘asymmetry’ in relation to the whole process of the sacred Heptaparaparshinokh, consists in the following: if the completing process of this sacred law flows in conditions in which it is subject to many ‘extraneously caused’ vibrations, its functioning produces only external results.”',
+      },
+      {
+        theme: 19,
+        idea: 'The first condition: noise, and only external results.',
+        plain: 'In a noisy environment the process produces nothing internal. This is the condition of almost every being on Earth.',
+      },
+      {
+        theme: 19,
+        idea: 'The second condition: absolute quiet.',
+        plain: '“But if this same process takes place in absolute quiet, in the absence of any extraneously caused vibrations whatever, all the results of the functioning of this stopinder remain within that concentration in which the process is completed, and these results only become perceptible to the outside on direct and immediate contact with it.”',
+      },
+      {
+        theme: 19,
+        idea: 'In perfect quiet, everything stays inside.',
+        plain: 'And is only visible on direct contact. Which is why the work cannot be reported.',
+      },
+      {
+        theme: 19,
+        idea: 'And the ordinary case.',
+        plain: '“But if during the functioning of this process neither of these two sharply opposite conditions predominates, the results of its action usually divide into the external and the internal.”',
+      },
+      {
+        theme: 19,
+        idea: 'Most of the time the result splits, and some of it is lost to the outside.',
+        plain: 'Three conditions, and only one of them produces the whole result. The chapter’s whole practical programme follows from this single asymmetry.',
+      },
+      {
+        theme: 19,
+        idea: 'And the reach of the change.',
+        plain: '“Thus from that time on, the actualization of the primordial sacred law of Heptaparaparshinokh began to proceed in the greatest as well as the smallest cosmic concentrations with the subjective action of its stopinders changed in this way.”',
+      },
+      {
+        theme: 19,
+        idea: 'The same three edits apply from galaxies to men.',
+        plain: '“In the greatest as well as the smallest.” Scale is the only difference.',
+      },
+      {
+        theme: 20,
+        idea: 'And Beelzebub urges Hassein to work at it.',
+        plain: '“I repeat, my boy, try very hard to understand everything relating to both these fundamental cosmic laws, since knowledge of these two sacred laws, especially knowledge of the particularities of the sacred Heptaparaparshinokh, will help you later to understand very well and easily all the second-order and third-order laws of ‘world-creation’ and ‘world-existence.’”',
+      },
+      {
+        theme: 20,
+        idea: 'The two laws are the generators; everything else is derived.',
+        plain: 'Second-order and third-order laws are consequences. Learn the two and the rest follows.',
+      },
+      {
+        theme: 20,
+        idea: 'And the practical payoff, which is the point.',
+        plain: '“Furthermore, an all-around awareness of everything concerning these sacred laws makes it possible for three-brained beings, irrespective of the form of their exterior coating, to become able, in the presence of all surrounding cosmic factors not depending on them, whether favorable or unfavorable, to ponder on the sense of their own existence, and so to acquire data for the elucidation and reconciliation in themselves of that ‘individual collision,’ as it is called, which often arises in three-brained beings from the contradiction between the concrete results flowing from the processes of all the cosmic laws and the results presupposed and even definitely expected by their ‘sane logic.’”',
+      },
+      {
+        theme: 20,
+        idea: 'The “individual collision” is the gap between what the laws produce and what our logic expected.',
+        plain: 'And knowing the laws is what lets a being reconcile the two instead of being broken by them.',
+      },
+      {
+        theme: 20,
+        idea: 'And the outcome.',
+        plain: '“And so, correctly evaluating the essential significance of their own presence, they become capable of being aware of the place truly corresponding to them in these common-cosmic actualizations.”',
+      },
+      {
+        theme: 21,
+        idea: 'And the property the whole exercise crystallizes.',
+        plain: '“In short, the transubstantiation in themselves of an all-around understanding of the functioning of these two fundamental sacred laws leads to the crystallization in the common presence of three-brained beings of data for engendering that divine property, indispensable to every normal three-brained being, existing under the name of ‘semooniranoos.’ Your favorites also have an approximate representation of this, and they call it ‘impartiality.’”',
+      },
+      {
+        theme: 21,
+        idea: 'Impartiality, as the approximate terrestrial name.',
+        plain: 'Not neutrality. The capacity to see a thing as it is, without the kundabuffer consequences distorting the view. And it is the product of understanding two laws.',
+      },
+      {
+        theme: 22,
+        idea: 'And now the creation itself begins.',
+        plain: '“And so, my dear boy, when in the beginning our Common Father Creator Almighty changed the functioning of both these primordial sacred laws, He directed the action of their forces from within the Most Most Holy Sun Absolute into the space of the Universe, whereupon there came into being the ‘Emanation of the Sun Absolute,’ which is now called ‘Theomertmalogos’ or ‘Word-God.’”',
+      },
+      {
+        theme: 22,
+        idea: 'Word-God is the first thing that existed outside the Source.',
+        plain: 'And it is the emanation, not the Source. Everything downstream is a transformation of it.',
+      },
+      {
+        theme: 22,
+        idea: 'And a point Beelzebub insists on.',
+        plain: '“For the sake of clarity in certain of my further explanations it must be remarked here that, in the process of creation of the now existing world, the ‘Force of the Divine Will’ of our Endlessness participated only at the very beginning. The subsequent creation went on automatically, of its own accord, entirely without the participation of the ‘Force of His Own Divine Will,’ thanks only to these two changed fundamental cosmic laws.”',
+      },
+      {
+        theme: 22,
+        idea: 'The world runs itself.',
+        plain: 'Divine will started it; the laws maintain it. There is no ongoing intervention, which is why the Creator’s appearances on Purgatory are the exception and the subject of grief.',
+      },
+      {
+        theme: 23,
+        idea: 'And the sequence.',
+        plain: '“And the process of creation then took place in the following sequence: thanks to the new property of the fifth stopinder of the sacred Heptaparaparshinokh, the emanations issuing from the Sun Absolute began to act at certain definite points of the space of the Universe upon the prime-source cosmic substance ‘ethernokrilno,’ and thus, by means of the totality of the old and new properties of the sacred primordial laws, certain definite concentrations began to take form.”',
+      },
+      {
+        theme: 23,
+        idea: 'Emanations acting on ethernokrilno at definite points.',
+        plain: 'The prime-source substance was always there. What was needed was a point of application.',
+      },
+      {
+        theme: 23,
+        idea: 'And the next stage.',
+        plain: '“Further, thanks to those factors these definite concentrations acquired their own laws of Heptaparaparshinokh and Triamazikamno, which began to exert their action upon each other, and there were gradually crystallized in these concentrations everything necessary for the appearance of those large concentrations which still exist and are now called ‘second-order suns.’”',
+      },
+      {
+        theme: 23,
+        idea: 'Each concentration gets its own copy of both laws.',
+        plain: 'The laws are not applied from outside. They are reproduced in everything, which is why the same seven stopinders appear at every scale.',
+      },
+      {
+        theme: 24,
+        idea: 'And then Triamazikamno is established in space.',
+        plain: '“When these newly arisen suns had been completely actualized and both fundamental laws with their own functioning had been finally established in them, then, in the same way as in the Most Most Holy Sun Absolute, their own results began to be transformed and radiated, and these, uniting with the emanations of the Most Most Holy Sun Absolute in the space of the Universe, became factors for the actualization of the common-cosmic fundamental process of the sacred law of Triamazikamno.”',
+      },
+      {
+        theme: 24,
+        idea: 'And the assignment of the three forces, which is precise.',
+        plain: '“That is to say: the Most Most Holy Theomertmalogos began to manifest itself in the quality of the third holy force of the sacred Triamazikamno; the results of the action of any one of the newly arisen ‘second-order suns’ began to serve as the first holy force; and the results of all the newly arisen ‘second-order suns’ as a whole, acting upon the given newly arisen ‘second-order sun,’ began to serve as the second holy force of this sacred law.”',
+      },
+      {
+        theme: 24,
+        idea: 'Word-God reconciles; one sun affirms; all the other suns deny.',
+        plain: 'A single star is pushed and resisted by every other star, and the reconciliation comes from the emanation of the Source. That is the structure of a solar system.',
+      },
+      {
+        theme: 25,
+        idea: 'And the planets.',
+        plain: '“As soon as the process of the common-cosmic sacred Triamazikamno was thus established in the space of the Universe, crystallizations of different ‘densities’ were gradually formed out of that same prime-source ethernokrilno, and began to group themselves around each of the second-order suns, giving rise to new concentrations—and in this way more new suns appeared, but this time ‘third-order suns.’ These third-order cosmic concentrations are those which at the present time are called ‘planets.’”',
+      },
+      {
+        theme: 25,
+        idea: 'Planets are third-order suns.',
+        plain: 'The word “sun” is being used for what we call a planet, and Beelzebub says so immediately.',
+      },
+      {
+        theme: 26,
+        idea: 'And the consequence of the changed fifth stopinder.',
+        plain: '“At this stage in the process of the first outer cycle of the fundamental sacred Heptaparaparshinokh, that is, after the formation of the third-order suns or ‘planets,’ owing to the changed fifth deflection of the sacred Heptaparaparshinokh—which, as I have already said, is called ‘harnel-aoot’—just here, the initial impulse given for the completing process, having lost half the force of its vivifyingness, manifested only half of its action outside itself, keeping the other half for itself—that is, for its own functioning—in consequence of which, on these last big results called ‘third-order suns’ or ‘planets,’ there began to arise what are called ‘similarities to the already arisen.’”',
+      },
+      {
+        theme: 26,
+        idea: 'Half the force lost, half kept — and on planets, things that resemble what came before.',
+        plain: '“Similarities to the already arisen” is the phrase for everything alive. Life is a copy, made at half strength, of something earlier.',
+      },
+      {
+        theme: 26,
+        idea: 'And then the outer cycle ends.',
+        plain: '“And as the surrounding conditions of actualization were established everywhere in conformity with the second particularity of the fifth stopinder of the sacred Heptaparaparshinokh, the development of the fundamental outer cycle of the sacred Heptaparaparshinokh came to an end, and the entire action of its functioning entered forever into the results already manifested by it, and from then on there began in them their own permanent processes of transformation, called ‘evolution’ and ‘involution.’”',
+      },
+      {
+        theme: 26,
+        idea: 'Evolution and involution begin together, and neither is progress.',
+        plain: 'They are the permanent processes inside a finished outer cycle. Everything since has been one or the other.',
+      },
+      {
+        theme: 27,
+        idea: 'And the next law.',
+        plain: '“Then, this time thanks to a second-order cosmic law named ‘litsvrts’ or the ‘aggregation of the homogeneous,’ the ‘relatively independent’ formations called ‘similarities to the already arisen’ began to be grouped on the planets into yet other ‘relatively independent’ formations.”',
+      },
+      {
+        theme: 27,
+        idea: 'Homogeneous things aggregate, and the aggregates become new units.',
+        plain: 'And then: “Owing to these processes of ‘evolution’ and ‘involution’ inherent in the sacred Heptaparaparshinokh, there also began to be crystallized and decrystallized in the presence of all cosmic concentrations, great and small, all sorts of definite cosmic substances, with their own subjective properties, which Objective Science calls ‘active elements.’”',
+      },
+      {
+        theme: 27,
+        idea: 'Active elements: substances with subjective properties.',
+        plain: 'Crystallized and decrystallized, forever. They are the currency of the whole system.',
+      },
+      {
+        theme: 28,
+        idea: 'And the great process they produce.',
+        plain: '“And all the results of the ‘evolution’ and ‘involution’ of these active elements, actualizing the trogoautoegocratic principle of existence of everything in the Universe by means of reciprocal feeding and maintenance, produce the common-cosmic process ‘Iraniranumange,’ or what Objective Science calls the ‘universal exchange of substances.’”',
+      },
+      {
+        theme: 28,
+        idea: 'The universal exchange of substances.',
+        plain: 'And the sentence that follows is the book’s answer to the problem of Time: “So, my boy, thanks to this new system of ‘reciprocal feeding of everything existing,’ in which our Most Most Holy Sun Absolute Itself took part, that equilibrium was established in the Universe which no longer gives the merciless Heropass the possibility of bringing about anything unforeseen to our Most Great and Most Most Holy Sun Absolute, and thus, the cause for the divine anxiety of our Almighty Uni-Being Endlessness concerning the wholeness of His eternal place of dwelling disappeared forever.”',
+      },
+      {
+        theme: 28,
+        idea: 'The anxiety disappeared forever.',
+        plain: 'And the divine anxiety is the only emotion in the entire cosmology that is described as resolved. Everything else on Purgatory is unresolved by design.',
+      },
+      {
+        theme: 29,
+        idea: 'And the naming.',
+        plain: '“Here I must tell you that when this vast divine actualization was completed, our triumphant cherubim and seraphim gave for the first time to all the newly arisen concentrations the names that exist even today. They then defined every ‘relatively independent’ concentration by the word ‘cosmos,’ and to distinguish the different orders of arising of these cosmoses, they added to this term a specific corresponding name.”',
+      },
+      {
+        theme: 29,
+        idea: 'The five names, in order.',
+        plain: '“They named the Most Most Holy Prime-Source Sun Absolute Itself ‘Protocosmos.’ Each newly arisen second-order sun, with all its definite results, they called ‘Deuterocosmos.’ Each third-order sun, which we now call a ‘planet,’ they called ‘Tritocosmos.’ The smallest ‘relatively independent’ formation that arose on the planets, thanks to the new inherency of the fifth stopinder of the sacred Heptaparaparshinokh, and which is the very smallest likeness of the Whole, was called ‘microcosmos.’”',
+      },
+      {
+        theme: 29,
+        idea: '“The very smallest likeness of the Whole.”',
+        plain: 'A microcosmos is a complete copy of the Universe at the smallest scale. And the next name follows from it.',
+      },
+      {
+        theme: 29,
+        idea: 'And the tetartocosmoses.',
+        plain: '“And finally, those ‘aggregates of microcosmoses’ that also became concentrated on the planets, this time thanks to the second-order cosmic law called ‘mutual attraction of the similar,’ were named ‘tetartocosmoses.’ And all those cosmoses that together compose our present world were called the ‘Megalocosmos.’”',
+      },
+      {
+        theme: 29,
+        idea: 'Tetartocosmoses are aggregates of microcosmoses, held together by attraction of the similar.',
+        plain: 'And they are the ancestors of everything alive. Remember the word; it comes back three sections later with a new meaning.',
+      },
+      {
+        theme: 30,
+        idea: 'And the names of the radiations.',
+        plain: '“Our cherubim also gave names, still existing today, to the emanations and radiations issuing from all these cosmoses of different scales, by means of which the Most Great Cosmic Trogoautoegocrat proceeds. The emanation of the Most Most Holy Sun Absolute Itself, as I have already told you, they called ‘Theomertmalogos,’ or ‘Word-God.’ The radiation of each separate second-order sun they called ‘mentokifezoin.’ The radiation of each planet separately they called ‘dynamoomzoin.’ That given off from the microcosmoses they called ‘photoinzoin.’ The radiations issuing from the tetartocosmoses they called ‘hanbledzoïn.’ The radiation of all the planets together of each solar system they called ‘astroluolucizoin.’ The radiation of all the newly arisen second-order suns taken together they called ‘polorotheoparl.’ And the aggregate of the results issuing from all cosmic sources, great and small, they then named the ‘common-cosmic Ansanbaluiazar.’”',
+      },
+      {
+        theme: 30,
+        idea: 'A name for each source, from the Source down to the sum of everything.',
+        plain: 'And each one is a different kind of food for a different part of a being. The list is the menu.',
+      },
+      {
+        theme: 30,
+        idea: 'And the formulation of the whole.',
+        plain: '“It is interesting to remark concerning this ‘common-cosmic Ansanbaluiazar’ that present-day Objective Science has the formulation: ‘Everything issuing from everything and again entering into everything.’”',
+      },
+      {
+        theme: 30,
+        idea: 'Everything issuing from everything and again entering into everything.',
+        plain: 'That is the entire cosmography in nine words, and it is also the definition of the trogoautoegocratic process.',
+      },
+      {
+        theme: 31,
+        idea: 'And the names of the seven crystallizations.',
+        plain: '“These independent crystallizations in tetartocosmoses were given the following names: 1 protoëhary 2 deuteroëhary 3 tritoëhary 4 tetartoëhary 5 pentoëhary 6 exioëhary 7 resulzarion”',
+      },
+      {
+        theme: 31,
+        idea: 'Seven, and the number is the point.',
+        plain: 'Beelzebub declines to enumerate the names of the innumerable other “centers of gravity” in every cosmos, and gives only the seven that bear on what follows. They are the same seven that appear later as the stages of digestion.',
+      },
+      {
+        theme: 32,
+        idea: 'And the return to the question.',
+        plain: '“And now, my boy, after everything I have just explained to you we can return to the question of why and how the ‘highest being-bodies’ or, as your favorites call them, ‘souls,’ began to arise in our Universe, and why our Uni-Being Common Father turned His divine attention particularly to these cosmic arisings.”',
+      },
+      {
+        theme: 32,
+        idea: '“Souls,” in the quotation marks of a translator.',
+        plain: 'The word Beelzebub uses is “highest being-bodies.” “Souls” is what the favorites call them, and he marks it as a translation rather than a synonym.',
+      },
+      {
+        theme: 33,
+        idea: 'And the condition that made it possible.',
+        plain: '“The point is that when the ‘common-cosmic harmonious equilibrium’ had been established and regularized in all the cosmoses of different scales, then in each of the tetartocosmoses, that is, those relatively independent ‘aggregates of microcosmoses’ that had their arising on the surface of the planets—where the surrounding conditions accidentally corresponded to certain data present in these cosmoses, enabling them to exist for a certain period of time without ‘seccruano’ or, in other words, without ‘constant individual tension’—the possibility appeared of independent automatic movement from one place to another on the surface of these planets.”',
+      },
+      {
+        theme: 33,
+        idea: 'Seccruano: constant individual tension.',
+        plain: 'A tetartocosmos can move by itself only where conditions happen to be right — where it does not have to strain to exist. On most of the Universe it does.',
+      },
+      {
+        theme: 33,
+        idea: '“Accidentally.”',
+        plain: 'The conditions were not arranged for this. They happened to correspond. Everything that follows is built on an accident.',
+      },
+      {
+        theme: 34,
+        idea: 'And the divine idea.',
+        plain: '“Thereupon, when our Common Father Endlessness perceived this automatic movement of theirs, there arose in Him for the first time the divine idea of making use of it as a help for Himself in the administration of the enlarging world.”',
+      },
+      {
+        theme: 34,
+        idea: 'A help for Himself in the administration of the enlarging world.',
+        plain: 'The world keeps growing, and the Source needs apparatuses to run it. That is the whole reason beings exist.',
+      },
+      {
+        theme: 34,
+        idea: 'And the confirmation.',
+        plain: '“That this idea arose then for the first time in our Endlessness we can also hear from the words of the sacred canticles with which, at all divine solemnities, our cherubim and seraphim extol the marvelous works of our Creator.”',
+      },
+      {
+        theme: 34,
+        idea: 'It is in the canticles, and it is dated.',
+        plain: 'Beelzebub’s source for a claim about divine motive is a hymn. He treats that as sufficient evidence, and it is the same kind of evidence he demands of everyone else.',
+      },
+      {
+        theme: 35,
+        idea: 'And the mechanism by which it works.',
+        plain: '“Before going on to relate how this was accomplished, I must tell you that the functioning of the common-cosmic Iraniranumange is harmonized in such a way that all the results obtained from transformations in different cosmoses localize themselves together according to what is called the ‘quality of their vibrations,’ and penetrate everywhere throughout the Universe, taking a corresponding part in both planetary and surplanetary formations, and generally the temporary place of their free concentration is the ‘atmosphere’ with which all the planets of our Megalocosmos are surrounded, and through which the connection is established for the common-cosmic Iraniranumange.”',
+      },
+      {
+        theme: 35,
+        idea: 'Everything localizes by the quality of its vibrations.',
+        plain: 'Not by position, not by weight. And the atmosphere is where the free concentration happens, which is why the atmosphere of a planet is not a boundary but an organ.',
+      },
+      {
+        theme: 36,
+        idea: 'And the effect of the divine attention.',
+        plain: '“And thus, the effect of this divine attention directed toward these tetartocosmoses was that, while serving as apparatuses for the Most Great Cosmic Trogoautoegocrat, the possibility appeared in them that from among the cosmic substances transformed through them, both for the needs of this most great common-cosmic process and for the needs of the process of their own existence—the latter substances composed exclusively of cosmic crystallizations derived from the transformations of that planet itself on which these tetartocosmoses arose—results began to appear in their common presences such as proceed from cosmic sources of a higher order, and composed of what are called vibrations of greater ‘vivifyingness.’”',
+      },
+      {
+        theme: 36,
+        idea: 'Two kinds of substance, from two sources.',
+        plain: 'One set comes from the planet the being arose on; the other comes from higher-order sources. Both pass through the same apparatus.',
+      },
+      {
+        theme: 37,
+        idea: 'And the first coating.',
+        plain: '“And it was from such cosmic results that exactly similar forms began to be coated in their common presences, composed at first of the cosmic substance ‘mentokifezoin,’ that is, of substances transformed by the sun and the other planets of that solar system within whose limits these tetartocosmoses had the place of their arising—substances that reach every planet through the radiations of the said cosmic concentrations.”',
+      },
+      {
+        theme: 37,
+        idea: 'Mentokifezoin: the radiation of the sun.',
+        plain: 'The first coating is made of sunlight, in Beelzebub’s sense — everything the sun and the other planets of that system radiate, filtered through the atmosphere of the planet.',
+      },
+      {
+        theme: 37,
+        idea: 'And the second.',
+        plain: '“In this way, the common presence of certain tetartocosmoses then began to be composed of two independent formations coming from two entirely different cosmic sources, and these formations began to have a Joint existence, as if one were placed within the other.”',
+      },
+      {
+        theme: 37,
+        idea: '“As if one were placed within the other.”',
+        plain: 'Two formations, two sources, one presence. The image is not a container and a contained; it is two things occupying the same place.',
+      },
+      {
+        theme: 38,
+        idea: 'And the new name.',
+        plain: '“Well, my boy, when these new ‘coatings’ were completed and began to function correspondingly in the presence of the tetartocosmoses, from that time on they ceased to be called ‘tetartocosmoses’ and were called ‘beings,’ which then meant ‘two-natured,’ and these second coatings were named ‘kesdjan bodies.’”',
+      },
+      {
+        theme: 38,
+        idea: '“Beings” meant “two-natured.”',
+        plain: 'The word is a technical term, not a compliment. A being is a tetartocosmos that has acquired a second nature, and the second nature is called the kesdjan body.',
+      },
+      {
+        theme: 39,
+        idea: 'And the third coating.',
+        plain: '“Now when everything corresponding to it was acquired in the new coating of these two-natured formations and all the functioning proper to such cosmic arisings was finally established, these new formations in their turn—on exactly the same basis as in the first case, and also provided that there was a certain change of functioning—began to absorb and assimilate cosmic substances issuing directly from the Most Most Holy Theomertmalogos, after which, similarities of a third kind began to be coated in them.”',
+      },
+      {
+        theme: 39,
+        idea: 'Received directly from Word-God.',
+        plain: 'The first two coatings come from the sun and the planets. The third comes from the emanation of the Source itself, and only when a certain change of functioning occurs.',
+      },
+      {
+        theme: 39,
+        idea: 'And the name.',
+        plain: '“These coatings, which are the ‘highest sacred parts’ of beings, we now call ‘highest being-bodies.’”',
+      },
+      {
+        theme: 39,
+        idea: '“Highest sacred parts.”',
+        plain: 'And the chapter’s recurring question is what has to happen before such a part can go home.',
+      },
+      {
+        theme: 40,
+        idea: 'And the sorting.',
+        plain: '“Later, when their ‘highest being-bodies’ were finally coated and all the corresponding functions had been acquired in them, and above all when it became possible for the data for engendering the sacred function of ‘Objective Reason’ to become crystallized in them—data that can be crystallized exclusively in the presence of cosmic arisings of this order—and when what is called ‘rascooarno’ occurred to these ‘tetartocosmoses,’ or ‘beings,’ that is, the separation from each other of these differently natured ‘three-in-one formations,’ only then did this ‘highest being-part’ receive the possibility of uniting itself with the Cause of Causes of everything now existing, our Most Most Holy Sun Absolute, and begin to fulfill the purpose on which our All-Embracing Endlessness had placed His hope.”',
+      },
+      {
+        theme: 40,
+        idea: 'Rascooarno: the separation of the three-in-one.',
+        plain: 'A being is three-in-one. Rascooarno is the process that takes the three apart, and it is the precondition of everything.',
+      },
+      {
+        theme: 40,
+        idea: '“Only then.”',
+        plain: 'Until the separation happens, the highest part cannot unite with the Source, however perfected it is. Perfection is not the criterion; separation is.',
+      },
+      {
+        theme: 41,
+        idea: 'And the sequence.',
+        plain: '“At first the ‘second being-body,’ or ‘kesdjan body,’ and ‘third being-body’ separate themselves from the fundamental ‘planetary body’ and, leaving it behind on the planet, rise together to the sphere that is the place of concentration of those cosmic substances from which the ‘kesdjan body’ of a being is formed.”',
+      },
+      {
+        theme: 41,
+        idea: 'Two rise; one stays.',
+        plain: 'The planetary body is left behind on the planet. The other two go up together.',
+      },
+      {
+        theme: 41,
+        idea: 'And the final stage.',
+        plain: '“And only at the end of a certain time does the principal and final sacred rascooarno occur to this ‘two-natured arising,’ after which the ‘highest being-part’ becomes an independent Individual with its own individual Reason.”',
+      },
+      {
+        theme: 41,
+        idea: 'An independent Individual with its own individual Reason.',
+        plain: 'That is the definition of what a perfected being is, and it is reached only after the principal and final rascooarno.',
+      },
+      {
+        theme: 42,
+        idea: 'And what used to be enough.',
+        plain: '“Formerly, that is, prior to the ‘chootboglitanical period,’ it was only after the second process of the sacred rascooarno that this sacred cosmic actualization became worthy of being united with the presence of our Most Most Holy Sun Absolute or went to other cosmic concentrations where such independent holy Individuals were needed.”',
+      },
+      {
+        theme: 42,
+        idea: 'Before, the second process was enough.',
+        plain: 'And such beings went either to the Source or to other concentrations that needed them. There was no third place.',
+      },
+      {
+        theme: 42,
+        idea: 'And the waiting.',
+        plain: '“And if at the approach of the final process of the sacred rascooarno these cosmic arisings had not yet attained the required gradation of the sacred scale of Reason, these ‘highest being-parts’ had to exist in that sphere until they had perfected their Reason to the required gradation.”',
+      },
+      {
+        theme: 42,
+        idea: 'They had to wait in that sphere.',
+        plain: 'Which is possible only as long as the kesdjan body lasts. And it does not last.',
+      },
+      {
+        theme: 43,
+        idea: 'And Beelzebub pauses on this.',
+        plain: '“Here it is impossible not to take notice of the objective terror of the already formed ‘highest being-parts’ who, owing to all the results unforeseen from Above in new cosmic processes, have not yet perfected themselves to the necessary gradation of Reason.”',
+      },
+      {
+        theme: 43,
+        idea: '“The objective terror.”',
+        plain: 'And the cause is stated as “results unforeseen from Above.” The calamity came from above, not from below.',
+      },
+      {
+        theme: 43,
+        idea: 'And the fact that makes it terrible.',
+        plain: '“The fact is that, in accordance with various second-order cosmic laws, the ‘kesdjan being-body’ cannot exist long in this sphere, and at the end of a certain time must decompose, even if the ‘highest being-part’ existing within it has not by that time attained the requisite degree of Reason”',
+      },
+      {
+        theme: 43,
+        idea: '“Even if.”',
+        plain: 'The body decomposes on a schedule that does not care about the being’s progress. That is the whole mechanism of Purgatory in one clause.',
+      },
+      {
+        theme: 44,
+        idea: 'And the dependency.',
+        plain: '“As long as this ‘highest being-part’ has not perfected its Reason to the requisite degree, it must always be dependent upon some kesdjanian arising or other, so that immediately after the second sacred rascooarno every still unperfected ‘highest being-body’ enters a state called ‘teshgekdnel’ or ‘searching for a similar two-natured arising corresponding to itself,’ in the hope that as soon as the highest part of another two-natured arising perfects itself to the required degree of Reason and undergoes the final process of the sacred rascooarno, and before the rapid disintegration of its kesdjan body is clearly sensed, this first ‘highest being-body’ might instantly enter that other kesdjan body and continue to exist in it for its further perfecting, a perfecting which sooner or later must inevitably be accomplished by every arisen ‘highest being-body.’”',
+      },
+      {
+        theme: 44,
+        idea: 'Teshgekdnel: searching for a similar two-natured arising.',
+        plain: 'Not searching for a body. Searching for one that corresponds to itself — and arriving before the old one disintegrates is sensed.',
+      },
+      {
+        theme: 44,
+        idea: '“Sooner or later must inevitably be accomplished.”',
+        plain: 'The perfecting is guaranteed. What is not guaranteed is the timing, and the timing is the entire problem.',
+      },
+      {
+        theme: 45,
+        idea: 'And the substitution.',
+        plain: '“And that is why, in the sphere to which the higher being-parts rise after the first sacred rascooarno, that process takes place called the ‘okipakhalevian substitution of the external part of the soul,’ or ‘substitution of a new kesdjan body for the old one.’”',
+      },
+      {
+        theme: 45,
+        idea: 'The okipakhalevian substitution.',
+        plain: 'And note the phrase Beelzebub supplies himself: “of the external part of the soul.” The external part.',
+      },
+      {
+        theme: 46,
+        idea: 'And the terrestrial resemblance.',
+        plain: '“Here it might as well be mentioned that your favorites also have a representation somewhat similar, as it were, to the ‘okipakhalevian substitution.’ They have even invented very clever names for it, ‘metempsychosis’ and ‘reincarnation,’ and in the last century have created around this question a branch of their famous ‘science’ which gradually became, and still is, one of those minor maleficent factors which in their totality are making their Reason, already strange enough without this, always more and more ‘shooroombooroom,’ as our dear Mullah Nasr Eddin would say.”',
+      },
+      {
+        theme: 46,
+        idea: '“Somewhat similar, as it were.”',
+        plain: 'And “very clever names.” Beelzebub’s praise is entirely ironical, and the diagnosis that follows is not.',
+      },
+      {
+        theme: 46,
+        idea: 'And the science built on it.',
+        plain: '“According to the fantastic theories of this branch of their ‘science,’ now called ‘spiritualism,’ they assume among other things that each of them already has a ‘highest being-part’ or, as they call it, a ‘soul,’ and that this soul is constantly undergoing reincarnation—something like this ‘okipakhalevian substitution’ of which I have just spoken.”',
+      },
+      {
+        theme: 46,
+        idea: 'The error, stated precisely.',
+        plain: 'Spiritualism assumes the soul is already theirs and is constantly reincarnating. The law says something different: the highest part is coated late, and what is substituted is the external part.',
+      },
+      {
+        theme: 47,
+        idea: 'And the proof he offers.',
+        plain: '“Of course, if these unfortunates were to take into consideration that, according to the second-order cosmic law called ‘tenikdoa,’ or ‘law of gravity,’ this being-part, in the rare cases when it does appear in them, rises from the surface of their planet immediately after the first rascooarno—or as they express it, after the ‘death’ of the being—they would perhaps understand that the explanations and proofs given by this branch of their ‘science’ for all sorts of phenomena supposedly produced among them by these fantastic ‘souls’ of theirs are merely the fruits of their idle fancy; and they would then realize that everything else ‘proved’ by this ‘science’ is nothing but Mullah Nasr Eddin’s ‘twaddle.’”',
+      },
+      {
+        theme: 47,
+        idea: 'Tenikdoa: the law of gravity.',
+        plain: 'The highest part rises immediately after the first rascooarno, which on Earth is called death. So the phenomena spiritualism explains do not come from returned souls.',
+      },
+      {
+        theme: 47,
+        idea: '“In the rare cases when it does appear in them.”',
+        plain: 'Rare. And: “merely the fruits of their idle fancy.” Beelzebub is at his least charitable here, and the chapter gives him better material later.',
+      },
+      {
+        theme: 48,
+        idea: 'And now the two lower bodies.',
+        plain: '“Now let me tell you about the two lower being-bodies, namely, the planetary body and the kesdjan body.”',
+      },
+      {
+        theme: 48,
+        idea: 'And the first decomposition.',
+        plain: '“After the first sacred rascooarno, the planetary body of a being which is formed of microcosmoses, that is, of crystallizations transformed by the planet itself, gradually decomposes according to a certain second-order cosmic law called ‘retarnotoltoor,’ and disintegrates on that planet into the primordial substances from which it arose.”',
+      },
+      {
+        theme: 48,
+        idea: 'Retarnotoltoor.',
+        plain: 'The planetary body is made of the planet’s own crystallizations, so it returns to the planet. Nothing is wasted and nothing is carried off.',
+      },
+      {
+        theme: 48,
+        idea: 'And the second.',
+        plain: '“The second being-body, the kesdjan body, being formed of radiations of other concentrations of tritocosmoses and of the sun itself of the given solar system, rises to the corresponding sphere I was speaking about, and after the second process of the sacred rascooarno also gradually decomposes, and the crystallizations of which it consists return in various ways to the sphere of their own primordial arisings.”',
+      },
+      {
+        theme: 48,
+        idea: 'It also decomposes, and it also returns.',
+        plain: 'Both lower bodies are made of borrowed substances and both go back. The chapter is now setting up the contrast.',
+      },
+      {
+        theme: 49,
+        idea: 'And the exception.',
+        plain: '“But the highest being-body, formed of crystallizations received directly from the sacred Theomertmalogos within the limits of the solar system where the being has arisen and existed, can never decompose”',
+      },
+      {
+        theme: 49,
+        idea: '“Can never decompose.”',
+        plain: 'Three words, and they are the hinge of the entire chapter. Everything on Purgatory follows from them.',
+      },
+      {
+        theme: 49,
+        idea: 'And what it must do meanwhile.',
+        plain: '“And this highest part must exist in the given solar system until perfected to the required degree of Reason—just that Reason which makes such cosmic formations ‘irankipaekh,’ that is, formations of the most most sacred substances already mentioned, which can exist independently of kesdjanian arisings and not be subject to what are called ‘painful influences’ from any external cosmic factors whatever.”',
+      },
+      {
+        theme: 50,
+        idea: 'Irankipaekh.',
+        plain: 'A formation that can exist independently of any kesdjan body and is not subject to painful influences from any external factor. That is the destination, described as a property rather than a place.',
+      },
+      {
+        theme: 50,
+        idea: 'And what happened at the beginning.',
+        plain: '“And so, my boy, in the beginning, as I have already told you, after these cosmic arisings had perfected their Reason to the necessary gradation of the ‘Sacred Scale of Reason,’ they were taken onto the Sun Absolute, there to fulfill the roles predestined for them by our Creator Endlessness.”',
+      },
+      {
+        theme: 51,
+        idea: 'And the measuring instrument.',
+        plain: '“You should know that as regards the determination of the specific degrees of individuality, from the very beginning our cherubim and seraphim established that ‘Sacred Determinator of Reason’ which still exists and which measures the gradations of Reason or, more exactly, the ‘totality of self-awareness’ of all cosmic concentrations, large and small, and also determines the ‘degree of justification of the sense and aim of their existence,’ as well as the further role of each separate individual in relation to everything existing in our Great Megalocosmos.”',
+      },
+      {
+        theme: 51,
+        idea: 'It measures three things.',
+        plain: 'The totality of self-awareness; the degree of justification of the sense and aim of existence; and the further role of each individual. Not merit — function.',
+      },
+      {
+        theme: 52,
+        idea: 'And the scale itself.',
+        plain: '“This Sacred Determinator of Pure Reason is simply a kind of measuring rod, that is, a line divided into equal parts, one end of this scale marks the total absence of any Reason, that is, absolute ‘Firm Calm,’ and the other end indicates ‘Absolute Reason,’ that is, the Reason of our Incomparable Creator Endlessness.”',
+      },
+      {
+        theme: 52,
+        idea: 'From absolute Firm Calm to Absolute Reason.',
+        plain: 'A line divided into equal parts. And the two endpoints are not good and evil; they are none and everything.',
+      },
+      {
+        theme: 53,
+        idea: 'And the three sources of being-Reason.',
+        plain: '“Here I think you might as well be told about the various sources in the common presence of all three-brained beings for the manifestation of being-Reason. In every three-brained being, irrespective of the place of his arising and the form of his exterior coating, data can be crystallized for three independent kinds of being-mentation, the total results of which express the degree of Reason proper to him.”',
+      },
+      {
+        theme: 53,
+        idea: 'Three independent kinds, and the total expresses the degree.',
+        plain: 'And the condition: “Data for these three kinds of being-Reason are crystallized in the presence of each three-brained being to the extent that there are coated and perfected in him—by means of being-partkdolgduty—the corresponding higher being-parts that should compose his common presence as a whole.”',
+      },
+      {
+        theme: 53,
+        idea: 'Being-partkdolgduty, and it is the condition.',
+        plain: 'The higher parts are coated by means of being-duty. So the amount of Reason a being has is a direct function of what it has done.',
+      },
+      {
+        theme: 54,
+        idea: 'The first kind.',
+        plain: '“The first and highest kind of being-Reason is the pure or Objective Reason proper only to the presence of the highest being-body or to the common presence of those three-brained beings in whom this highest part has already arisen and perfected itself, and then only if it has become the ‘initiating center of gravity’ of the individual functioning of the whole presence of the being.”',
+      },
+      {
+        theme: 54,
+        idea: 'Objective Reason requires the highest part to be the initiating centre.',
+        plain: 'Not merely present. Initiating. A being can have the part and still not have Objective Reason, if the part does not run the whole.',
+      },
+      {
+        theme: 55,
+        idea: 'The second kind.',
+        plain: '“The second kind of being-Reason, which is named ‘okiartaitokhsa,’ can appear in the presence of those three-brained beings in whom the second being-body, or kesdjan body, is already completely coated and functions independently.”',
+      },
+      {
+        theme: 55,
+        idea: 'Okiartaitokhsa, and its condition.',
+        plain: 'A completely coated, independently functioning kesdjan body. Which is a much lower bar than the first.',
+      },
+      {
+        theme: 56,
+        idea: 'And the third.',
+        plain: '“As regards the third kind of being-Reason, this is nothing but the automatic functioning proceeding in the common presence of all beings in general and also in the presences of all surplanetary formations, thanks to repeated shocks coming from outside, which evoke habitual reactions from data crystallized in them corresponding to previous accidentally perceived impressions.”',
+      },
+      {
+        theme: 56,
+        idea: 'The third kind is habitual reaction to outside shocks.',
+        plain: 'And it is shared with “all surplanetary formations.” This is what almost every being on Earth runs on, and Beelzebub does not call it Reason at all.',
+      },
+      {
+        theme: 56,
+        idea: '“Accidentally perceived impressions.”',
+        plain: 'Everything a being reacts to, it reacted to by accident. And the reactions are habitual. That is the third kind of being-Reason, and it is the chapter’s diagnosis of the species.',
+      },
+      {
+        theme: 57,
+        idea: 'And a statement about himself that has consequences.',
+        plain: '“Now, my boy, before going into a more detailed explanation of how the higher parts were coated and perfected in the common presences of the first tetartocosmoses, and also of those who were afterward named ‘beings,’ I must give you some information about the fact that we, beings who arose on the planet Karatas, as well as those who have arisen on your planet Earth, are no longer ‘polormedekhtic’ or, as is still said, ‘monoeniphitic,’ as were the first beings who were transformed directly from the tetartocosmoses, but we are ‘keschapmartnian’ beings, that is, almost ‘half-beings,’ owing to which the completing process of the sacred Heptaparaparshinokh does not take place through us or through your favorites exactly as it did in them.”',
+      },
+      {
+        theme: 57,
+        idea: 'Karatas included.',
+        plain: 'Beelzebub puts his own planet and Earth in the same class. Whatever follows applies to both, and the beings of Karatas are not exempt.',
+      },
+      {
+        theme: 57,
+        idea: '“Almost half-beings.”',
+        plain: 'Not half. Almost. And the consequence is precise: the completing process of the Law of Seven no longer runs through them exactly as it ran through the first beings.',
+      },
+      {
+        theme: 58,
+        idea: 'And the reason.',
+        plain: '“We are such ‘keschapmartnian’ beings because the last fundamental stopinder of the sacred Heptaparaparshinokh, which almost all the beings of the Megalocosmos now call the sacred ‘ashagiprotoëhary,’ is not situated in the center of the planets upon which we have arisen, as in general is the case for most of the planets of our Great Megalocosmos, but is in the center of their satellites, which for our planet Karatas is the little planet of our solar system called ‘Prnokh-Paiokh,’ and for the planet Earth, its former fragments now called the ‘Moon’ and ‘Anulios.’”',
+      },
+      {
+        theme: 58,
+        idea: 'The last stopinder is in the Moon.',
+        plain: 'Not in the centre of the planet. On Karatas it is in Prnokh-Paiokh; on Earth, in the fragments now called the Moon and Anulios.',
+      },
+      {
+        theme: 58,
+        idea: '“Its former fragments.”',
+        plain: 'The Moon and Anulios are described as fragments of something. Beelzebub says this in passing and does not return to it.',
+      },
+      {
+        theme: 59,
+        idea: 'And the consequence for reproduction.',
+        plain: '“Thanks to this, the completing process of the sacred Heptaparaparshinokh for the continuation of the species is carried out not through one being, as with the tetartocosmoses, but through two beings of different sexes, called by us ‘actavas’ and ‘passavas,’ and on the planet Earth, ‘man’ and ‘woman.’”',
+      },
+      {
+        theme: 59,
+        idea: 'Two beings instead of one.',
+        plain: 'And the terms are given in both languages: actavas and passavas on Karatas, man and woman on Earth. The law explains the arrangement; it does not judge it.',
+      },
+      {
+        theme: 60,
+        idea: 'And an exception.',
+        plain: '“I might say here that there even exists in our Great Megalocosmos a planet on which this sacred law of Heptaparaparshinokh carries out its completing process for the continuation of the species of the three-brained beings through three independent individuals.”',
+      },
+      {
+        theme: 60,
+        idea: 'A planet where it takes three.',
+        plain: 'And Beelzebub’s interest is obvious: “You might as well be acquainted somewhat in detail with this uncommon planet, which is called ‘Modiktheo’ and belongs to the system of the Protocosmos.”',
+      },
+      {
+        theme: 60,
+        idea: 'And what the beings there are.',
+        plain: '“Beings arising on this planet are three-brained, like all those on the other planets of our Great Megalocosmos, and in their outer appearance are very similar to us, at the same time they are, and are considered by all others, the most ideal and perfect of the innumerable forms of exterior coatings of three-brained beings of our Great Universe, and all our now existing angels, archangels, and most of the Sacred Individuals nearest to our Common Father Endlessness received their arising upon this marvelous planet.”',
+      },
+      {
+        theme: 60,
+        idea: 'All the angels come from Modiktheo.',
+        plain: 'And: “The transformation through them of the cosmic substances required for the common-cosmic Trogoautoegocrat, according to the sacred law of Heptaparaparshinokh, proceeds on the same principles on which it does in our common presence and in the presence of your favorites breeding on the planet Earth.”',
+      },
+      {
+        theme: 60,
+        idea: 'The same principles.',
+        plain: 'So the difference on Modiktheo is not in the law. It is in how many individuals the law uses.',
+      },
+      {
+        theme: 61,
+        idea: 'And the three sexes.',
+        plain: '“It is solely for the continuation of their species that this sacred law carries out its completing process through three kinds of beings, and that is why such three-brained beings are called ‘triakrkomnian.’ Just as among us, separate beings of different sexes are called ‘actavas’ and ‘passavas,’ and on your planet ‘man’ and ‘woman,’ so on the planet Modiktheo the beings of the different sexes are called ‘martna,’ ‘spirna,’ and ‘okina,’ and although externally they are all alike, their inner structures are entirely different.”',
+      },
+      {
+        theme: 61,
+        idea: 'Externally alike, entirely different within.',
+        plain: 'Martna, spirna, and okina. And Beelzebub’s remark about outer resemblance is the same remark he makes about human beings everywhere.',
+      },
+      {
+        theme: 62,
+        idea: 'And the process.',
+        plain: '“All three beings of different sexes simultaneously receive the sacred ‘elmooarno’ or, as your favorites say, ‘conception,’ through a special action, and with this sacred ‘elmooarno’ or conception they exist apart from one another for a certain period, entirely independently, but each of them with very definite intentional perceptions and conscious manifestations.”',
+      },
+      {
+        theme: 62,
+        idea: 'Elmooarno, received simultaneously by three.',
+        plain: 'And then they live apart, independently, each with intentional perceptions and conscious manifestations. Nothing mechanical happens.',
+      },
+      {
+        theme: 62,
+        idea: 'And the longing.',
+        plain: '“And when the time draws closer for the results of these conceptions to become manifest or, as they say on the Earth, when the moment of ‘birth’ approaches, there appears in all three of these uncommon beings an ‘aklonoatistian’ longing for one another or, as your favorites would say, they experience a ‘psycho-organic attraction.’”',
+      },
+      {
+        theme: 62,
+        idea: 'Aklonoatistian: psycho-organic attraction.',
+        plain: 'And it intensifies: “And the nearer the moment for this being-manifestation or ‘birth’ approaches, the more closely they press together and ultimately almost grow on to one another, and thereupon, at one and the same time, they actualize in a certain way the results of these conceptions of theirs.”',
+      },
+      {
+        theme: 63,
+        idea: 'And the result.',
+        plain: '“Well then, during this process all three conceptions suddenly merge into one, and thus there appears in our Megalocosmos a new three-brained being having this uncommon structure.”',
+      },
+      {
+        theme: 63,
+        idea: 'Three conceptions merge into one being.',
+        plain: 'And: “And three-centered beings of this kind are indeed ideal in our Megalocosmos because at their very arising they already have all three being-bodies.”',
+      },
+      {
+        theme: 63,
+        idea: '“At their very arising they already have all three being-bodies.”',
+        plain: 'That is the whole difference. The beings on Earth acquire the second and third coatings over a lifetime, and often badly. These beings are born with all three.',
+      },
+      {
+        theme: 63,
+        idea: 'And the mechanism.',
+        plain: '“And this is so because the ‘producers’ of such a being, namely martna, spirna, and okina, each separately conceive the arising of one of the three being-bodies within themselves and, owing to their special corresponding being-existences, aid the sacred Heptaparaparshinokh to form the given being-body to perfection and, at the moment of ‘birth,’ to merge it with the other bodies into one.”',
+      },
+      {
+        theme: 63,
+        idea: 'Each produces one body, and all three are perfect.',
+        plain: 'Which is why the beings there are called the most ideal coatings in the Universe.',
+      },
+      {
+        theme: 64,
+        idea: 'And the sentence that matters most for Hassein.',
+        plain: '“Take note, by the way, my boy, that the beings arising on that incomparable and marvelous planet have no need, unlike the three-brained beings on the ordinary planets of our Megalocosmos, to coat their higher being-bodies with the help of those factors designed by our Creator as a means of perfecting themselves—factors we now call ‘conscious labor’ and ‘intentional suffering.’”',
+      },
+      {
+        theme: 64,
+        idea: 'No need of conscious labor and intentional suffering.',
+        plain: 'On Modiktheo the two factors are unnecessary. On ordinary planets they are the only means. That is the difference between an ideal coating and a workable one.',
+      },
+      {
+        theme: 64,
+        idea: 'And the implication for Earth.',
+        plain: 'Earth is an ordinary planet. Everything Beelzebub says next about “your favorites” is said against that background.',
+      },
+      {
+        theme: 65,
+        idea: 'And the turn to Earth.',
+        plain: '“And now, my dear Hassein, to give you a more detailed explanation of the process of transformation of cosmic substances through beings in general, let us take as an example the common presence of your favorites.”',
+      },
+      {
+        theme: 65,
+        idea: 'And the caveat.',
+        plain: '“Although the process of transformation of substances for the continuation of the species no longer takes place either in us or in your favorites exactly as it did in the first tetartocosmoses who were transformed into beings, we shall nevertheless take your favorites as an example, since the transformation of cosmic substances for the needs of the Most Great Common-Cosmic Trogoautoegocrat proceeds through their common presence exactly as it did through the first tetartocosmoses”',
+      },
+      {
+        theme: 65,
+        idea: 'The same apparatus, a different use of it.',
+        plain: 'The beings on Earth still run the trogoautoegocrat exactly as the first tetartocosmoses did. They have simply stopped participating in their own transformation.',
+      },
+      {
+        theme: 65,
+        idea: 'And the two additional things Hassein will get.',
+        plain: '“At the same time you will acquire some information about several other minor details of their strange psyche, and also about how, in general, they understand and regard their being-duty, in the sense of serving the common-cosmic process of Iraniranumange—destroying for the beatification of their own bellies everything provided according to law and foreseen for the welfare of the whole Megalocosmos.”',
+      },
+      {
+        theme: 65,
+        idea: '“Destroying for the beatification of their own bellies.”',
+        plain: 'And that is the summary of the species’ being-duty: they consume, for the comfort of their bodies, everything that was provided for the welfare of the whole Universe.',
+      },
+      {
+        theme: 66,
+        idea: 'And the variable.',
+        plain: '“As for the particularities of the transformation of cosmic substances, owing to which at the present time the continuation of the species proceeds in a different manner for different beings, I will now only say that the difference depends on the place of concentration of the sacred ‘ashagiprotoëhary,’ that is, on the place of concentration of those cosmic substances which are the results of the last stopinder in the common-cosmic Ansanbaluiazar.”',
+      },
+      {
+        theme: 66,
+        idea: 'The difference depends on where the ashagiprotoëhary is.',
+        plain: 'Which is why, Beelzebub has just shown, reproduction differs from planet to planet. One variable explains all of it.',
+      },
+      {
+        theme: 67,
+        idea: 'And the standing claim about human beings.',
+        plain: '“Now, my boy, I shall repeat once more all your favorites, even the contemporary ones, are—like us and like all the other three-centered beings of our Megalocosmos—just such apparatuses for the Great Cosmic Trogoautoegocrat as were the original tetartocosmoses from whom arose the first ancestors of the beings now existing on the planet Earth as well as of those on all the other planets of our Universe.”',
+      },
+      {
+        theme: 67,
+        idea: '“Even the contemporary ones.”',
+        plain: 'No being on Earth has fallen below the level of the original apparatuses. The function is intact. Only the use has changed.',
+      },
+      {
+        theme: 67,
+        idea: 'And what that makes possible.',
+        plain: '“Thus through each of them the cosmic substances arising in all seven stopinders of the sacred Heptaparaparshinokh could be transformed, and all of them, even the contemporary ones, besides serving as apparatuses for the Most Great Cosmic Trogoautoegocrat, could have the possibility of absorbing from the cosmic substances transformed through them everything required for the coating and perfecting of both higher being-bodies”',
+      },
+      {
+        theme: 67,
+        idea: '“Could have the possibility.”',
+        plain: 'The possibility is present tense and unconditional. Nothing has been withdrawn. Beelzebub’s complaint is always about use, never about capacity.',
+      },
+      {
+        theme: 68,
+        idea: 'And the largest statement in the chapter about human beings.',
+        plain: '“For indeed, each three-brained being arising on this planet of yours represents in himself, in all respects, as does every three-brained being in our Universe, an exact similarity to the whole Megalocosmos.”',
+      },
+      {
+        theme: 68,
+        idea: 'An exact similarity to the whole Megalocosmos.',
+        plain: 'Not a likeness in some respects. In all respects. And the next card qualifies it in the smallest possible way.',
+      },
+      {
+        theme: 68,
+        idea: 'And the qualification.',
+        plain: '“The difference between each of them and our Great Megalocosmos is only one of scale.”',
+      },
+      {
+        theme: 68,
+        idea: '“Only one of scale.”',
+        plain: 'Which is why the whole of the fourth book is possible: if the difference is only scale, the Universe can be studied in a man.',
+      },
+      {
+        theme: 69,
+        idea: 'And the notion Beelzebub is about to dismantle.',
+        plain: '“In this connection, you should know that your contemporary favorites are very fond of a notion they got hold of somewhere, which they either sense instinctively or repeat automatically, I don’t know which, and express in the words ‘We are made in the image of God.’”',
+      },
+      {
+        theme: 69,
+        idea: '“I don’t know which.”',
+        plain: 'Instinctive or automatic — Beelzebub cannot tell, and the distinction would matter. He does not pursue it, because the next card is better.',
+      },
+      {
+        theme: 70,
+        idea: 'And the verdict.',
+        plain: '“These unfortunates do not even suspect that, of all their notions about cosmic truths, this expression is the only true one.”',
+      },
+      {
+        theme: 70,
+        idea: '“The only true one.”',
+        plain: 'Of all their notions about cosmic truths, this is the only true one. And “these unfortunates” is said with affection, not contempt.',
+      },
+      {
+        theme: 70,
+        idea: 'And the clarification about which God.',
+        plain: '“And indeed, each of them is the ‘image of God’—not of that ‘God’ they picture with their bob-tailed Reason, but of the real God, as we sometimes call our common Megalocosmos.”',
+      },
+      {
+        theme: 70,
+        idea: '“Bob-tailed Reason.”',
+        plain: 'And the real God is the Megalocosmos. So the sentence is true — of the Universe, not of the old man with the beard.',
+      },
+      {
+        theme: 70,
+        idea: 'And the detail.',
+        plain: '“Each of them, down to the smallest detail, is exactly similar, though in miniature, to the whole of our Megalocosmos, and in each of them there are all the separate functionings which actualize in the Megalocosmos the cosmic harmonious Iraniranumange, or ‘exchange of substances,’ maintaining the existence of everything existing as one whole.”',
+      },
+      {
+        theme: 70,
+        idea: '“Down to the smallest detail.”',
+        plain: 'Every functioning that runs the Universe has a counterpart in a man. That is the claim, and the chapter spends the next hour on it.',
+      },
+      {
+        theme: 71,
+        idea: 'And the diagnosis.',
+        plain: '“This expression of theirs—‘We are made in the image of God’—can serve us here as a very good illustration of how far ‘perceptive being-logic’ or, as it is sometimes called, ‘aimnophnian mentation,’ is already atrophied in them.”',
+      },
+      {
+        theme: 71,
+        idea: 'Aimnophnian mentation: perceptive being-logic.',
+        plain: 'And it is atrophied. The proof is not that the statement is false but that they cannot explain it.',
+      },
+      {
+        theme: 71,
+        idea: 'And the test.',
+        plain: '“Although this formulation corresponds to the truth, when they try to express its exact meaning, it is the same here as it is in general with all their verbal formulations, that is, even if they should wish actively and sincerely, with their whole presence, to impart their inner representation and essential understanding of it, what would come out of their strange shortsighted mentation would at best be something of this sort.”',
+      },
+      {
+        theme: 71,
+        idea: 'Even if they wished actively and sincerely.',
+        plain: 'The obstacle is not sincerity. The organ is. And Beelzebub then quotes what would come out.',
+      },
+      {
+        theme: 72,
+        idea: 'And the quote.',
+        plain: '“‘Good . . . if we are made “in the image of God” . . . that means . . . that means . . . God is like us and also looks like us and that means our God has the same moustache, beard, nose, as we have, and also wears clothes as we do’”',
+      },
+      {
+        theme: 72,
+        idea: '“That means . . . that means . . .”',
+        plain: 'Beelzebub reproduces the halting exactly. A being with a true formulation and no perceptive logic to unpack it produces a picture of God with a moustache.',
+      },
+      {
+        theme: 72,
+        idea: 'And the conclusion it jumps to.',
+        plain: '“He wears clothes doubtless because He likes modesty, just as we do It was not for nothing that He expelled Adam and Eve from Paradise only because they lost their modesty and forgot their fig leaves.”',
+      },
+      {
+        theme: 72,
+        idea: 'And the fig leaves.',
+        plain: 'The inference is presented as though it followed. It does not follow, and that is the point: this is what atrophied logic produces when it is given true material.',
+      },
+      {
+        theme: 73,
+        idea: 'And it gets worse.',
+        plain: '“In some of the beings there, particularly of recent times, their ‘aimnophnian being-mentation,’ or ‘perceptive logic,’ has deteriorated to such a point that in their picturings they can see this God of theirs very clearly, with a little comb sticking out of His left vest pocket, with which He sometimes combs His famous beard”',
+      },
+      {
+        theme: 73,
+        idea: 'A comb in the left vest pocket.',
+        plain: '“Particularly of recent times” — it is getting worse, not better. And Beelzebub quotes the picture with total precision, down to the pocket.',
+      },
+      {
+        theme: 74,
+        idea: 'And the cause.',
+        plain: '“This superpeculiar aimnophnian being-mentation about their God proceeded in your favorites chiefly as a result of the hasnamussian manifestations of those ‘learned’ beings who, as you remember, assembled in the city of Babylon and together began inventing various maleficent ‘fictions’ about that God of theirs, which by chance were afterward spread everywhere on that ill-fated planet, and since at that period the three-brained beings there were existing in a particularly ‘selzelnualnian’ manner, that is, particularly ‘passively’ as regards the being-efforts proper to three-centered beings, they thoroughly absorbed and appropriated these maleficent fictions.”',
+      },
+      {
+        theme: 74,
+        idea: 'Babylon, and the learned beings.',
+        plain: 'And the condition that made them absorb it: they were living in a particularly “selzelnualnian” manner, that is, particularly passively as regards being-efforts.',
+      },
+      {
+        theme: 74,
+        idea: 'A passive state is what makes a fiction absorbable.',
+        plain: 'A being who is making an effort has somewhere to put a contradiction. A passive being absorbs the whole thing and appropriates it.',
+      },
+      {
+        theme: 75,
+        idea: 'And the crystallization.',
+        plain: '“Later, in their transmission from generation to generation, these fictions were gradually crystallized into such monstrous ‘logicnestarian material’ that, in the psyche of the contemporary three-brained beings, there began to proceed this exceptionally distorted, aimnophnian being-mentation.”',
+      },
+      {
+        theme: 75,
+        idea: '“Logicnestarian material.”',
+        plain: 'Material that passes for logic and is not. And it is transmitted, generation after generation, until it becomes the psyche.',
+      },
+      {
+        theme: 75,
+        idea: 'And the beard, explained.',
+        plain: '“And the reason why they picture their ‘God’ to themselves with a long beard is because, among the maleficent fictions of the ‘learned beings’ of Babylon, it was said, among other things, that that famous ‘God’ of theirs had the appearance of a venerable old man with a long flowing beard.”',
+      },
+      {
+        theme: 75,
+        idea: 'A traceable source.',
+        plain: 'The beard has an author. Beelzebub’s method throughout: find where the idea came from, and the idea loses its claim to be about the Universe.',
+      },
+      {
+        theme: 76,
+        idea: 'And one more step.',
+        plain: '“But in their imaginings about their ‘God’ your contemporary favorites have gone still further. They picture him as an ‘old Jew,’ since in their bob-tailed notions all sacred personages come from that race.”',
+      },
+      {
+        theme: 76,
+        idea: '“Bob-tailed notions.”',
+        plain: 'And the reasoning is presented as an inference from a defective premise: all sacred personages come from that race. Beelzebub states it without commentary, which is worse than commentary.',
+      },
+      {
+        theme: 76,
+        idea: 'And the summary.',
+        plain: '“Be that as it may, my little Hassein, each of your favorites in his whole presence is, in every respect, exactly similar to our Megalocosmos.”',
+      },
+      {
+        theme: 76,
+        idea: 'And he returns to the true statement.',
+        plain: 'After an hour of the picture, Beelzebub goes back to the fact: in every respect, exactly similar. The critique of the image is not a critique of the being.',
+      },
+      {
+        theme: 77,
+        idea: 'And the first localization.',
+        plain: '“I once told you that in them, as in us, the head is the place of concentration of cosmic substances, the total functioning of which corresponds exactly to the totality of functions that our Most Holy Protocosmos fulfills for the entire Megalocosmos.”',
+      },
+      {
+        theme: 77,
+        idea: 'The head corresponds to the Protocosmos.',
+        plain: 'And: “This concentration of substances, localized in their head, they call the ‘head brain.’”',
+      },
+      {
+        theme: 77,
+        idea: 'And the cells.',
+        plain: '“The separate ‘ossaniaki’ or poptoplasts’ of this localization or, as terrestrial learned beings call them, ‘brain cells,’ are destined to fulfill exactly the same purpose for the whole presence of each of them as is fulfilled for the whole of our Great Universe by the perfected highest bodies of three-brained beings who have already united themselves with the Most Most Holy Sun Absolute or Protocosmos.”',
+      },
+      {
+        theme: 77,
+        idea: 'Brain cells correspond to perfected beings.',
+        plain: 'Each cell does for the man what a united highest being-body does for the Universe. Which means the value of a human being is not individual.',
+      },
+      {
+        theme: 77,
+        idea: 'And the foresight.',
+        plain: '“When these highest parts of three-brained beings, perfected to the corresponding gradation of Objective Reason, attain this union, they fulfill precisely that function of the ‘ossaniaki’ or ‘cells of the head brain’ which our Uni-Being Common Father Endlessness foresaw at the creation of the now existing world, when He graciously decided to use in the future those coatings that obtained independent individuality in the ‘tetartocosmoses’ as an aid for Himself in the administration of the enlarging world.”',
+      },
+      {
+        theme: 77,
+        idea: 'It was foresaw at the creation.',
+        plain: 'The whole arrangement was planned before the world existed. And “graciously decided” is Beelzebub’s only ornament here.',
+      },
+      {
+        theme: 78,
+        idea: 'And the second localization.',
+        plain: '“Further, in each of them, in what is called their ‘spinal column,’ another concentration is localized, called the ‘spinal marrow,’ which contains those ‘denying sources’ that in their functioning fulfill precisely the same role in relation to the head brain as the second-order newly arisen suns of the Megalocosmos fulfill in relation to the Most Most Holy Protocosmos.”',
+      },
+      {
+        theme: 78,
+        idea: 'The spinal marrow is the denying source.',
+        plain: 'It corresponds to the second-order suns, which deny the Protocosmos. So denial in a man has the same cosmic function as denial in a solar system.',
+      },
+      {
+        theme: 78,
+        idea: 'And the loss.',
+        plain: '“It must be noted without fail that in former epochs on your planet your favorites knew something about the specific functioning of different parts of their ‘spinal marrow,’ and even knew and adopted various ‘mechanical means’ for acting upon corresponding parts of it, during periods when some disharmony or other appeared in their ‘psychic state,’ as they express it, but little by little the information relating to this sort of knowledge also ‘evaporated’ and, although your contemporary favorites know that there are certain concentrations in this spinal marrow of theirs, they have not the slightest notion for what function they were designed by Great Nature, and simply name them ‘nerve nodes of the spinal marrow.’”',
+      },
+      {
+        theme: 78,
+        idea: '“Evaporated.”',
+        plain: 'They knew, they used mechanical means on it, and the knowledge evaporated. What remains is a name: nerve nodes.',
+      },
+      {
+        theme: 78,
+        idea: 'And the function they have forgotten.',
+        plain: '“It is these nerve nodes of their spinal marrow that are the sources of denial in relation to the various shades of affirmation in their ‘head brain,’ precisely as the second-order suns are the sources of denial in relation to the various shades of affirmation of the Most Most Holy Protocosmos.”',
+      },
+      {
+        theme: 78,
+        idea: '“Shades of affirmation.”',
+        plain: 'And the parallel is exact: as the suns deny the Protocosmos in shades, the nerve nodes deny the head brain in shades.',
+      },
+      {
+        theme: 79,
+        idea: 'And the third.',
+        plain: '“And just as in the Megalocosmos all the results issuing in the course of the flow of the fundamental process of the sacred Heptaparaparshinokh—on the one hand from the affirmation of the Most Most Holy Protocosmos and on the other from the various shades of denial of the newly created suns—thereafter serve as a ‘reconciling principle’ for everything newly arising and already existing, so in your favorites also there exists a corresponding localization for the concentration of all results issuing from the affirmation of the ‘head brain and from all the shades of denial of the ‘spinal marrow’, and these results thereafter serve as a ‘regulating’ or ‘reconciling principle’ for the functioning of the whole presence of each of them.”',
+      },
+      {
+        theme: 79,
+        idea: 'A reconciling principle, localized.',
+        plain: 'Third force, third localization. The three forces of Triamazikamno have three addresses in a human being.',
+      },
+      {
+        theme: 79,
+        idea: 'And where it used to be.',
+        plain: '“As regards the place of concentration of this localization, which serves the common presence of terrestrial three-brained beings as a ‘regulating’ or ‘reconciling principle, it should be noted that in the beginning, in them as in us, this third concentration existed in your favorites in the form of an independent brain, localized in the region of what is called the ‘breast.’”',
+      },
+      {
+        theme: 79,
+        idea: 'An independent brain in the region of the breast.',
+        plain: 'Not a plexus. A brain. And it was an independent brain in them “as in us.”',
+      },
+      {
+        theme: 80,
+        idea: 'And what happened to it.',
+        plain: '“But after the process of their ordinary being-existence began to change markedly for the worse, Great Nature, due to certain causes flowing from the common-cosmic trogoautoegocratic process, was compelled to change, without destroying its actual functioning, the system of localization of this brain of theirs.”',
+      },
+      {
+        theme: 80,
+        idea: '“Was compelled.”',
+        plain: 'Great Nature had to act, and it acted without destroying the function. It only redistributed the organ.',
+      },
+      {
+        theme: 80,
+        idea: 'And the redistribution.',
+        plain: '“That is to say, Great Nature gradually dispersed this organ, which had been concentrated in one place, into small localizations over their whole common presence, but chiefly in the region of what is called the ‘pit of the stomach.’ They themselves at the present time call the totality of these small localizations in this region the ‘solar plexus,’ or the ‘complex of nodes of the sympathetic nervous system.’”',
+      },
+      {
+        theme: 80,
+        idea: 'The solar plexus is a dispersed brain.',
+        plain: 'One organ, scattered into small localizations over the whole body, chiefly in the pit of the stomach. And the beings have a technical name for the result and no idea what it was.',
+      },
+      {
+        theme: 80,
+        idea: 'And the function that remains.',
+        plain: '“In these nerve nodes scattered over the whole planetary body, all the results obtained from the affirming manifestations of their ‘head brain’ and denying manifestations of their ‘spinal marrow’ accumulate. And these results, once they are fixed in the nerve nodes scattered over the whole of their common presence, serve as the ‘neutralizing principle’ in the further process of affirmation and denial between the head brain and spinal marrow, in the same way as in the Megalocosmos the sum of all the results of the affirming manifestations of the Protocosmos and the various shades of denial of the newly arisen suns serve as the ‘neutralizing force’ in their further process of affirmation and denial.”',
+      },
+      {
+        theme: 80,
+        idea: 'The same law, at the same three points.',
+        plain: 'Protocosmos, second-order suns, and their sum — head brain, spinal marrow, solar plexus. Beelzebub has now made the same argument twice, once cosmically and once anatomically, and the correspondence is exact.',
+      },
+      {
+        theme: 81,
+        idea: 'And the conclusion.',
+        plain: '“And so, like ourselves, the three-brained beings of the planet Earth are not only apparatuses—with the qualities of all three forces of the fundamental common-cosmic Triamazikamno—for transforming cosmic substances required for the Most Great Trogoautoegocrat, but also have the possibility, while absorbing these substances coming from three independent sources, of assimilating, in addition to the substances indispensable for their own existence, certain substances destined for the coating and perfecting of their own higher being-bodies.”',
+      },
+      {
+        theme: 81,
+        idea: 'Three sources, three forces, three foods.',
+        plain: 'And the possibility is still there: “in addition to the substances indispensable for their own existence.”',
+      },
+      {
+        theme: 82,
+        idea: 'And the name.',
+        plain: '“In this way those three-sourced substances entering their common presence for transformation are, for them just as for us, a threefold being-food.”',
+      },
+      {
+        theme: 82,
+        idea: 'A threefold being-food.',
+        plain: 'And the chapter now takes each in turn, which is the most practically useful passage in the book.',
+      },
+      {
+        theme: 83,
+        idea: 'The first.',
+        plain: '“In other words, those substances which, on the path of their returning evolutionary ascent toward the Most Holy Protocosmos from the sacred ‘ashagiprotoëhary’—that is, from the last stopinder of the fundamental sacred Heptaparaparshinokh—are converted with the aid of their own planet into higher corresponding surplanetary formations, enter the three-brained beings for further transformation as their ‘first being-food,’ namely, their ordinary ‘food’ and ‘drink.’”',
+      },
+      {
+        theme: 83,
+        idea: 'The first being-food is ordinary food and drink.',
+        plain: 'And its route: from the ashagiprotoëhary, converted by the being’s own planet, ascending toward the Protocosmos.',
+      },
+      {
+        theme: 84,
+        idea: 'The second.',
+        plain: '“The ‘second-sourced’ substances, arising from the transformations of their own sun and of all the other planets of their solar system, and which penetrate the atmosphere of their planet through the radiations of the latter, enter into them for further evolutionary transformation, again just as with us, as the ‘second being-food,’ which is, as they say, the ‘air’ they breathe, and it is these substances in the air that serve for the coating and maintenance of the existence of their ‘second being-body.’”',
+      },
+      {
+        theme: 84,
+        idea: 'The second being-food is the air.',
+        plain: 'And its source is the sun and all the other planets of the solar system, arriving through the atmosphere. It coats and maintains the kesdjan body.',
+      },
+      {
+        theme: 85,
+        idea: 'And the third.',
+        plain: '“Finally, the substances of the ‘first source’ which, for them as well as for us, are a third kind of being-food serve for the coating and perfecting of the ‘highest being-body’ itself.”',
+      },
+      {
+        theme: 85,
+        idea: 'The third being-food coats the highest being-body.',
+        plain: 'And note that it comes from the “first source” — the same source as the first food. The difference is not the material but the stage.',
+      },
+      {
+        theme: 86,
+        idea: 'And the lament.',
+        plain: '“But alas, it was in relation to these sacred cosmic substances that those sorrowful results occurred and continue to occur among your unfortunate favorites from all the abnormalities established by them in the ordinary process of their being-existence.”',
+      },
+      {
+        theme: 86,
+        idea: '“But alas.”',
+        plain: 'Beelzebub’s one moment of unguarded feeling in the chapter, and it is directed at the third food, which is the only one that matters.',
+      },
+      {
+        theme: 86,
+        idea: 'And the cause assigned.',
+        plain: '“All the abnormalities established by them in the ordinary process of their being-existence.” Not fate, not the kundabuffer alone — abnormalities they established themselves.',
+      },
+      {
+        theme: 87,
+        idea: 'And the present condition.',
+        plain: '“Although these sacred substances of the higher being-food have never ceased to enter into them, they enter, particularly in contemporary beings, only spontaneously, without any participation of their conscious intention, and only in the amount required for the transformations proceeding through them for the purposes of the common-cosmic trogoautoegocratic harmony and for the automatic continuation of their species demanded by Nature.”',
+      },
+      {
+        theme: 87,
+        idea: '“Have never ceased to enter into them.”',
+        plain: 'The supply is uninterrupted. Only the intention is missing, and the amount is now fixed by the needs of the Universe and of the species — not by the being.',
+      },
+      {
+        theme: 87,
+        idea: 'And the amount.',
+        plain: 'Exactly what the trogoautoegocrat needs and exactly what Nature demands for the continuation of the species. Not one particle more, and none for the being’s own higher parts.',
+      },
+      {
+        theme: 88,
+        idea: 'And what was lost.',
+        plain: '“When the abnormal conditions of ordinary being-existence were finally fixed there—with the result that both the instinctive and the intentional striving for self-perfecting disappeared from their essence—they not only ceased to feel the need to absorb these cosmic substances consciously, but even lost the knowledge and understanding of the existence and significance of ‘higher being-foods.’”',
+      },
+      {
+        theme: 88,
+        idea: 'Both kinds of striving gone.',
+        plain: 'Instinctive and intentional. And with them, the knowledge that higher being-foods exist at all.',
+      },
+      {
+        theme: 88,
+        idea: 'And what they do know.',
+        plain: '“At the present time, your favorites only know about the first being-food, and they know about that simply because, in the first place, willy-nilly, they cannot help knowing about it, and, secondly, their use of it has already become a vice for them, and occupies an equal place alongside the other weaknesses that have gradually been crystallized in them as consequences of the properties of the maleficent organ kundabuffer.”',
+      },
+      {
+        theme: 88,
+        idea: '“Willy-nilly, they cannot help knowing about it.”',
+        plain: 'The only food they know about is the one they cannot stop thinking about. And the knowing has become a vice, on a level with the others.',
+      },
+      {
+        theme: 88,
+        idea: 'And the thing nobody has noticed.',
+        plain: '“Up to this time not one of them has even become aware that this ‘first being-food’ is composed almost exclusively of substances necessary for the maintenance of the existence of their coarse planetary body, which is a denying source, and that this ‘first being-food’ can provide almost nothing for the higher parts of their presence.”',
+      },
+      {
+        theme: 88,
+        idea: '“Not one of them.”',
+        plain: 'And the reason it matters: the planetary body is a denying source. Feeding it well feeds the denial.',
+      },
+      {
+        theme: 89,
+        idea: 'And the comfort they take.',
+        plain: '“As for the higher cosmic substances of which a certain quantity must of necessity be transformed through them for the continuation of their species and for the maintenance of the general harmony of the common-cosmic ‘Ansanbaluiazar,’ your contemporary favorites have no need at all to disturb their ‘inner god,’ self-calming, about it since, as I have already said, this transformation proceeds quite spontaneously in them, without the participation of their own conscious intention.”',
+      },
+      {
+        theme: 89,
+        idea: '“No need at all to disturb their ‘inner god,’ self-calming.”',
+        plain: 'And Beelzebub’s irony is precise: the beings call their own complacency an inner god.',
+      },
+      {
+        theme: 90,
+        idea: 'And what was known before.',
+        plain: '“It is interesting to note, however, that in the beginning, that is, soon after the destruction of the organ kundabuffer in the three-brained beings breeding on this planet of yours, they knew about these two higher being-foods and made use of them with conscious intention, and certain beings of the continent of Atlantis, during its final period, even considered the process of the absorption of these higher being-foods as the chief aim of their existence.”',
+      },
+      {
+        theme: 90,
+        idea: 'Atlantis, in its final period.',
+        plain: 'And the claim is extraordinary: they considered the absorption of the higher being-foods “the chief aim of their existence.”',
+      },
+      {
+        theme: 90,
+        idea: 'And the dates.',
+        plain: '“Soon after the destruction of the organ kundabuffer” is the earliest point, and “during its final period” of Atlantis the latest. Beelzebub gives no numbers, and the chapter never does.',
+      },
+      {
+        theme: 91,
+        idea: 'And the names.',
+        plain: '“The beings of the continent of Atlantis then named the second being-food ‘amarloos,’ which meant ‘help for the moon,’ and they named the third being-food the sacred ‘amarkhoodan,’ which signified for them ‘help for God.’”',
+      },
+      {
+        theme: 91,
+        idea: 'Amarloos and amarkhoodan.',
+        plain: '“Help for the moon,” and “help for God.” The names say what each food is for, and both are Atlantean.',
+      },
+      {
+        theme: 91,
+        idea: 'And the spelling.',
+        plain: 'Here the source prints “amarloos”; elsewhere in the book the same word appears as “amarloops.” The meaning is identical.',
+      },
+      {
+        theme: 92,
+        idea: 'And the consequence Beelzebub calls very sorrowful.',
+        plain: '“As regards the absence in the psyche of your contemporary favorites of a conscious need of absorbing these higher sacred cosmic substances, I wish to draw your attention to one very important consequence, very sorrowful for them.”',
+      },
+      {
+        theme: 92,
+        idea: '“Very sorrowful for them.”',
+        plain: 'And the consequence is not punishment. It is a mechanism.',
+      },
+      {
+        theme: 92,
+        idea: 'And the mechanism.',
+        plain: '“The fact is that when they ceased to absorb intentionally the cosmic substances necessary for the arising and existence of the higher being-parts, the very striving for self-perfection disappeared from their common presence, as well as the capacity for what is called ‘intentional contemplation,’ which is the principal factor for the assimilation of those sacred cosmic substances”',
+      },
+      {
+        theme: 92,
+        idea: 'Intentional contemplation, and it is the principal factor.',
+        plain: 'Not a help. The principal factor for the assimilation of the sacred cosmic substances. And it went with the striving.',
+      },
+      {
+        theme: 93,
+        idea: 'And what Nature did about it.',
+        plain: '“So from then on, in order to make sure that the required quantity of these substances would enter them and be assimilated, Nature gradually had to adapt herself and arrange that, in the course of the whole process of their existence, such ‘unexpectednesses’ should occur to each of them as are not at all proper to occur to any three-brained being of our Great Megalocosmos.”',
+      },
+      {
+        theme: 93,
+        idea: 'Unexpectednesses, and they are unique to this planet.',
+        plain: '“Not at all proper to occur to any three-brained being of our Great Megalocosmos.” Earth is the only place where beings are surprised.',
+      },
+      {
+        theme: 93,
+        idea: 'And the purpose.',
+        plain: '“And poor Nature had to adapt herself to this abnormality so that, due to these unexpectednesses, certain intense being-experiencings and active deliberations might proceed in them automatically, independently of them themselves, and so that, due to these active deliberations, the required transformation and assimilation of the necessary sacred particles of the higher being-foods might also proceed in them automatically.”',
+      },
+      {
+        theme: 93,
+        idea: '“Poor Nature had to adapt herself.”',
+        plain: 'And the chain is complete: unexpectedness produces intense being-experiencings, which produce active deliberations, which produce the assimilation — all of it automatically, and none of it intended.',
+      },
+      {
+        theme: 93,
+        idea: 'The most economical sentence in the book about ordinary life.',
+        plain: 'A being is surprised so that its organism can keep working. Everything else it does is a consequence.',
+      },
+      {
+        theme: 94,
+        idea: 'And the scale of the material.',
+        plain: '“Now, my boy, let us go into the actual processes of transformation taking place in the evolutionary and involutionary movements of all these cosmic substances through just such apparatuses for serving the Most Great Common-Cosmic Trogoautoegocrat as your favorites are”',
+      },
+      {
+        theme: 94,
+        idea: 'And the number.',
+        plain: '“In them, as in us, as well as in all large and small cosmoses of our common Megalocosmos, these transformations proceed strictly according to the two fundamental cosmic laws, the sacred Heptaparaparshinokh and the sacred Triamazikamno.”',
+      },
+      {
+        theme: 94,
+        idea: '“Strictly according to the two fundamental cosmic laws.”',
+        plain: 'And then: “Before telling you how the cosmic substances entering into beings as their ‘first being-food’ are transformed in them for the purposes of the common-cosmic trogoautoegocratic process, and also serve, provided the beings have a certain attitude toward this process, for the coating and perfecting of their own higher parts, you should bear in mind, for a clear representation of all this, that in our Megalocosmos—from results issuing from every kind of trogoautoegocratic process—there are many hundreds of independent ‘active elements’ having various specific subjective properties that take part in new formations.”',
+      },
+      {
+        theme: 94,
+        idea: 'Many hundreds of active elements.',
+        plain: 'And the qualifier: “provided the beings have a certain attitude toward this process.” The attitude is the variable.',
+      },
+      {
+        theme: 95,
+        idea: 'And the classification.',
+        plain: '“Wherever they may be, these many hundreds of ‘active elements’ with various properties, issuing from the seven stopinders of the fundamental, common-cosmic sacred Heptaparaparshinokh, are divided and localized—depending upon the stopinder from which they arose—into seven what are called ‘okhtapanatzakhian’ classes according to their ‘affinity of vibrations’”',
+      },
+      {
+        theme: 95,
+        idea: 'Seven classes, divided by affinity of vibrations.',
+        plain: 'And the division depends on which stopinder the element arose from. The taxonomy is a map of the Law of Seven.',
+      },
+      {
+        theme: 95,
+        idea: 'And what determines the properties.',
+        plain: '“These subjective properties, including what is called their ‘proportionate force of vivifyingness,’ are determined first by the form of functioning of the fifth stopinder of the sacred Heptaparaparshinokh that was flowing during their arising, and second, by the conditions in which those active elements were formed, whether as the result of the conscious intention of some independent individual or simply automatically, owing to the second-order cosmic law named the ‘attraction and fusion of similarities.’”',
+      },
+      {
+        theme: 95,
+        idea: 'Two determinants, and the second is the important one.',
+        plain: 'Whether an active element was formed by conscious intention or automatically. The same element, made two ways, is not the same element.',
+      },
+      {
+        theme: 96,
+        idea: 'And the sum.',
+        plain: '“Well then, these many hundreds of definite active elements belonging to the seven okhtapanatzakhian classes, each having seven different subjective properties—among which the properties of ‘vivifyingness’ and ‘decomposition’ are of prime significance—compose in their totality the fundamental, common-cosmic Ansanbaluiazar, through which is actualized the Most Great Cosmic Trogoautoegocrat, that true savior from the law-conformable action of the merciless Heropass.”',
+      },
+      {
+        theme: 96,
+        idea: '“That true savior from the law-conformable action of the merciless Heropass.”',
+        plain: 'The trogoautoegocrat is called a savior, and “law-conformable” is the phrase: what destroys is not a violation of law but the law working correctly.',
+      },
+      {
+        theme: 96,
+        idea: 'And the two prime properties.',
+        plain: 'Vivifyingness and decomposition. Everything in the chapter is one or the other.',
+      },
+      {
+        theme: 97,
+        idea: 'And how concentrations first appear.',
+        plain: '“It is necessary to tell you also that in accordance with this second-order cosmic law, the ‘attraction and fusion of similarities,’ the first appearance of concentrations of every kind formed from the ethernokrilno present everywhere in the Universe proceeds in the following manner: If particles of ethernokrilno, already present in the different spheres of all seven stopinders of the fundamental, common-cosmic Ansanbaluiazar, for some reason or other collide, they combine and give rise to all kinds of ‘crystallizations’ that do not yet have any subjective properties, but if these combined particles of ethernokrilno happen to fall into conditions where a process of ‘harnel-miatznel’ is taking place, they fuse with one another and, according to the nature of their vibrations, are transformed into active elements now having specific properties.”',
+      },
+      {
+        theme: 97,
+        idea: 'Particles that collide have no properties at all.',
+        plain: 'A crystallization without subjective properties is inert. It becomes something only if it falls into a harnel-miatznel.',
+      },
+      {
+        theme: 97,
+        idea: 'And the next step.',
+        plain: '“Thereafter, if these active elements with their own specific subjective properties enter into other processes of ‘harnel-miatznel’ under different conditions, they again fuse with each other according to the same law of affinity of vibrations, and thus acquiring new properties, are transformed into active elements of another okhtapanatzakhian class, and so on and so forth.”',
+      },
+      {
+        theme: 97,
+        idea: '“And so on and so forth.”',
+        plain: 'Elements change class as often as they change conditions. Which is why the same substance can be food, poison, or raw material, depending on where it is.',
+      },
+      {
+        theme: 98,
+        idea: 'And the mouth.',
+        plain: '“When these evolving active elements, in their returning ascent from the last stopinder of the fundamental, common-cosmic sacred Heptaparaparshinokh, enter into the common presence of ‘beings-apparatuses’ as their first being-food, they begin on entering the mouth itself gradually to be changed through the process of the second-order law of ‘harnel-miatznel’—that is, they mix and fuse, according to ‘affinity of vibrations,’ with active elements that have already evolved in the presence of the beings and have acquired vibrations corresponding to the subsequent stopinders of the being-Heptaparaparshinokh”',
+      },
+      {
+        theme: 98,
+        idea: 'The process begins in the mouth.',
+        plain: 'Not in the stomach. Food begins to change the moment it enters, by fusing with what is already in the being.',
+      },
+      {
+        theme: 99,
+        idea: 'And the stomach.',
+        plain: '“And then, when they reach the stomach of the beings they are transformed into specific active elements named ‘being-protoëhary,’ which correspond in their vibrations to the ascending fourth stopinder of the fundamental, sacred common-cosmic Heptaparaparshinokh.”',
+      },
+      {
+        theme: 99,
+        idea: 'Being-protoëhary, and the fourth stopinder.',
+        plain: 'The first named substance, and it corresponds to the ascending fourth stopinder. The organ and the law coincide.',
+      },
+      {
+        theme: 100,
+        idea: 'And the duodenum.',
+        plain: '“From there, this totality of active elements, whose ‘center of gravity of vibrations’ is that of ‘being-protoëhary,’ gradually evolves and, again thanks to the process of harnel-miatznel, acquires corresponding vibrations in what is called the ‘duodenum’ and is completely transformed this time into ‘being-deuteroëhary.’”',
+      },
+      {
+        theme: 100,
+        idea: 'Being-deuteroëhary, in the duodenum.',
+        plain: 'And the phrase “completely transformed” — the first complete transformation in the route.',
+      },
+      {
+        theme: 100,
+        idea: 'And the split.',
+        plain: '“Then, passing through the whole of what is called the ‘intestinal tract,’ one part of these definite substances of being-deuteroëhary is used for the needs of the planetary body itself as well as for the local harnel-miatznel to which all newly entering food is subject, but the other part, also by means of a process of harnel-miatznel of local character, continues its independent evolution and is ultimately transformed into the still higher specific substances called ‘being-tritoëhary.’”',
+      },
+      {
+        theme: 100,
+        idea: 'One part for the body; one part continues.',
+        plain: 'And the part that continues is the part that matters. The other feeds the planetary body, which is the denying source.',
+      },
+      {
+        theme: 101,
+        idea: 'And the liver.',
+        plain: '“This totality of cosmic substances, temporarily crystallized in the common presence of the ‘beings-apparatuses,’ and corresponding in its vibrations to ‘being-tritoëhary,’ has as its principal place of concentration what is called the ‘liver.’”',
+      },
+      {
+        theme: 101,
+        idea: 'And why it stops there.',
+        plain: '“It is just at this place of the ‘being-Ansanbaluiazar’ that the ‘lower mdnelin’ of the sacred Heptaparaparshinokh, called the ‘mechano-coinciding mdnelin,’ is located, and therefore the substances of ‘being-tritoëhary’ cannot evolve further independently, solely by the process of harnel-miatznel.”',
+      },
+      {
+        theme: 101,
+        idea: 'The lower mdnelin is in the liver.',
+        plain: 'The cosmology of the first half of the chapter and the anatomy of this half are the same law. The gate that was lengthened is in the liver.',
+      },
+      {
+        theme: 101,
+        idea: 'And the reason.',
+        plain: '“Indeed, because of the change in the general functioning of the primordial, common-cosmic sacred Law of Heptaparaparshinokh, this totality of substances named ‘being-tritoëhary’ can evolve further only with the help of forces coming from outside.”',
+      },
+      {
+        theme: 101,
+        idea: '“Only with the help of forces coming from outside.”',
+        plain: 'This is Autoegocrat turned into Trogoautoegocrat, inside one organ. And it is the reason the second food exists.',
+      },
+      {
+        theme: 102,
+        idea: 'And what happens without the help.',
+        plain: '“So if these substances of ‘being-tritoëhary’ do not receive any help from outside for their further evolution in the common presence of beings, then both this totality of substances and all those center-of-gravity substances of the being-Ansanbaluiazar crystallized up to this stage must always involve back again into those specific cosmic crystallizations from which they began their evolution.”',
+      },
+      {
+        theme: 102,
+        idea: 'To “involve back.”',
+        plain: 'Everything crystallized up to that stage goes back to where it started. Not lost — reverted.',
+      },
+      {
+        theme: 103,
+        idea: 'And the provision.',
+        plain: '“To provide this help from outside, Great Nature most wisely adapted the inner organization of beings in such a manner that the substances which had to enter into their common presence for the coating and feeding of their ‘second being-body,’ or ‘kesdjan body,’ that is, the totality of cosmic substances your favorites call ‘air,’ could at the same time serve as the outer help required for the evolution of the substances of the ‘first being-food.’”',
+      },
+      {
+        theme: 103,
+        idea: 'One substance, two jobs.',
+        plain: 'Air coats the kesdjan body and simultaneously unlocks the first food at the liver. “Most wisely adapted” is Beelzebub’s only comment.',
+      },
+      {
+        theme: 104,
+        idea: 'And the route of the air.',
+        plain: '“The active elements that compose this ‘second being-food,’ or ‘air,’ enter the presence of beings through the nose and, gradually evolving with the cooperation of various processes of harnel-miatznel of local character, are transformed in what are called the ‘lungs’ into ‘protoëhary,’ but this time into ‘astralnomian-protoëhary.’”',
+      },
+      {
+        theme: 104,
+        idea: 'Through the nose, transformed in the lungs.',
+        plain: 'And the product is named: astralnomian-protoëhary. “Astralnomian” marks it as coming from the second source rather than the first.',
+      },
+      {
+        theme: 105,
+        idea: 'And the help.',
+        plain: '“And then the substances of this ‘astralnomian-protoëhary,’ entering into the presence of beings for their own evolution and still having in themselves, according to the Sacred Heptaparaparshinokh, all the possibilities of evolving from their centers of gravity by the process of harnel-miatznel alone, mix with the totality of substances of the first being-food which have already evolved up to the third stopinder of the sacred being-Heptaparaparshinokh, and further evolve together, and thus help these substances of the first being-food to pass through the lower ‘mechano-coinciding mdnel-in’ and to be transmuted into other definite substances, named ‘being-tetartoëhary,’ while the ‘astralnomian-protoëhary’ itself is transmuted into the substances named ‘astralnomian-deuteroëhary.’”',
+      },
+      {
+        theme: 105,
+        idea: 'The air could have evolved alone. It does not.',
+        plain: 'It has “all the possibilities of evolving … by the process of harnel-miatznel alone,” and it chooses — by arrangement — to mix instead. That is what “help” means here.',
+      },
+      {
+        theme: 105,
+        idea: 'And both are transformed.',
+        plain: 'The first food becomes being-tetartoëhary; the air becomes astralnomian-deuteroëhary. Neither is wasted, and neither advances alone.',
+      },
+      {
+        theme: 106,
+        idea: 'And the illustration Beelzebub promises.',
+        plain: '“So, my boy, at this point I can give you one more illustration of the difference between Autoegocrat and Trogoautoegocrat, that is, of the difference between the former ‘autoegocratic’ system of maintaining the existence of the Sun Absolute and the ‘trogoautoegocratic’ system established at the creation of the Megalocosmos.”',
+      },
+      {
+        theme: 106,
+        idea: 'And the before.',
+        plain: '“If the transformation of substances through ‘beings-apparatuses’ were to proceed according to the law of the sacred Heptaparaparshinokh as it was before certain of its stopinders were modified, that is, as it functioned before the creation of our now existing Megalocosmos, the cosmic substances composing the ‘first being-food,’ on entering such an ‘apparatus-cosmos’ for the local process of evolution, would continue their ascent up to their complete transformation into specific, ‘higher active elements’ without any hindrance or any need of help coming from outside, by the process of harnel-miatznel alone”',
+      },
+      {
+        theme: 106,
+        idea: '“Without any hindrance or any need of help coming from outside.”',
+        plain: 'The whole ascent, unaided. And: “But now, since the independent functioning of this primordial sacred law has been changed into a dependent one, the evolution and involution of substances through its changed stopinders must always be dependent upon externally caused manifestations coming from outside.”',
+      },
+      {
+        theme: 106,
+        idea: 'And the present condition.',
+        plain: '“In this case, the outer help for the complete transformation through beings of these cosmic crystallizations into ‘higher crystallizations’ is the ‘second being-food,’ which has an entirely different origin and must actualize entirely different cosmic results.”',
+      },
+      {
+        theme: 106,
+        idea: 'The help has an entirely different origin.',
+        plain: 'Air, from the sun and the other planets, doing work it was never designed for. And “must actualize entirely different cosmic results.”',
+      },
+      {
+        theme: 107,
+        idea: 'And the hemispheres.',
+        plain: '“Now we shall continue to investigate just how, according to the sacred Heptaparaparshinokh, the transformation of the substances of their first being-food proceeds in the presence of ‘beings-apparatuses.’ As I have already said, the ordinary first being-food is thus gradually transformed into specific substances called ‘being-tetartoëhary,’ which in beings, as of course also in your favorites, have as the central place of their concentration the two ‘hemispheres of their head brain.’”',
+      },
+      {
+        theme: 107,
+        idea: 'Being-tetartoëhary, in the two hemispheres.',
+        plain: 'And the division: “One part of this ‘being-tetartoëhary,’ localized in both hemispheres of their head brain, is utilized unchanged for the planetary body of the being, but the other part, having in itself all the possibilities for independent evolution without help coming from outside, continues to evolve, and mixing again through the process of harnel-miatznel with previously formed higher substances already present in the beings, it is gradually transformed into still higher specific ‘active elements’ called ‘being-pentoëhary.’”',
+      },
+      {
+        theme: 107,
+        idea: 'One part used unchanged; one part continues.',
+        plain: 'And this second part again has, in the source’s words, “all the possibilities for independent evolution without help coming from outside.” The pattern repeats at every stage: half goes to the body, half goes up.',
+      },
+      {
+        theme: 108,
+        idea: 'And the cerebellum.',
+        plain: '“These substances have as the central place of their concentration in beings what is called the ‘sianoorinam,’ which is also located in the head, your favorites call this part of their planetary body the ‘cerebellum.’”',
+      },
+      {
+        theme: 108,
+        idea: 'Sianoorinam, which the favorites call the cerebellum.',
+        plain: 'And Beelzebub’s parenthetical — “your favorites call this part of their planetary body the ‘cerebellum’” — reminds us that even here he is describing a planetary body, not a person.',
+      },
+      {
+        theme: 108,
+        idea: 'And the warning.',
+        plain: '“In accordance with the fifth deflection of the sacred Heptaparaparshinokh, it is these very substances that are free to produce, in the manifestations of the common presence of three-brained beings, results not similar but always opposite to each other.”',
+      },
+      {
+        theme: 108,
+        idea: '“Results not similar but always opposite to each other.”',
+        plain: 'The fifth stopinder — the asymmetric one — and its substances can produce anything. The same substance, in the same place, can yield its opposite.',
+      },
+      {
+        theme: 108,
+        idea: 'And the caution.',
+        plain: '“That is why, with respect to these being-substances, the beings must always be very, very much on their guard in order to avoid undesirable consequences for their entire whole.”',
+      },
+      {
+        theme: 108,
+        idea: '“Very, very much on their guard.”',
+        plain: 'Beelzebub’s only repetition of an adverb in the chapter, and it is about the cerebellum. The asymmetry is dangerous, not merely unfortunate.',
+      },
+      {
+        theme: 109,
+        idea: 'And the final stage.',
+        plain: '“From the ‘cerebellum,’ one part of these specific substances is also utilized for the needs of the planetary body, but the other part, passing in a ‘particular way’ through the nerve nodes of the spine and breast, is concentrated, in the beings of the male sex, in the ‘testicles’ and, in the beings of the female sex, in the ‘ovaries,’ which are the places of concentration in the common presence of beings of ‘being-exioëhary,’ which is for them their most sacred possession”',
+      },
+      {
+        theme: 109,
+        idea: '“Which is for them their most sacred possession.”',
+        plain: 'And Beelzebub says it without irony, which is why the next cards land so hard.',
+      },
+      {
+        theme: 109,
+        idea: 'And the name of the way.',
+        plain: '“Incidentally, bear in mind that the ‘particular way’ I mentioned is called ‘trnlva.’”',
+      },
+      {
+        theme: 109,
+        idea: 'Trnlva.',
+        plain: 'The route through the nerve nodes of the spine and breast. One word, and the whole passage depends on having heard it.',
+      },
+      {
+        theme: 110,
+        idea: 'And the product.',
+        plain: '“And it is only after this that the cosmic substances that enter ‘beings-apparatuses’’ for the purpose of evolution, that is, for the possibility of passing the ‘lower mdnel-in’ of the fundamental common-cosmic exchange of substances, are transformed into that definite totality of cosmic substances whose production is the automatic justification of the sense and aim of the existence of all beings in general, and in particular of the contemporary three-brained beings breeding on the planet Earth.”',
+      },
+      {
+        theme: 110,
+        idea: '“The automatic justification of the sense and aim of the existence of all beings.”',
+        plain: 'The production of this substance is the automatic justification. Automatic. And it applies to every being in general and to contemporary Earth beings in particular.',
+      },
+      {
+        theme: 110,
+        idea: 'And the name.',
+        plain: '“And everywhere in the Universe this totality of cosmic substances is called ‘exioëhary.’”',
+      },
+      {
+        theme: 110,
+        idea: 'Exioëhary, everywhere in the Universe.',
+        plain: 'One name, one substance, every planet. And on Earth the beings have a different word for part of it.',
+      },
+      {
+        theme: 111,
+        idea: 'And the last stopinder.',
+        plain: '“So, my boy, this totality of cosmic substances named ‘exioëhary,’ resulting from the evolution of the first being-food in these beings-apparatuses, corresponds in its vibrations to the last stopinder of the being-Heptaparaparshinokh and, according to the particularity of this stopinder, it enters the ‘higher intentionally actualizing mdnel-in’ of the law of Heptaparaparshinokh”',
+      },
+      {
+        theme: 111,
+        idea: 'It enters the higher intentionally actualizing mdnelin.',
+        plain: 'The gate that was shortened. “Intentionally actualized” is in the name of the organ, and the beings do not intend.',
+      },
+      {
+        theme: 111,
+        idea: 'And what it requires.',
+        plain: '“And in order to complete its transformation into new higher substances and acquire vibrations corresponding to the next higher degree of vivifyingness, that is, corresponding to the fifth stopinder of the fundamental process of the sacred Heptaparaparshinokh, it indispensably requires just that outside help which can be obtained in the presence of three-brained beings only through those factors mentioned by me more than once, and which are manifested in ‘being-partkdolgduty’, in other words, those factors which our Common Father Creator Endlessness consented to designate as the means by which certain tetartocosmoses—as a final result of their service to the purposes of the common-cosmic Iraniranumange—could become helpers in the administration of the enlarging world”',
+      },
+      {
+        theme: 111,
+        idea: '“Indispensably requires.”',
+        plain: 'And the help is obtainable “only through” the factors manifested in being-duty. There is no second route.',
+      },
+      {
+        theme: 112,
+        idea: 'And the names at last.',
+        plain: '“And as for these factors, which are the sole possible means for the assimilation of the cosmic substances required for the coating and perfecting of the higher being-bodies, today we call them ‘conscious labor’ and ‘intentional suffering.’”',
+      },
+      {
+        theme: 112,
+        idea: '“The sole possible means.”',
+        plain: 'Not the best means. Not one of several. The sole possible means, and the chapter has now derived them from anatomy rather than recommending them.',
+      },
+      {
+        theme: 112,
+        idea: 'And the history of the designation.',
+        plain: 'The Creator “consented to designate” them as the means by which certain tetartocosmoses could become helpers in the administration of the enlarging world. The two factors were a reward for service, and they are also the price of everything.',
+      },
+      {
+        theme: 113,
+        idea: 'And the terrestrial name.',
+        plain: '“Here it might be worth while to note and even to emphasize that of all the definite cosmic substances that are formed and are always to be found in the common presence of your favorites, they know well only this ‘being-exioëhary,’ which they call ‘sperm,’ and even masterfully perform with it various kinds of their ‘manipulations.’”',
+      },
+      {
+        theme: 113,
+        idea: '“Masterfully perform with it various kinds of their manipulations.”',
+        plain: 'And “it might be worth while to note and even to emphasize” — Beelzebub is being careful to be polite here, and the next card is not polite at all.',
+      },
+      {
+        theme: 113,
+        idea: 'And the asymmetry.',
+        plain: '“And by this name ‘sperm’ they give importance to the totality of definite substances formed only in the presence of beings of the male sex, scorning and leaving nameless a similar totality of the ‘end results’ of the substances arising in beings of the female sex.”',
+      },
+      {
+        theme: 113,
+        idea: '“Scorning and leaving nameless.”',
+        plain: 'One half named and elevated; the other half named as nothing at all. And the substances are “similar.” Beelzebub’s charge is not about physiology; it is about what a being does with a name.',
+      },
+      {
+        theme: 114,
+        idea: 'And the consequence of ceasing to work.',
+        plain: '“Well then, ever since your favorites ceased to actualize being-partkdolgduty in their presence, this totality of substances, which inevitably arises in the presence of all beings as the final result of the transformation of their first being-food, no longer receiving, in accordance with the sacred Heptaparaparshinokh, the outside help required for completing its evolution into other higher definite active elements, began to involve back toward those crystallizations from which its evolution began”',
+      },
+      {
+        theme: 114,
+        idea: '“Ever since your favorites ceased to actualize being-partkdolgduty.”',
+        plain: 'A datable cause. Not a fall, not a curse — a cessation of work, and a measurable consequence.',
+      },
+      {
+        theme: 114,
+        idea: 'And the two results.',
+        plain: '“From then on, such involutionary processes in the common presence of your favorites became factors engendering in them data for the arising of their innumerable ‘illnesses,’ thus, on the one hand, breaking down their previously established essence-individuality and, on the other hand, shortening the general duration of their existence.”',
+      },
+      {
+        theme: 114,
+        idea: 'Illnesses, broken essence-individuality, shortened existence.',
+        plain: 'Three consequences of one involution, and none of them is punishment. They are what reversion looks like in a body that was built to ascend.',
+      },
+      {
+        theme: 115,
+        idea: 'And the present use.',
+        plain: '“Your favorites, the beings of the planet Earth, particularly those of the present time, no longer use these substances of ‘being-exioëhary’ at all consciously, either for self-perfecting or for the reproduction of a new being similar to themselves.”',
+      },
+      {
+        theme: 115,
+        idea: 'Neither for self-perfecting nor for reproduction.',
+        plain: 'Both uses have gone, and “particularly those of the present time” locates the loss historically rather than essentializing it.',
+      },
+      {
+        theme: 115,
+        idea: 'And what the substances do instead.',
+        plain: '“And so these sacred cosmic substances formed in them either serve only for the purposes of the Most Great Cosmic Trogoautoegocrat, without any participation of their own being-consciousness and individual desire, or for the involuntary conception of a new being like themselves who is for them without their cognized wish a distressing result of the fusion of those sacred substances of the two opposite sexes, representing two opposite forces of the sacred Triamazikamno—a fusion taking place during the satisfaction of that function of theirs which, thanks to the ‘inheritance’ from the ancient Romans, has become the chief vice of contemporary three-brained beings.”',
+      },
+      {
+        theme: 115,
+        idea: '“Thanks to the ‘inheritance’ from the ancient Romans.”',
+        plain: 'And the quotation marks are Beelzebub’s. He is reporting a terrestrial claim, not endorsing it, and he calls it “the chief vice” without softening it.',
+      },
+      {
+        theme: 115,
+        idea: 'And the two sexes as two forces.',
+        plain: '“Representing two opposite forces of the sacred Triamazikamno.” The first place in the chapter where the three forces are mapped onto male and female, and it is a mapping, not a hierarchy.',
+      },
+      {
+        theme: 116,
+        idea: 'And the destruction it causes.',
+        plain: '“I must remark, my boy, with sadness, that this depraved tendency, already firmly fixed in their common presence is, particularly for your contemporary favorites, a means of automatically destroying to their very root even those impulses that on rare occasions give rise to manifestations worthy of three-brained beings, and evoke in them what is called the ‘thirst for Being.’”',
+      },
+      {
+        theme: 116,
+        idea: '“With sadness.”',
+        plain: 'Beelzebub’s second unguarded moment, and it is about the thirst for Being — the impulse that could restore everything.',
+      },
+      {
+        theme: 116,
+        idea: '“On rare occasions.”',
+        plain: 'The worthy manifestations are rare, and the vice destroys them at the root automatically. Not by choice — automatically.',
+      },
+      {
+        theme: 117,
+        idea: 'And the reversal.',
+        plain: '“I repeat, my boy, not only have these favorites of yours, particularly the contemporary ones, ceased to make conscious use of these sacred substances, inevitably formed in them, for the coating and perfecting of their ‘higher parts’ and for the fulfillment of that being-duty foreseen by Nature which consists in the continuation of their species, but when this latter does accidentally occur, they regard it as a great misfortune for themselves, because its consequences must for a certain time hinder the free gratification of the many and various vices fixed in their essence”',
+      },
+      {
+        theme: 117,
+        idea: 'They regard the sacred act as a misfortune.',
+        plain: 'And the reason is given plainly: it hinders the free gratification of their vices.',
+      },
+      {
+        theme: 117,
+        idea: 'And the effort.',
+        plain: '“And so in consequence of this, particularly at the present time, they strive with their whole presence and by every means to prevent the actualization of this involuntary and accidental, yet sacred, manifestation foreseen by Great Nature.”',
+      },
+      {
+        theme: 117,
+        idea: '“Involuntary and accidental, yet sacred.”',
+        plain: 'And “by every means.” Beelzebub’s description of a civilization is that it works exhaustively to prevent the one thing that could save it.',
+      },
+      {
+        theme: 118,
+        idea: 'And the specialists.',
+        plain: '“In the last few centuries there, a great many of them, in whom data for all kinds of ‘hasnamussian properties’ were more strongly crystallized than in others, even became specialists in aiding the destruction of these unintentionally actualized sacred being-fulfillments, and these specialists are called ‘makers of angels.’”',
+      },
+      {
+        theme: 118,
+        idea: '“Makers of angels.”',
+        plain: 'And the definition is the opposite of what the phrase suggests: specialists in aiding the destruction of the sacred being-fulfilments. They are called that by admiration, and Beelzebub reports the admiration without sharing it.',
+      },
+      {
+        theme: 118,
+        idea: 'And “hasnamussian properties.”',
+        plain: 'The trait that produces them. And the date: “in the last few centuries.”',
+      },
+      {
+        theme: 119,
+        idea: 'And the universal estimate.',
+        plain: '“Yet this ‘being-act,’ which your favorites have turned into their chief vice, is considered everywhere in our Great Universe, by beings of all natures, as the most sacred of all divine sacraments.”',
+      },
+      {
+        theme: 119,
+        idea: '“The most sacred of all divine sacraments.”',
+        plain: 'By beings of all natures, everywhere. And on Earth it is the chief vice. Beelzebub sets the two estimates side by side and says nothing more.',
+      },
+      {
+        theme: 119,
+        idea: 'And the animals.',
+        plain: '“Even many two-brained and one-brained beings of the planet Earth, such as the beings called ‘hyenas,’ ‘cats,’ ‘wolves,’ ‘lions,’ ‘tigers,’ ‘wild dogs,’ ‘baigooshis,’ ‘frogs,’ and many others, who in their ‘law-conformable presences’ have no data at all for ‘comparative logic,’ still continue, of course only instinctively, to sense this act as sacred, and fulfill it only during those periods ordained by Great Nature for this holy sacrament, that is, chiefly during the period which is the beginning of a new cycle of that cosmic concentration on which they arise and exist—the period called, by three-brained beings everywhere, the ‘dianosks of the holy sacrament of the great Serooazar,’ known on the planet which interests you as ‘spring days.’”',
+      },
+      {
+        theme: 119,
+        idea: 'Frogs sense it as sacred.',
+        plain: 'Beelzebub’s list is exactly as absurd as it reads, and the argument is exact: beings with no data for comparative logic still sense the act as sacred, and still keep to the ordained periods.',
+      },
+      {
+        theme: 119,
+        idea: 'And the human name for it.',
+        plain: '“Spring days.” And the universal name: “the dianosks of the holy sacrament of the great Serooazar.”',
+      },
+      {
+        theme: 120,
+        idea: 'And Beelzebub asks.',
+        plain: '“‘Perhaps, my boy, you do not yet know anything about the ‘holy sacrament of the great Serooazar’?’ Beelzebub asked his grandson.”',
+      },
+      {
+        theme: 120,
+        idea: 'And Hassein answers.',
+        plain: '“To this question of Beelzebub, Hassein replied ‘No, dear Grandfather, I do not yet know the details of this, I only know that these dianosks are regarded among us on the planet Karatas as great, holy days and are called ‘helping-God dianosks’ And I also know that almost as soon as these great holy days are past, all our beings, ‘actavas’ as well as ‘passavas,’ begin to prepare themselves for the next ones, and that one ‘loonias’ before the beginning of this sacred mystery both old and young cease to introduce the ‘first being-food’ into themselves and, through various sacred ceremonies, mentally give thanks to our Common Creator for their existence.’”',
+      },
+      {
+        theme: 120,
+        idea: '“Helping-God dianosks.”',
+        plain: 'And Hassein’s detail is the most human thing in the chapter: a month before, old and young stop eating the first being-food and give thanks.',
+      },
+      {
+        theme: 120,
+        idea: 'A real observance, described from inside.',
+        plain: 'Beelzebub never says whether the Martian practice is correct. He reports it, and the report is warm.',
+      },
+      {
+        theme: 121,
+        idea: 'And the last two days.',
+        plain: '“I also know that the last two of these solemn dianosks are known among us as the ‘dianosks for glorifying the progenitor of each family’”',
+      },
+      {
+        theme: 121,
+        idea: 'And Hassein’s own wish.',
+        plain: '“And that is why, dear Grandfather, every year during these dianosks we all remembered and spoke only of you, and each one of us strove with his whole being to manifest the sincere wish that your destiny may constantly create for you conditions of being-existence that will help you quickly and without hindrance to bring your Reason up to the required sacred gradation, and that thereby you may the sooner finish your present ‘ordinary being-existence,’ personally burdensome for you. With these last, solemnly pronounced words, Hassein fell silent.”',
+      },
+      {
+        theme: 121,
+        idea: 'A grandson praying for his grandfather’s work to end.',
+        plain: 'And Beelzebub’s reply is the gentlest he gives in the chapter: “Very well, my boy,” said Beelzebub “We will talk about the ‘holy sacrament of Serooazar’ when we return to our dear Karatas.”',
+      },
+      {
+        theme: 121,
+        idea: 'And the promise.',
+        plain: '“There I will explain to you in detail where and how the holy sacrament of Serooazar for the continuation of the species is fulfilled with the substances of ‘being-exioëhary,’ and on what occasions and in what way the fusion and subsequent results of the two kinds of ‘being-exioëhary’ are obtained”',
+      },
+      {
+        theme: 121,
+        idea: 'And the two kinds.',
+        plain: '“one kind is transformed as affirming principle through ‘beings-apparatuses’’ known on our planet Karatas as ‘actavas’ and on your planet Earth as beings of the ‘male sex’, and the other kind is transformed as denying principle through ‘beings-apparatuses’’ known on the planet Karatas as ‘passavas’ and on the planet Earth as beings of the ‘female sex.’”',
+      },
+      {
+        theme: 121,
+        idea: 'Affirming and denying, and neither is superior.',
+        plain: 'The two kinds are the two forces. And Beelzebub defers the whole subject to a future chapter, which is how he handles everything he has not yet earned.',
+      },
+      {
+        theme: 122,
+        idea: 'And the turn back to Purgatory.',
+        plain: '“Now let us talk about the perfected ‘highest being-bodies,’ or ‘souls,’ who came to this Holy Planet Purgatory, to which all my explanations have referred.”',
+      },
+      {
+        theme: 122,
+        idea: '“To which all my explanations have referred.”',
+        plain: 'A great deal of cosmology and anatomy, and Beelzebub announces the return in one sentence.',
+      },
+      {
+        theme: 122,
+        idea: 'And the original arrangement.',
+        plain: '“At the beginning, when all the higher being-parts arose and were perfected in beings up to the required sacred gradation of Objective Reason— that is to say, when in accordance with the ‘lower mdnel-in’ of the sacred Heptaparaparshinokh, thanks to the second being-food the ‘kesdjan body’ was formed in beings, and in accordance with the ‘higher mdnel-in’ of the same sacred law, thanks to the third being-food the third and highest ‘being-body’ was coated and perfected—then these completely perfected highest being-parts, after their separation from the lower being-parts, were deemed worthy to be immediately united with the Most Most Holy Prime Source and began to fulfill the purpose divinely foreordained for them.”',
+      },
+      {
+        theme: 122,
+        idea: 'The lower mdnel-in makes the kesdjan body; the higher makes the third.',
+        plain: 'And the two gates from the first half of the chapter, now applied to a single being. Everything Beelzebub said about the liver and the cerebellum converges here.',
+      },
+      {
+        theme: 123,
+        idea: 'And how long it lasted.',
+        plain: '“And thus it continued right up to the time of that terrifying cosmic event which, as I have already told you, is now called the ‘chootboglitanical period’”',
+      },
+      {
+        theme: 123,
+        idea: 'And the condition before.',
+        plain: '“Before that common-cosmic misfortune, all the ‘highest being-bodies’ that arose and were perfected in certain tetartocosmoses and in their first descendants were immediately united with the Most Most Holy Protocosmos itself, because their common presences were still actualizing the results fully corresponding to it.”',
+      },
+      {
+        theme: 123,
+        idea: '“Still actualizing the results fully corresponding to it.”',
+        plain: 'It was what they were made of, not what they had earned. The beings went home because what they were made of still matched what home was made of.',
+      },
+      {
+        theme: 123,
+        idea: 'And the purity.',
+        plain: '“Before this terrifying cosmic event, the sacred Theomertmalogos that issued from the Most Most Holy Sun Absolute was still in a pure state, without any admixture of extraneously caused arisings having their own subjective properties, and when this sacred Theomertmalogos entered the spheres of those planets on which the sacred crystallizations arose, whose transformations through ‘beings-apparatuses’’ served for the coating and perfecting of higher being-bodies, these latter acquired presences exactly corresponding to the required conditions of existence in the sphere of the Most Most Holy Sun Absolute.”',
+      },
+      {
+        theme: 123,
+        idea: '“Still in a pure state.”',
+        plain: 'And the consequence: the coatings corresponded exactly. Nothing was wrong with the beings. Something was wrong with the supply.',
+      },
+      {
+        theme: 124,
+        idea: 'And the change.',
+        plain: '“But after that common-cosmic misfortune, on account of which the sacred Theomertmalogos began to issue from the Most Most Holy Sun Absolute with the admixture of subjective properties coming from extraneously caused arisings, from that time on, the sacred ‘highest being-bodies’ no longer had the possibility of corresponding to the required conditions of existence in the sphere of the Most Most Holy Prime Source.”',
+      },
+      {
+        theme: 124,
+        idea: 'The supply was contaminated, not the beings.',
+        plain: 'And the beings are described throughout as “unfortunate.” Beelzebub never once says they did anything wrong.',
+      },
+      {
+        theme: 125,
+        idea: 'And the cause, which Beelzebub calls unforeseen.',
+        plain: '“This admixture of extraneously caused arisings took place in the sacred Theomertmalogos owing to the following and, I must add, unforeseen causes: When each perfected ‘highest being-body’ becomes an independent Individual and acquires its own law of the sacred Triamazikamno, it begins to emanate similarly to the Most Most Holy Sun Absolute, but in miniature”',
+      },
+      {
+        theme: 125,
+        idea: 'A perfected being emanates, in miniature.',
+        plain: 'Each independent Individual becomes a small sun. And that is not a defect — it is what “independent Individual” means.',
+      },
+      {
+        theme: 125,
+        idea: 'And the contact.',
+        plain: '“And when a great many of these perfected independent Sacred Individuals had been assembled on the Most Most Holy Sun Absolute, then between the emanations of these Sacred Individuals and the atmosphere of the Most Most Holy Sun Absolute there was established what is called a ‘geneotriamazikamnian contact,’ which brought on this terrible misfortune for the ‘perfected highest being-parts’ of which I have just told you.”',
+      },
+      {
+        theme: 125,
+        idea: 'The geneotriamazikamnian contact.',
+        plain: 'It was their success that created the disaster. The more perfected beings there were, the stronger the contact, and the contact is what corrupted the supply.',
+      },
+      {
+        theme: 125,
+        idea: 'And the harmonization.',
+        plain: '“To be sure, the action of the results of this ‘geneotriamazikamnian contact’ soon became harmonized with the already existing action of our Most Most Holy Sun Absolute, and, from then on, the emanations of the sacred Theomertmalogos had to be changed, and the first consequences of this disastrous contact brought about a change in the harmonious movement of many solar systems and produced a disharmony in the inner functioning of certain of their planets.”',
+      },
+      {
+        theme: 125,
+        idea: 'The emanations had to be changed.',
+        plain: 'The change was permanent. And the first consequences disturbed many solar systems. The damage was systemic before it was local.',
+      },
+      {
+        theme: 126,
+        idea: 'And the planet that broke away.',
+        plain: '“It was just then that there broke away from the solar system Khlartoomano that famous planet with quite exceptional particularities, which exists alone in space, at the present time this planet is called ‘Remorse of Conscience.’”',
+      },
+      {
+        theme: 126,
+        idea: 'Khlartoomano, and a planet that exists alone.',
+        plain: 'And the name is given as a present-day name, “at the present time this planet is called.” The being who named it is not identified.',
+      },
+      {
+        theme: 126,
+        idea: 'And the mechanism of the admixture.',
+        plain: '“This ‘geneotriamazikamnian contact’ consisted in this in the atmosphere of the Most Most Holy Sun Absolute unusual vibrations of diverse origin began, as I have already said, to emanate from these highest being-bodies and, uniting with the emanations of the Most Most Holy Sun Absolute, penetrated with them everywhere in the Megalocosmos and reached certain planets on which highest being-bodies were continuing to arise in beings”',
+      },
+      {
+        theme: 126,
+        idea: 'The vibrations travelled everywhere.',
+        plain: 'They penetrated “with them everywhere in the Megalocosmos” and reached planets where beings were still being coated. So the contamination is spread by the supply chain itself.',
+      },
+      {
+        theme: 126,
+        idea: 'And the result.',
+        plain: '“And these unusual vibrations began to be transformed and crystallized with the sacred Theomertmalogos, thus participating in the coating of the ‘highest parts’ of these beings”',
+      },
+      {
+        theme: 126,
+        idea: 'Crystallized into the coating itself.',
+        plain: 'Not added to the being, but made part of the highest part itself. Which is why it cannot be removed by anything the being does.',
+      },
+      {
+        theme: 127,
+        idea: 'And the term.',
+        plain: '“And from that time on, these sacred arisings contained special properties in their presences, due to the fact that certain manifestations of the other parts of the being in whom these sacred arisings were being coated began to enter and be assimilated in the composition of these higher parts, producing very unusual results which came to be called, and are called even now, ‘sins of the body of the soul.’”',
+      },
+      {
+        theme: 127,
+        idea: '“Sins of the body of the soul.”',
+        plain: 'And the definition is mechanical: manifestations of the other parts of the being entering and being assimilated in the composition of the higher parts.',
+      },
+      {
+        theme: 127,
+        idea: 'Not committed. Assimilated.',
+        plain: 'The word is “assimilated,” the same word used for food. The sins are nourishment that should not have been there.',
+      },
+      {
+        theme: 127,
+        idea: 'And the consequence.',
+        plain: '“It was just on account of those unusual results that these cosmic formations, even if perfected to the required gradation of Objective Reason, ceased to correspond in their common presences to the conditions of existence in the sphere of the Most Most Holy Protocosmos, and from then on lost the possibility of being deemed worthy to unite themselves with it.”',
+      },
+      {
+        theme: 127,
+        idea: '“Even if perfected to the required gradation.”',
+        plain: 'Perfection does not help. What is needed is that the being’s substance still answer to the sphere, and that answer is gone. That is the entire tragedy of Purgatory, stated in one sentence.',
+      },
+      {
+        theme: 128,
+        idea: 'And the Creator’s response.',
+        plain: '“Well then, as soon as the facts became known about the helpless position of these highest being-bodies who had become ‘independent cosmic Sacred Individuals,’ perfected in Reason, but whose presences no longer corresponded to the Most Most Holy Sun Absolute, our All-Loving Creator, in His infinite justice and mercy, at once took all the corresponding measures demanded by this unforeseen and sorrowful phenomenon.”',
+      },
+      {
+        theme: 128,
+        idea: '“At once.”',
+        plain: 'And the measures are “demanded by” the phenomenon. The Creator responds; He does not intervene arbitrarily.',
+      },
+      {
+        theme: 128,
+        idea: 'And the desperate situation, stated exactly.',
+        plain: '“This grievous phenomenon indeed placed these Sacred Individuals in a desperate situation because they had no possibility, on account of those ‘sins’ in their presences, of uniting with the Bosom of the Prime Source of the Great Whole, yet at the same time, having attained that gradation of the sacred Scale of Reason which subjects them to the second-order cosmic law named ‘tetetzender,’ they had lost the possibility of free existence on the surface of ordinary planets.”',
+      },
+      {
+        theme: 128,
+        idea: 'Tetetzender, and what it does.',
+        plain: 'That gradation subjects them to a law which removes the possibility of free existence on ordinary planets. The advancement is what traps them.',
+      },
+      {
+        theme: 128,
+        idea: 'Two doors closed.',
+        plain: 'Up is closed by the sins; down is closed by the gradation. And that is the definition of Purgatory.',
+      },
+      {
+        theme: 129,
+        idea: 'And the decree.',
+        plain: '“Among the various divine measures undertaken was the issuance of His decree to choose the very best planet in the whole of our Great Megalocosmos, to adapt its surface in a special manner, and to reserve it for the further free existence of these highest being-bodies that were perfected in Reason, so that they might have all the possibilities of purifying themselves from the undesirable elements in their presences.”',
+      },
+      {
+        theme: 129,
+        idea: 'The very best planet, reserved for free existence.',
+        plain: 'And the purpose is purification, not punishment. “All the possibilities of purifying themselves.”',
+      },
+      {
+        theme: 129,
+        idea: 'And the naming.',
+        plain: '“It was then that for the first time this holy planet received the name of ‘Purgatory,’ and its chief organization and government were undertaken at his own wish by our All-Quarters Maintainer, the Great Arch-Cherub Helkgematios, that same great Helkgematios who after the creation of the world first merited the sacred Anklad, that is, first attained that degree of Reason which is the highest that can be attained by an independent Individual, whatever his nature, and which is the third degree below the Absolute Reason of our Endlessness.”',
+      },
+      {
+        theme: 129,
+        idea: 'Helkgematios, and the Anklad.',
+        plain: 'And the Anklad is defined here: “the highest that can be attained by an independent Individual, whatever his nature, and which is the third degree below the Absolute Reason of our Endlessness.”',
+      },
+      {
+        theme: 129,
+        idea: '“Whatever his nature.”',
+        plain: 'The limit is the same for every kind of being. And Helkgematios volunteered to run Purgatory, “at his own wish.”',
+      },
+      {
+        theme: 130,
+        idea: 'And the resolution of the opening paradox.',
+        plain: '“Although this holy planet is indeed the very best in every respect, as you have seen for yourself, and everything on its surface is of such a quality that it is always perceived, as I have already said, ‘iskoloonizinernly,’ in other words, ‘bliss-fully-delightfully,’ by each independent Individual, yet for these perfected highest being-bodies who exist there this is of no account, since they are always deeply absorbed in their intense work of purifying themselves from those undesirable elements which have entered their presences for reasons totally foreign to their individuality.”',
+      },
+      {
+        theme: 130,
+        idea: '“For reasons totally foreign to their individuality.”',
+        plain: 'That is the crux. The contamination came from a contact they did not choose, in a process they did not cause, and they are now working to remove it. Beelzebub’s phrasing is almost tender.',
+      },
+      {
+        theme: 130,
+        idea: 'And the ten thousand springs are irrelevant.',
+        plain: 'Everything Beelzebub described at the beginning of the chapter — the caves, the songbirds, the omnipresent platforms — is “of no account” to the only beings who matter.',
+      },
+      {
+        theme: 131,
+        idea: 'And the one datum of hope.',
+        plain: '“In the common presences of these unfortunate highest being-bodies, perfected in Reason to the highest limit attainable by ordinary higher cosmic Individuals, there is one single datum which occasionally engenders in them the impulse of hope that they may at some time purify themselves and have the happiness of uniting with, and becoming a particle of, that ‘Greatness’ which our Omnipotent All-Just Common Father Endlessness actualizes for the welfare and happiness of everything existing in our Megalocosmos.”',
+      },
+      {
+        theme: 131,
+        idea: '“One single datum.”',
+        plain: 'And it only “occasionally” engenders hope. Not certainty — an occasional impulse.',
+      },
+      {
+        theme: 131,
+        idea: 'And the goal.',
+        plain: '“Becoming a particle of that ‘Greatness.’” Not union as merger. A particle.',
+      },
+      {
+        theme: 132,
+        idea: 'And a fact about this planet.',
+        plain: '“Here it is interesting to note that almost all the three-brained beings arising on the various planets of our Megalocosmos either know of or instinctively sense the existence of the Holy Planet Purgatory, it is only the three-brained beings on your planet who remain unaware of it, or at least the majority of those who arose shortly before the loss of the continent of Atlantis and since its disappearance.”',
+      },
+      {
+        theme: 132,
+        idea: 'Everyone knows except us.',
+        plain: 'And the exclusion is dated: those who arose shortly before the loss of Atlantis and since its disappearance. Beelzebub is careful not to include the beings of Atlantis.',
+      },
+      {
+        theme: 132,
+        idea: 'And the dream.',
+        plain: '“As soon as the three-brained beings of our Megalocosmos, irrespective of exterior coating, acquire any degree of self-awareness, they begin to dream consciously or instinctively of going to that holy planet, so that later they may have the happiness of becoming a particle of that Greatness with which sooner or later every essence is destined to blend.”',
+      },
+      {
+        theme: 132,
+        idea: '“Sooner or later every essence is destined to blend.”',
+        plain: 'And the dream comes with self-awareness, not with virtue. The first sign of consciousness is wanting to go there.',
+      },
+      {
+        theme: 133,
+        idea: 'And the attitude to suffering.',
+        plain: '“And for the realization of these dreams of theirs, those three-brained beings who have attained a greater self-awareness always eagerly and even joyfully accept those unpleasantnesses to their presence coming from privations suffered by their planetary bodies during their ordinary being-existence, because they well understand and instinctively feel that their ‘lower being-body’ is, in their own sacred cosmic law of Triamazikamno, the indispensable source of denying manifestations of all kinds, and as such must always manifest itself negatively toward their affirming part, in other words, the manifestations of this lower part of theirs must necessarily always be opposed to what is required by their highest being-part.”',
+      },
+      {
+        theme: 133,
+        idea: '“Eagerly and even joyfully.”',
+        plain: 'And the reason is structural, not moral: the lower body is the indispensable source of denying manifestations. It must deny. That is its function in the being’s own Triamazikamno.',
+      },
+      {
+        theme: 133,
+        idea: 'The planetary body is not evil.',
+        plain: 'It is the denying source, and a being without it could not have the third force. The struggle is with a necessary organ.',
+      },
+      {
+        theme: 134,
+        idea: 'And the friction.',
+        plain: '“Thus every wish of the planetary body is taken as undesirable for the highest divine part that has to be coated and perfected, and that is why all the three-centered beings of our Great Megalocosmos constantly carry on a relentless struggle against the desires of their planetary bodies, so that through this ‘disputekrialnian friction,’ as it is called, the sacred crystallizations should be formed in them for the arising and perfecting of this highest divine being-part.”',
+      },
+      {
+        theme: 134,
+        idea: 'Disputekrialnian friction.',
+        plain: 'And its product: “the sacred crystallizations … for the arising and perfecting of this highest divine being-part.” The friction is the machine.',
+      },
+      {
+        theme: 134,
+        idea: '“Constantly.”',
+        plain: 'And “relentless.” With no interval and no degree. The beings of the whole Megalocosmos do this continuously.',
+      },
+      {
+        theme: 135,
+        idea: 'And the third body’s role.',
+        plain: '“In this constant struggle of theirs, the equilibrating, harmonizing principle is their second being-body which, in their own individual law of Triamazikamno, represents the neutralizing source, and therefore this second being-part always remains indifferent to their mechanical manifestations, but during their active manifestations it always tends, in accordance with the second-order cosmic law of ‘oordekhplifata,’ to unite with those desires of which there are more, whether in one or the other of the two opposite being-parts.”',
+      },
+      {
+        theme: 135,
+        idea: 'Oordekhplifata: it unites with whichever side has more.',
+        plain: 'And the kesdjan body “always remains indifferent” to mechanical manifestations but joins the stronger side in active ones. Which means the balance of a being’s life determines which side its second body joins.',
+      },
+      {
+        theme: 135,
+        idea: 'The reconciling force is a vote.',
+        plain: 'Not a judgment. A tally. And the tally is run by what a being does all day.',
+      },
+      {
+        theme: 136,
+        idea: 'And the loss of the knowledge.',
+        plain: '“As I have already said, in the beginning—that is, before the loss of the continent of Atlantis—the three-brained beings of your planet also had an approximate understanding of the Holy Planet Purgatory, and there even existed several legomonisms about it”',
+      },
+      {
+        theme: 136,
+        idea: 'Legomonisms about Purgatory.',
+        plain: 'And: “After the loss of that continent certain fragments of these legomonisms were preserved intact by learned beings of that time who happened to survive, and these fragments began to be transmitted from generation to generation.”',
+      },
+      {
+        theme: 136,
+        idea: 'Preserved intact by survivors.',
+        plain: '“Happened to survive” — chance, not merit. And the fragments were intact at that point.',
+      },
+      {
+        theme: 136,
+        idea: 'And what happened to them.',
+        plain: '“But later, when that peculiar disease of theirs which I characterized by the word ‘wiseacring’ arose in the psyche of these strange three-brained beings, they began to wiseacre with this fragmentary information about the Holy Planet Purgatory in such a way that, in the psyche of beings of subsequent generations, representations and conceptions began to be formed and fixed which are defined to perfection by a certain exclamation of our highly esteemed, incomparable Mullah Nasr Eddin, consisting of the following being-sound ‘tchoort-zoo-oort!’”',
+      },
+      {
+        theme: 136,
+        idea: '“Tchoort-zoo-oort!”',
+        plain: 'Beelzebub’s sum of a whole tradition is a Mullah Nasr Eddin noise, and he calls the Mullah “highly esteemed” and “incomparable.” The joke is at the beings’ expense and the Mullah’s expense at once.',
+      },
+      {
+        theme: 137,
+        idea: 'And the Babylonian epoch.',
+        plain: '“And as for those fragments of the legomonisms concerning the holy planet which continued to be transmitted from generation to generation through genuine initiates there, they came down almost unchanged to a relatively recent epoch, that is, to what is called the ‘Babylonian epoch’, but then, owing to the agitation of mind that seized everyone in Babylon and was due, as I have already told you, to the learned beings of ‘new formation’ with various properties unbecoming to three-brained beings, these fragments gradually became distorted and ultimately turned to dust.”',
+      },
+      {
+        theme: 137,
+        idea: '“Almost unchanged.”',
+        plain: 'The fragments survived to Babylon nearly intact. And then the agitation of mind.',
+      },
+      {
+        theme: 137,
+        idea: 'And the initiates were still normal.',
+        plain: '“In spite of the fact that the initiates of that epoch were still relatively normal responsible beings who did not change their ideals as easily as most contemporary beings—for instance, as easily as the ‘London fou-fou-klé’’ change their gloves—yet the psychosis which then seized all these strange three-brained beings, in their desire to find out at any cost whether they had a ‘soul’ and whether it was immortal, was so strong and so widespread that this unhealthy need of their psyche stirred up and infected the minds of even the genuine initiates there, who under the influence of this psychosis introduced into the legomonism relating to the Holy Planet Purgatory such a ‘khaboorchooboor’ that, from sheer pleasure, the tail of our Lucifer turned a shade of the color ‘tango.’”',
+      },
+      {
+        theme: 137,
+        idea: '“London fou-fou-klé.”',
+        plain: 'Beelzebub’s comparison for changing ideals as easily as gloves. And the infection reached the genuine initiates, who were “relatively normal.”',
+      },
+      {
+        theme: 137,
+        idea: 'And the question that did the damage.',
+        plain: '“In their desire to find out at any cost whether they had a ‘soul’ and whether it was immortal.”',
+      },
+      {
+        theme: 137,
+        idea: 'Two questions, and they ruined everything.',
+        plain: 'Whether they have a soul, and whether it is immortal. Beelzebub has just explained that the highest part is coated late and what is substituted is the external part — so both questions are misconceived, and the psychosis is the attempt to answer them anyway.',
+      },
+      {
+        theme: 138,
+        idea: 'And the theory that finished it.',
+        plain: '“The confusion in the minds of the initiated beings of the planet Earth at that time came about, in my opinion, chiefly because of that beautiful theory of the Babylonian dualists, according to which there exist in some other world a ‘paradise’ and a ‘hell.’”',
+      },
+      {
+        theme: 138,
+        idea: '“That beautiful theory.”',
+        plain: 'And: “And it was just these two expressions, namely, ‘paradise’ and ‘hell,’ which in my opinion were the cause of all the subsequent twaddle.”',
+      },
+      {
+        theme: 138,
+        idea: 'Two words.',
+        plain: 'Beelzebub locates the whole subsequent distortion of the teaching in two words, and he says “in my opinion” twice, which is his way of marking a judgement rather than a fact.',
+      },
+      {
+        theme: 138,
+        idea: 'And the uncertainty.',
+        plain: '“The point is that one of the legomonisms about the Holy Planet Purgatory indeed contained both of these words, ‘paradise’ and ‘hell.’ But I do not know whether the two words used by the Babylonian dualists were taken directly from the legomonism or whether they were used by coincidence.”',
+      },
+      {
+        theme: 138,
+        idea: '“I do not know.”',
+        plain: 'And he does not pretend to know. The chapter’s epistemic honesty is at its highest exactly where the evidence is thinnest.',
+      },
+      {
+        theme: 139,
+        idea: 'And what the two words meant.',
+        plain: '“Be that as it may, in the legomonisms about the Holy Planet Purgatory these two words express the following concepts: the word ‘paradise’ referred to the magnificence and richness of that holy planet, and the word ‘hell’ referred to that inner state experienced by the highest being-bodies who dwell there— that is, a state of constant anguish, grief, and oppression.”',
+      },
+      {
+        theme: 139,
+        idea: 'Paradise is the planet; hell is the state.',
+        plain: 'And they are in the same place. The magnificence and the anguish are not opposite destinations — they are the outside and the inside of one fact.',
+      },
+      {
+        theme: 139,
+        idea: 'And this is why the dualists went wrong.',
+        plain: 'Two words describing one planet from two angles became two places in two worlds. The error is geometric.',
+      },
+      {
+        theme: 140,
+        idea: 'And the legomonism that explained the causes.',
+        plain: '“One of the legomonisms even gave a detailed explanation of the causes of this state of theirs, it was said that these ‘highest being-parts,’ or ‘souls,’ having finally reached this holy planet after incredible sufferings and conscious labors, and having seen and understood the reality and significance of everything existing, and above all seeing our Common Father Endlessness Himself so near and so often, became aware that because of the undesirable elements present in them, they were still unable to help Him in the fulfillment of His most sacred tasks for the good of our whole Megalocosmos.”',
+      },
+      {
+        theme: 140,
+        idea: '“They were still unable to help Him.”',
+        plain: 'And that is the anguish. Not punishment, not separation — the discovery that they are near, that He is near, and that they cannot help.',
+      },
+      {
+        theme: 140,
+        idea: 'And the Creator’s appearances, explained at last.',
+        plain: 'The chapter opened with the question of why the Creator appears so often on Purgatory. This is the answer: the beings can see Him “so near and so often,” and the sight is part of what makes their state intolerable — and what makes the appearances an act of mercy rather than of judgement.',
+      },
+      {
+        theme: 141,
+        idea: 'And the borrowing.',
+        plain: '“And so, those two words were evidently just why the poor initiates of that time, infected by the general psychosis, imagined that in that fantastic and beautiful theory of the future ‘Babylonian hasnamusses’ the same things were spoken of, only more fully, and they then began half-consciously to insert certain details from this fantastic theory into the legomonisms concerning the holy planet”',
+      },
+      {
+        theme: 141,
+        idea: '“Half-consciously.”',
+        plain: 'And the direction of borrowing is the reverse of what is usually assumed: the initiates inserted details from a future theory into an older teaching.',
+      },
+      {
+        theme: 141,
+        idea: 'And the result.',
+        plain: '“After-ward, all this information, passing from generation to generation, blossomed out with such embellishments as our dear Mullah Nasr Eddin expresses by the one word, ‘khralkanatonschachermacher.’”',
+      },
+      {
+        theme: 141,
+        idea: '“Khralkanatonschachermacher.”',
+        plain: 'One word for the whole accumulated accretion. And Mullah Nasr Eddin appears a third time as Beelzebub’s measure of a tradition.',
+      },
+      {
+        theme: 142,
+        idea: 'And the verdict on the modern picture.',
+        plain: '“After what I have just told you, my boy, you can judge what kind of notions and images exist nowadays on your planet about what is called the ‘question of the beyond’, it can truly be said that if these concepts and notions of your eccentrics were heard by our hens, they would laugh so hysterically that the same thing might happen to them as happens to your favorites when they take what is called ‘castor oil.’”',
+      },
+      {
+        theme: 142,
+        idea: '“Hen’s laughter” and “castor oil.”',
+        plain: 'And the two images are joined: the hens would laugh so hard that the same thing would happen to them as happens to human beings taking castor oil. Beelzebub is not laughing at the beings; he is laughing with the hens.',
+      },
+      {
+        theme: 142,
+        idea: 'And the purpose of the story.',
+        plain: '“So that you may better sense and understand, and at the same time for a better fairylike illumination of the meaning of the expressions I just used, ‘hen’s laughter’ and ‘castor oil,’ I must tell you about another consequence of that ‘cunning wiseacring’ of these favorites of yours, in this case concerning the question of ‘being-exioëhary,’ as this will give you additional data for elucidating by a concrete example certain particularities that I have already indicated of the fundamental, sacred cosmic law of Heptaparaparshinokh.”',
+      },
+      {
+        theme: 142,
+        idea: 'And the next section is the example.',
+        plain: 'Beelzebub announces the story of the monks as an illustration of the Law of Seven. It is the most concrete example in the chapter, and he knows it.',
+      },
+      {
+        theme: 143,
+        idea: 'And the survival of the knowledge.',
+        plain: '“After the loss of the continent of Atlantis, certain knowledge concerning the origin and significance of this same ‘being-exioëhary’ also survived, and this too passed from generation to generation.”',
+      },
+      {
+        theme: 143,
+        idea: 'And the date.',
+        plain: '“Well, about thirty or thirty-five of their centuries ago, after one of their big processes of reciprocal destruction, when most of your favorites, as usually happens there after these terrible excesses, again began to see reality more often and to be less satisfied with the conditions of their ordinary existence, it so happened that certain of them, who had sensed very strongly the emptiness of their existence and were seeking a means of somehow filling this emptiness, found out about these surviving fragments of knowledge bearing on the authentic significance of ‘being-exioëhary.’”',
+      },
+      {
+        theme: 143,
+        idea: '“Thirty or thirty-five of their centuries.”',
+        plain: 'And the trigger: “after one of their big processes of reciprocal destruction.” The catastrophe is what makes them see reality.',
+      },
+      {
+        theme: 143,
+        idea: '“The emptiness of their existence.”',
+        plain: 'And they were “seeking a means of somehow filling this emptiness.” The whole tradition Beelzebub is about to describe begins with that sentence.',
+      },
+      {
+        theme: 144,
+        idea: 'And the deficiency.',
+        plain: '“In this fragmentary, yet authentic information, it was very convincingly indicated that by means of the substance ‘exioëhary,’ or ‘sperm,’ formed in them, it was possible to perfect oneself, but unfortunately for them they found no indications in these surviving fragments of what had to be done and precisely how it was to be done.”',
+      },
+      {
+        theme: 144,
+        idea: '“Fragmentary, yet authentic.”',
+        plain: 'The information was genuine and convincing, and it omitted the method. Which is the condition of every teaching Beelzebub discusses.',
+      },
+      {
+        theme: 144,
+        idea: 'And the consequence.',
+        plain: '“Certain of them then began to think and strive persistently to understand somehow what must be done in order to work for self-perfection by means of this substance inevitably formed in their presence.”',
+      },
+      {
+        theme: 144,
+        idea: 'They began to think and strive.',
+        plain: 'And note that they did not begin by abstaining. They began by trying to understand. The abstention came later, as a hypothesis.',
+      },
+      {
+        theme: 145,
+        idea: 'And the hypothesis.',
+        plain: '“These serious ponderings of theirs led them to the conviction that self-perfecting could doubtless be actualized simply by abstaining from the ejection, in the habitual manner, of this substance formed in them, called ‘sperm,’ and certain of them decided to unite and exist together, in order to verify in practice whether such abstinence could indeed give the expected results.”',
+      },
+      {
+        theme: 145,
+        idea: '“Simply by abstaining.”',
+        plain: 'And they decided “to verify in practice.” The original enterprise was experimental.',
+      },
+      {
+        theme: 145,
+        idea: 'And the first failure.',
+        plain: '“But however hard these beings of your planet who were the first to be interested in this question strove to clarify it, they arrived at nothing, and it was only their descendants of the second generation, after long conscious observations and intensive active mentation, who at last categorically understood that this was indeed possible, but exclusively on condition of the ceaseless fulfillment of being-partkdolgduty-duty”',
+      },
+      {
+        theme: 145,
+        idea: 'The second generation found the condition.',
+        plain: 'And the source prints the word with a doubled suffix — “being-partkdolgduty-duty” — which the meaning does not require but which is what the text has.',
+      },
+      {
+        theme: 145,
+        idea: 'And it worked.',
+        plain: '“And certain of the beings of this second generation, as well as of the two subsequent generations, after seriously devoting themselves to this, did indeed attain the expected results.”',
+      },
+      {
+        theme: 145,
+        idea: 'Four generations of success.',
+        plain: 'The practice worked, and it worked because of the condition. Remember that; the next card is the whole point.',
+      },
+      {
+        theme: 146,
+        idea: 'And the fourth generation.',
+        plain: '“But from the fourth generation on, those beings who were still interested in this question were no longer followers from essence-conviction but from a property called ‘imitation,’ which by that time had become inherent in these terrestrial three-brained beings—yet they also began to exist together and to do, as it were, the same thing.”',
+      },
+      {
+        theme: 146,
+        idea: '“No longer followers from essence-conviction but from … imitation.”',
+        plain: 'And the practice continued unchanged. Same abstinence, same communities — and nothing behind it.',
+      },
+      {
+        theme: 146,
+        idea: 'And this is the chapter’s central historical claim.',
+        plain: 'A tradition that works for three generations and is then taken over by imitation becomes, in the fourth, a form without a substance. Beelzebub does not say the practice stopped working. He says the reason stopped.',
+      },
+      {
+        theme: 147,
+        idea: 'And the institutions.',
+        plain: '“So from that time and even down to the present, these adepts automatically continue to organize themselves in separate groups, and sometimes form substantial sects of different denominations and, basing their aim on this ‘abstinence,’ exist together in isolated communities.”',
+      },
+      {
+        theme: 147,
+        idea: '“Automatically.”',
+        plain: 'And the aim is now “this ‘abstinence’” — the means has become the aim.',
+      },
+      {
+        theme: 147,
+        idea: 'And the names.',
+        plain: '“These places of theirs for segregated communal existence are called ‘monasteries,’ and the beings belonging to these sects, ‘monks.’”',
+      },
+      {
+        theme: 147,
+        idea: 'Monasteries and monks, with a traceable origin.',
+        plain: 'Beelzebub gives a date, a cause, a mechanism, and a name. This is the most complete provenance he supplies for any institution in the book.',
+      },
+      {
+        theme: 148,
+        idea: 'And the present condition.',
+        plain: '“At the present time, very many of these monasteries exist there, and the large number of monks who enter them do indeed strictly abstain from the ejection, in the habitual way, of the ‘being-exioëhary,’ or ‘sperm,’ formed in them, but of course this abstinence of theirs never gives any sensible result”',
+      },
+      {
+        theme: 148,
+        idea: '“Never gives any sensible result.”',
+        plain: 'And “of course” — Beelzebub treats it as obvious, which means he has explained why already.',
+      },
+      {
+        theme: 148,
+        idea: 'And the reason.',
+        plain: '“And this is because the thought never enters the heads of these hapless contemporary ‘monks’ that, although it is indeed possible to perfect themselves by means of this substance, this can proceed only if the second and third being-foods are intentionally absorbed and consciously digested in one’s presence, which is possible only for one who has already accustomed all the parts of his presence to fulfill consciously both ‘sacred being-partkdolgduties,’ that is, ‘conscious labor’ and ‘intentional suffering.’”',
+      },
+      {
+        theme: 148,
+        idea: '“The thought never enters the heads.”',
+        plain: 'And the chain is complete: the second and third being-foods must be intentionally absorbed and consciously digested, which requires conscious labour and intentional suffering. The monks omit all three links.',
+      },
+      {
+        theme: 148,
+        idea: 'And “hapless.”',
+        plain: 'Beelzebub’s one word of pity in the passage, and it is aimed at the omission rather than at the people.',
+      },
+      {
+        theme: 149,
+        idea: 'And the correction.',
+        plain: '“It is, however, unjust to say that no ‘sensible result’ at all is obtained by these monks. They have even obtained ‘sensible results’ of two independent kinds.”',
+      },
+      {
+        theme: 149,
+        idea: '“It is … unjust to say.”',
+        plain: 'Beelzebub corrects his own exaggeration in the middle of a paragraph. And the two results are physical.',
+      },
+      {
+        theme: 149,
+        idea: 'And the law he invokes.',
+        plain: '“So that you may understand why the abstinence of these contemporary monks produces two different kinds of results, I must tell you once more that, in accordance with the fundamental, sacred cosmic law of Heptaparaparshinokh, if any formation, large or small, existing in our Megalocosmos fails to receive, in the process of its evolution, corresponding help from outside at the time of its passing through both mdnel-ins of the sacred Heptaparaparshinokh, it begins to involve back to the state from which it began its evolution.”',
+      },
+      {
+        theme: 149,
+        idea: 'Both mdnel-ins.',
+        plain: 'The general statement, and it is the same law as the liver and the cerebellum. Fail at either gate and everything reverts.',
+      },
+      {
+        theme: 149,
+        idea: 'And the application.',
+        plain: '“It is the same, of course, for the definite cosmic substances formed in the presences of these terrestrial abstaining monks.”',
+      },
+      {
+        theme: 150,
+        idea: 'And the mechanism.',
+        plain: '“And so, my boy, since these terrestrial monks, particularly the contemporary ones, do not intentionally help the further evolution of this substance inevitably formed in them from the constant use of the first being-food—that is, they do not actualize being-partkdolgduty in their common presences, intentionally or even automatically—and since at the same time they do not remove this substance from themselves in the normal way intended by Nature, it begins to involve in them”',
+      },
+      {
+        theme: 150,
+        idea: 'Neither intentional nor automatic help.',
+        plain: 'And they do not remove it either. So the substance is stuck, and it involutes.',
+      },
+      {
+        theme: 150,
+        idea: 'And the products.',
+        plain: '“And during this involution of ‘being-exioëhary’ or ‘sperm,’ among the many transient substances formed in their common presences by this involutionary process, a definite substance is elaborated with the property of exerting two kinds of action on the general functioning of the planetary body of a being.”',
+      },
+      {
+        theme: 150,
+        idea: 'A substance with two kinds of action.',
+        plain: 'Elaborated by the involution, and it acts on the planetary body. Which is why the two results are both physical.',
+      },
+      {
+        theme: 151,
+        idea: 'The first.',
+        plain: '“The first kind of action of this definite substance consists in promoting the deposit of superfluous ‘karatsiag’ or, as they call it there, ‘fat’”',
+      },
+      {
+        theme: 151,
+        idea: 'Karatsiag, or fat.',
+        plain: 'And the second: “And the second promotes the arising and spreading in the whole planetary body of what are called ‘poisoninoskirian vibrations.’”',
+      },
+      {
+        theme: 151,
+        idea: 'Poisoninoskirian vibrations.',
+        plain: 'Two products of one involution, and both act on the planetary body — the denying source.',
+      },
+      {
+        theme: 152,
+        idea: 'And the first result.',
+        plain: '“In the first case, these terrestrial abstaining monks become so extraordinarily fat that indeed one sometimes meets specimens among them with such an abundant deposit of fat that they could give many points to that form of being your favorites expressly overfeed in order to increase this fat in their planetary bodies, and this form of being they call ‘pig.’”',
+      },
+      {
+        theme: 152,
+        idea: '“They could give many points to … pig.”',
+        plain: 'And “expressly overfeed” — the beings overfeed an animal in order to increase its fat, and then hold it up as an ascetic ideal. Beelzebub’s joke is exact and merciless.',
+      },
+      {
+        theme: 152,
+        idea: 'And the second result.',
+        plain: '“In the second case, on the contrary, these abstaining monks become, as is usually said there, ‘thin as a rail’, and the penetrating action of the ‘poisoninoskirian vibrations’ is evident chiefly in their general psyche, which becomes sharply dual, with manifestations of two diametrically opposite kinds—the outer and visible, for show, sensed by everyone around them, and the inner and hidden, which the ordinary beings there, especially the contemporary ones, are entirely incapable of perceiving or detecting”',
+      },
+      {
+        theme: 152,
+        idea: '“Thin as a rail.”',
+        plain: 'And the duality is not a character flaw. It is a physiological consequence of poisoninoskirian vibrations acting on the psyche.',
+      },
+      {
+        theme: 152,
+        idea: '“For show.”',
+        plain: 'The outer manifestations are “for show,” and the inner ones are undetectable. And the beings around them are “entirely incapable” of detecting them — which is why the two can coexist without contradiction.',
+      },
+      {
+        theme: 153,
+        idea: 'And the two names.',
+        plain: '“In other words, in their outer, visible manifestations, these ‘poisoninoskirian monks’ appear to be what your favorites would describe as ‘bigots of the highest degree,’ and in their secret inner manifestations, hidden from others, what your favorites would call ‘expert cynics,’ also of the highest rank.”',
+      },
+      {
+        theme: 153,
+        idea: 'Bigots of the highest degree, and expert cynics of the highest rank.',
+        plain: 'Both superlatives, both deserved, and in the same presence. And Beelzebub’s explanation is a vibration, not a weakness of will.',
+      },
+      {
+        theme: 154,
+        idea: 'And the theory.',
+        plain: '“As for why the involutionary process of the exioëhary among certain of the abstaining monks produces ‘poisoninoskirian vibrations’ instead of deposits of fat, there even exists a very detailed ‘theory,’ worked out several centuries ago by a certain what is called ‘Catholic monk,’ who proved conclusively that this happens because in the first years of their existence these ‘thin monks’ busy themselves very zealously with that occupation from which, as is known even to contemporary medicine, ‘pimples’ generally appear on the faces of young beings there.”',
+      },
+      {
+        theme: 154,
+        idea: '“Proved conclusively.”',
+        plain: 'And the proof is pimples. Beelzebub reproduces the whole argument — the zeal, the years, the face — without adding a word of comment, which is the most damaging treatment available.',
+      },
+      {
+        theme: 154,
+        idea: '“As is known even to contemporary medicine.”',
+        plain: 'And the monk’s own appeal to authority. Beelzebub lets the two authorities stand side by side.',
+      },
+      {
+        theme: 155,
+        idea: 'And the last word of the chapter’s argument.',
+        plain: '“So that you may represent to yourself and fully understand the significance of this sort of abstinence among these contemporary monks, it remains for me to add that during my last sojourn on the planet Earth I became convinced that, thanks only to the results of the involutionary process of the exioëhary in these unfortunate terrestrial abstaining monks, the crystallization of various consequences of the properties of the organ kundabuffer in their common presence has become greatly facilitated and has therefore increased.”',
+      },
+      {
+        theme: 155,
+        idea: '“During my last sojourn on the planet Earth I became convinced.”',
+        plain: 'And the conclusion is not that the monks are bad. It is that their abstinence has made the kundabuffer consequences easier to crystallize — and therefore increased them.',
+      },
+      {
+        theme: 155,
+        idea: 'The abstinence made things worse.',
+        plain: 'Not neutral. Worse. And the mechanism is the involution of a substance that was meant to be used, not withheld.',
+      },
+      {
+        theme: 155,
+        idea: 'And the chapter closes mid-sentence.',
+        plain: '“At this point in his narrative, Beelzebub was interrupted by a ship’s servant who handed him a ‘leitoochanbros.’ He put it to his ear and began to listen to the” — and the chapter ends there, mid-act, as the book’s chapters often do.',
+      },
+      {
+        theme: 155,
+        idea: 'And what Hassein has been given.',
+        plain: 'Beelzebub promised a thorough knowledge of this holy planet. What he delivered was two primordial laws, a cosmogony, an anatomy of the three being-foods, a history of the legomonisms, and a diagnosis of one religious institution — and then a servant interrupted.',
       },
     ],
   },
