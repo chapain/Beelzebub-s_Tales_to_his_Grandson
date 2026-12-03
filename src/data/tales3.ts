@@ -1399,60 +1399,2107 @@ export const tales3: Chapter[] = [
     label: 'Chapter 20',
     part: 'First Book',
     title: 'The Third Flight of Beelzebub to the Planet Earth',
-    gist: 'Beelzebub visits the city of Gob, where a wise king, Konuzion, stops the practice of sacrifice by inventing a new religious doctrine that redirects it.',
+    gist: 'Beelzebub’s third descent: the landing at Gob, the history of the second group of beings from the hunted pirmarals to King Koniutsion, the king’s failed measures against the poppy seed and his invention of a religion, and Beelzebub’s own addition to it — the identification of the invisible spirits with the beings of other forms — together with the customs that followed and the journey up the Naria Chi to Arguenia.',
     themes: [
       {
-        title: 'The city of Gob',
-        summary: 'The capital of Maralpleicie, famous for its fabrics and ornaments.',
+        title: 'A third descent, after a short stay on Mars',
+        summary: 'Obligations of a common tribal character discharged first.',
       },
       {
-        title: 'The king’s device',
-        summary: 'Konuzion decides to fight the evil indirectly, through the weaknesses of the human psyche.',
+        title: 'The aim: to uproot a custom called a sacred duty',
+        summary: 'Two judgments held at once, by the same being.',
       },
       {
-        title: 'The doctrine',
-        summary: 'A new picture of God, the soul and the purpose of the body.',
+        title: 'Where the ship alighted, and why',
+        summary: 'Not the Colhidius Sea this time, and the reason given.',
       },
       {
-        title: 'The result',
-        summary: 'The custom diminishes, and a lesson emerges about how behaviour is changed.',
+        title: 'The city of Gob, renowned for fabrics and ornaments',
+        summary: 'Two productions, and fame over the whole planet.',
+      },
+      {
+        title: 'The two rivers, and the valleys between them',
+        summary: 'The Keria Chi and the Naria Chi, named with care.',
+      },
+      {
+        title: 'Hassein asks, and Beelzebub offers a little history',
+        summary: 'Interest and gratitude, and a promise of a little.',
+      },
+      {
+        title: 'The discovery of the pirmaral horn in Atlantis',
+        summary: 'A remedy, and a discovery that was not one.',
+      },
+      {
+        title: 'An illusory directing factor crystallized in Reason',
+        summary: 'Crystallized rather than taught, and the cause of change.',
+      },
+      {
+        title: 'The custom: a dose of the powdered horn for the ill',
+        summary: 'The compulsion belongs to the custom, not the patient.',
+      },
+      {
+        title: 'Pirmarals still breed, but are taken for deer',
+        summary: 'The species survives; its name does not.',
+      },
+      {
+        title: 'So many destroyed that not a single one was left',
+        summary: 'A total stated without softening, and a profession after it.',
+      },
+      {
+        title: 'The difficulties of the hunt, and the families taken',
+        summary: 'Many hunters for one animal, and the family as labour.',
+      },
+      {
+        title: 'Iranan, Ashhark, Asia: three names for one continent',
+        summary: 'Three upheavals and three names, in one sentence.',
+      },
+      {
+        title: 'Parts of the continent entered within the planet',
+        summary: 'Land gone in, and land coming on, in one disturbance.',
+      },
+      {
+        title: 'The shores that pleased them beyond return',
+        summary: 'A decision made of desire, and complete.',
+      },
+      {
+        title: 'A country so sooptaninalnian for being-existence',
+        summary: 'A careful formulation about liking it.',
+      },
+      {
+        title: 'What there was: herds, fruit trees, birds and fish',
+        summary: 'Abundance listed item by item.',
+      },
+      {
+        title: 'The darkened sky, and fish taken by hand',
+        summary: 'Two visible images, and one qualification.',
+      },
+      {
+        title: 'Settled, multiplied, and on a bed of roses',
+        summary: 'Three verbs, and an idiom quoted.',
+      },
+      {
+        title: 'An extraordinary coincidence with important consequences',
+        summary: 'For the settlers and for their descendants.',
+      },
+      {
+        title: 'An astrosovor already on those shores',
+        summary: 'A member of a section of a learned society.',
+      },
+      {
+        title: 'The society called the Society of Akhldanns',
+        summary: 'Named once, and never explained.',
+      },
+      {
+        title: 'Careful observation, and no precise finding out',
+        summary: 'The method of the genuinely learned, and its limit.',
+      },
+      {
+        title: 'Members sent to other continents, and to the sky',
+        summary: 'Terrestrial and celestial phenomena together.',
+      },
+      {
+        title: 'One member chose Iranan, and migrated with servants',
+        summary: 'A choice of station, not an assignment.',
+      },
+      {
+        title: 'The chance meeting with the hunters on the shores',
+        summary: 'The two groups did not seek each other.',
+      },
+      {
+        title: 'No longer a place to return to, and Maralpleicie',
+        summary: 'A phrase that governs the rest of a life.',
+      },
+      {
+        title: 'Chosen as chief, married Rimala, and founder',
+        summary: 'Two titles earned in one sentence.',
+      },
+      {
+        title: 'A long time passed, and the psyche changed',
+        summary: 'Four words for an epoch, and both directions of change.',
+      },
+      {
+        title: 'As numbers grew, they spread over the country',
+        summary: 'Spread with the numbers, and a constant preference.',
+      },
+      {
+        title: 'The common center, the king, and a hereditary position',
+        summary: 'Chosen and then inherited, in the same line.',
+      },
+      {
+        title: 'King Koniutsion, four generations on',
+        summary: 'The descent counted exactly.',
+      },
+      {
+        title: 'A most wise and beneficial measure against an evil',
+        summary: 'The verdict given before the description.',
+      },
+      {
+        title: 'The king observed: less work, and more scandals',
+        summary: 'The same method as the Akhldanns, applied to a people.',
+      },
+      {
+        title: 'Surprised and grieved, and resolved to the root',
+        summary: 'Feeling first, and then diagnosis.',
+      },
+      {
+        title: 'The cause identified: a new habit of gulgulian',
+        summary: 'A surplanetary formation, and a habit that was new.',
+      },
+      {
+        title: 'Still arising today, and called papaveroon or poppy',
+        summary: 'Three names, and a class distinction between them.',
+      },
+      {
+        title: 'A passion for chewing, gathered only when ripe',
+        summary: 'Even the prohibition respected the season.',
+      },
+      {
+        title: 'It changed completely, for the time being, all habits',
+        summary: 'It is total, and temporary, and both stated.',
+      },
+      {
+        title: 'A crow for a peacock, a trough for a sea',
+        summary: 'Four examples, and a closing that ends the list.',
+      },
+      {
+        title: 'Strict orders forbidding the seeds, with fines',
+        summary: 'Two instruments of one policy.',
+      },
+      {
+        title: 'It appeared to diminish, and then did not',
+        summary: 'The qualification planted in the first success.',
+      },
+      {
+        title: 'Punished more severely, and surveillance increased',
+        summary: 'The apparatus grew while the result fell.',
+      },
+      {
+        title: 'The king in the city, examining the guilty himself',
+        summary: 'Personal attention in place of the general order.',
+      },
+      {
+        title: 'The desired result was not obtained',
+        summary: 'Beelzebub’s phrase for the failure of force.',
+      },
+      {
+        title: 'Taken up merely out of curiosity',
+        summary: 'The prohibition had created the first takers.',
+      },
+      {
+        title: 'More than there are hairs on a toosook',
+        summary: 'An estimate offered as a dare.',
+      },
+      {
+        title: 'He repealed all the orders he had issued',
+        summary: 'A complete withdrawal, and a new beginning.',
+      },
+      {
+        title: 'Eighteen days in his chamber, thinking',
+        summary: 'A monument, not a tradition.',
+      },
+      {
+        title: 'Revenue dried up, and ruin stared the country',
+        summary: 'Three totals, stated with different precision.',
+      },
+      {
+        title: 'The evil handled indirectly, by invention',
+        summary: 'The word that names the whole new policy.',
+      },
+      {
+        title: 'Propagated by every means at his disposal',
+        summary: 'And the island asserted far from Ashhark.',
+      },
+      {
+        title: 'Not one was aware of any concentration but their own',
+        summary: 'A limitation that was universal.',
+      },
+      {
+        title: 'The whole world, and a veil on pillars',
+        summary: 'The beings’ own cosmology, reported as fact.',
+      },
+      {
+        title: 'The scarcely visible white points, taken for a pattern',
+        summary: 'The beings supplied meaning where there was none.',
+      },
+      {
+        title: 'Organs and limbs attached to the souls',
+        summary: 'They are fittings, with a stated purpose.',
+      },
+      {
+        title: 'Liberated from the attached parts at death',
+        summary: 'The doctrine’s word for a stripping.',
+      },
+      {
+        title: 'An appropriate place assigned by how it had existed',
+        summary: 'The criterion is manner, not verdict.',
+      },
+      {
+        title: 'The soul that fulfilled its duties honestly',
+        summary: 'And left to continue its existence.',
+      },
+      {
+        title: 'The idle and negligent soul, sent away',
+        summary: 'Three degrees of one failure.',
+      },
+      {
+        title: 'Spirits with caps of invisibility, watching',
+        summary: 'Surveillance that is total and hidden.',
+      },
+      {
+        title: 'Nothing concealed: neither actions nor thoughts',
+        summary: 'The two things a being usually separates.',
+      },
+      {
+        title: 'Continents as places of preparation and storehouses',
+        summary: 'Created to serve, and for no other stated purpose.',
+      },
+      {
+        title: 'Paradise, with rivers of milk and banks of honey',
+        summary: 'Roses, roses, and no toil or labor.',
+      },
+      {
+        title: 'Women from all races, and heaps of jewels',
+        summary: 'Held for the asking, and with no keeper.',
+      },
+      {
+        title: 'Mountains of sweetmeats with essence of poppy',
+        summary: 'The same plants as the king’s problem, as reward.',
+      },
+      {
+        title: 'No diseases, and no lice or fleas',
+        summary: 'Two absences, listed together.',
+      },
+      {
+        title: 'The smaller island, of burning pitch',
+        summary: 'The reverse of the milk and honey.',
+      },
+      {
+        title: 'Police whistles, and furniture of fine needles',
+        summary: 'Torments that are administrative as well as physical.',
+      },
+      {
+        title: 'One very salty biscuit, and no water',
+        summary: 'A ration and an absence, designed as a pair.',
+      },
+      {
+        title: 'The religion in full bloom, its inventor dead',
+        summary: 'Rascooarno, and a translation at once.',
+      },
+      {
+        title: 'Not a single being doubted the tenets',
+        summary: 'Not a single being in the whole country is said to have doubted it.',
+      },
+      {
+        title: 'The kaltaani, by this time known as chaikhanas',
+        summary: 'Beelzebub’s usual starting point in a new place.',
+      },
+      {
+        title: 'Sacrificial offerings, on a smaller scale than before',
+        summary: 'Set against the first group’s country.',
+      },
+      {
+        title: 'Looking for a suitable being, as at Koorkalai',
+        summary: 'The same procedure, and a difference noted.',
+      },
+      {
+        title: 'A friend who was the proprietor of a chaikhana',
+        summary: 'Not a priest by profession.',
+      },
+      {
+        title: 'Kinship of essence, and good terms, are different',
+        summary: 'The distinction Beelzebub keeps.',
+      },
+      {
+        title: 'A whole month in the city, and no decision',
+        summary: 'Observation that looks like inaction.',
+      },
+      {
+        title: 'Familiar with the manners, and the fine points',
+        summary: 'The part nobody checks.',
+      },
+      {
+        title: 'To attain his aim once again, through religion',
+        summary: 'The method repeated from the first country.',
+      },
+      {
+        title: 'Resolved to add something to the existing doctrine',
+        summary: 'An amendment, not a new religion.',
+      },
+      {
+        title: 'The spirits are beings of other forms',
+        summary: 'An identification, and the inference from it.',
+      },
+      {
+        title: 'They fail to honor, and even destroy, their existence',
+        summary: 'The first complaint, and it is one of etiquette.',
+      },
+      {
+        title: 'Beseech them not to report our little evil acts',
+        summary: 'Two requests, and a pardon for the unavoidable.',
+      },
+      {
+        title: 'Spread very cautiously, through the proprietor',
+        summary: 'The caution is not modesty.',
+      },
+      {
+        title: 'Famous for its reddish liquid, open day and night',
+        summary: 'A house that never closed, and never emptied of opinion.',
+      },
+      {
+        title: 'A meeting place for the whole of Maralpleicie',
+        summary: 'A different instrument from a shop.',
+      },
+      {
+        title: 'Expert at converting customers, singly and in groups',
+        summary: 'Two methods, and the group method spreads.',
+      },
+      {
+        title: 'Beside himself with remorse at his treatment',
+        summary: 'Conviction produced feeling before action.',
+      },
+      {
+        title: 'A more fervent advocate, of his own accord',
+        summary: 'The absence of prompting is the sign of success.',
+      },
+      {
+        title: 'He held forth in the markets and the holy places',
+        summary: 'And a detail left deliberately blank.',
+      },
+      {
+        title: 'Humbugs, and the disease of lying',
+        summary: 'Lying classed as an ailment.',
+      },
+      {
+        title: 'People lie consciously and unconsciously',
+        summary: 'Two motives, and the being who falls ill.',
+      },
+      {
+        title: 'Others began unconsciously to help',
+        summary: 'The spread was no longer organised.',
+      },
+      {
+        title: 'The offerings diminished, and attention unprecedented',
+        summary: 'A decrease first, and then a change without parallel.',
+      },
+      {
+        title: 'Difficult to refrain from laughter',
+        summary: 'The author of the invention, amused by it.',
+      },
+      {
+        title: 'The merchant, his donkey, and the crowd',
+        summary: 'Respectable, wealthy, and mauled for riding.',
+      },
+      {
+        title: 'The woodcutter, and the oxen unyoked gently',
+        summary: 'One adverb carries the whole joke.',
+      },
+      {
+        title: 'The cart that held up traffic, hauled to market',
+        summary: 'And left to its fate.',
+      },
+      {
+        title: 'Troughs in the public squares for stray beings',
+        summary: 'The sacrifice measured by what it costs the giver.',
+      },
+      {
+        title: 'Food thrown into the sea for the fish',
+        summary: 'At sunrise, and into the sea the hunters had chosen.',
+      },
+      {
+        title: 'The most peculiar custom: attention to voices',
+        summary: 'The three customs, and Beelzebub ranks them.',
+      },
+      {
+        title: 'The crowing, barking, mewing and squealing',
+        summary: 'A list in the order of domestic nearness.',
+      },
+      {
+        title: 'Looking upward, though their god was on the level',
+        summary: 'The mismatch is in the beings’ own teaching.',
+      },
+      {
+        title: 'Interesting to watch their faces',
+        summary: 'Their expression, not their argument.',
+      },
+      {
+        title: 'Ahoon interrupts, with the greatest interest',
+        summary: 'The servant is allowed to speak.',
+      },
+      {
+        title: 'At the cries of beings of different forms',
+        summary: 'A shared indignity, and a warm reply.',
+      },
+      {
+        title: 'Inconceivably proud and touchy',
+        summary: 'Two traits, and the second follows from the first.',
+      },
+      {
+        title: 'Power, and the place crawling with rats and lice',
+        summary: 'Rash enough, in the powerful being’s view.',
+      },
+      {
+        title: 'The thrashing, as the Russian Sidor did his goat',
+        summary: 'A comparison flattering to nobody.',
+      },
+      {
+        title: 'No desire to offend them and incur their wrath',
+        summary: 'Knowledge of the psyche, and a practical reason.',
+      },
+      {
+        title: 'To outrage religious feeling is contrary to morality',
+        summary: 'A rule that constrains method, not belief.',
+      },
+      {
+        title: 'Doing as they did, and not conspicuous',
+        summary: 'The opposite of conversion by example.',
+      },
+      {
+        title: 'The only beings who become notable',
+        summary: 'Renown resting on absurdity.',
+      },
+      {
+        title: 'The more absurd, the more celebrated',
+        summary: 'And the greater the number who know them by name.',
+      },
+      {
+        title: 'The honest being has no chance of being noticed',
+        summary: 'Kind and sensible, and invisible.',
+      },
+      {
+        title: 'With what venomous satisfaction Ahoon reminded me',
+        summary: 'After so many centuries, and with a smile.',
+      },
+      {
+        title: 'The custom of attaching significance to donkeys',
+        summary: 'Why they were singled out among the voices.',
+      },
+      {
+        title: 'Voices heard each at a definite time',
+        summary: 'A schedule, and one being who kept none.',
+      },
+      {
+        title: 'Nature gave the donkey a very loud voice',
+        summary: 'A gift, and a distance the sound carries.',
+      },
+      {
+        title: 'Everyone had to flop down at the bray',
+        summary: 'They had to, as they had to obey the king’s earlier orders.',
+      },
+      {
+        title: 'With a smile, he went on with his tale',
+        summary: 'The one visible reaction in the chapter.',
+      },
+      {
+        title: 'The destruction entirely ceased in that center',
+        summary: 'And isolated instances settled without compunction.',
+      },
+      {
+        title: 'Convinced he had succeeded so easily',
+        summary: 'The decision to leave follows the success.',
+      },
+      {
+        title: 'The region of the river Naria Chi',
+        summary: 'Chosen as a direction across the country.',
+      },
+      {
+        title: 'Up the river, against the current',
+        summary: 'To the mouth, and upstream from the sea.',
+      },
+      {
+        title: 'Arguenia, turquoise, and the chaikhanas again',
+        summary: 'The most remote point, and the procedure repeated.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub’s third descent took him to the city of Gob, the capital of Maralpleicie.',
-        plain: 'The city stood on the shore of a sea and was known across the planet for its fine fabrics and precious ornaments.',
+        idea: 'A third descent: “This time I stayed at home on the planet Mars for a very short while, only long enough to see and talk with those who had just arrived, and to give certain instructions of a common tribal character.”',
+        plain: 'The stay was measured by obligations, not by time. He arrived, discharged what was common to the tribe, and went.',
+      },
+      {
+        theme: 0,
+        idea: 'What is a tribal obligation? Something that is discharged without discussion, in the interest of the whole.',
+        plain: 'Beelzebub’s phrase carries no irritation. The instructions were common, that is, owed to the group, and they were given.',
       },
       {
         theme: 1,
-        idea: 'The custom of sacrificial offerings was flourishing there too.',
-        plain: 'The king saw that direct prohibition would fail, because the custom was rooted in how people thought and felt.',
+        idea: 'The aim: “Once these obligations were taken care of, I descended again to your planet with the intention of pursuing my aim, that is, to uproot from those strange three-centered beings their horrible custom, which they considered a sacred duty, of destroying the existence of beings of other brain-systems.”',
+        plain: 'Two things are named in one breath, and the distance between them is the whole of the chapter. A duty regarded as sacred; a custom regarded as horrible. Beelzebub holds both to be true simultaneously.',
       },
       {
         theme: 1,
-        idea: 'The wise king Konuzion decided to deal with the evil indirectly, by working on the weaknesses of the psyche.',
-        plain: 'Instead of forbidding the practice, he gave people a new story that made the practice unnecessary.',
+        idea: 'And The aim: “Once these obligations were taken care of, I descended again to your planet with the intention of pursuing my aim, that is, to uproot from those strange three-centered beings their horrible custom, which they considered a sacred duty, of destroying the existence of beings of other brain-systems.”',
+        plain: 'Not beings generally. Beings of other brain-systems, which is to say beings of other forms.',
       },
       {
         theme: 2,
-        idea: 'He invented a religious doctrine and spread it among all his subjects.',
-        plain: 'It was designed to fit the minds of the people of that time, not to be true in every detail.',
+        idea: 'Where the ship alighted: “On my third descent to the planet Earth our ship Occasion did not alight on the Colhidius Sea, now called the ’Caspian,’ but on the sea known at that period as the ’Sea of Beneficence.”',
+        plain: 'Beelzebub names the former and the present name together, and the pairing is a small constant of his manner.',
       },
       {
         theme: 2,
-        idea: 'The doctrine said that God lived on a far island, and that the souls of the dead went there.',
-        plain: 'It taught that the body and its organs were given so that a person could serve God and the souls already taken to the island.',
+        idea: 'The ship instead alighted on the sea known at that period as the Sea of Beneficence.',
+        plain: 'A sea named Beneficence. Beelzebub reports the name without comment, and the reader supplies it.',
+      },
+      {
+        theme: 2,
+        idea: 'The reason for the choice was that he wished to go to the capital of the beings of the second group, the city of Gob.',
+        plain: 'The choice of landing place was determined by the destination. Nothing in the account is left to chance.',
       },
       {
         theme: 3,
-        idea: 'The result was that the custom of sacrifice diminished.',
-        plain: 'The new picture gave people a different way to serve, and the old outlet lost its meaning.',
+        idea: 'The city of Gob was then a large city, and renowned over the whole planet.',
+        plain: 'Renowned over the whole planet, not over a continent. Beelzebub states the scale of fame exactly.',
       },
       {
         theme: 3,
-        idea: 'The method is the real lesson: change behaviour by changing the picture people hold.',
-        plain: 'This is how most human behaviour is actually shaped, for better and for worse. It is also why a false picture can be useful and a true one can be dangerous.',
+        idea: 'And The city of Gob: “The city of Gob was then a large city, and was renowned over the whole planet for its production of fine ‘fabrics’ and what are called ‘precious ornaments.’ The city spread over both banks of the mouth of a large river, called the ’Keria Chi,’ which rose in the eastern highlands of the country and emptied into the Sea of Beneficence.”',
+        plain: 'Fabric and ornament, that is, covering and adornment. Beelzebub lists them as the city’s claims and draws no inference.',
+      },
+      {
+        theme: 4,
+        idea: 'The two rivers: “The city of Gob was then a large city, and was renowned over the whole planet for its production of fine ‘fabrics’ and what are called ‘precious ornaments.’ The city spread over both banks of the mouth of a large river, called the ’Keria Chi,’ which rose in the eastern highlands of the country and emptied into the Sea of Beneficence.”',
+        plain: 'The Keria Chi rose in the eastern highlands of the country and emptied into the Sea of Beneficence.',
+      },
+      {
+        theme: 4,
+        idea: 'And The two rivers: “On its western side another large river, called the ’Naria Chi,’ flowed into the same sea.”',
+        plain: 'Two rivers into one sea, and the city between them. Beelzebub is careful with directions.',
+      },
+      {
+        theme: 4,
+        idea: 'And The two rivers: “And it was chiefly in the valleys of these two rivers that the beings of the second group on the continent of Ashhark existed.”',
+        plain: 'Chiefly, not entirely. The word does real work in a sentence about distribution.',
+      },
+      {
+        theme: 5,
+        idea: 'Beelzebub offered to tell Hassein a little about the history of these beings.',
+        plain: 'A little, he said. What followed occupied the greater part of the chapter.',
+      },
+      {
+        theme: 5,
+        idea: 'And Hassein asks: “I shall listen to it all with great interest and gratitude! replied his grandson.”',
+        plain: 'Interest and gratitude together. The grandson asks for both a story and a favor.',
+      },
+      {
+        theme: 6,
+        idea: 'The discovery of the pirmaral horn in Atlantis: “One day several of these families banded together and set off to hunt pirmarals on a distant continent then called ’Iranan,’ which later, after the upheavals caused by the second catastrophe, was called the continent of ’Ashhark,’ and today is known by your favorites as ‘Asia.’ For my further tales concerning these three-brained beings who have taken your fancy, it will be useful for you, I think, if I emphasize here that because of various disturbances during the second terrestrial catastrophe, certain parts of the continent of Iranan entered within the planet, while in their place other land masses emerged and attached themselves to it, with the result that this continent was considerably changed, becoming almost as large as the continent of Atlantis before the catastrophe.”',
+        plain: 'Beelzebub fixes three periods in one clause, and the earliest is the one that matters.',
+      },
+      {
+        theme: 6,
+        idea: 'An ordinary three-centered being of Atlantis discovered that the powdered horn of a being called pirmaral was a very effective remedy for all sorts of diseases.',
+        plain: 'A remedy discovered by an ordinary being, in an ordinary age, for all sorts of diseases.',
+      },
+      {
+        theme: 6,
+        idea: 'Later, through Beelzebub’s investigations, it became clear that the discovery had not been a discovery.',
+        plain: 'The word discovered is placed inside quotation marks in the telling, and the qualification is Beelzebub’s own.',
+      },
+      {
+        theme: 7,
+        idea: 'The discovery was afterward circulated far and wide by various freaks on the planet.',
+        plain: 'Freaks circulated a medical fact. Beelzebub reports the transmission channel and nothing more.',
+      },
+      {
+        theme: 7,
+        idea: 'And An illusory directing factor crystallized: “After lengthy observation he finally came to the conclusion that the cause lay in a new habit of the beings of his community, namely, the habit of chewing the seeds of a plant then called ‘gulgulian.’ This surplanetary formation still arises on the planet Earth today, and those of your favorites who consider themselves ‘well educated’ call it ’papaveroon,’ but the ordinary beings simply call it ‘poppy.’ As I have just said, the beings of Maralpleicie had a passion at that time for chewing the seeds of this surplanetery for- mation, which had to be gathered only when ‘ripe.’ In the course of further observation and impartial reflection, the king realized that these seeds contained a certain ‘something’ which, when introduced into these beings, had the power to change completely, for the time being, all the established habits of their psyche, so that they saw, under- stood, sensed, and acted quite otherwise than they were accustomed to do.”',
+        plain: 'Crystallized, not taught. The factor was a formation of the psyche, not an idea that was argued.',
+      },
+      {
+        theme: 7,
+        idea: 'Beelzebub calls this factor, of course, illusory.',
+        plain: 'The parenthetic of course is doing a great deal. The factor was illusory, and it worked.',
+      },
+      {
+        theme: 7,
+        idea: 'It contributed to the formation of the Reason of the beings’ so-called waking existence.',
+        plain: 'The so-called again. What the beings call waking existence is a formation with a history.',
+      },
+      {
+        theme: 7,
+        idea: 'This factor is to a large extent the cause of the frequent change in their convictions.',
+        plain: 'The effect is not a change of opinion. It is the instability of conviction itself.',
+      },
+      {
+        theme: 8,
+        idea: 'The custom: “Owing to this factor, crystallized in the presence of the three-brained beings of that period, it became the custom that anyone who ’fell ill,’ as they say, of some disease or other had to be given a dose of this powdered horn to swallow .”',
+        plain: 'Had to be given. The compulsion belongs to the custom, not to the patient.',
+      },
+      {
+        theme: 9,
+        idea: 'Pirmarals still breed: “You might be interested to know that pirmarals still breed on your planet, but the contemporary beings take them merely for one of the species they call ‘deer’ and have no special name for them.”',
+        plain: 'The species survives; its name does not. Beelzebub notes the difference and draws the obvious conclusion himself.',
+      },
+      {
+        theme: 9,
+        idea: 'They have no special name for them.',
+        plain: 'To have had a name is to have noticed a thing as itself. The beings no longer did.',
+      },
+      {
+        theme: 10,
+        idea: 'So many destroyed that not a single one was: “Well, my boy, the beings of the continent of Atlantis destroyed so many of these pirmarals for the sake of their horns that soon not a single one was left there Then certain beings of that continent who had made a profession of hunting pirmarals went to look for them on other continents and islands .”',
+        plain: 'Not a single one. Beelzebub states the total without softening it.',
+      },
+      {
+        theme: 10,
+        idea: 'And So many destroyed that not a single one was: “Well, my boy, the beings of the continent of Atlantis destroyed so many of these pirmarals for the sake of their horns that soon not a single one was left there Then certain beings of that continent who had made a profession of hunting pirmarals went to look for them on other continents and islands .”',
+        plain: 'A profession outlived its object, and its practitioners emigrated for it.',
+      },
+      {
+        theme: 11,
+        idea: 'The difficulties of the hunt: “This kind of hunting presented great difficulties, for it took many hunters to round up and capture the pirmarals, so these professional hunters always took their whole families along with them to help.”',
+        plain: 'Many hunters were needed for one animal. The difficulty was in the rounding up, not in the kill.',
+      },
+      {
+        theme: 11,
+        idea: 'And The difficulties of the hunt: “This kind of hunting presented great difficulties, for it took many hunters to round up and capture the pirmarals, so these professional hunters always took their whole families along with them to help.”',
+        plain: 'The family unit went into the field as labour. Beelzebub records the arrangement as a plain fact.',
+      },
+      {
+        theme: 12,
+        idea: 'Iranan: “One day several of these families banded together and set off to hunt pirmarals on a distant continent then called ’Iranan,’ which later, after the upheavals caused by the second catastrophe, was called the continent of ’Ashhark,’ and today is known by your favorites as ‘Asia.’ For my further tales concerning these three-brained beings who have taken your fancy, it will be useful for you, I think, if I emphasize here that because of various disturbances during the second terrestrial catastrophe, certain parts of the continent of Iranan entered within the planet, while in their place other land masses emerged and attached themselves to it, with the result that this continent was considerably changed, becoming almost as large as the continent of Atlantis before the catastrophe.”',
+        plain: 'Banded together, that is, the families combined into an expedition. The unit was the group.',
+      },
+      {
+        theme: 12,
+        idea: 'And Iranan: “One day several of these families banded together and set off to hunt pirmarals on a distant continent then called ’Iranan,’ which later, after the upheavals caused by the second catastrophe, was called the continent of ’Ashhark,’ and today is known by your favorites as ‘Asia.’ For my further tales concerning these three-brained beings who have taken your fancy, it will be useful for you, I think, if I emphasize here that because of various disturbances during the second terrestrial catastrophe, certain parts of the continent of Iranan entered within the planet, while in their place other land masses emerged and attached themselves to it, with the result that this continent was considerably changed, becoming almost as large as the continent of Atlantis before the catastrophe.”',
+        plain: 'Three upheavals, three names. Beelzebub gives the succession in one sentence.',
+      },
+      {
+        theme: 12,
+        idea: 'And today it is known by your favorites as Asia.',
+        plain: 'The present name is given last, and addressed to the listener’s own people.',
+      },
+      {
+        theme: 13,
+        idea: 'Parts of the continent entered within: “One day several of these families banded together and set off to hunt pirmarals on a distant continent then called ’Iranan,’ which later, after the upheavals caused by the second catastrophe, was called the continent of ’Ashhark,’ and today is known by your favorites as ‘Asia.’ For my further tales concerning these three-brained beings who have taken your fancy, it will be useful for you, I think, if I emphasize here that because of various disturbances during the second terrestrial catastrophe, certain parts of the continent of Iranan entered within the planet, while in their place other land masses emerged and attached themselves to it, with the result that this continent was considerably changed, becoming almost as large as the continent of Atlantis before the catastrophe.”',
+        plain: 'Entered within the planet. Beelzebub’s phrase for the catastrophe is geological, and unemotional.',
+      },
+      {
+        theme: 13,
+        idea: 'And Parts of the continent entered within: “One day several of these families banded together and set off to hunt pirmarals on a distant continent then called ’Iranan,’ which later, after the upheavals caused by the second catastrophe, was called the continent of ’Ashhark,’ and today is known by your favorites as ‘Asia.’ For my further tales concerning these three-brained beings who have taken your fancy, it will be useful for you, I think, if I emphasize here that because of various disturbances during the second terrestrial catastrophe, certain parts of the continent of Iranan entered within the planet, while in their place other land masses emerged and attached themselves to it, with the result that this continent was considerably changed, becoming almost as large as the continent of Atlantis before the catastrophe.”',
+        plain: 'Parts went in and parts came on, in the same disturbance.',
+      },
+      {
+        theme: 14,
+        idea: 'The shores that pleased them beyond return: “Well, my boy, one day while this group of hunters and their families were pursuing a herd of these pirmarals, they came to the shores of the water space later called the ‘Sea of Beneficence.’ This sea, with its rich and fertile shores, pleased them so greatly that they no longer wished to return to the continent of Atlantis, and from then on they remained in that region.”',
+        plain: 'They were hunting when they found it. The arrival was not planned.',
+      },
+      {
+        theme: 14,
+        idea: 'And The shores that pleased them beyond return: “Well, my boy, one day while this group of hunters and their families were pursuing a herd of these pirmarals, they came to the shores of the water space later called the ‘Sea of Beneficence.’ This sea, with its rich and fertile shores, pleased them so greatly that they no longer wished to return to the continent of Atlantis, and from then on they remained in that region.”',
+        plain: 'No longer wished. The decision was one of desire, and it was complete.',
+      },
+      {
+        theme: 15,
+        idea: 'A country so sooptaninalnian: “At that time this country was indeed so marvelous and so ‘sooptaninalnian’ for ordinary being-existence that no being in his right mind could help liking it.”',
+        plain: 'Sooptaninalnian is one of Beelzebub’s terms for a state agreeable to being-existence.',
+      },
+      {
+        theme: 15,
+        idea: 'In such a country no being in his right mind could help liking it.',
+        plain: 'A careful formulation. It does not claim everyone liked it; it claims what a being in his right mind would do.',
+      },
+      {
+        theme: 16,
+        idea: 'What there was: “One day several of these families banded together and set off to hunt pirmarals on a distant continent then called ’Iranan,’ which later, after the upheavals caused by the second catastrophe, was called the continent of ’Ashhark,’ and today is known by your favorites as ‘Asia.’ For my further tales concerning these three-brained beings who have taken your fancy, it will be useful for you, I think, if I emphasize here that because of various disturbances during the second terrestrial catastrophe, certain parts of the continent of Iranan entered within the planet, while in their place other land masses emerged and attached themselves to it, with the result that this continent was considerably changed, becoming almost as large as the continent of Atlantis before the catastrophe.”',
+        plain: 'Two-brained, and still hunted to extinction on the old continent.',
+      },
+      {
+        theme: 16,
+        idea: 'And What there was: “Not only did great herds of the two-brained beings called ‘pirmarals’ exist there, but the shores of this water space situated in the middle of that country were covered with luxuriant vegetation, including vast numbers of fruit trees of many kinds, whose fruit then still served your favorites as the principal product for their ‘first being-food.’ And there were also such multitudes of the one-brained and two-brained beings called ‘birds’ that when flocks of them passed overhead, the sky became, as your favorites say, ‘quite dark.’ The waters of the Sea of Beneficence so abounded with fish that you could almost catch them with your bare hands As for the soil along the shores of the sea and in the valleys of the two great rivers flowing into it, every inch was so fertile that it could be used to grow anything you like .”',
+        plain: 'The fruit of these trees served as the principal product of the beings’ first being-food.',
+      },
+      {
+        theme: 16,
+        idea: 'The waters abounded with fish, so that you could almost catch them with your bare hands.',
+        plain: 'Almost. Beelzebub allows himself one qualification in a paragraph of abundance.',
+      },
+      {
+        theme: 17,
+        idea: 'The darkened sky: “In short, the country and its climate so delighted the hunters and their families that none of them had any desire to return to the continent of Atlantis.”',
+        plain: 'They are chosen because they are visible. Beelzebub is describing a country, not a climate.',
+      },
+      {
+        theme: 18,
+        idea: 'Settled: “So they settled there and multiplied, soon adapting themselves to the surrounding conditions and existing, as is said, ‘on a bed of roses.’ At this place in my tale, I must tell you about an extraordinary coincidence that had important consequences both for the first settlers of this second group and for their descendants down to recent times.”',
+        plain: 'Settled, multiplied, adapted. Three verbs, in that order, and Beelzebub adds nothing between them.',
+      },
+      {
+        theme: 18,
+        idea: 'They came to exist, as is said, on a bed of roses.',
+        plain: 'As is said, in the beings’ formula. Beelzebub quotes a idiom and leaves it.',
+      },
+      {
+        theme: 19,
+        idea: 'An extraordinary coincidence with important: “So they settled there and multiplied, soon adapting themselves to the surrounding conditions and existing, as is said, ‘on a bed of roses.’ At this place in my tale, I must tell you about an extraordinary coincidence that had important consequences both for the first settlers of this second group and for their descendants down to recent times.”',
+        plain: 'The consequences are for the first settlers and for their descendants down to recent times.',
+      },
+      {
+        theme: 20,
+        idea: 'An astrosovor already on those shores: “It seems that when the hunters from the continent of Atlantis decided to settle by the Sea of Beneficence, there already existed on the shores of that sea a being from their own continent who was very important at that time and who was an ’astrosovor,’ that is, a member of a section of a ’learned society,’ the like of which has never again appeared on the planet Earth and probably never will.”',
+        plain: 'Already existed. The coincidence is a matter of arrival times, not of design.',
+      },
+      {
+        theme: 20,
+        idea: 'And An astrosovor already on those shores: “It seems that when the hunters from the continent of Atlantis decided to settle by the Sea of Beneficence, there already existed on the shores of that sea a being from their own continent who was very important at that time and who was an ’astrosovor,’ that is, a member of a section of a ’learned society,’ the like of which has never again appeared on the planet Earth and probably never will.”',
+        plain: 'Astrosovor: a member of a section of a learned society.',
+      },
+      {
+        theme: 21,
+        idea: 'The society called the Society of Akhldanns: “Still later, this member of the great Society of Akhldanns married one of the hunters’ daughters, named Rimala, thus becoming the founder of the second group on the continent of Ashhark or, as it is now called, ‘Asia.’ A long time passed.”',
+        plain: 'Named once, and the name is never explained. Beelzebub assumes the reader will take it.',
+      },
+      {
+        theme: 21,
+        idea: 'And The society called the Society of Akhldanns: “This learned society was called the ‘Society of Akhldanns.’ The circumstances that had brought this member of the Society of Akhldanns to the shores of the Sea of Beneficence were as follows: Just before the second catastrophe those genuinely learned beings then existing on the continent of Atlantis who had founded that truly great society became aware that something very serious was about to happen on their planet So they set themselves to observe very carefully all the natural phenomena on their continent, but in spite of all their efforts they could not find out precisely what was impending.”',
+        plain: 'Became aware. Not predicted. Beelzebub distinguishes the two, and the distinction is the point.',
+      },
+      {
+        theme: 22,
+        idea: 'Careful observation: “This learned society was called the ‘Society of Akhldanns.’ The circumstances that had brought this member of the Society of Akhldanns to the shores of the Sea of Beneficence were as follows: Just before the second catastrophe those genuinely learned beings then existing on the continent of Atlantis who had founded that truly great society became aware that something very serious was about to happen on their planet So they set themselves to observe very carefully all the natural phenomena on their continent, but in spite of all their efforts they could not find out precisely what was impending.”',
+        plain: 'The method of genuinely learned beings is observation, and the word is careful observation.',
+      },
+      {
+        theme: 22,
+        idea: 'And Careful observation: “This learned society was called the ‘Society of Akhldanns.’ The circumstances that had brought this member of the Society of Akhldanns to the shores of the Sea of Beneficence were as follows: Just before the second catastrophe those genuinely learned beings then existing on the continent of Atlantis who had founded that truly great society became aware that something very serious was about to happen on their planet So they set themselves to observe very carefully all the natural phenomena on their continent, but in spite of all their efforts they could not find out precisely what was impending.”',
+        plain: 'They could not find out precisely. The failure is one of precision, not of attention.',
+      },
+      {
+        theme: 23,
+        idea: 'Members sent to other continents: “Somewhat later they sent certain of their members to other continents and islands, in the hope that by their combined observations they might learn what the anticipated danger was.”',
+        plain: 'The hope was in combination. One continent’s data were not enough.',
+      },
+      {
+        theme: 23,
+        idea: 'And Members sent to other continents: “These members were to observe not only natural processes on the planet Earth, but also every kind of ‘celestial phenomenon.’ One of these members, the important being I just mentioned, chose the continent of Iranan for his ob- servations and, having migrated there with his servants, settled on the shores of that water space later called the ‘Sea of Beneficence.’ One day this learned member of the Akhldanns chanced to meet some of the hunters on the shores of this sea and, learning that they too had come from Atlantis, he was naturally very glad and began to establish friendly relations with them.”',
+        plain: 'Terrestrial and celestial together. The scope shows what counted as a phenomenon.',
+      },
+      {
+        theme: 24,
+        idea: 'One member chose Iranan: “These members were to observe not only natural processes on the planet Earth, but also every kind of ‘celestial phenomenon.’ One of these members, the important being I just mentioned, chose the continent of Iranan for his ob- servations and, having migrated there with his servants, settled on the shores of that water space later called the ‘Sea of Beneficence.’ One day this learned member of the Akhldanns chanced to meet some of the hunters on the shores of this sea and, learning that they too had come from Atlantis, he was naturally very glad and began to establish friendly relations with them.”',
+        plain: 'A choice of station. He was not sent to the worst place; he chose.',
+      },
+      {
+        theme: 24,
+        idea: 'And One member chose Iranan: “These members were to observe not only natural processes on the planet Earth, but also every kind of ‘celestial phenomenon.’ One of these members, the important being I just mentioned, chose the continent of Iranan for his ob- servations and, having migrated there with his servants, settled on the shores of that water space later called the ‘Sea of Beneficence.’ One day this learned member of the Akhldanns chanced to meet some of the hunters on the shores of this sea and, learning that they too had come from Atlantis, he was naturally very glad and began to establish friendly relations with them.”',
+        plain: 'He settled where the hunters would arrive. Beelzebub does not say he knew this.',
+      },
+      {
+        theme: 25,
+        idea: 'The chance meeting with the hunters: “These members were to observe not only natural processes on the planet Earth, but also every kind of ‘celestial phenomenon.’ One of these members, the important being I just mentioned, chose the continent of Iranan for his ob- servations and, having migrated there with his servants, settled on the shores of that water space later called the ‘Sea of Beneficence.’ One day this learned member of the Akhldanns chanced to meet some of the hunters on the shores of this sea and, learning that they too had come from Atlantis, he was naturally very glad and began to establish friendly relations with them.”',
+        plain: 'Chanced. The two groups did not seek each other.',
+      },
+      {
+        theme: 25,
+        idea: 'And The chance meeting with the hunters: “These members were to observe not only natural processes on the planet Earth, but also every kind of ‘celestial phenomenon.’ One of these members, the important being I just mentioned, chose the continent of Iranan for his ob- servations and, having migrated there with his servants, settled on the shores of that water space later called the ‘Sea of Beneficence.’ One day this learned member of the Akhldanns chanced to meet some of the hunters on the shores of this sea and, learning that they too had come from Atlantis, he was naturally very glad and began to establish friendly relations with them.”',
+        plain: 'Naturally very glad. Beelzebub allows the learned being one ordinary feeling.',
+      },
+      {
+        theme: 26,
+        idea: 'No longer a place to return: “Thus, shortly afterward, when the continent of Atlantis was engulfed within the planet, this learned Akhldann, having no longer a place to return to, remained with the hunters in that future Maralpleicie.”',
+        plain: 'No longer a place to return to. The phrase governs the rest of his life.',
+      },
+      {
+        theme: 26,
+        idea: 'And No longer a place to return: “Thus, shortly afterward, when the continent of Atlantis was engulfed within the planet, this learned Akhldann, having no longer a place to return to, remained with the hunters in that future Maralpleicie.”',
+        plain: 'Beelzebub names the country by what it would become. He is always speaking from after.',
+      },
+      {
+        theme: 27,
+        idea: 'Chosen as chief: “Later, the group of hunters chose this learned being, as the most intelligent, to be their chief.”',
+        plain: 'Chosen, not inherited. The criterion is stated plainly.',
+      },
+      {
+        theme: 27,
+        idea: 'And Chosen as chief: “Still later, this member of the great Society of Akhldanns married one of the hunters’ daughters, named Rimala, thus becoming the founder of the second group on the continent of Ashhark or, as it is now called, ‘Asia.’ A long time passed.”',
+        plain: 'Still later. Beelzebub sequences the marriage after the election, and the order matters.',
+      },
+      {
+        theme: 28,
+        idea: 'A long time passed.',
+        plain: 'Four words, and a whole epoch. Beelzebub does not fill the gap.',
+      },
+      {
+        theme: 28,
+        idea: 'And A long time passed: “In this country, generations of three-brained beings arose and disappeared and, as everywhere else on the Earth, the general level of the psyche of this group underwent many changes, sometimes of course for the better, sometimes for the worse .”',
+        plain: 'Sometimes for the better, and sometimes for the worse. He gives both directions.',
+      },
+      {
+        theme: 29,
+        idea: 'As numbers grew: “As their numbers grew, these beings gradually spread more and more widely over the country, though always preferring the shores of the Sea of Beneficence and the valleys of the two great rivers that emptied into it Only much later a common center of existence was formed on the southeastern shore of the sea, and this city, named the city of ’Gob,’ became the chief place of residence for the head of this second group of beings, whom they called a ’king ’ This position of ‘king’ became hereditary, beginning with the first chief they had chosen, the learned member of the Society of Akhldanns .”',
+        plain: 'Spread, and with the growth of numbers. Cause and effect are simple here.',
+      },
+      {
+        theme: 29,
+        idea: 'And As numbers grew: “As their numbers grew, these beings gradually spread more and more widely over the country, though always preferring the shores of the Sea of Beneficence and the valleys of the two great rivers that emptied into it Only much later a common center of existence was formed on the southeastern shore of the sea, and this city, named the city of ’Gob,’ became the chief place of residence for the head of this second group of beings, whom they called a ’king ’ This position of ‘king’ became hereditary, beginning with the first chief they had chosen, the learned member of the Society of Akhldanns .”',
+        plain: 'The preference never changed, however far the spread went.',
+      },
+      {
+        theme: 30,
+        idea: 'The common center: “As their numbers grew, these beings gradually spread more and more widely over the country, though always preferring the shores of the Sea of Beneficence and the valleys of the two great rivers that emptied into it Only much later a common center of existence was formed on the southeastern shore of the sea, and this city, named the city of ’Gob,’ became the chief place of residence for the head of this second group of beings, whom they called a ’king ’ This position of ‘king’ became hereditary, beginning with the first chief they had chosen, the learned member of the Society of Akhldanns .”',
+        plain: 'Much later than the settlement. The city is a late formation.',
+      },
+      {
+        theme: 30,
+        idea: 'The city, named Gob, became the chief place of residence for the head of the second group.',
+        plain: 'Named once here, and then it carries the action of the whole chapter.',
+      },
+      {
+        theme: 30,
+        idea: 'And The common center: “As their numbers grew, these beings gradually spread more and more widely over the country, though always preferring the shores of the Sea of Beneficence and the valleys of the two great rivers that emptied into it Only much later a common center of existence was formed on the southeastern shore of the sea, and this city, named the city of ’Gob,’ became the chief place of residence for the head of this second group of beings, whom they called a ’king ’ This position of ‘king’ became hereditary, beginning with the first chief they had chosen, the learned member of the Society of Akhldanns .”',
+        plain: 'Called a king, in the beings’ own term. Hereditary from the second generation onward.',
+      },
+      {
+        theme: 31,
+        idea: 'King Koniutsion: “At the time to which my present tale refers, the king of the beings of this second group was the grandson of the great-grandson of that learned being, his name was Koniutsion.”',
+        plain: 'Four generations of descent, counted exactly.',
+      },
+      {
+        theme: 31,
+        idea: 'His name was Koniutsion.',
+        plain: 'A being of the second group, and a king, and the agent of the chapter’s central experiment.',
+      },
+      {
+        theme: 32,
+        idea: 'A most wise and beneficial measure against: “My later inquiry and investigation showed that this King Koniutsion had introduced a most wise and beneficial measure in order to uproot a ‘terrifying’ evil that had arisen among the beings who by the will of fate had become his subjects .”',
+        plain: 'Beelzebub’s verdict is in the telling. He calls the measure wise before describing it.',
+      },
+      {
+        theme: 32,
+        idea: 'And A most wise and beneficial measure against: “My later inquiry and investigation showed that this King Koniutsion had introduced a most wise and beneficial measure in order to uproot a ‘terrifying’ evil that had arisen among the beings who by the will of fate had become his subjects .”',
+        plain: 'By the will of fate. Beelzebub notes that the king’s subjects had not chosen him.',
+      },
+      {
+        theme: 33,
+        idea: 'The king observed: “And he introduced this measure in the following circumstances: One day King Koniutsion observed that the beings of his community were becoming less and less capable of work, while scandals, robberies, and acts of violence were on the increase among them, as well as many other unpleasant incidents, which had never occurred before or only in quite exceptional cases.”',
+        plain: 'Observed. The king’s method was the same as the Akhldanns’: careful looking.',
+      },
+      {
+        theme: 33,
+        idea: 'And The king observed: “And he introduced this measure in the following circumstances: One day King Koniutsion observed that the beings of his community were becoming less and less capable of work, while scandals, robberies, and acts of violence were on the increase among them, as well as many other unpleasant incidents, which had never occurred before or only in quite exceptional cases.”',
+        plain: 'Incidents which had never occurred before, or only in quite exceptional cases.',
+      },
+      {
+        theme: 34,
+        idea: 'Surprised and grieved: “These facts surprised and grieved the king, who became very thoughtful and resolved to get to the root of this sorry state of affairs.”',
+        plain: 'Surprised and grieved, in that order. Surprise first, and then something closer to feeling.',
+      },
+      {
+        theme: 34,
+        idea: 'And Surprised and grieved: “These facts surprised and grieved the king, who became very thoughtful and resolved to get to the root of this sorry state of affairs.”',
+        plain: 'To the root. The king’s resolution is diagnostic rather than legislative.',
+      },
+      {
+        theme: 35,
+        idea: 'The cause identified: “After lengthy observation he finally came to the conclusion that the cause lay in a new habit of the beings of his community, namely, the habit of chewing the seeds of a plant then called ‘gulgulian.’ This surplanetary formation still arises on the planet Earth today, and those of your favorites who consider themselves ‘well educated’ call it ’papaveroon,’ but the ordinary beings simply call it ‘poppy.’ As I have just said, the beings of Maralpleicie had a passion at that time for chewing the seeds of this surplanetery for- mation, which had to be gathered only when ‘ripe.’ In the course of further observation and impartial reflection, the king realized that these seeds contained a certain ‘something’ which, when introduced into these beings, had the power to change completely, for the time being, all the established habits of their psyche, so that they saw, under- stood, sensed, and acted quite otherwise than they were accustomed to do.”',
+        plain: 'A new habit, not an old one. The novelty is what drew his attention.',
+      },
+      {
+        theme: 35,
+        idea: 'And The cause identified: “After lengthy observation he finally came to the conclusion that the cause lay in a new habit of the beings of his community, namely, the habit of chewing the seeds of a plant then called ‘gulgulian.’ This surplanetary formation still arises on the planet Earth today, and those of your favorites who consider themselves ‘well educated’ call it ’papaveroon,’ but the ordinary beings simply call it ‘poppy.’ As I have just said, the beings of Maralpleicie had a passion at that time for chewing the seeds of this surplanetery for- mation, which had to be gathered only when ‘ripe.’ In the course of further observation and impartial reflection, the king realized that these seeds contained a certain ‘something’ which, when introduced into these beings, had the power to change completely, for the time being, all the established habits of their psyche, so that they saw, under- stood, sensed, and acted quite otherwise than they were accustomed to do.”',
+        plain: 'A surplanetary formation, which is Beelzebub’s term for a plant of this planet.',
+      },
+      {
+        theme: 36,
+        idea: 'It still arises on the planet Earth today.',
+        plain: 'Beelzebub moves from the ancient name to the present, in the space of a clause.',
+      },
+      {
+        theme: 36,
+        idea: 'And Still arising today: “After lengthy observation he finally came to the conclusion that the cause lay in a new habit of the beings of his community, namely, the habit of chewing the seeds of a plant then called ‘gulgulian.’ This surplanetary formation still arises on the planet Earth today, and those of your favorites who consider themselves ‘well educated’ call it ’papaveroon,’ but the ordinary beings simply call it ‘poppy.’ As I have just said, the beings of Maralpleicie had a passion at that time for chewing the seeds of this surplanetery for- mation, which had to be gathered only when ‘ripe.’ In the course of further observation and impartial reflection, the king realized that these seeds contained a certain ‘something’ which, when introduced into these beings, had the power to change completely, for the time being, all the established habits of their psyche, so that they saw, under- stood, sensed, and acted quite otherwise than they were accustomed to do.”',
+        plain: 'A class distinction in a plant name, and Beelzebub notes it with dry precision.',
+      },
+      {
+        theme: 36,
+        idea: 'The ordinary beings simply call it poppy.',
+        plain: 'Simply. The two words in the chapter are the two ways of naming the same seed.',
+      },
+      {
+        theme: 37,
+        idea: 'A passion for chewing: “After lengthy observation he finally came to the conclusion that the cause lay in a new habit of the beings of his community, namely, the habit of chewing the seeds of a plant then called ‘gulgulian.’ This surplanetary formation still arises on the planet Earth today, and those of your favorites who consider themselves ‘well educated’ call it ’papaveroon,’ but the ordinary beings simply call it ‘poppy.’ As I have just said, the beings of Maralpleicie had a passion at that time for chewing the seeds of this surplanetery for- mation, which had to be gathered only when ‘ripe.’ In the course of further observation and impartial reflection, the king realized that these seeds contained a certain ‘something’ which, when introduced into these beings, had the power to change completely, for the time being, all the established habits of their psyche, so that they saw, under- stood, sensed, and acted quite otherwise than they were accustomed to do.”',
+        plain: 'Only when ripe. Even the prohibition respected the plant’s season.',
+      },
+      {
+        theme: 37,
+        idea: 'And A passion for chewing: “After lengthy observation he finally came to the conclusion that the cause lay in a new habit of the beings of his community, namely, the habit of chewing the seeds of a plant then called ‘gulgulian.’ This surplanetary formation still arises on the planet Earth today, and those of your favorites who consider themselves ‘well educated’ call it ’papaveroon,’ but the ordinary beings simply call it ‘poppy.’ As I have just said, the beings of Maralpleicie had a passion at that time for chewing the seeds of this surplanetery for- mation, which had to be gathered only when ‘ripe.’ In the course of further observation and impartial reflection, the king realized that these seeds contained a certain ‘something’ which, when introduced into these beings, had the power to change completely, for the time being, all the established habits of their psyche, so that they saw, under- stood, sensed, and acted quite otherwise than they were accustomed to do.”',
+        plain: 'A certain something. Beelzebub refuses to name the active principle, and the refusal is exact.',
+      },
+      {
+        theme: 38,
+        idea: 'It changed completely: “After lengthy observation he finally came to the conclusion that the cause lay in a new habit of the beings of his community, namely, the habit of chewing the seeds of a plant then called ‘gulgulian.’ This surplanetary formation still arises on the planet Earth today, and those of your favorites who consider themselves ‘well educated’ call it ’papaveroon,’ but the ordinary beings simply call it ‘poppy.’ As I have just said, the beings of Maralpleicie had a passion at that time for chewing the seeds of this surplanetery for- mation, which had to be gathered only when ‘ripe.’ In the course of further observation and impartial reflection, the king realized that these seeds contained a certain ‘something’ which, when introduced into these beings, had the power to change completely, for the time being, all the established habits of their psyche, so that they saw, under- stood, sensed, and acted quite otherwise than they were accustomed to do.”',
+        plain: 'For the time being. The change is total and temporary, and Beelzebub says both.',
+      },
+      {
+        theme: 38,
+        idea: 'So that they saw, understood, sensed and acted quite otherwise than they were accustomed to do.',
+        plain: 'Four faculties named, and all four changed; none of them is singled out.',
+      },
+      {
+        theme: 39,
+        idea: 'A crow would appear to them to be a peacock.',
+        plain: 'The first of Beelzebub’s examples, and the smallest.',
+      },
+      {
+        theme: 39,
+        idea: 'A trough of water, a sea.',
+        plain: 'An enlargement of scale, and no change of kind.',
+      },
+      {
+        theme: 39,
+        idea: 'A harsh clatter, music.',
+        plain: 'A conversion of a nuisance into a pleasure, by the same route.',
+      },
+      {
+        theme: 39,
+        idea: 'And A crow for a peacock: “For instance, a crow would appear to them to be a peacock; a trough of water, a sea; a harsh clatter, music; good will appeared to them as enmity, insults as love, and so on and so forth.”',
+        plain: 'The last pair reverses the beings’ whole social reading of an act.',
+      },
+      {
+        theme: 39,
+        idea: 'And so on and so forth.',
+        plain: 'Beelzebub stops listing. The examples are given as instances of a class, not as a catalogue.',
+      },
+      {
+        theme: 40,
+        idea: 'Strict orders forbidding the seeds: “As soon as King Koniutsion became thoroughly convinced of all this, he dispatched some of his closest and most trustworthy subjects throughout the land to issue strict orders in his name forbidding all beings of his community to chew these poppy seeds; he also arranged that those who disobeyed his orders should be punished and fined.”',
+        plain: 'Closest and most trustworthy, the two qualities a messenger needs in Beelzebub’s account.',
+      },
+      {
+        theme: 40,
+        idea: 'They issued strict orders in his name forbidding all beings to chew the poppy seeds.',
+        plain: 'In his name. The prohibition carried the king’s authority, not an argument.',
+      },
+      {
+        theme: 40,
+        idea: 'And Strict orders forbidding the seeds: “As soon as King Koniutsion became thoroughly convinced of all this, he dispatched some of his closest and most trustworthy subjects throughout the land to issue strict orders in his name forbidding all beings of his community to chew these poppy seeds; he also arranged that those who disobeyed his orders should be punished and fined.”',
+        plain: 'Punished and fined, two instruments of the same policy.',
+      },
+      {
+        theme: 41,
+        idea: 'It appeared to diminish: “At first, thanks to these measures the use of these seeds appeared to diminish in the country of Maralpleicie.”',
+        plain: 'Appeared to. Beelzebub plants the qualification in the first sentence of success.',
+      },
+      {
+        theme: 41,
+        idea: 'Very soon it was discovered that this was not so.',
+        plain: 'The discovery is made, not assumed. Even a king’s court could observe.',
+      },
+      {
+        theme: 41,
+        idea: 'And It appeared to diminish: “Very soon, however, it was discovered that this was not so; in reality the number of those who chewed the seeds was even greater than before.”',
+        plain: 'Greater than before the prohibition. The measure had increased the thing it forbade.',
+      },
+      {
+        theme: 42,
+        idea: 'Punished more severely: “On realizing this, the wise King Ko- niutsion decided to punish still more severely those who persisted in this habit; at the same time he increased the surveillance over his subjects and enforced punishment with even greater strictness.”',
+        plain: 'More severely, not differently. The response to failure was an increase of the same method.',
+      },
+      {
+        theme: 42,
+        idea: 'And Punished more severely: “On realizing this, the wise King Ko- niutsion decided to punish still more severely those who persisted in this habit; at the same time he increased the surveillance over his subjects and enforced punishment with even greater strictness.”',
+        plain: 'Surveillance and strictness, both raised. The apparatus grew while the result fell.',
+      },
+      {
+        theme: 43,
+        idea: 'The king in the city: “In this country, generations of three-brained beings arose and disappeared and, as everywhere else on the Earth, the general level of the psyche of this group underwent many changes, sometimes of course for the better, sometimes for the worse .”',
+        plain: 'The king entered the streets. Personal attention replaced the general order.',
+      },
+      {
+        theme: 43,
+        idea: 'And The king in the city: “He himself began going about every- where in the city of Gob, personally examining the guilty and meting out punishments, both corporal and moral.”',
+        plain: 'Corporal and moral, in the same breath, as two kinds of punishment.',
+      },
+      {
+        theme: 44,
+        idea: 'The desired result was not obtained: “In spite of all this the desired result was not obtained.”',
+        plain: 'In spite of all this. Beelzebub’s phrase for the failure of force.',
+      },
+      {
+        theme: 44,
+        idea: 'The number of those who chewed poppy seeds rose steadily in the city of Gob.',
+        plain: 'Rose steadily, while the punishment grew steadily.',
+      },
+      {
+        theme: 44,
+        idea: 'And The desired result was not obtained: “The number of those who chewed poppy seeds rose steadily in the city of Gob, and reports from other territories subject to him showed a daily increase.”',
+        plain: 'Daily. Beelzebub gives the interval of the report as well as its content.',
+      },
+      {
+        theme: 45,
+        idea: 'Taken up merely out of curiosity: “It then became evident that many three-brained beings who had never before indulged in this habit now took it up merely out of ’curiosity’-one of the particularities of the psyche of the three-brained beings of that planet which has taken your fancy-that is, merely to try out the effect of those seeds whose use had been prohibited by the king and punished with such relentless severity.”',
+        plain: 'Never before indulged, and now. The prohibition had created the first takers.',
+      },
+      {
+        theme: 45,
+        idea: 'And Taken up merely out of curiosity: “It then became evident that many three-brained beings who had never before indulged in this habit now took it up merely out of ’curiosity’-one of the particularities of the psyche of the three-brained beings of that planet which has taken your fancy-that is, merely to try out the effect of those seeds whose use had been prohibited by the king and punished with such relentless severity.”',
+        plain: 'Curiosity named as a particularity of the species, not as a virtue of the individuals.',
+      },
+      {
+        theme: 46,
+        idea: 'More than there are hairs on a toosook: “I must emphasize here that, although this curiosity had begun to be crystallized in the psyche of your favorites immediately after the loss of Atlantis, it never functioned so blatantly in the beings of former epochs as it does in the contemporary three-brained beings there, who have more of it, I dare say, than there are hairs on a ‘toosook.’ So, my boy . . .”',
+        plain: 'An immediate crystallization. The formation follows the catastrophe, not the doctrine.',
+      },
+      {
+        theme: 46,
+        idea: 'And More than there are hairs on a toosook: “I must emphasize here that, although this curiosity had begun to be crystallized in the psyche of your favorites immediately after the loss of Atlantis, it never functioned so blatantly in the beings of former epochs as it does in the contemporary three-brained beings there, who have more of it, I dare say, than there are hairs on a ‘toosook.’ So, my boy . . .”',
+        plain: 'Blatantly. Beelzebub compares epochs and finds the present one worse on this count.',
+      },
+      {
+        theme: 47,
+        idea: 'He repealed all the orders he had issued: “When the wise King Koniutsion finally became convinced that he could not root out the passion of chewing ‘gulgulian’ seeds through fear of punishment, and saw that the only result of his measures had been the death of some of those punished, he repealed all the orders he had previously issued and once again began to think seriously about how to find a really effective means of destroying this evil, so lamentable for his community.”',
+        plain: 'The conviction is the turning point, and it is his own.',
+      },
+      {
+        theme: 47,
+        idea: 'And He repealed all the orders he had issued: “When the wise King Koniutsion finally became convinced that he could not root out the passion of chewing ‘gulgulian’ seeds through fear of punishment, and saw that the only result of his measures had been the death of some of those punished, he repealed all the orders he had previously issued and once again began to think seriously about how to find a really effective means of destroying this evil, so lamentable for his community.”',
+        plain: 'The death of some of those punished. Beelzebub states the cost in one clause.',
+      },
+      {
+        theme: 47,
+        idea: 'So he repealed all the orders he had previously issued.',
+        plain: 'Repealed all of them, not softened some. The withdrawal was complete.',
+      },
+      {
+        theme: 48,
+        idea: 'Eighteen days in his chamber: “As I learned much later thanks to an ancient surviving monument, the great King Koniutsion then retired to his chamber and for eighteen days neither ate nor drank, but only very seriously thought and thought.”',
+        plain: 'An ancient monument, not a tradition. The king’s retreat is recorded, not remembered.',
+      },
+      {
+        theme: 48,
+        idea: 'And Eighteen days in his chamber: “As I learned much later thanks to an ancient surviving monument, the great King Koniutsion then retired to his chamber and for eighteen days neither ate nor drank, but only very seriously thought and thought.”',
+        plain: 'Eighteen days, and the two abstentions named exactly.',
+      },
+      {
+        theme: 49,
+        idea: 'Revenue dried up: “According to my most recent investigations, the king was particularly anxious to find some means of uprooting this evil because by that time all the affairs of his community were going from bad to worse.”',
+        plain: 'Most recent investigations, applied to a king of an ancient epoch.',
+      },
+      {
+        theme: 49,
+        idea: 'And Revenue dried up: “According to my most recent investigations, the king was particularly anxious to find some means of uprooting this evil because by that time all the affairs of his community were going from bad to worse.”',
+        plain: 'From bad to worse, a phrase for a state with no bottom left to fall to.',
+      },
+      {
+        theme: 49,
+        idea: 'And Revenue dried up: “The beings who were addicted to this passion had almost ceased to work; the now of revenue into the communal treasury had entirely dried up; and ruin stared the country in the face.”',
+        plain: 'Almost ceased. Beelzebub’s qualifier is the one that survives every report of collapse.',
+      },
+      {
+        theme: 49,
+        idea: 'And ruin stared the country in the face.',
+        plain: 'Ruin stared. Beelzebub personifies the danger without irony.',
+      },
+      {
+        theme: 50,
+        idea: 'The evil handled indirectly: “Finally, the wise king decided to deal with this evil indirectly, by playing upon the weaknesses in the psyche of his subjects.”',
+        plain: 'Indirectly, after the direct methods had failed. The word is the whole of the new policy.',
+      },
+      {
+        theme: 50,
+        idea: 'And The evil handled indirectly: “Finally, the wise king decided to deal with this evil indirectly, by playing upon the weaknesses in the psyche of his subjects.”',
+        plain: 'Playing upon weaknesses. Beelzebub does not conceal what the method was.',
+      },
+      {
+        theme: 50,
+        idea: 'And The evil handled indirectly: “With this aim he invented a most original ’religious doctrine,’ corresponding to the psyche of the beings of that time, and he propagated this invention of his by every means at his disposal.”',
+        plain: 'Invented. The doctrine is a device, and Beelzebub uses the word the king’s historians would have used.',
+      },
+      {
+        theme: 51,
+        idea: 'Propagated by every means at his disposal: “With this aim he invented a most original ’religious doctrine,’ corresponding to the psyche of the beings of that time, and he propagated this invention of his by every means at his disposal.”',
+        plain: 'Every means at his disposal, as with every invention in this chapter.',
+      },
+      {
+        theme: 51,
+        idea: 'And Propagated by every means at his disposal: “In this religious doctrine it was held, among other things, that far from the continent of Ashhark lay a large island on which there existed our ‘Mister God.’ You must know that in those days not one of the ordinary beings was aware of the existence of any cosmic concentrations other than their own planet Earth.”',
+        plain: 'Among other things. Beelzebub signals that the doctrine had more content than he gives.',
+      },
+      {
+        theme: 52,
+        idea: 'In those days not one of the ordinary beings was aware of any cosmic concentration but their own planet.',
+        plain: 'Not one. The limitation was universal, not a matter of education.',
+      },
+      {
+        theme: 52,
+        idea: 'And Not one was aware of any concentration but: “They were certain that the scarcely visible ‘white points’ far away in space were nothing more than the pattern on the ’veil of the world,’ that is to say, of their planet; for in their notions the ‘whole world’ consisted, as I have just said, of their planet alone.”',
+        plain: 'Certain, and wrong. Beelzebub pairs the certainty with the content of the error.',
+      },
+      {
+        theme: 53,
+        idea: 'The whole world: “They were certain that the scarcely visible ‘white points’ far away in space were nothing more than the pattern on the ’veil of the world,’ that is to say, of their planet; for in their notions the ‘whole world’ consisted, as I have just said, of their planet alone.”',
+        plain: 'The whole world, one planet. The scale of their cosmos is stated as a fact about them.',
+      },
+      {
+        theme: 53,
+        idea: 'And The whole world: “They also believed that this ‘veil’ was supported like a ‘canopy’ on special ’pillars,’ the bases of which rested on their planet.”',
+        plain: 'A canopy on pillars, and the bases of the pillars rested on their planet.',
+      },
+      {
+        theme: 54,
+        idea: 'The scarcely visible white points: “They were certain that the scarcely visible ‘white points’ far away in space were nothing more than the pattern on the ’veil of the world,’ that is to say, of their planet; for in their notions the ‘whole world’ consisted, as I have just said, of their planet alone.”',
+        plain: 'Scarcely visible, and interpreted anyway; the beings supplied meaning.',
+      },
+      {
+        theme: 55,
+        idea: 'Organs and limbs attached to the souls: “Well, it was asserted in that ingenious doctrine of the astute King Koniutsion that Mister God had intentionally attached to our ‘souls’ the organs and limbs we now have, in order to protect us against our environment and enable us to serve Him effectively and profitably, and not Him alone but also the ‘souls’ already taken to that island of His.”',
+        plain: 'Attached, not given. The organs are fittings, and the beings are fitted out.',
+      },
+      {
+        theme: 55,
+        idea: 'And Organs and limbs attached to the souls: “Well, it was asserted in that ingenious doctrine of the astute King Koniutsion that Mister God had intentionally attached to our ‘souls’ the organs and limbs we now have, in order to protect us against our environment and enable us to serve Him effectively and profitably, and not Him alone but also the ‘souls’ already taken to that island of His.”',
+        plain: 'The stated purpose is protection, and the beings accepted it.',
+      },
+      {
+        theme: 55,
+        idea: 'And not Him alone but also the souls already taken to that island of His.',
+        plain: 'The service has a second beneficiary, and the beings are told so.',
+      },
+      {
+        theme: 56,
+        idea: 'Liberated from the attached parts at death: “When we die, and our ‘soul’ is liberated from all these specially attached parts, it becomes what in reality it should be, and is immediately taken to this island where, in accordance with how it has existed with its organs and limbs on our continent of Ashhark, our Mister God assigns to it an appropriate place for its further existence.”',
+        plain: 'Liberated, in the doctrine’s word for a separation that is a stripping.',
+      },
+      {
+        theme: 56,
+        idea: 'And Liberated from the attached parts at death: “When we die, and our ‘soul’ is liberated from all these specially attached parts, it becomes what in reality it should be, and is immediately taken to this island where, in accordance with how it has existed with its organs and limbs on our continent of Ashhark, our Mister God assigns to it an appropriate place for its further existence.”',
+        plain: 'The doctrine claims that death makes the soul real. Beelzebub reports the claim.',
+      },
+      {
+        theme: 56,
+        idea: 'And is immediately taken to this island.',
+        plain: 'Immediately. No interval, and no accounting between.',
+      },
+      {
+        theme: 57,
+        idea: 'An appropriate place assigned by how it had: “When we die, and our ‘soul’ is liberated from all these specially attached parts, it becomes what in reality it should be, and is immediately taken to this island where, in accordance with how it has existed with its organs and limbs on our continent of Ashhark, our Mister God assigns to it an appropriate place for its further existence.”',
+        plain: 'The criterion is the manner of existence, not a verdict on the act.',
+      },
+      {
+        theme: 57,
+        idea: 'And An appropriate place assigned by how it had: “When we die, and our ‘soul’ is liberated from all these specially attached parts, it becomes what in reality it should be, and is immediately taken to this island where, in accordance with how it has existed with its organs and limbs on our continent of Ashhark, our Mister God assigns to it an appropriate place for its further existence.”',
+        plain: 'Assigns, and appropriate. The doctrine presents allocation as fitting.',
+      },
+      {
+        theme: 58,
+        idea: 'The soul that fulfilled its duties honestly: “If the ‘soul’ has fulfilled its duties honestly and conscientiously, Mister God leaves it to continue its existence on His island, but the ‘soul’ that here on the continent of Ash-hark has been idle or discharged its duties indolently or negligently, existing only for the gratification of the desires of its attached parts, or finally, has not kept His commandments, such a soul our Mister God sends to a smaller neighboring island for its further existence .”',
+        plain: 'Honestly and conscientiously, the two qualities named together.',
+      },
+      {
+        theme: 58,
+        idea: 'And The soul that fulfilled its duties honestly: “If the ‘soul’ has fulfilled its duties honestly and conscientiously, Mister God leaves it to continue its existence on His island, but the ‘soul’ that here on the continent of Ash-hark has been idle or discharged its duties indolently or negligently, existing only for the gratification of the desires of its attached parts, or finally, has not kept His commandments, such a soul our Mister God sends to a smaller neighboring island for its further existence .”',
+        plain: 'Leaves it, which is to say permits the soul to stay.',
+      },
+      {
+        theme: 59,
+        idea: 'The idle and negligent soul: “If the ‘soul’ has fulfilled its duties honestly and conscientiously, Mister God leaves it to continue its existence on His island, but the ‘soul’ that here on the continent of Ash-hark has been idle or discharged its duties indolently or negligently, existing only for the gratification of the desires of its attached parts, or finally, has not kept His commandments, such a soul our Mister God sends to a smaller neighboring island for its further existence .”',
+        plain: 'Idle, indolently, negligently: three degrees of the same failure.',
+      },
+      {
+        theme: 59,
+        idea: 'And The idle and negligent soul: “If the ‘soul’ has fulfilled its duties honestly and conscientiously, Mister God leaves it to continue its existence on His island, but the ‘soul’ that here on the continent of Ash-hark has been idle or discharged its duties indolently or negligently, existing only for the gratification of the desires of its attached parts, or finally, has not kept His commandments, such a soul our Mister God sends to a smaller neighboring island for its further existence .”',
+        plain: 'The defined failure is the gratification of the parts, which are the organs themselves.',
+      },
+      {
+        theme: 60,
+        idea: 'Spirits with caps of invisibility: “Here on the continent of Ashhark exist many ‘spirits’ attendant upon Him, who walk among us wearing ’caps of invisibility,’ thanks to which they can constantly watch us unnoticed and report all our doings to Mister God, or inform Him on the ’Day of Judgment ’ We can conceal nothing from them, neither our actions nor our thoughts.”',
+        plain: 'Attendant upon Him, and present on the beings’ own continent.',
+      },
+      {
+        theme: 60,
+        idea: 'And Spirits with caps of invisibility: “After serious pondering I resolved to add something to the religious doctrine already existing there, and I counted on being able, like the wise King Koniutsion, to spread this addition of mine effectively among the beings of that country What I added was the notion that those spirits who, as was said in that great religion, walk among us wearing ‘caps of invisibility’ and watch our deeds and thoughts are none other than the beings of other forms existing among us It is Just they who watch us and report everything to our Mister God.”',
+        plain: 'Caps of invisibility. The beings’ image for an agent they cannot see.',
+      },
+      {
+        theme: 60,
+        idea: 'And Spirits with caps of invisibility: “Here on the continent of Ashhark exist many ‘spirits’ attendant upon Him, who walk among us wearing ’caps of invisibility,’ thanks to which they can constantly watch us unnoticed and report all our doings to Mister God, or inform Him on the ’Day of Judgment ’ We can conceal nothing from them, neither our actions nor our thoughts.”',
+        plain: 'Constantly, and unnoticed. The surveillance is total and hidden.',
+      },
+      {
+        theme: 60,
+        idea: 'And report all our doings to Mister God, or inform Him on the Day of Judgment.',
+        plain: 'Two reports: continual, and a single accounting at the end.',
+      },
+      {
+        theme: 61,
+        idea: 'Nothing concealed: “Here on the continent of Ashhark exist many ‘spirits’ attendant upon Him, who walk among us wearing ’caps of invisibility,’ thanks to which they can constantly watch us unnoticed and report all our doings to Mister God, or inform Him on the ’Day of Judgment ’ We can conceal nothing from them, neither our actions nor our thoughts.”',
+        plain: 'Actions and thoughts, the two things a being usually separates.',
+      },
+      {
+        theme: 62,
+        idea: 'Continents as places of preparation: “This doctrine also said that our continent of Ashhark and all the other continents and islands of the world were created by our Mister God only to serve Him and the meritorious ‘souls’ already dwelling on His island All the continents and islands of the world are, as it were, places of preparation and storehouses for everything needed for this island of His.”',
+        plain: 'Created only to serve. The world has no other stated purpose.',
+      },
+      {
+        theme: 62,
+        idea: 'And Continents as places of preparation: “This doctrine also said that our continent of Ashhark and all the other continents and islands of the world were created by our Mister God only to serve Him and the meritorious ‘souls’ already dwelling on His island All the continents and islands of the world are, as it were, places of preparation and storehouses for everything needed for this island of His.”',
+        plain: 'Two beneficiaries named, Him and the souls already there.',
+      },
+      {
+        theme: 63,
+        idea: 'Paradise: “This island where Mister God Himself exists with the meritorious ‘souls’ is called ’Paradise,’ and existence there is just ’roses, roses ’ All its rivers are of milk, and their banks of honey, no one there needs to toil or labor, everything necessary for a happy, carefree, and blissful existence is to be found there, supplied in superabundance from our own continent and the other continents and islands of the world This island of ‘Paradise’ is full of young and lovely women from all the peoples and races of the world, and any one of them belongs for the asking to the ‘soul’ that desires her.”',
+        plain: 'Called, in the beings’ word for the place.',
+      },
+      {
+        theme: 63,
+        idea: 'And existence there is just roses, roses.',
+        plain: 'Roses, roses, repeated as the beings would repeat it.',
+      },
+      {
+        theme: 63,
+        idea: 'All its rivers are of milk, and their banks of honey.',
+        plain: 'Milk and honey, the two substances of abundance in the beings’ imagery.',
+      },
+      {
+        theme: 63,
+        idea: 'No one there needs to toil or labor.',
+        plain: 'Toil or labor, two words for the same exemption.',
+      },
+      {
+        theme: 63,
+        idea: 'And Paradise: “This island where Mister God Himself exists with the meritorious ‘souls’ is called ’Paradise,’ and existence there is just ’roses, roses ’ All its rivers are of milk, and their banks of honey, no one there needs to toil or labor, everything necessary for a happy, carefree, and blissful existence is to be found there, supplied in superabundance from our own continent and the other continents and islands of the world This island of ‘Paradise’ is full of young and lovely women from all the peoples and races of the world, and any one of them belongs for the asking to the ‘soul’ that desires her.”',
+        plain: 'Carefree and blissful, in that order, with ease named first.',
+      },
+      {
+        theme: 64,
+        idea: 'Women from all races: “This island where Mister God Himself exists with the meritorious ‘souls’ is called ’Paradise,’ and existence there is just ’roses, roses ’ All its rivers are of milk, and their banks of honey, no one there needs to toil or labor, everything necessary for a happy, carefree, and blissful existence is to be found there, supplied in superabundance from our own continent and the other continents and islands of the world This island of ‘Paradise’ is full of young and lovely women from all the peoples and races of the world, and any one of them belongs for the asking to the ‘soul’ that desires her.”',
+        plain: 'From all the peoples and races. The island’s population is the whole earth’s.',
+      },
+      {
+        theme: 64,
+        idea: 'And Women from all races: “This island where Mister God Himself exists with the meritorious ‘souls’ is called ’Paradise,’ and existence there is just ’roses, roses ’ All its rivers are of milk, and their banks of honey, no one there needs to toil or labor, everything necessary for a happy, carefree, and blissful existence is to be found there, supplied in superabundance from our own continent and the other continents and islands of the world This island of ‘Paradise’ is full of young and lovely women from all the peoples and races of the world, and any one of them belongs for the asking to the ‘soul’ that desires her.”',
+        plain: 'For the asking. The doctrine offers possession without effort or merit.',
+      },
+      {
+        theme: 64,
+        idea: 'And Women from all races: “In certain public squares of that superb island are great heaps of jewels, from the most brilliant diamonds to the deepest turquoises, and every ‘soul’ can take anything he likes without the least hindrance In other public squares of that beatific island are piled huge mountains of sweetmeats prepared with essence of ‘poppy’ and ’hemp,’ and every ‘soul’ may help himself to as much as he pleases at any hour of the day or night.”',
+        plain: 'Great heaps, in public squares, and freely accessible.',
+      },
+      {
+        theme: 65,
+        idea: 'Mountains of sweetmeats with essence of poppy: “In certain public squares of that superb island are great heaps of jewels, from the most brilliant diamonds to the deepest turquoises, and every ‘soul’ can take anything he likes without the least hindrance In other public squares of that beatific island are piled huge mountains of sweetmeats prepared with essence of ‘poppy’ and ’hemp,’ and every ‘soul’ may help himself to as much as he pleases at any hour of the day or night.”',
+        plain: 'Huge mountains, and the square is different from the jewel square.',
+      },
+      {
+        theme: 65,
+        idea: 'And Mountains of sweetmeats with essence of poppy: “In certain public squares of that superb island are great heaps of jewels, from the most brilliant diamonds to the deepest turquoises, and every ‘soul’ can take anything he likes without the least hindrance In other public squares of that beatific island are piled huge mountains of sweetmeats prepared with essence of ‘poppy’ and ’hemp,’ and every ‘soul’ may help himself to as much as he pleases at any hour of the day or night.”',
+        plain: 'The two essences named, and the plants are the same as the king’s problem.',
+      },
+      {
+        theme: 66,
+        idea: 'There are no diseases there.',
+        plain: 'The first absence. Beelzebub lists what Paradise does not have.',
+      },
+      {
+        theme: 66,
+        idea: 'And of course none of those lice or fleas that give us all no peace here.',
+        plain: 'Of course. The beings’ own assumption, that the lesser pests follow the greater.',
+      },
+      {
+        theme: 66,
+        idea: 'And blight our whole existence.',
+        plain: 'Blight the whole existence, in the beings’ phrase for the pests’ effect.',
+      },
+      {
+        theme: 67,
+        idea: 'The smaller island: “The other, smaller island, where for the rest of their existence our Mister God sends the souls whose temporary physical parts have been lazy here and have not existed according to His commandments, is called ’Hell ’ All the rivers on this island are of burning pitch, the whole atmosphere stinks like a skunk at bay Swarms of horrible beings blow police whistles in every square, and all the ’carpets,’ ’chairs,’ and ‘beds’ are made of fine needles, with their points sticking out.”',
+        plain: 'Smaller, and the destination is stated as a consequence of laziness.',
+      },
+      {
+        theme: 67,
+        idea: 'And The smaller island: “The other, smaller island, where for the rest of their existence our Mister God sends the souls whose temporary physical parts have been lazy here and have not existed according to His commandments, is called ’Hell ’ All the rivers on this island are of burning pitch, the whole atmosphere stinks like a skunk at bay Swarms of horrible beings blow police whistles in every square, and all the ’carpets,’ ’chairs,’ and ‘beds’ are made of fine needles, with their points sticking out.”',
+        plain: 'Temporary physical parts, the doctrine’s term for the organs themselves.',
+      },
+      {
+        theme: 67,
+        idea: 'All the rivers on this island are of burning pitch.',
+        plain: 'Burning pitch, the reverse of the milk and honey.',
+      },
+      {
+        theme: 67,
+        idea: 'And the whole atmosphere stinks like a skunk at bay.',
+        plain: 'A skunk at bay. Beelzebub keeps the beings’ own comparison, unimproved.',
+      },
+      {
+        theme: 68,
+        idea: 'Police whistles: “The other, smaller island, where for the rest of their existence our Mister God sends the souls whose temporary physical parts have been lazy here and have not existed according to His commandments, is called ’Hell ’ All the rivers on this island are of burning pitch, the whole atmosphere stinks like a skunk at bay Swarms of horrible beings blow police whistles in every square, and all the ’carpets,’ ’chairs,’ and ‘beds’ are made of fine needles, with their points sticking out.”',
+        plain: 'Police whistles, in every square. The torments are administrative as well as physical.',
+      },
+      {
+        theme: 68,
+        idea: 'And Police whistles: “The other, smaller island, where for the rest of their existence our Mister God sends the souls whose temporary physical parts have been lazy here and have not existed according to His commandments, is called ’Hell ’ All the rivers on this island are of burning pitch, the whole atmosphere stinks like a skunk at bay Swarms of horrible beings blow police whistles in every square, and all the ’carpets,’ ’chairs,’ and ‘beds’ are made of fine needles, with their points sticking out.”',
+        plain: 'Three pieces of furniture, all made of needles. Beelzebub gives the list exactly.',
+      },
+      {
+        theme: 69,
+        idea: 'One very salty biscuit is given to each soul once a day.',
+        plain: 'One biscuit, very salty, once a day. The ration is exact and cruel.',
+      },
+      {
+        theme: 69,
+        idea: 'And there is not a single drop of drinking water on the island.',
+        plain: 'Not a single drop. The salt and the absence are a designed pair.',
+      },
+      {
+        theme: 69,
+        idea: 'And One very salty biscuit: “One very salty biscuit is given to each ‘soul’ once a day, and there is not a single drop of drinking water on the island There are also innumerable other torments that the beings of the Earth would not wish to undergo for anything in the world, or even to imagine.”',
+        plain: 'Innumerable, and Beelzebub declines to list them.',
+      },
+      {
+        theme: 70,
+        idea: 'The religion in full bloom: “Well then, my boy, when I came to Maralpleicie for the first time, all the three-brained beings of that country were followers of the ‘religion’ based upon the ingenious doctrine I have just been telling you about, and this ‘religion’ was then in full bloom.”',
+        plain: 'All of them. The doctrine had no dissenters left.',
+      },
+      {
+        theme: 70,
+        idea: 'And The religion in full bloom: “Well then, my boy, when I came to Maralpleicie for the first time, all the three-brained beings of that country were followers of the ‘religion’ based upon the ingenious doctrine I have just been telling you about, and this ‘religion’ was then in full bloom.”',
+        plain: 'In full bloom, and Beelzebub uses the same agricultural image for a doctrine.',
+      },
+      {
+        theme: 70,
+        idea: 'And The religion in full bloom: “The inventor of this ingenious doctrine, the wise King Koniutsion, had undergone the sacred ‘rascooarno’ long before this, that is to say, he had ‘died’ many years earlier But his invention, owing as always to the strangeness of the psyche of your favorites, had taken such a strong hold that not a single being in the whole country of Maralpleicie doubted the truth of its very original tenets .”',
+        plain: 'Rascooarno is the beings’ word for what they call death.',
+      },
+      {
+        theme: 70,
+        idea: 'That is to say, he had died many years earlier.',
+        plain: 'Beelzebub translates his own term at once, for Hassein’s benefit.',
+      },
+      {
+        theme: 71,
+        idea: 'Not a single being doubted the tenets: “The inventor of this ingenious doctrine, the wise King Koniutsion, had undergone the sacred ‘rascooarno’ long before this, that is to say, he had ‘died’ many years earlier But his invention, owing as always to the strangeness of the psyche of your favorites, had taken such a strong hold that not a single being in the whole country of Maralpleicie doubted the truth of its very original tenets .”',
+        plain: 'The strangeness of the psyche is the standing explanation for a durable invention.',
+      },
+      {
+        theme: 71,
+        idea: 'And Not a single being doubted the tenets: “The inventor of this ingenious doctrine, the wise King Koniutsion, had undergone the sacred ‘rascooarno’ long before this, that is to say, he had ‘died’ many years earlier But his invention, owing as always to the strangeness of the psyche of your favorites, had taken such a strong hold that not a single being in the whole country of Maralpleicie doubted the truth of its very original tenets .”',
+        plain: 'Not a single being, in the whole country. Beelzebub states the unanimity absolutely.',
+      },
+      {
+        theme: 72,
+        idea: 'The kaltaani: “From the day of my arrival in the city of Gob I began, as usual, visiting the ’kaltaani,’ by this time known as ‘chaikhanas.’ It must be noted that although the custom of sacrificial offerings was also flourishing at that period in Maralpleicie, it was not being practiced on so large a scale as it had been in Tikliamish .”',
+        plain: 'As usual. Beelzebub’s procedure in a new place is fixed and repeated.',
+      },
+      {
+        theme: 72,
+        idea: 'And The kaltaani: “From the day of my arrival in the city of Gob I began, as usual, visiting the ’kaltaani,’ by this time known as ‘chaikhanas.’ It must be noted that although the custom of sacrificial offerings was also flourishing at that period in Maralpleicie, it was not being practiced on so large a scale as it had been in Tikliamish .”',
+        plain: 'Kaltaani then, chaikhanas later. Beelzebub gives both names in one sentence.',
+      },
+      {
+        theme: 73,
+        idea: 'Sacrificial offerings: “From the day of my arrival in the city of Gob I began, as usual, visiting the ’kaltaani,’ by this time known as ‘chaikhanas.’ It must be noted that although the custom of sacrificial offerings was also flourishing at that period in Maralpleicie, it was not being practiced on so large a scale as it had been in Tikliamish .”',
+        plain: 'Flourishing, and still the target of Beelzebub’s aim.',
+      },
+      {
+        theme: 73,
+        idea: 'And Sacrificial offerings: “From the day of my arrival in the city of Gob I began, as usual, visiting the ’kaltaani,’ by this time known as ‘chaikhanas.’ It must be noted that although the custom of sacrificial offerings was also flourishing at that period in Maralpleicie, it was not being practiced on so large a scale as it had been in Tikliamish .”',
+        plain: 'Smaller than in the first group’s country. Beelzebub compares the two centers.',
+      },
+      {
+        theme: 74,
+        idea: 'Looking for a suitable being: “I set about looking for a suitable being, in order to make friends with him as I had done in the city of Koorkalai.”',
+        plain: 'The same procedure as in the city of Koorkalai, and he says so.',
+      },
+      {
+        theme: 74,
+        idea: 'And indeed he soon found such a friend.',
+        plain: 'Soon, and the finding is presented as routine.',
+      },
+      {
+        theme: 74,
+        idea: 'But this time he was not a priest by profession.',
+        plain: 'Not a priest. The difference from the first country is noted in a clause.',
+      },
+      {
+        theme: 75,
+        idea: 'A friend who was the proprietor of a chaikhana: “My new friend turned out to be the proprietor of a large ‘chaikhana’, and although I came to be on very good terms with him, as they say there, I never had that strange feeling of ‘kinship’ toward him that had arisen in my essence toward the priest Abdil .”',
+        plain: 'A proprietor, not a cleric. The channel of influence had changed.',
+      },
+      {
+        theme: 75,
+        idea: 'And although Beelzebub came to be on very good terms with him.',
+        plain: 'Very good terms, and the phrase is the beings’ own for friendship.',
+      },
+      {
+        theme: 75,
+        idea: 'And A friend who was the proprietor of a chaikhana: “My new friend turned out to be the proprietor of a large ‘chaikhana’, and although I came to be on very good terms with him, as they say there, I never had that strange feeling of ‘kinship’ toward him that had arisen in my essence toward the priest Abdil .”',
+        plain: 'As they say there. Beelzebub marks the phrase as local.',
+      },
+      {
+        theme: 76,
+        idea: 'Kinship of essence: “My new friend turned out to be the proprietor of a large ‘chaikhana’, and although I came to be on very good terms with him, as they say there, I never had that strange feeling of ‘kinship’ toward him that had arisen in my essence toward the priest Abdil .”',
+        plain: 'Abdil, the priest of the first country, and the one real attachment Beelzebub names.',
+      },
+      {
+        theme: 76,
+        idea: 'And Kinship of essence: “My new friend turned out to be the proprietor of a large ‘chaikhana’, and although I came to be on very good terms with him, as they say there, I never had that strange feeling of ‘kinship’ toward him that had arisen in my essence toward the priest Abdil .”',
+        plain: 'The two are not the same, and Beelzebub is precise about which he had.',
+      },
+      {
+        theme: 77,
+        idea: 'A whole month in the city: “I existed for a whole month in the city of Gob without reaching any decision or undertaking anything practical for my aim Accompanied by Ahoon, I simply wandered about the city visiting different ’chaikhanas,’ including the one that belonged to my new friend .”',
+        plain: 'A whole month of indecision, and Beelzebub states the interval exactly.',
+      },
+      {
+        theme: 77,
+        idea: 'And A whole month in the city: “I existed for a whole month in the city of Gob without reaching any decision or undertaking anything practical for my aim Accompanied by Ahoon, I simply wandered about the city visiting different ’chaikhanas,’ including the one that belonged to my new friend .”',
+        plain: 'Nothing practical. The month was observation, not inaction.',
+      },
+      {
+        theme: 78,
+        idea: 'Familiar with the manners: “During this time I became familiar with the manners and customs of this second group and also with the fine points of their religion And by the end of the month I reached the decision to attain my aim, once again, through their religion .”',
+        plain: 'And also with the fine points of their religion.',
+      },
+      {
+        theme: 78,
+        idea: 'The fine points, Beelzebub says, meaning the parts nobody checks.',
+        plain: 'A gloss, and it is the part of a religion that a foreigner notices first.',
+      },
+      {
+        theme: 78,
+        idea: 'And Familiar with the manners: “During this time I became familiar with the manners and customs of this second group and also with the fine points of their religion And by the end of the month I reached the decision to attain my aim, once again, through their religion .”',
+        plain: 'The end of the month, and the decision arrived as the month’s fruit.',
+      },
+      {
+        theme: 79,
+        idea: 'To attain his aim once again: “During this time I became familiar with the manners and customs of this second group and also with the fine points of their religion And by the end of the month I reached the decision to attain my aim, once again, through their religion .”',
+        plain: 'Once again. The first country had been handled the same way.',
+      },
+      {
+        theme: 79,
+        idea: 'And To attain his aim once again: “After serious pondering I resolved to add something to the religious doctrine already existing there, and I counted on being able, like the wise King Koniutsion, to spread this addition of mine effectively among the beings of that country What I added was the notion that those spirits who, as was said in that great religion, walk among us wearing ‘caps of invisibility’ and watch our deeds and thoughts are none other than the beings of other forms existing among us It is Just they who watch us and report everything to our Mister God.”',
+        plain: 'Like Koniutsion, that is, by matching the doctrine to the psyche.',
+      },
+      {
+        theme: 80,
+        idea: 'Resolved to add something to the existing: “After serious pondering I resolved to add something to the religious doctrine already existing there, and I counted on being able, like the wise King Koniutsion, to spread this addition of mine effectively among the beings of that country What I added was the notion that those spirits who, as was said in that great religion, walk among us wearing ‘caps of invisibility’ and watch our deeds and thoughts are none other than the beings of other forms existing among us It is Just they who watch us and report everything to our Mister God.”',
+        plain: 'Something added to something existing. Not a new religion, an amendment.',
+      },
+      {
+        theme: 80,
+        idea: 'And Resolved to add something to the existing: “After serious pondering I resolved to add something to the religious doctrine already existing there, and I counted on being able, like the wise King Koniutsion, to spread this addition of mine effectively among the beings of that country What I added was the notion that those spirits who, as was said in that great religion, walk among us wearing ‘caps of invisibility’ and watch our deeds and thoughts are none other than the beings of other forms existing among us It is Just they who watch us and report everything to our Mister God.”',
+        plain: 'Counted on. Beelzebub reports his own expectation without claiming certainty.',
+      },
+      {
+        theme: 81,
+        idea: 'The spirits are beings of other forms: “After serious pondering I resolved to add something to the religious doctrine already existing there, and I counted on being able, like the wise King Koniutsion, to spread this addition of mine effectively among the beings of that country What I added was the notion that those spirits who, as was said in that great religion, walk among us wearing ‘caps of invisibility’ and watch our deeds and thoughts are none other than the beings of other forms existing among us It is Just they who watch us and report everything to our Mister God.”',
+        plain: 'The addition attaches to a detail of the existing doctrine, and that is why it spread.',
+      },
+      {
+        theme: 81,
+        idea: 'Those who walk among us and watch our deeds and thoughts are none other than beings of other forms.',
+        plain: 'None other than. The identification is total, and it is Beelzebub’s own.',
+      },
+      {
+        theme: 81,
+        idea: 'And The spirits are beings of other forms: “After serious pondering I resolved to add something to the religious doctrine already existing there, and I counted on being able, like the wise King Koniutsion, to spread this addition of mine effectively among the beings of that country What I added was the notion that those spirits who, as was said in that great religion, walk among us wearing ‘caps of invisibility’ and watch our deeds and thoughts are none other than the beings of other forms existing among us It is Just they who watch us and report everything to our Mister God.”',
+        plain: 'The spirits become animals, and the reporting continues unchanged.',
+      },
+      {
+        theme: 82,
+        idea: 'But we men not only fail to pay them due honor and respect.',
+        plain: 'The first complaint, and it is one of etiquette.',
+      },
+      {
+        theme: 82,
+        idea: 'And They fail to honor: “But we men not only fail to pay them due honor and respect, but even destroy their existence, both for our food and for sacrificial offerings.”',
+        plain: 'Two uses named again, and both are abolished by the new doctrine.',
+      },
+      {
+        theme: 83,
+        idea: 'Beseech them not to report our little evil: “In my explanations I particularly emphasized that not only should we cease destroying the existence of the beings of other forms in honor of Mister God but, what is more, we should try to win their favor and beseech them at least not to report to Mister God all those little evil acts that we commit involuntarily.”',
+        plain: 'Particularly emphasized, which is how Beelzebub marks the load-bearing clause.',
+      },
+      {
+        theme: 83,
+        idea: 'Not only should we cease destroying them in honor of Mister God.',
+        plain: 'The negative command first, and then the positive one.',
+      },
+      {
+        theme: 83,
+        idea: 'But what is more, we should try to win their favor.',
+        plain: 'What is more. The addition asks for more than the withdrawal.',
+      },
+      {
+        theme: 83,
+        idea: 'And Beseech them not to report our little evil: “In my explanations I particularly emphasized that not only should we cease destroying the existence of the beings of other forms in honor of Mister God but, what is more, we should try to win their favor and beseech them at least not to report to Mister God all those little evil acts that we commit involuntarily.”',
+        plain: 'Involuntarily, and little. The beings ask pardon for what they cannot help.',
+      },
+      {
+        theme: 84,
+        idea: 'Spread very cautiously: “And I began to spread this addition of mine by every possible means-of course very cautiously To start with, I did so through my new friend, the proprietor of the ’chaikhana ’ I must tell you that his ‘chaikhana’ was one of the largest in the whole city of Gob, and was famous for its reddish liquid, of which the beings of the planet Earth are very fond So it was always filled with customers and was open day and night It had become a meeting place not only for the inhabitants of the city itself but also for visitors from the whole of Maralpleicie.”',
+        plain: 'Of course very cautiously, Beelzebub adds at once.',
+      },
+      {
+        theme: 84,
+        idea: 'Of course very cautiously.',
+        plain: 'The caution is not modesty. He was altering a religion in a country that punishes opinions.',
+      },
+      {
+        theme: 84,
+        idea: 'And Spread very cautiously: “And I began to spread this addition of mine by every possible means-of course very cautiously To start with, I did so through my new friend, the proprietor of the ’chaikhana ’ I must tell you that his ‘chaikhana’ was one of the largest in the whole city of Gob, and was famous for its reddish liquid, of which the beings of the planet Earth are very fond So it was always filled with customers and was open day and night It had become a meeting place not only for the inhabitants of the city itself but also for visitors from the whole of Maralpleicie.”',
+        plain: 'Through one house first. The spread had a point of entry.',
+      },
+      {
+        theme: 85,
+        idea: 'Famous for its reddish liquid: “And I began to spread this addition of mine by every possible means-of course very cautiously To start with, I did so through my new friend, the proprietor of the ’chaikhana ’ I must tell you that his ‘chaikhana’ was one of the largest in the whole city of Gob, and was famous for its reddish liquid, of which the beings of the planet Earth are very fond So it was always filled with customers and was open day and night It had become a meeting place not only for the inhabitants of the city itself but also for visitors from the whole of Maralpleicie.”',
+        plain: 'One of the largest, and the size is what makes it a channel.',
+      },
+      {
+        theme: 85,
+        idea: 'And it was famous for its reddish liquid, of which the beings of the planet Earth are very fond.',
+        plain: 'A reddish liquid, and Beelzebub does not name it. The beings’ fondness is the fact.',
+      },
+      {
+        theme: 85,
+        idea: 'So it was always filled with customers, and was open day and night.',
+        plain: 'Day and night. The house never closed, and therefore never emptied of opinion.',
+      },
+      {
+        theme: 86,
+        idea: 'A meeting place for the whole of Maralpleicie: “And I began to spread this addition of mine by every possible means-of course very cautiously To start with, I did so through my new friend, the proprietor of the ’chaikhana ’ I must tell you that his ‘chaikhana’ was one of the largest in the whole city of Gob, and was famous for its reddish liquid, of which the beings of the planet Earth are very fond So it was always filled with customers and was open day and night It had become a meeting place not only for the inhabitants of the city itself but also for visitors from the whole of Maralpleicie.”',
+        plain: 'And also for visitors from the whole of Maralpleicie.',
+      },
+      {
+        theme: 86,
+        idea: 'A meeting place for a whole country is a different instrument from a shop.',
+        plain: 'Beelzebub chose, or found, the one place in Gob where the country met.',
+      },
+      {
+        theme: 87,
+        idea: 'Expert at converting customers: “I soon became quite expert at converting all these customers, some individually others by speaking to them in groups .”',
+        plain: 'Quite expert. Beelzebub claims skill, and the claim is unqualified.',
+      },
+      {
+        theme: 87,
+        idea: 'And Expert at converting customers: “I soon became quite expert at converting all these customers, some individually others by speaking to them in groups .”',
+        plain: 'Two methods, and the group method is the one that spreads a doctrine.',
+      },
+      {
+        theme: 88,
+        idea: 'Beside himself with remorse at his treatment: “My new friend, the proprietor of the ’chaikhana,’ believed so firmly in my invention that he was beside himself with remorse He was in constant distress and bitterly repented his former contemptuous attitude toward the beings of other forms and his treatment of them.”',
+        plain: 'Beside himself. The conviction produced feeling before it produced action.',
+      },
+      {
+        theme: 88,
+        idea: 'And Beside himself with remorse at his treatment: “My new friend, the proprietor of the ’chaikhana,’ believed so firmly in my invention that he was beside himself with remorse He was in constant distress and bitterly repented his former contemptuous attitude toward the beings of other forms and his treatment of them.”',
+        plain: 'Constant distress, and bitter repentance, toward beings of other forms.',
+      },
+      {
+        theme: 88,
+        idea: 'And his treatment of them.',
+        plain: 'Not only his opinions. The repentance extended to what he had done.',
+      },
+      {
+        theme: 89,
+        idea: 'A more fervent advocate: “Becoming day by day a more fervent advocate of my invention, he not only helped to spread it in his ’chaikhana,’ but began of his own accord to visit other ‘chaikhanas’ in the city of Gob to proclaim the !truth’ that so agitated him He held forth in the public markets and even went several times to the outskirts of the city to visit holy places, of which there were many at that period, established in honor or in memory of somebody or something .”',
+        plain: 'Day by day more fervent; his conviction deepened rather than settled.',
+      },
+      {
+        theme: 89,
+        idea: 'And A more fervent advocate: “Becoming day by day a more fervent advocate of my invention, he not only helped to spread it in his ’chaikhana,’ but began of his own accord to visit other ‘chaikhanas’ in the city of Gob to proclaim the !truth’ that so agitated him He held forth in the public markets and even went several times to the outskirts of the city to visit holy places, of which there were many at that period, established in honor or in memory of somebody or something .”',
+        plain: 'But began of his own accord to visit other chaikhanas in the city.',
+      },
+      {
+        theme: 89,
+        idea: 'Of his own accord. The proprietor needed no instruction after the first.',
+        plain: 'Beelzebub notes the absence of prompting, and that is the sign of success.',
+      },
+      {
+        theme: 90,
+        idea: 'He held forth in the markets and the holy: “Becoming day by day a more fervent advocate of my invention, he not only helped to spread it in his ’chaikhana,’ but began of his own accord to visit other ‘chaikhanas’ in the city of Gob to proclaim the !truth’ that so agitated him He held forth in the public markets and even went several times to the outskirts of the city to visit holy places, of which there were many at that period, established in honor or in memory of somebody or something .”',
+        plain: 'And even went several times to the outskirts of the city.',
+      },
+      {
+        theme: 90,
+        idea: 'And He held forth in the markets and the holy: “Becoming day by day a more fervent advocate of my invention, he not only helped to spread it in his ’chaikhana,’ but began of his own accord to visit other ‘chaikhanas’ in the city of Gob to proclaim the !truth’ that so agitated him He held forth in the public markets and even went several times to the outskirts of the city to visit holy places, of which there were many at that period, established in honor or in memory of somebody or something .”',
+        plain: 'Established in honor or in memory of somebody or something.',
+      },
+      {
+        theme: 90,
+        idea: 'Beelzebub does not say which. The places are simply many, and visited.',
+        plain: 'A detail left blank, and the blankness is itself characteristic.',
+      },
+      {
+        theme: 91,
+        idea: 'Humbugs: “It is interesting to remark here that on the planet Earth, the stories that give rise to the establishment of holy places usually come from certain terrestrial beings called ‘humbugs.’ This disease of ’humbugging,’ or lying, is very widespread there.”',
+        plain: 'Humbugs, the beings’ own word, and Beelzebub adopts it.',
+      },
+      {
+        theme: 91,
+        idea: 'And Humbugs: “It is interesting to remark here that on the planet Earth, the stories that give rise to the establishment of holy places usually come from certain terrestrial beings called ‘humbugs.’ This disease of ’humbugging,’ or lying, is very widespread there.”',
+        plain: 'A disease. Beelzebub classifies lying as an ailment rather than a choice.',
+      },
+      {
+        theme: 92,
+        idea: 'People lie consciously and unconsciously: “On the planet Earth people lie both consciously and unconsciously.”',
+        plain: 'The division is the observation, and it applies to the beings of this planet only.',
+      },
+      {
+        theme: 92,
+        idea: 'And People lie consciously and unconsciously: “And they lie consciously when there is some personal material advantage to be gained; and unconsciously when they fall ill of the disease known as ‘hysteria.’ Besides the proprietor of the ‘chaikhana’ there were a number of other beings of the city of Gob who began unconsciously to help me, as they also had become ardent supporters of my invention; and soon all the beings of that second Asiatic group were eagerly spreading this invention of mine, and persuading each other that it was an indubitable ‘truth’ that had suddenly been revealed to them.”',
+        plain: 'Material advantage, the conscious motive, stated without moralizing.',
+      },
+      {
+        theme: 93,
+        idea: 'Others began unconsciously to help: “And they lie consciously when there is some personal material advantage to be gained; and unconsciously when they fall ill of the disease known as ‘hysteria.’ Besides the proprietor of the ‘chaikhana’ there were a number of other beings of the city of Gob who began unconsciously to help me, as they also had become ardent supporters of my invention; and soon all the beings of that second Asiatic group were eagerly spreading this invention of mine, and persuading each other that it was an indubitable ‘truth’ that had suddenly been revealed to them.”',
+        plain: 'Unconsciously, again. They had also become ardent supporters of the invention.',
+      },
+      {
+        theme: 93,
+        idea: 'And Others began unconsciously to help: “And they lie consciously when there is some personal material advantage to be gained; and unconsciously when they fall ill of the disease known as ‘hysteria.’ Besides the proprietor of the ‘chaikhana’ there were a number of other beings of the city of Gob who began unconsciously to help me, as they also had become ardent supporters of my invention; and soon all the beings of that second Asiatic group were eagerly spreading this invention of mine, and persuading each other that it was an indubitable ‘truth’ that had suddenly been revealed to them.”',
+        plain: 'Eagerly. The spread was not organised after the first month.',
+      },
+      {
+        theme: 94,
+        idea: 'The offerings diminished: “The result of it all was that, in the country of Maralpleicie, not only did sacrificial offerings diminish but the beings of other forms even began to be treated with unprecedented attention.”',
+        plain: 'They diminished rather than were abolished. The first result is a decrease.',
+      },
+      {
+        theme: 94,
+        idea: 'And The offerings diminished: “The result of it all was that, in the country of Maralpleicie, not only did sacrificial offerings diminish but the beings of other forms even began to be treated with unprecedented attention.”',
+        plain: 'Unprecedented. Beelzebub marks the change as without parallel in that country.',
+      },
+      {
+        theme: 95,
+        idea: 'Difficult to refrain from laughter: “Such comical scenes were enacted there that although I myself was the author of the invention, I found it difficult to refrain from laughter.”',
+        plain: 'Comical, and Beelzebub’s word is the one he would use for a farce.',
+      },
+      {
+        theme: 95,
+        idea: 'And Difficult to refrain from laughter: “Such comical scenes were enacted there that although I myself was the author of the invention, I found it difficult to refrain from laughter.”',
+        plain: 'The author cannot keep a straight face. Beelzebub reports his own amusement.',
+      },
+      {
+        theme: 96,
+        idea: 'The merchant: “We witnessed for instance farces such as these: a highly respectable and wealthy merchant would be riding to his shop one morning on his donkey; on the way a motley crowd of beings would pull him off his donkey and maul him within an inch of his life for having dared to sit on it; then, bowing low before it, the crowd would escort the donkey wherever it chose to go.”',
+        plain: 'A highly respectable and wealthy merchant riding to his shop on his donkey.',
+      },
+      {
+        theme: 96,
+        idea: 'On the way a motley crowd would pull him off his donkey and maul him within an inch of his life.',
+        plain: 'Within an inch of his life, for having dared to sit on it.',
+      },
+      {
+        theme: 96,
+        idea: 'Then, bowing low before it, the crowd would escort the donkey wherever it chose to go.',
+        plain: 'Bowing low, and escorting. The same crowd that mauled the man honoured the animal.',
+      },
+      {
+        theme: 96,
+        idea: 'And The merchant: “We witnessed for instance farces such as these: a highly respectable and wealthy merchant would be riding to his shop one morning on his donkey; on the way a motley crowd of beings would pull him off his donkey and maul him within an inch of his life for having dared to sit on it; then, bowing low before it, the crowd would escort the donkey wherever it chose to go.”',
+        plain: 'Both facts are in the sentence, and together they make the farce complete.',
+      },
+      {
+        theme: 97,
+        idea: 'The woodcutter: “Or what is called a ‘woodcutter’ would be hauling a load of wood from the forest to market with his oxen.”',
+        plain: 'What is called a woodcutter, in the beings’ classification of trades.',
+      },
+      {
+        theme: 97,
+        idea: 'He too would be dragged from his cart and beaten.',
+        plain: 'Too. The woodcutter is the second instance of the same scene.',
+      },
+      {
+        theme: 97,
+        idea: 'And then the crowd would very gently unyoke the oxen.',
+        plain: 'Very gently, the adverb Beelzebub chose, and it carries the whole joke.',
+      },
+      {
+        theme: 97,
+        idea: 'And The woodcutter: “We witnessed for instance farces such as these: a highly respectable and wealthy merchant would be riding to his shop one morning on his donkey; on the way a motley crowd of beings would pull him off his donkey and maul him within an inch of his life for having dared to sit on it; then, bowing low before it, the crowd would escort the donkey wherever it chose to go.”',
+        plain: 'Ceremoniously, where the merchant’s donkey had been escorted bowing low.',
+      },
+      {
+        theme: 98,
+        idea: 'The cart that held up traffic: “And if all this had happened in a part of the city where the cart might hold up traffic, the crowd would haul it to the market themselves and leave it there to its fate.”',
+        plain: 'The crowd’s concern was the traffic, not the wood.',
+      },
+      {
+        theme: 98,
+        idea: 'The crowd would haul the cart to the market themselves and leave it there to its fate.',
+        plain: 'To its fate. Beelzebub’s phrase for an object nobody will own.',
+      },
+      {
+        theme: 99,
+        idea: 'Troughs in the public squares for stray beings: “This invention of mine soon led to the appearance of quite new customs in the city of Gob-for instance, that of placing troughs in the public squares and at all the street crossings, where every morning the residents could leave their choicest morsels of food for dogs and other stray beings; and also the custom of going at sunrise to the Sea of Beneficence to throw in all kinds of food for the beings called ‘fish.’ But the most peculiar of all was the custom of paying attention to the voices of one-brained and two-brained beings of various forms.”',
+        plain: 'Quite new, that is, without precedent in that city.',
+      },
+      {
+        theme: 99,
+        idea: 'And Troughs in the public squares for stray beings: “This invention of mine soon led to the appearance of quite new customs in the city of Gob-for instance, that of placing troughs in the public squares and at all the street crossings, where every morning the residents could leave their choicest morsels of food for dogs and other stray beings; and also the custom of going at sunrise to the Sea of Beneficence to throw in all kinds of food for the beings called ‘fish.’ But the most peculiar of all was the custom of paying attention to the voices of one-brained and two-brained beings of various forms.”',
+        plain: 'At all the crossings, which is to say everywhere a being might walk.',
+      },
+      {
+        theme: 99,
+        idea: 'For dogs and other stray beings.',
+        plain: 'And other stray beings, the class Beelzebub names without listing it.',
+      },
+      {
+        theme: 100,
+        idea: 'Food thrown into the sea for the fish: “This invention of mine soon led to the appearance of quite new customs in the city of Gob-for instance, that of placing troughs in the public squares and at all the street crossings, where every morning the residents could leave their choicest morsels of food for dogs and other stray beings; and also the custom of going at sunrise to the Sea of Beneficence to throw in all kinds of food for the beings called ‘fish.’ But the most peculiar of all was the custom of paying attention to the voices of one-brained and two-brained beings of various forms.”',
+        plain: 'At sunrise, and to the sea the hunters had chosen for its fertility.',
+      },
+      {
+        theme: 100,
+        idea: 'To throw in all kinds of food for the beings called fish.',
+        plain: 'The beings called fish, the same phrase Beelzebub used for the abundance.',
+      },
+      {
+        theme: 101,
+        idea: 'The most peculiar custom: “This invention of mine soon led to the appearance of quite new customs in the city of Gob-for instance, that of placing troughs in the public squares and at all the street crossings, where every morning the residents could leave their choicest morsels of food for dogs and other stray beings; and also the custom of going at sunrise to the Sea of Beneficence to throw in all kinds of food for the beings called ‘fish.’ But the most peculiar of all was the custom of paying attention to the voices of one-brained and two-brained beings of various forms.”',
+        plain: 'Most peculiar of all, and Beelzebub ranks the three customs.',
+      },
+      {
+        theme: 101,
+        idea: 'And The most peculiar custom: “This invention of mine soon led to the appearance of quite new customs in the city of Gob-for instance, that of placing troughs in the public squares and at all the street crossings, where every morning the residents could leave their choicest morsels of food for dogs and other stray beings; and also the custom of going at sunrise to the Sea of Beneficence to throw in all kinds of food for the beings called ‘fish.’ But the most peculiar of all was the custom of paying attention to the voices of one-brained and two-brained beings of various forms.”',
+        plain: 'The two lower brain-systems, named again as objects of reverence.',
+      },
+      {
+        theme: 102,
+        idea: 'The crowing: “The inventor of this ingenious doctrine, the wise King Koniutsion, had undergone the sacred ‘rascooarno’ long before this, that is to say, he had ‘died’ many years earlier But his invention, owing as always to the strangeness of the psyche of your favorites, had taken such a strong hold that not a single being in the whole country of Maralpleicie doubted the truth of its very original tenets .”',
+        plain: 'As soon as. The reaction was immediate, and required no doctrine.',
+      },
+      {
+        theme: 102,
+        idea: 'And The crowing: “As soon as your favorites heard the voice of a being of any other form, they would begin praising the name of their god and invoking his blessing.”',
+        plain: 'Praising and invoking, two acts in one reflex.',
+      },
+      {
+        theme: 102,
+        idea: 'And The crowing: “It might be the crowing of a cock, the barking of a dog, the mewing of a cat, the squealing of an ape, no matter what ... it would always arouse them.”',
+        plain: 'Three voices, and Beelzebub lists them in the order of domestic nearness.',
+      },
+      {
+        theme: 102,
+        idea: 'The squealing of an ape, no matter what.',
+        plain: 'And the closing no matter what, which covers every voice not named.',
+      },
+      {
+        theme: 102,
+        idea: 'It would always arouse them.',
+        plain: 'Always arouse. Beelzebub’s verb is deliberately ambiguous, and he means it to be.',
+      },
+      {
+        theme: 103,
+        idea: 'On these occasions they would raise their heads and look upward.',
+        plain: 'For some reason or other, Beelzebub admits, he cannot account for the direction.',
+      },
+      {
+        theme: 103,
+        idea: 'And Looking upward: “It is interesting to remark here that on these occasions for some reason or other they would raise their heads and look upward even though, according to the teaching of their religion, their god and his assistants were supposed to exist on the same level as themselves, and not where they directed their eyes and prayers.”',
+        plain: 'The doctrine said the god was here, and the beings looked up anyway.',
+      },
+      {
+        theme: 103,
+        idea: 'The contradiction is in the beings’ own teaching, not in Beelzebub’s account.',
+        plain: 'He reports both facts and lets the reader see the mismatch.',
+      },
+      {
+        theme: 104,
+        idea: 'Interesting to watch their faces: “It was extremely interesting to watch their faces at these moments. Pardon me, Your Right Reverence, interrupted Beelzebub’s devoted old servant Ahoon, who had been listening to these tales with the greatest interest.”',
+        plain: 'Their faces, not their arguments. Beelzebub watched expression.',
+      },
+      {
+        theme: 104,
+        idea: 'And Beelzebub had been watching faces for a very long time.',
+        plain: 'The observation is consistent with everything else he reports about beings.',
+      },
+      {
+        theme: 105,
+        idea: 'Ahoon interrupts: “It was extremely interesting to watch their faces at these moments. Pardon me, Your Right Reverence, interrupted Beelzebub’s devoted old servant Ahoon, who had been listening to these tales with the greatest interest.”',
+        plain: 'Ahoon interrupts, and the interruption is affectionate.',
+      },
+      {
+        theme: 105,
+        idea: 'And Ahoon interrupts: “It was extremely interesting to watch their faces at these moments. Pardon me, Your Right Reverence, interrupted Beelzebub’s devoted old servant Ahoon, who had been listening to these tales with the greatest interest.”',
+        plain: 'The greatest interest, and Ahoon is allowed to speak.',
+      },
+      {
+        theme: 105,
+        idea: 'And Ahoon interrupts: “Do you remember, Your Right Reverence, how often in that city of Gob we ourselves had to flop down in the street at the cries of beings of different forms? Indeed I do remember, dear Ahoon, replied Beelzebub.”',
+        plain: 'The question is a reminder of a shared indignity.',
+      },
+      {
+        theme: 106,
+        idea: 'At the cries of beings of different forms.',
+        plain: 'Different forms, and Ahoon says it without the doctrine’s vocabulary.',
+      },
+      {
+        theme: 106,
+        idea: 'And At the cries of beings of different forms: “Do you remember, Your Right Reverence, how often in that city of Gob we ourselves had to flop down in the street at the cries of beings of different forms? Indeed I do remember, dear Ahoon, replied Beelzebub.”',
+        plain: 'Dear Ahoon, and the address is warm.',
+      },
+      {
+        theme: 106,
+        idea: 'And At the cries of beings of different forms: “How could I ever forget such comical impressions?”',
+        plain: 'Comical impressions, and Beelzebub agrees with his servant.',
+      },
+      {
+        theme: 107,
+        idea: 'Inconceivably proud and touchy: “The fact is, he continued, turning to Hassein again, the three-brained beings of the planet Earth are inconceivably proud and touchy.”',
+        plain: 'Turning to Hassein again. The tale has two audiences, and Beelzebub switches between them.',
+      },
+      {
+        theme: 107,
+        idea: 'And Inconceivably proud and touchy: “The fact is, he continued, turning to Hassein again, the three-brained beings of the planet Earth are inconceivably proud and touchy.”',
+        plain: 'Inconceivably proud, and touchy. Two traits, and the second follows from the first.',
+      },
+      {
+        theme: 107,
+        idea: 'If someone does not share their views or agree to do as they do.',
+        plain: 'Two conditions, and either is enough to give offence.',
+      },
+      {
+        theme: 107,
+        idea: 'And Inconceivably proud and touchy: “If someone does not share their views or agree to do as they do or criticizes their manifestations, they are very offended and their indignation knows no bounds.”',
+        plain: 'It is manifestations, not persons, that are criticised; Beelzebub keeps the distinction.',
+      },
+      {
+        theme: 107,
+        idea: 'And their indignation knows no bounds.',
+        plain: 'No bounds. The disproportion is the point.',
+      },
+      {
+        theme: 108,
+        idea: 'And if one of them should happen to have some power.',
+        plain: 'Some power, and Beelzebub does not say how much.',
+      },
+      {
+        theme: 108,
+        idea: 'And Power: “And if one of them should happen to have some power, he would order anyone rash enough to criticize his conduct or to behave differently from himself to be shut up in the sort of place usually crawling with ‘rats’ and ‘lice.’ And if the offended one should be physically stronger, and no one were looking-at least no important power-possessing being with whom he happened to be on bad terms-he would simply give the offender a good thrashing, as the Russian Sidor once thrashed his favorite goat.”',
+        plain: 'Rash enough. The critic’s fault is his own rashness, in the powerful being’s view.',
+      },
+      {
+        theme: 108,
+        idea: 'In the sort of place usually crawling with rats and lice.',
+        plain: 'Rats and lice, the beings’ own description of a prison.',
+      },
+      {
+        theme: 109,
+        idea: 'The thrashing: “And if one of them should happen to have some power, he would order anyone rash enough to criticize his conduct or to behave differently from himself to be shut up in the sort of place usually crawling with ‘rats’ and ‘lice.’ And if the offended one should be physically stronger, and no one were looking-at least no important power-possessing being with whom he happened to be on bad terms-he would simply give the offender a good thrashing, as the Russian Sidor once thrashed his favorite goat.”',
+        plain: 'Stronger, and the second case has no authority behind it.',
+      },
+      {
+        theme: 109,
+        idea: 'And The thrashing: “And if one of them should happen to have some power, he would order anyone rash enough to criticize his conduct or to behave differently from himself to be shut up in the sort of place usually crawling with ‘rats’ and ‘lice.’ And if the offended one should be physically stronger, and no one were looking-at least no important power-possessing being with whom he happened to be on bad terms-he would simply give the offender a good thrashing, as the Russian Sidor once thrashed his favorite goat.”',
+        plain: 'A witness matters, and the witness must be an enemy of the offender.',
+      },
+      {
+        theme: 110,
+        idea: 'No desire to offend them and incur their wrath: “Well knowing this aspect of their strange psyche, I had no desire to offend them and incur their wrath.”',
+        plain: 'Well knowing, and the knowledge is the reason for his conduct.',
+      },
+      {
+        theme: 110,
+        idea: 'Beelzebub had no desire to offend them and incur their wrath.',
+        plain: 'Their wrath, and Beelzebub’s aim required him to stay alive and unremarked.',
+      },
+      {
+        theme: 111,
+        idea: 'To outrage religious feeling is contrary: “Furthermore, as I was profoundly aware that to outrage anybody’s religious feeling is contrary to all morality, I tried when existing among them always to do as they did, so as not to be con- spicuous and draw attention to myself.”',
+        plain: 'A rule Beelzebub states as absolute, and he keeps it even while altering a religion.',
+      },
+      {
+        theme: 111,
+        idea: 'The rule is not a concession to the beings. It is a constraint on method.',
+        plain: 'He added to a doctrine, and he did not outrage the feeling attached to it.',
+      },
+      {
+        theme: 112,
+        idea: 'So he tried, when existing among them, always to do as they did.',
+        plain: 'Always to do as they did, which is the opposite of conversion by example.',
+      },
+      {
+        theme: 112,
+        idea: 'And Doing as they did: “The result of it all was that, in the country of Maralpleicie, not only did sacrificial offerings diminish but the beings of other forms even began to be treated with unprecedented attention.”',
+        plain: 'Not to be conspicuous. The aim required invisibility, in a country of caps.',
+      },
+      {
+        theme: 113,
+        idea: 'Here it will do no harm to point out, Beelzebub says, turning to a general truth.',
+        plain: 'It will do no harm to point out, and what follows is the most general remark in the chapter.',
+      },
+      {
+        theme: 113,
+        idea: 'And The only beings who become notable: “Here it will do no harm to point out that, owing to the abnormal conditions of ordinary existence there, the only beings of that strange planet, especially during recent centuries, who become notable and are therefore honored by the rest, are those who manifest themselves somehow or other more absurdly than the majority.”',
+        plain: 'The abnormal conditions are the standing cause of everything Beelzebub criticizes.',
+      },
+      {
+        theme: 114,
+        idea: 'The more absurd: “And the more absurd their manifestations, the more stupid, mean, and insolent the tricks they play, the more celebrated they become, and the greater is the number of beings on their own continent, or even on other continents, who know them personally, or at least by name.”',
+        plain: 'And the more stupid, mean and insolent the tricks they play.',
+      },
+      {
+        theme: 114,
+        idea: 'And The more absurd: “And the more absurd their manifestations, the more stupid, mean, and insolent the tricks they play, the more celebrated they become, and the greater is the number of beings on their own continent, or even on other continents, who know them personally, or at least by name.”',
+        plain: 'Personally, or by name; renown is counted in acquaintances.',
+      },
+      {
+        theme: 115,
+        idea: 'On the other hand, an honest being who does not behave absurdly has no chance at all.',
+        plain: 'No chance at all, and the contrast with the preceding paragraph is exact.',
+      },
+      {
+        theme: 115,
+        idea: 'And The honest being has no chance of being: “On the other hand, an honest being who does not behave absurdly has no chance at all of becoming famous, or even of being noticed, however kind and sensible he may be.”',
+        plain: 'Even of being noticed. The honest being is invisible.',
+      },
+      {
+        theme: 115,
+        idea: 'However kind and sensible he may be.',
+        plain: 'Kind and sensible, the two qualities that earn nothing.',
+      },
+      {
+        theme: 116,
+        idea: 'With what venomous satisfaction Ahoon reminded: “Did you notice, dear Hassein, with what venomous satisfaction our old friend reminded me, after so many centuries, of my comical situation at that time? Having said this, Beelzebub, with a smile, went on with his tale.”',
+        plain: 'Mischievously, and after so many centuries.',
+      },
+      {
+        theme: 116,
+        idea: 'After so many centuries, Beelzebub notes, and the note is affectionate.',
+        plain: 'The reminder still stings, and Beelzebub says so with a smile.',
+      },
+      {
+        theme: 116,
+        idea: 'And With what venomous satisfaction Ahoon reminded: “Did you notice, dear Hassein, with what venomous satisfaction our old friend reminded me, after so many centuries, of my comical situation at that time? Having said this, Beelzebub, with a smile, went on with his tale.”',
+        plain: 'Venomous satisfaction, and Beelzebub asks his grandson to notice it.',
+      },
+      {
+        theme: 117,
+        idea: 'The custom of attaching significance: “So, my boy, when our Ahoon mischievously reminded me of our ludicrous situation, I was speaking of the custom of attaching significance to the voices of beings of various forms and particularly to the voice of ’donkeys,’ of which for some reason or other there were a great many in the city of Gob.”',
+        plain: 'And particularly to the voice of donkeys.',
+      },
+      {
+        theme: 117,
+        idea: 'Of which for some reason or other there were a great many in the city of Gob.',
+        plain: 'A great many donkeys, and Beelzebub declines to explain why.',
+      },
+      {
+        theme: 118,
+        idea: 'On that planet the beings of other forms make their voices heard, each at a definite time.',
+        plain: 'Each at a definite time, which is to say on a schedule.',
+      },
+      {
+        theme: 118,
+        idea: 'For instance, the cock crows just before dawn.',
+        plain: 'Just before dawn, and the bird is keeping time.',
+      },
+      {
+        theme: 118,
+        idea: 'An ape cries in the morning when it is hungry.',
+        plain: 'And the ape cries from hunger, which is a reason rather than a time.',
+      },
+      {
+        theme: 118,
+        idea: 'And Voices heard each at a definite time: “On that planet the beings of other forms make their voices heard, each at a definite time For instance, the cock crows just before dawn, an ape cries in the morning when it is hungry, and so on, but donkeys bray whenever it enters their heads to do so and, in consequence, you may hear the voice of that silly being at any hour of the day or night.”',
+        plain: 'Whenever it enters their heads, and Beelzebub grants the donkey an intention.',
+      },
+      {
+        theme: 118,
+        idea: 'And in consequence you may hear the voice of that silly being at any hour of the day or night.',
+        plain: 'Any hour, which is why the donkey’s devotions were never interrupted.',
+      },
+      {
+        theme: 119,
+        idea: 'Nature has given the donkey a very loud voice.',
+        plain: 'Nature, and the loudness is a gift rather than a fault.',
+      },
+      {
+        theme: 119,
+        idea: 'And its braying can be heard a long way off.',
+        plain: 'A long way off, so the custom spread across the city without a herald.',
+      },
+      {
+        theme: 120,
+        idea: 'Everyone had to flop down at the bray: “Well then, it became customary in the city of Gob that whenever the sound of a donkey’s bray was heard, everyone immediately had to flop down and offer up prayers to their god and their revered idols I must add that Nature has given the donkey a very loud voice, and its braying can be heard a long way off .”',
+        plain: 'Had to. The custom was compulsory, like the king’s earlier orders.',
+      },
+      {
+        theme: 120,
+        idea: 'And Everyone had to flop down at the bray: “Well then, it became customary in the city of Gob that whenever the sound of a donkey’s bray was heard, everyone immediately had to flop down and offer up prayers to their god and their revered idols I must add that Nature has given the donkey a very loud voice, and its braying can be heard a long way off .”',
+        plain: 'Every donkey, without exception, and at every hour.',
+      },
+      {
+        theme: 120,
+        idea: 'And Everyone had to flop down at the bray: “So, as we walked along the streets of the city and saw the citizens flopping down at the braying of every donkey, we had to flop down likewise, so as not to appear different from the others, and it was this ridiculous custom, I see now, that tickled old Ahoon so much .”',
+        plain: 'We had to flop down likewise, so as not to appear different.',
+      },
+      {
+        theme: 121,
+        idea: 'Having said this, Beelzebub, with a smile, went on with his tale.',
+        plain: 'With a smile, and the tale resumes.',
+      },
+      {
+        theme: 121,
+        idea: 'And With a smile: “Such comical scenes were enacted there that although I myself was the author of the invention, I found it difficult to refrain from laughter.”',
+        plain: 'He reports comical scenes throughout, and smiles once, at the end.',
+      },
+      {
+        theme: 122,
+        idea: 'The destruction entirely ceased in that center: “Needless to say, in this second center of culture on the continent of Ashhark the destruction of beings of other forms for sacrificial offerings entirely ceased, and if isolated instances did occur, the other beings of that group settled accounts with the offenders without compunction.”',
+        plain: 'Entirely ceased, in contrast with the diminished sacrifices elsewhere.',
+      },
+      {
+        theme: 122,
+        idea: 'And The destruction entirely ceased in that center: “Needless to say, in this second center of culture on the continent of Ashhark the destruction of beings of other forms for sacrificial offerings entirely ceased, and if isolated instances did occur, the other beings of that group settled accounts with the offenders without compunction.”',
+        plain: 'Isolated instances, and Beelzebub allows for them.',
+      },
+      {
+        theme: 123,
+        idea: 'Convinced he had succeeded so easily: “Having thus become convinced that I had succeeded so easily in uprooting, for a long time to come, the custom of sacrificial offerings among the second group of beings on the continent of Ashhark, I decided to leave.”',
+        plain: 'So easily, and Beelzebub’s satisfaction is implied rather than stated.',
+      },
+      {
+        theme: 123,
+        idea: 'And Convinced he had succeeded so easily: “Having thus become convinced that I had succeeded so easily in uprooting, for a long time to come, the custom of sacrificial offerings among the second group of beings on the continent of Ashhark, I decided to leave.”',
+        plain: 'For a long time to come. He does not claim permanence.',
+      },
+      {
+        theme: 123,
+        idea: 'He therefore decided to leave.',
+        plain: 'The decision to leave follows the success, not the failure.',
+      },
+      {
+        theme: 124,
+        idea: 'The region of the river Naria Chi: “But I had it in mind, in any event, to visit other large centers inhabited by the beings of Maralpleicie, and I chose for this purpose the region of the river called ‘Naria Chi.’ Soon after making this decision, I sailed with Ahoon to the mouth of that river and began to travel up it against the current.”',
+        plain: 'In any event, and the intention predates the decision.',
+      },
+      {
+        theme: 124,
+        idea: 'And he chose for this purpose the region of the river called Naria Chi.',
+        plain: 'The western river of the two, and the choice is a direction across the country.',
+      },
+      {
+        theme: 125,
+        idea: 'Soon after making this decision he sailed with Ahoon to the mouth of that river.',
+        plain: 'With Ahoon, and the servant accompanies every stage.',
+      },
+      {
+        theme: 125,
+        idea: 'And up the river, against the current: “But I had it in mind, in any event, to visit other large centers inhabited by the beings of Maralpleicie, and I chose for this purpose the region of the river called ‘Naria Chi.’ Soon after making this decision, I sailed with Ahoon to the mouth of that river and began to travel up it against the current.”',
+        plain: 'Against the current, and the journey is upstream from the sea.',
+      },
+      {
+        theme: 126,
+        idea: 'Arguenia: “At each of the large centers we came to I was able to verify that there had already passed from the beings of the city of Gob to the beings of these places the same new customs and notions concerning the destruction of the existence of beings of other forms for sacrificial offerings.”',
+        plain: 'He verified rather than assumed, and checked each place.',
+      },
+      {
+        theme: 126,
+        idea: 'From the beings of the city of Gob to the beings of these places.',
+        plain: 'The direction of transmission was outward from Gob.',
+      },
+      {
+        theme: 126,
+        idea: 'And Arguenia: “We finally arrived at a small town called ’Arguenia,’ which in those days was considered the most remote point of the country of Maralpleicie.”',
+        plain: 'Finally, and the town is small.',
+      },
+      {
+        theme: 126,
+        idea: 'And Arguenia: “It was inhabited by a fair number of beings of this second Asiatic group, who were engaged chiefly in extracting from nature what is called ‘turquoise.’ In this small town of Arguenia, in accordance with my usual procedure, I began to visit various ’chaikhanas,’ pursuing there, as always, the fulfillment of my principal aim.”',
+        plain: 'A fair number, and Beelzebub gives no figure.',
       },
     ],
   },
