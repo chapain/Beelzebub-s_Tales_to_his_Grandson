@@ -405,84 +405,1270 @@ export const tales3: Chapter[] = [
     label: 'Chapter 23',
     part: 'First Book',
     title: 'The Fourth Personal Sojourn of Beelzebub on the Planet Earth',
-    gist: 'Beelzebub’s fourth visit: the “Ape question”, the country the tale calls Nilia, the learned society Akhaldan that survived from Atlantis, and the new observatory being built where the great river enters the sea.',
+    gist: 'The fourth descent begins with an argument about the Ape question and ends with the capture of the apes. Between the two stands a long account of how a learned society founded on Atlantis approached Objective Knowledge, what its members attained through being-partkdolgduty, and why almost none of it reached the beings who later built observatories on the same ground.',
     themes: [
       {
-        title: 'The Ape question',
-        summary: 'Whether human beings descended from apes — or apes from them — became again “the burning question of the day”.',
+        title: 'The fourth descent',
+        summary: 'Beelzebub goes again, this time at the request of an essence-friend.',
       },
       {
-        title: 'Nilia and Thebes',
-        summary: 'The country the tale calls Nilia, now called Egypt, and its capital Thebes.',
+        title: 'Gornahoor Harharkh',
+        summary: 'A being of Saturn who became so interested in the beings of Earth that he asked to be kept informed.',
       },
       {
-        title: 'The Akhaldan society',
-        summary: '“The striving to become aware of the sense and aim of the Being of beings”, survived from Atlantis.',
+        title: 'The compartment for a Saturn being',
+        summary: 'A route through cosmic spheres that did not suit him had to be built around him.',
       },
       {
-        title: 'The observatory',
-        summary: 'A new system for observing other cosmic concentrations from the planet.',
+        title: 'The teskooano',
+        summary: 'A telescope invented on Mars, and the reason the observatory became famous.',
       },
       {
-        title: 'The sacred substance',
-        summary: 'Every being forms Exioëhary, which in three-brained beings can be transformed into the higher being-bodies.',
+        title: 'What they observed together',
+        summary: 'One fact noticed in common, and the argument it started.',
+      },
+      {
+        title: 'The etherogram and the ape question',
+        summary: 'A plate arrives mid-sentence with the same subject on it.',
+      },
+      {
+        title: 'Menitkel',
+        summary: 'The first learned being to agitate the question, and the qualifications he had.',
+      },
+      {
+        title: 'The dictatorial factor',
+        summary: 'An idea fixed in the instincts, and the feeling it produced.',
+      },
+      {
+        title: 'Darwin',
+        summary: 'The opposite proof, by the same logic.',
+      },
+      {
+        title: 'The two godmothers',
+        summary: 'A saying of Mullah Nasr Eddin applied to both theories at once.',
+      },
+      {
+        title: 'Neither descended from the other',
+        summary: 'The answer Beelzebub gives, and the cause he names for it.',
+      },
+      {
+        title: 'Before the second perturbation',
+        summary: 'No ape-being existed before the disaster. The genealogy of the species began after it.',
+      },
+      {
+        title: 'Two independent sources',
+        summary: 'A lack of foresight on high, and conditions the beings made for themselves.',
+      },
+      {
+        title: 'The displacements',
+        summary: 'Land masses entered the planet, and survivors found themselves without the opposite sex.',
+      },
+      {
+        title: 'Exioëohary',
+        summary: 'A sacred substance formed in every being without distinction of brain system.',
+      },
+      {
+        title: 'The impulse called pleasure',
+        summary: 'What happened when the substance stopped being used for its stated purpose.',
+      },
+      {
+        title: 'The means the men used',
+        summary: 'Antinatural means that fully satisfied them.',
+      },
+      {
+        title: 'The means the women used',
+        summary: 'Means that did not satisfy them, and what they sought instead.',
+      },
+      {
+        title: 'Holy affirming and holy denying',
+        summary: 'The difference between the two kinds of exioëohary, stated as a localization.',
+      },
+      {
+        title: 'The holy reconciling force',
+        summary: 'The third force, without which no blending produces a new being.',
+      },
+      {
+        title: 'The affinity of the numbers',
+        summary: 'A cosmic law that arose after Triamazikamno was modified, and that made the blending possible.',
+      },
+      {
+        title: 'Three-brained female, two-brained male',
+        summary: 'What the law permits, and what it never permits.',
+      },
+      {
+        title: 'The ancestors of the apes',
+        summary: 'A phenomenon rare in the Universe, and what happened when normal conditions returned.',
+      },
+      {
+        title: 'Many species, many resemblances',
+        summary: 'Each species resembling a particular quadruped still in existence.',
+      },
+      {
+        title: 'The psychic features',
+        summary: 'What Beelzebub ascertained by observation, and the pause that follows.',
+      },
+      {
+        title: 'A smile with a double meaning',
+        summary: 'The narrative breaks, and the next sentence lands differently.',
+      },
+      {
+        title: 'The scientific experiment',
+        summary: 'A decision to settle the question by experiment, and who is going.',
+      },
+      {
+        title: 'The first part will succeed',
+        summary: 'A prediction made in advance, with certainty.',
+      },
+      {
+        title: 'The titillarian result',
+        summary: 'Why the apes will cooperate, and a saying offered as the whole assessment.',
+      },
+      {
+        title: 'The governor on Mars',
+        summary: 'How Beelzebub, though inaccessibly remote, keeps informed.',
+      },
+      {
+        title: 'The three countrymen',
+        summary: 'Three beings of the tribe who remained, and the enterprises they run.',
+      },
+      {
+        title: 'The Red Sea and Thebes',
+        summary: 'Why that sea was chosen, and what Beelzebub was relying on there.',
+      },
+      {
+        title: 'The new observatory',
+        summary: 'A system the beings of that locality had devised, and the interest it aroused.',
+      },
+      {
+        title: 'Astrologers and astronomers',
+        summary: 'Two names for one occupation, and what the change measures.',
+      },
+      {
+        title: 'The obligations of the astrologers',
+        summary: 'Observation was only part of what they undertook.',
+      },
+      {
+        title: 'The horoscope',
+        summary: 'A document drawn up for each new-born being, and used for the rest of its life.',
+      },
+      {
+        title: 'Mates in the seventh year',
+        summary: 'The assignment of spouses, and the knowledge behind it.',
+      },
+      {
+        title: 'Justice to those favorites',
+        summary: 'A concession Beelzebub makes, and the comparison it is measured against.',
+      },
+      {
+        title: 'The astrologers vanished',
+        summary: 'How a profession shrinks, and what replaces it.',
+      },
+      {
+        title: 'The inventory of the heavenly spaces',
+        summary: 'A map, and what its name reveals about it.',
+      },
+      {
+        title: 'Let them be',
+        summary: 'A dismissal that is not a dismissal.',
+      },
+      {
+        title: 'The Society of Akhldanns',
+        summary: 'A learned society founded on Atlantis, and why its history has to be told.',
+      },
+      {
+        title: 'Belcultassi',
+        summary: 'One realization, and the efforts that followed it.',
+      },
+      {
+        title: 'Verifying with others',
+        summary: 'He questions his own normality, and the inquiries that settle it.',
+      },
+      {
+        title: 'The name and the seven sections',
+        summary: 'What the society was called, and what each of its seven groups studied.',
+      },
+      {
+        title: 'Objective Science',
+        summary: 'What arose for the first time, and how far it went.',
+      },
+      {
+        title: 'The catastrophe and the survivors',
+        summary: 'What the members ascertained, what they did, and what happened next.',
+      },
+      {
+        title: 'Sakronakari and the Nile',
+        summary: 'Where the survivors went, and what the places are called now.',
+      },
+      {
+        title: 'Teleoghinaras and thought-tapes',
+        summary: 'How Beelzebub learned the history, and what those records are.',
+      },
+      {
+        title: 'The five shafts',
+        summary: 'An idea inherited from remote ancestors, and how the observatory worked.',
+      },
+      {
+        title: 'Three levels of sight',
+        summary: 'What the organ of sight could do before, and what Great Nature degraded it to.',
+      },
+      {
+        title: 'The elephant and the fly',
+        summary: 'A saying that fits the case exactly.',
+      },
+      {
+        title: 'The Sphinx and the emblem',
+        summary: 'A stone figure at the entrance, and the statue it reminded Beelzebub of.',
+      },
+      {
+        title: 'The meaning of each part',
+        summary: 'An explanation given by a learned member, part by part.',
+      },
+      {
+        title: 'The pyramids and the reflection',
+        summary: 'A memory summoned by a visual impression, and two sorrowful reflections.',
+      },
+      {
+        title: 'The cause of the loss',
+        summary: 'An investigation, and the particularity of psyche it identified.',
+      },
+      {
+        title: 'The capture and the return',
+        summary: 'The apes taken, the ship signalled, and the ascent.',
+      },
+      {
+        title: 'The khri-khra-khri',
+        summary: 'A family solemnity, and the being-duty Beelzebub undertook toward the first heir.',
+      },
+      {
+        title: 'Godfathers and godmothers',
+        summary: 'The same procedure, kept in external form alone.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'While observing the beings of Earth with his friend Gornahoor Harharkh through the Teskooano, Beelzebub noticed a certain fact that surprised them both.',
-        plain: 'The Teskooano is what your favorites call a telescope; it increases visibility up to 7,000,285 times, and Beelzebub’s observatory on Mars became particularly famous through the whole of the Universe thanks to it.',
+        idea: '“I descended for the fourth time to that planet Earth at the request of my essence-friend Gornahoor Harharkh.”',
+        plain: 'The fourth visit is not Beelzebub’s idea. An essence-friend asked for it.',
       },
       {
         theme: 0,
-        idea: 'The result was that Beelzebub undertook to descend to the planet and bring back to Saturn a certain number of the beings called there “apes”, for elucidating experiments.',
-        plain: 'That is the occasion of the fourth descent — not any mission on behalf of the beings of Earth, but curiosity about apes.',
+        idea: 'The relationship is described as a habit of conversation: “when I had become friendly with this Gornahoor Harharkh, I would always, during our ’exchanges of subjective opinion,’ share with him my impressions about the strange psyche of the three-centered beings of that planet of yours.”',
+        plain: 'He was sharing notes with a friend. The friendship produced the request.',
       },
       {
         theme: 0,
-        idea: 'An etherogram from Mars announced that the beings of Earth had again revived the “Ape question”: whether they had descended from the apes, or the apes from them.',
-        plain: 'This time it agitated chiefly the biped beings of the continent called America; it had become, as they express it, “the burning question of the day”.',
-      },
-      {
-        theme: 0,
-        idea: 'The first time the question arose, the center of culture was Tikliamish, and the “learned being” who began it was named Menitkel.',
-        plain: 'His erudite work “proved” that the apes had descended from “people who had, as they say, ‘gone wild’”. All believed his “Auntie’s darling” without any essence-criticism, and a false feeling grew that the ape-beings were “sacred”.',
-      },
-      {
-        theme: 0,
-        idea: 'When cultured existence was concentrated on the continent Europe, the Ape question was revived by another “learned being” — named Darwin.',
-        plain: 'Beelzebub notes that the illness “to-wiseacre” had by now become subject to the fundamental cosmic law of Heptaparaparshinokh: it too had to function with a certain periodicity.',
+        idea: 'And the request itself: “The result of these conversations was that he too became so interested in your favorites that he even very seriously asked me to keep him informed, if only in a general way, about my observations of them; and thereafter I sent him, just as I did to your uncle Tooilan, copies of all my notes on the particularities of their psyche.”',
+        plain: 'Note that he sent the same notes to Hassein’s uncle. The correspondence is not special treatment; it is what he does with people who ask.',
       },
       {
         theme: 1,
-        idea: 'The ship Occasion alighted on the sea called the Red Sea, because it bordered the country then known as Nilia, now called Egypt.',
-        plain: 'Beelzebub relied on the beings of his own tribe living there — beings of his tribe who had wished to remain on that planet — to help him collect the apes.',
+        idea: 'The origin of the friendship is given: “after my third descent to your planet, I occasionally, for a rest, ascended to the planet Saturn to see my friend.”',
+        plain: 'A rest between descents. The cosmology has leisure in it.',
       },
       {
         theme: 1,
-        idea: 'He went from the ship on “Epodrenekhs” and came by camels to Thebes, then the capital of the future Egypt.',
-        plain: 'The great river was then known as Nipilhooatchi and is now called the Nile; the region was first named Sakronakari.',
+        idea: '“During these visits I became convinced of his great learning, and one day the idea came to me to invite him to descend to the planet Mars on our ship Occasion, so that there on the spot he might give me the benefit of his knowledge concerning the details of setting up my observatory, which was just then being completed.”',
+        plain: 'The invitation was practical: he had an observatory to finish and a friend who knew about such things.',
+      },
+      {
+        theme: 1,
+        idea: 'And the credit is assigned precisely: “if this observatory later became famous, and was in fact the best of all the installations of its kind in the whole Universe, I am indebted chiefly to the learning of this essence-friend of mine.”',
+        plain: 'The best installation of its kind in the Universe, and Beelzebub says whose learning it was.',
       },
       {
         theme: 2,
-        idea: 'The learned society Akhaldan, formed on Atlantis, had survived the catastrophe, and its former members settled in the valley of the great river.',
-        plain: 'Akhaldan means “the striving to become aware of the sense and aim of the Being of beings”. All the beings of Beelzebub’s tribe on that planet migrated to the same place afterwards.',
+        idea: 'The problem was not technical but atmospheric: “the route from the planet Saturn to the planet Mars passed through cosmic spheres that did not correspond to the presence of Gornahoor Harharkh, a being who had as yet only the possibilities for an ordinary planetary existence.”',
+        plain: 'He was not yet a being with the possibilities of a higher existence. Travel would have killed him.',
+      },
+      {
+        theme: 2,
+        idea: 'So the ship was modified around him: “his chief assistant began, under his direction, to arrange a special compartment in our ship Occasion, and to equip it with every sort of apparatus for elaborating the substances that make up the atmosphere of the planet Saturn, to which the existence of Gornahoor Harharkh was adapted by Nature.”',
+        plain: 'A compartment producing the atmosphere of Saturn, inside a ship travelling to Mars. The whole voyage was built around one being’s adaptation.',
+      },
+      {
+        theme: 2,
+        idea: 'And it worked: “And there on Mars, which has almost the same atmosphere as the planet Saturn, my essence-friend very soon became acclimatized and began to exist almost as though on his own planet.”',
+        plain: 'Mars has almost the same atmosphere as Saturn, so he could exist there as though at home.',
       },
       {
         theme: 3,
-        idea: 'On his first day in Thebes Beelzebub learned that the beings of that locality had devised a new system for observing other cosmic concentrations from their planet, and were then constructing it.',
-        plain: 'He set out at once to see it, accompanied by a friend of the tribe, the chief constructor, and of course old Ahoon. The constructions were completed where the river flowed into a large Saliakooriapnian area — five shafts hollowed deep into the ground are part of the new system.',
+        idea: 'The invention that came out of the stay: “It was during his stay on Mars that he devised the ’teskooano,’ or ’telescope,’ thanks to which my observatory became so famous throughout the whole Universe.”',
+        plain: 'The telescope was invented by a guest, during a visit.',
+      },
+      {
+        theme: 3,
+        idea: '“The teskooano he constructed is indeed a marvel of being-Reason, for, as I told you, it increases the visibility of remote cosmic concentrations 7,000,285 times, both during certain processes taking place in cosmic substances in the atmospheres surrounding almost all cosmic concentrations and during certain processes which the cosmic ’ethernokrilno’ undergoes in interspatial spheres.”',
+        plain: 'The figure is exact rather than round, and the two kinds of process it reveals are specified.',
+      },
+      {
+        theme: 3,
+        idea: 'And the consequence for observation: “With this teskooano I was sometimes able to observe from my house on Mars almost everything taking place on those parts of the surface of other planets of that solar system which, during the process of the ’general system movement,’ were at that moment within the field of vision of my observatory.”',
+        plain: 'From one house on Mars he could watch the surfaces of other planets. The instrument, not the location, did the work.',
       },
       {
         theme: 4,
-        idea: 'Every being, without distinction of brain system, forms the sacred substance Exioëhary — the final result of the evolving transformations of every kind of being-food.',
-        plain: 'Your favorites on the planet Earth call it “sperm”. In three-brained beings it arises also in order that it might be consciously transformed for coating their highest being-bodies for their own Being.',
+        idea: 'The observation that started everything: “one day while Gornahoor Harharkh was staying with me as my guest and we were observing together the existence of those favorites of yours, we happened to notice a fact, which became the subject of a very serious exchange of opinions between us about the three-centered beings of your peculiar planet.”',
+        plain: 'Two friends looking through a telescope noticed something, and it became a serious argument.',
       },
       {
         theme: 4,
-        idea: 'But the beings of Earth had begun to remove this sacred substance merely for the satisfaction of the impulse now called “pleasure”.',
-        plain: 'Beelzebub’s comment is flat: they had already begun to exist “in a manner unbecoming to three-centered beings”. The chapter’s last word is on how the finest material gets spent on the cheapest impulse.',
+        idea: 'And the decision it produced: “The result of this exchange was that I undertook to descend to the surface of that planet and to bring back to the planet Saturn a number of the beings your favorites call ’apes,’ in order to carry out certain experiments with them and elucidate the fact that had astonished us.”',
+        plain: 'The purpose is stated as experiment and elucidation. Beelzebub does not claim to know the answer in advance.',
+      },
+      {
+        theme: 5,
+        idea: 'The narrative is interrupted by an object: Beelzebub “was brought a ’leitoochanbros,’ that is, a sort of metal plate on which is recorded the text of an etherogram received from somewhere or other, the addressee having only to hold the plate to his organ of auditory perception to hear everything communicated in it.”',
+        plain: 'A plate you hold to your organ of hearing. The interruption is delivered as a physical object.',
+      },
+      {
+        theme: 5,
+        idea: 'And Beelzebub’s comment on the coincidence: “You see, my boy, what coincidences occur in our Great Universe. This etherogram refers to your favorites in connection with the ’ape-beings’ I just mentioned.”',
+        plain: 'He treats the coincidence as evidence about the structure of the Universe rather than as a narrative convenience.',
+      },
+      {
+        theme: 5,
+        idea: 'The subject of the message: “It was sent to me from Mars and informs me, among other things, that the three-centered beings of the planet Earth are once more troubled by the ’ape question.’”',
+        plain: 'Once more. The question has come up before, and the chapter will say when.',
+      },
+      {
+        theme: 5,
+        idea: 'The mechanism behind the recurrence is named: “on account of their abnormal being-existence, there was long ago crystallized and there is periodically intensified in the presence of those peculiar three-brained beings arising and existing on the planet Earth a strange factor, producing from time to time a ’crescendo impulse,’ under the action of which they wish to find out at any cost whether they have descended from these apes or the apes have descended from them.”',
+        plain: 'A crystallized factor that intensifies periodically. The question is not raised by curiosity; it arrives on a schedule.',
+      },
+      {
+        theme: 5,
+        idea: 'And the geography of the present agitation: “Judging from the etherogram, this time the question is agitating chiefly the biped beings who breed on the continent called ’America.’” Although “this question always troubles them somewhat, every once in a while it becomes for a long time, as they express it, the ’burning question of the day.’”',
+        plain: 'A burning question of the day is something that always troubled them and then became urgent for a while.',
+      },
+      {
+        theme: 6,
+        idea: 'The first occurrence is dated and named: “I remember very well that this ’agitation of mind’ over the origin of the apes occurred among them for the first time when their ’center of culture,’ as they also like to express it, was the country of Tikliamish. The starting point of this ’agitation of mind’ was the wiseacring of a certain ’learned being of new formation’ named Menitkel.”',
+        plain: 'A learned being of new formation. The phrase is Beelzebub’s standard designation for a certain kind of specialist.',
+      },
+      {
+        theme: 6,
+        idea: 'The qualifications are listed, and they are not about learning: “This Menitkel became a learned being because, in the first place, his childless aunt was an excellent ’matchmaker,’ and mixed a great deal with ’power-possessing beings’, and because, in the second place, at the age when he was on the threshold of being a responsible being he was given as a birthday present a book entitled Manual of Bon Ton and Love-Letter Writing.”',
+        plain: 'A matchmaker aunt, connections to the powerful, and a book on etiquette and love letters as a birthday present. Nothing about observation.',
+      },
+      {
+        theme: 6,
+        idea: 'And the motive for the work: “As he was financially secure and therefore quite free, thanks to an inheritance from his uncle, a former pawnbroker, he compiled, out of boredom, a massive and erudite work about the origin of these apes.”',
+        plain: 'Out of boredom, with an inheritance from a pawnbroker. The scale of the work and the size of the motive are disproportionate on purpose.',
+      },
+      {
+        theme: 6,
+        idea: 'The theory and its support: “in which he ’cooked up’ an elaborate theory supported by all kinds of ’logical proof,’ but of course such ’logical proof as can be conceived and crystallized only in the Reason of those freaks who have taken your fancy.’” He “then ’proved’ by his theory that their ’fellow countrymen,’ the apes, were descended from none other than people who had, as they say, ’gone wild.’”',
+        plain: 'The proof is logic of a kind that only this planet produces, and the conclusion is that apes descend from people who went wild.',
+      },
+      {
+        theme: 6,
+        idea: 'And the reception: “The other terrestrial beings of that period, as had already become proper to them, believed implicitly this Auntie’s darling, without any ’essence-criticism’ whatsoever, and from that time on this question, agitating the strange ’Reason’ of your favorites, became the subject of disputes and fantasies.”',
+        plain: 'Believed implicitly, without essence-criticism. The chapter is as interested in the credulity as in the theory.',
+      },
+      {
+        theme: 7,
+        idea: 'The lasting effect is the important part: “Thanks to this maleficent idea there was fixed in the instincts of most of the unfortunates of that period another abnormal so-called ’dictatorial factor,’ which began to engender in their common presence the false feeling that these ape-beings were sacred.”',
+        plain: 'A false feeling that the apes were sacred. The idea did not stay an idea; it became a factor in the instincts.',
+      },
+      {
+        theme: 7,
+        idea: 'And it is inherited: “this factor, which engendered such a sacrilegious impulse, passed by heredity from generation to generation and reached the instincts of many beings even of the present time.”',
+        plain: 'Passed by heredity, reaching beings of the present time. An idea from one age is still operating in a later one.',
+      },
+      {
+        theme: 7,
+        idea: 'The duration is given: “the false notion cooked up by that ’pawnshop progeny,’ it held its ground for nearly two of their centuries and became an integral part of the ’Reason’ of most of them.”',
+        plain: 'Nearly two centuries, and by the end an integral part of Reason rather than a theory anyone was testing.',
+      },
+      {
+        theme: 7,
+        idea: 'And its end is not refutation but catastrophe: “due to various events growing out of the seventh planetary process of reciprocal destruction, which lasted nearly half a century, it gradually faded away and completely disappeared from their common presence.”',
+        plain: 'It disappeared because a planetary process of reciprocal destruction interrupted everything. Ideas here do not die by being disproved.',
+      },
+      {
+        theme: 8,
+        idea: 'The revival is timed by a law rather than by a person: “when their so-called ’cultured existence’ became concentrated on the continent of ’Europe,’ and when the time again came around for that peculiar disease known as ’wiseacring’ to manifest itself with maximum intensity—for this disease, by the way, had long before become subject to the fundamental cosmic law of Heptaparaparshinokh, according to which its intensity had to fluctuate with a certain periodicity.”',
+        plain: 'Even wiseacring is subject to Heptaparaparshinokh. It fluctuates with a periodicity, and the chapter is keeping track.',
+      },
+      {
+        theme: 8,
+        idea: 'And the recurrence: “then, to the grief of three-brained beings of the whole Universe, that ’ape question,’ or ’who is descended from whom,’ once more arose and having become crystallized again became part of the abnormal ’Reason’ of your favorites.”',
+        plain: 'To the grief of beings of the whole Universe. Beelzebub states the reaction of everyone else.',
+      },
+      {
+        theme: 8,
+        idea: 'The second proponent: “the ’ape question’ arose from the stimulus given by a learned being, of course again a ’great’ one, but of an altogether ’new formation,’ by the name of Darwin. This ’great’ scientist, basing his theory on that same logic of theirs, set about ’proving’ exactly the opposite of what Menitkel had said, that is, he ’proved’ that it was they themselves who were descended from these Mister Apes.”',
+        plain: 'The same logic, the opposite conclusion. Beelzebub does not adjudicate between them on the merits.',
+      },
+      {
+        theme: 9,
+        idea: 'His verdict on both: “As for the objective reality of either of the theories of these ’great’ terrestrial learned beings, I am reminded of one of the wise sayings of our esteemed Mullah Nasr Eddin: ’Luck smiled on them both, for they both managed to find the authentic godmother of the incomparable Scheherazade on an old dunghill.’”',
+        plain: 'Both found their authority on a dunghill. The saying is offered as the whole assessment of both theories.',
+      },
+      {
+        theme: 9,
+        idea: 'And the broader point, which is the one that matters for the reader: “bear in mind that for many centuries this question, among others just as ephemeral, has provided material for the kind of thinking your favorites consider the ’highest manifestation of Reason.’”',
+        plain: 'Centuries of the highest manifestation of Reason spent on an ephemeral question. The measurement is of duration, not of correctness.',
+      },
+      {
+        theme: 10,
+        idea: 'Beelzebub then says the question is answerable, and says how: “In my opinion your favorites could get a correct answer to this question that always agitates them of how the apes arose, if only they really knew how to apply another of the maxims of our dear Mullah Nasr Eddin, who often used to say: ’The cause of every misunderstanding must be sought in woman.’”',
+        plain: 'The maxim is offered as a method, not as a joke about women.',
+      },
+      {
+        theme: 10,
+        idea: 'And the answer itself, stated in one sentence: “The fact is that neither are your favorites descended from apes nor are apes descended from them, but the cause of the arising of these apes is in this case—as in every other misunderstanding there—their women.”',
+        plain: 'Neither descended from the other. The apes have a different origin, and the chapter spends the next twenty themes explaining it.',
+      },
+      {
+        theme: 11,
+        idea: 'The first fact of that origin: “none of those terrestrial ape-beings now arising there in various exterior forms ever existed before the second ’transapalnian perturbation’, it was only after this disaster that the genealogy of their species began.”',
+        plain: 'No ape existed before the disaster. The species has a start date, and the start date is a catastrophe.',
+      },
+      {
+        theme: 11,
+        idea: 'Which means the question as posed is misconceived in advance: there is no common ancestor to argue about, because one of the two lineages did not exist in the period the other is arguing about.',
+        plain: 'The argument assumes both lineages were always there. One of them was not.',
+      },
+      {
+        theme: 12,
+        idea: 'The causes are then given as two, and the independence is stressed: “The cause of the arising of these ’misconceived’ beings—as well as that of all events more or less serious in the objective sense that occur on the surface of that ill-fated planet—stemmed from two sources totally independent of each other.”',
+        plain: 'Two sources, totally independent. The chapter will name both and refuse to merge them.',
+      },
+      {
+        theme: 12,
+        idea: 'And the naming: “The first, as always, was the same lack of foresight on the part of certain Most High, Most Saintly Cosmic Individuals, and the second was, once again, those abnormal conditions of ordinary being-existence established by your favorites themselves.”',
+        plain: 'One cause is a lack of foresight on high. The other is conditions the beings made themselves. Beelzebub assigns both without preferring either.',
+      },
+      {
+        theme: 13,
+        idea: 'The mechanism of the disaster: “during the second transapalnian perturbation, besides the chief continent of Atlantis many other large and small land masses entered within the planet, and new land masses appeared in their place.”',
+        plain: 'Land masses entered the planet and new ones appeared. The geography was rewritten, not merely flooded.',
+      },
+      {
+        theme: 13,
+        idea: '“These displacements of various parts of the common presence of this unfortunate planet lasted several of their days, accompanied by frequent planetary tremors and manifestations that could not fail to evoke terror in the consciousness and feelings of beings of every kind.”',
+        plain: 'Several days of tremors, and terror in beings of every kind. The scale is given in days, which is what makes it survivable.',
+      },
+      {
+        theme: 13,
+        idea: 'And the consequence that matters: “many of these strange ’keschapmartnian’ three-brained beings of active and passive sex or, as they say, ’men’ and ’women,’ were compelled for a number of their years to exist apart, that is to say, without the opposite sex.”',
+        plain: 'Separated for years. Everything in the next themes follows from that separation.',
+      },
+      {
+        theme: 14,
+        idea: 'The substance at the centre of the explanation is introduced first: “that sacred substance which is the final result of the evolving transformations of every kind of being-food and is formed in the presence of every being without distinction of ’brain system’.”',
+        plain: 'Formed in every being, without distinction of brain system. It is not a human possession.',
+      },
+      {
+        theme: 14,
+        idea: 'And its two names: “This sacred substance, elaborated in the presence of beings of every kind, is almost everywhere called ’exioëhary,’ but your favorites on the planet Earth call it ’sperm.’”',
+        plain: 'One substance, two names, one of them local.',
+      },
+      {
+        theme: 14,
+        idea: 'Its purposes are stated as two, and the second is the one that matters here: “this sacred substance arises in the presence of all beings, without distinction of brain system or exterior coating, in order that by its means they may consciously or automatically fulfill that part of their being-duty which consists in the continuation of their species. But in the presence of three-brained beings it also arises in order that they may consciously transform it for coating their higher being-bodies for their own being.”',
+        plain: 'In every being it serves the continuation of the species. In three-brained beings only, it can also be transformed consciously into a higher being-body.',
+      },
+      {
+        theme: 15,
+        idea: 'What went wrong is described as a gradual formation, not a fall: “in the period when various consequences of the properties of the organ kundabuffer had already begun to be crystallized in their presence, a being-impulse was gradually formed in them which later became predominant.”',
+        plain: 'The impulse formed gradually, after kundabuffer had begun to work. It is a consequence, not a temptation.',
+      },
+      {
+        theme: 15,
+        idea: '“This impulse is now called ’pleasure’, and in order to satisfy it they were already beginning to exist in a manner unbecoming to three-centered beings, that is to say, most of them gradually began to remove this sacred being-substance from themselves for the satisfaction of this impulse alone.”',
+        plain: 'Taken away for the satisfaction of the impulse alone. The word is alone, and the chapter means it literally.',
+      },
+      {
+        theme: 15,
+        idea: 'And the second failure: “most of the three-brained beings of the planet Earth were not content to carry out the process of the removal of this substance, which is continuously elaborated in them, only at those periods normally established by Great Nature for beings in accordance with their organization, for the purpose of the continuation of their species.”',
+        plain: 'Not content with the periods Nature established. The complaint is about frequency, not about the act.',
+      },
+      {
+        theme: 15,
+        idea: 'The third failure is the one with a name attached: “owing to this, and also to the fact that most of them had ceased to utilize this substance consciously for coating their higher being-bodies, it came about that when they did not remove it from themselves in ways that by then had become mechanical, they naturally experienced a sensation called ’sirklinimana,’ a state they describe as ’feeling out of sorts,’ and which is invariably accompanied by what is called ’mechanical suffering.’”',
+        plain: 'Sirklinimana, described as feeling out of sorts, invariably accompanied by mechanical suffering. A named state with a named consequence.',
+      },
+      {
+        theme: 16,
+        idea: 'The normal rule is restated before the deviation: “they like ourselves are only ’keschapmartnian’ beings, and when this sacred substance, continuously and inevitably formed in them, is utilized normally for the continuation of their species by means of the sacred process ’elmooarno,’ its removal from their presences must be accomplished exclusively with the opposite sex.”',
+        plain: 'Removal must be accomplished exclusively with the opposite sex. Beelzebub notes that they are only keschapmartnian beings, like the rest.',
+      },
+      {
+        theme: 16,
+        idea: 'So the deviation: “when they were obliged to exist for several of their years without beings of the opposite sex, they turned to various antinatural means for the removal from themselves of this sacred substance, exioëhary.”',
+        plain: 'Obliged to exist without the opposite sex, they found antinatural means. The obligation is external; the choice is theirs.',
+      },
+      {
+        theme: 16,
+        idea: 'And the means the men used: “The beings of the male sex had recourse to the antinatural means called ’moordoorten’ and ’androperasty’ or, as the contemporary beings would say, ’onanism’ and ’pederasty,’ and these antinatural means fully satisfied them.”',
+        plain: 'Fully satisfied them. The sentence that follows begins with But.',
+      },
+      {
+        theme: 17,
+        idea: '“But for the three-brained beings of the ’passive sex’ or, as they call them, ’women,’ these antinatural means were not sufficiently satisfying, and so the poor ’women-orphans’ of that time, already more cunning and inventive than the men, began to seek out beings of other forms and accustom them to be their ’partners.’”',
+        plain: 'Not sufficiently satisfying. The chapter says they were more cunning and inventive than the men, and it means that as an observation about what followed.',
+      },
+      {
+        theme: 17,
+        idea: 'The result is named through a saying: “Well then, it was after these ’partnerships’ that there began to appear in our Great Universe those species of beings which, as our dear Mullah Nasr Eddin would say, are ’neither fish nor fowl.’”',
+        plain: 'Neither fish nor fowl. Beelzebub uses a folk saying to name a class of beings, and then explains the mechanism.',
+      },
+      {
+        theme: 17,
+        idea: 'Note what the chapter is doing. It is not moralizing about the partnerships; it is explaining why a blending that is normally impossible became possible here.',
+        plain: 'The explanation is offered as biology and cosmic law, not as condemnation.',
+      },
+      {
+        theme: 18,
+        idea: 'The difference between the two kinds of substance is stated as a localization: “the fundamental difference between the sacred exioëhary formed in the presences of beings of opposite sexes, that is, in men and women, consists in this, that in the exioëhary formed in the presences of beings of the male sex, the localized ’holy affirming’ or ’positive’ force of the sacred Triamazikamno participates, while in the exioëhary formed in beings of the female sex there participates the localized ’holy denying’ or ’negative’ force of the same sacred law.”',
+        plain: 'Affirming in one, denying in the other. The difference is which force of Triamazikamno is localized there.',
+      },
+      {
+        theme: 18,
+        idea: 'The framing is important: this is stated for planets “where ’keschapmartnian’ beings breed and exist—that is, three-brained beings in whom the formation of the sacred exioëhary for the creation of a new being must take place exclusively in the presences of two beings of distinct, independent sexes.”',
+        plain: 'The rule is stated for normal planets generally. The chapter is establishing a baseline before describing the exception.',
+      },
+      {
+        theme: 18,
+        idea: 'So the two substances are not merely different in kind; each carries a different localized force of the same law. That is why their blending is a cosmic event rather than a biological one.',
+        plain: 'Each carries a force. Blending them is an act on the law itself.',
+      },
+      {
+        theme: 19,
+        idea: 'The condition for any new being: “in certain surrounding conditions and with the participation of the third separately localized holy force of the sacred Triamazikamno, namely, with the ’holy reconciling’ force, the blending of the exioëhary formed in two separate beings of distinct, independent sexes during the process of the sacred ’elmooarno’ taking place between them brings about the arising of a new being.”',
+        plain: 'Affirming, denying, and reconciling. Two are not enough; the third must participate.',
+      },
+      {
+        theme: 19,
+        idea: 'The attribution is explicit: “Thanks to the all-gracious foresight and command of our Father of everything existing in the Universe, and in accordance with the actualizing power of Great Mother Nature.”',
+        plain: 'Foresight and command on one side, actualizing power on the other. The chapter names both sources of the permission.',
+      },
+      {
+        theme: 20,
+        idea: 'The law that made the exception possible: “the abnormal blending of two heterogeneous kinds of exioëhary was possible only by virtue of a certain cosmic law known as the ’affinity of the numbers of the totality of vibrations,’ which began to act owing to the second transapalnian perturbation on this ill-fated planet, and which then still continued to act on its common presence.”',
+        plain: 'A law that arose because of the perturbation, and was still acting when Beelzebub observed. The disaster opened something.',
+      },
+      {
+        theme: 20,
+        idea: 'Its origin is dated to a modification of the fundamental law: “it arose and began to exist in the Universe after the fundamental sacred law of Triamazikamno had been modified by our Creator in order to render the Heropass harmless, and after its holy parts, until then entirely independent, had become dependent upon forces from outside.”',
+        plain: 'The law exists because Triamazikamno was modified to make the Heropass harmless. A consequence of the same change that produced everything else in the cosmos.',
+      },
+      {
+        theme: 20,
+        idea: 'And Beelzebub defers the full explanation: “you will understand this cosmic law in all its aspects only when I shall explain in detail, as I have promised you, all the fundamental laws of world-creation and world-existence.”',
+        plain: 'He promises the full explanation later and gives only what is needed here.',
+      },
+      {
+        theme: 21,
+        idea: 'What the law never permits: “on normally existing planets anywhere in our Great Universe the exioëhary formed in the presence of a three-brained being having organs of perception and transformation for localizing the ’holy affirming’ force of the sacred Triamazikamno” can never be blended, “owing to that same law,” with “the exioëhary formed in the presence of a two-brained keschapmartnian being of the opposite sex.”',
+        plain: 'Three-brained male with two-brained female: never, on any normal planet. The prohibition is absolute.',
+      },
+      {
+        theme: 21,
+        idea: 'And what it sometimes permits: “when a special combination of cosmic forces occurs and this same law of the ’affinity of the numbers of the totality of vibrations’ begins to act, the exioëhary formed in a three-brained keschapmartnian being of the ’female’ sex can sometimes, in certain surrounding conditions, blend quite well with the exioëhary formed in two-brained keschapmartnian beings of the male sex, but only as the active factor in the actualizing process of the fundamental sacred Triamazikamno.”',
+        plain: 'The asymmetry is exact. Female three-brained with male two-brained: sometimes. The reverse: never.',
+      },
+      {
+        theme: 22,
+        idea: 'The result: “during those terrible years on that planet of yours, a phenomenon very rare in the Universe appeared, that is, a blending of the exioëhary of two keschapmartnian beings of different brain systems and of opposite sexes, and the result was the arising of the ancestors of these terrestrial ’misconceived’ beings now called ’apes,’ who give your favorites no peace, and from time to time so agitate their strange Reason.”',
+        plain: 'A phenomenon very rare in the Universe. Beelzebub adds that they give the favorites no peace, which is the point of the whole chapter.',
+      },
+      {
+        theme: 22,
+        idea: 'And what happened when conditions normalized: “But when this terrible period was over, a relatively normal process of ordinary existence was reestablished on your planet, and your favorites of different sexes again began to find each other and exist together, and thereafter those ’ape-beings’ actualized the continuation of their species among themselves.”',
+        plain: 'Once the separation ended, the humans reunited and the apes continued among themselves.',
+      },
+      {
+        theme: 22,
+        idea: 'The reason that continuation was possible is stated precisely: “this continuation of their species was possible because the conception for the arising of the first of these abnormal beings had taken place according to the same external conditions that in general determine the presences of future keschapmartnian beings of active or passive sex.”',
+        plain: 'The first conception met the ordinary external conditions. That is why the lineage could continue at all.',
+      },
+      {
+        theme: 23,
+        idea: 'The most interesting consequence: “there now exist a great many species of the descendants of these ape-beings, differing in exterior form, and each of these different species bears a striking resemblance to some form of two-brained quadruped being still in existence there.”',
+        plain: 'Many species, each resembling a particular quadruped still alive.',
+      },
+      {
+        theme: 23,
+        idea: 'And the reason for the resemblance: “this came about because the blending of the exioëhary of the keschapmartnian three-brained beings of the female sex, which brought about the arising of the ancestors of those apes, proceeded with the active exioëhary of the various species of quadruped beings that exist there even until today.”',
+        plain: 'The resemblance is not convergence. It is the active partner in the blending.',
+      },
+      {
+        theme: 23,
+        idea: 'Which is why the chapter treats the resemblance as evidence rather than as a curiosity: each species looks like the quadruped whose substance was used.',
+        plain: 'The appearance follows from the mechanism. Beelzebub is not collecting oddities; he is showing a cause.',
+      },
+      {
+        theme: 24,
+        idea: 'The observation he personally made: “during my last personal stay on the planet Earth, when I happened in the course of my travels to come across the various species of apes and, in accordance with a habit that has become second nature, I observed them, I ascertained definitely that the whole of their outer functioning and the so-called ’automatic postures’ of each ’species’ of these contemporary apes are exactly like those in the common presence of certain normally arisen quadruped beings there, and their ’facial features’ are even exactly the same as those of particular quadrupeds.”',
+        plain: 'Outer functioning, automatic postures, facial features — exactly like particular quadrupeds. He says he ascertained it definitely.',
+      },
+      {
+        theme: 24,
+        idea: 'And the finding that closes the theme: “As for the ’psychic features’ of all the different species of these apes, they are absolutely identical, even down to minute details, with those of the psyche of the three-brained beings of the ’female sex’ there.”',
+        plain: 'The psychic features are identical to those of three-brained beings of the female sex, down to minute details. The outer form follows the quadruped; the inner form follows the human.',
+      },
+      {
+        theme: 25,
+        idea: 'The narrative then does something unusual: “At this point in his tales Beelzebub became silent. After a long pause he looked at his favorite Hassein with a smile that clearly expressed a double meaning. Then, still smiling, he said:”',
+        plain: 'A long pause and a smile with a double meaning. The text marks the moment where the reader is expected to draw his own conclusion.',
+      },
+      {
+        theme: 25,
+        idea: 'What follows is the conclusion the pause was pointing at: the next sentence announces that the beings of Earth have decided to settle the question by experiment.',
+        plain: 'The smile comes before the announcement, not after. Beelzebub is amused in advance.',
+      },
+      {
+        theme: 26,
+        idea: 'The announcement: “The text of the etherogram I have just received also indicates that this time, in order to settle once and for all who is descended from whom—they from the apes or the apes from them—these freaks, your favorites, have decided to carry out ’scientific experiments’, and several of them have already left for the continent of Africa, where many of these apes breed, with the object of bringing back the number required for these ’scientific investigations’ of theirs.”',
+        plain: 'To settle it once and for all, by experiment, with a number of apes brought back from Africa.',
+      },
+      {
+        theme: 26,
+        idea: 'Beelzebub’s summary of the report: “To Judge by this etherogram, the beings of the planet Earth who have taken your fancy are once again up to their usual ’tricks.’”',
+        plain: 'Once again up to their usual tricks. The word usual is doing the work.',
+      },
+      {
+        theme: 26,
+        idea: 'And the prediction of what will come of it: “I foresee that this ’scientific experiment’ will unquestionably arouse the serious interest of the rest of your favorites, and will for a time serve their strange Reason as material for endless discussion and argument. And all this will be quite in the order of things there.”',
+        plain: 'Endless discussion and argument, and that will be quite in the order of things. He predicts the discourse, not the discovery.',
+      },
+      {
+        theme: 27,
+        idea: 'The certainty: “Concerning the ’scientific experiment’ itself which they propose to carry out with the apes brought from Africa, I can say in advance with certainty that, at any rate, the first part of it will succeed with flying colors.”',
+        plain: 'The first part will succeed with flying colors. He does not say the second part will.',
+      },
+      {
+        theme: 27,
+        idea: 'Note the qualifier at any rate. Beelzebub is confident about a specific part of the experiment and silent about the rest, and the silence is informative.',
+        plain: 'He commits to one part and withholds judgement on the other.',
+      },
+      {
+        theme: 28,
+        idea: 'The reason the first part will succeed is not about method: “And it will succeed because the apes themselves, issuing from what is called a ’titillarian result,’ are by nature very fond of occupying themselves with titillation, and before the day is out will no doubt play their part and enthusiastically assist your favorites in this ’scientific experiment.’”',
+        plain: 'The apes will cooperate enthusiastically, because a titillarian result makes them fond of titillation. The experiment succeeds for a reason that has nothing to do with knowledge.',
+      },
+      {
+        theme: 28,
+        idea: 'And the assessment of the whole enterprise, delivered as a saying: “As for the beings who propose to carry out this experiment, and as for any benefit to be derived from it by the other three-brained beings there, you can get a good idea of the whole thing if you remember the profoundly wise saying of our honorable Mullah Nasr Eddin ’Happy is the father whose son is busy even with murder and robbery, for then he will have no time to teach him titillation.’”',
+        plain: 'The saying is offered as the entire assessment. Beelzebub does not argue against the experiment; he declines to rank it.',
+      },
+      {
+        theme: 29,
+        idea: 'A question the reader has not had answered: “It seems, my boy, that I have not yet told you why and by whom, ever since I left the solar system Ors, I have been kept informed by etherogram of the most important events taking place on its various planets, and also of course on your planet Earth.”',
+        plain: 'He stops the narrative to explain how he keeps informed. The interruption is structural, not decorative.',
+      },
+      {
+        theme: 29,
+        idea: 'The origin: “my first descent in person to the surface of that planet of yours was made on account of one of the young beings of our tribe, who afterward did not wish to stay there any longer but returned with us to the planet Mars, where he later became an excellent governor of the beings of our tribe dwelling on that planet.”',
+        plain: 'A young being of the tribe who did not want to stay on Earth, and later became a governor.',
+      },
+      {
+        theme: 29,
+        idea: 'And the arrangement: “when I left that solar system, I made him a gift of my famous observatory with everything in it, and in gratitude for this he promised to report to me once a year, according to the time calculation of the planet Mars, all the important events occurring on the planets of that system.”',
+        plain: 'An observatory given as a gift, and an annual report in return. The information network is a present with strings.',
+      },
+      {
+        theme: 29,
+        idea: 'And the reason the reports concern Earth so much: “knowing my great interest in the three-brained beings breeding on the planet Earth, he does his best, as is clearly evident, to send me information concerning all their manifestations, thus keeping me constantly in touch with the whole process of ordinary existence of these three-brained beings, although I am now inaccessibly remote, even for their featherweight thoughts.”',
+        plain: 'Inaccessibly remote, even for their featherweight thoughts — and still kept informed. The phrase about featherweight thoughts is the joke.',
+      },
+      {
+        theme: 30,
+        idea: 'The sources of his information: “This governor of our beings gathers all his information about the three-brained beings of the planet Earth either from his own observations through the great teskooano I left him, or from reports communicated to him by those three beings of our tribe who chose to remain forever on the planet Earth.”',
+        plain: 'Two sources: a telescope on Mars, and three tribesmen who stayed.',
+      },
+      {
+        theme: 30,
+        idea: 'And what the three run: “all three of whom at the present time on the continent of Europe have substantial enterprises of their own—indispensable for everyone existing there under the prevailing conditions. One of them has an ’undertaker’s business’ in one of the large cities, the second, in another large city, runs a ’bureau for marriage and divorce’, and the third is the proprietor of a network of agencies founded in various cities for what is called ’currency exchange.’”',
+        plain: 'An undertaker, a bureau for marriage and divorce, and a currency-exchange network. Beelzebub calls all three indispensable, and he means it.',
+      },
+      {
+        theme: 30,
+        idea: 'The three enterprises cover birth and death, the beginning and ending of unions, and the movement of money. The chapter has chosen its informants with more care than it admits.',
+        plain: 'Three trades, three stages of ordinary existence. The selection is not random.',
+      },
+      {
+        theme: 31,
+        idea: 'The landing: “on this fourth flight of mine to the planet Earth our ship Occasion alighted on the sea called the ’Red Sea’.”',
+        plain: 'The ship alighted on a sea. The fourth descent begins with a mooring.',
+      },
+      {
+        theme: 31,
+        idea: 'The reasons are given in order of weight, and the last is the greatest: “we alighted on this sea because it washed the eastern shores of the continent of Grabontzi, now called ’Africa,’ where I wished to go, and where the ape-beings I needed then bred in greater numbers than on any of the other land masses on the surface of your planet, and also because this sea was particularly convenient for mooring our ship Occasion, but above all because it bordered the country known as ’Nilia,’ now called ’Egypt,’ where at that period those beings of our tribe existed who wished to remain on that planet, and upon whose help I was relying to collect the apes.”',
+        plain: 'Three reasons, ranked, and the ranking puts the tribesmen first. The apes were the object; the help was the means.',
+      },
+      {
+        theme: 31,
+        idea: 'The journey inland: “Having alighted on the Red Sea, we left our ship Occasion and reached the shore by ’hippodrenekakh’, and afterward, on camels, we came to the city where our beings existed, then the capital of the future Egypt. This capital city was called ’Thebes.’”',
+        plain: 'A water-crossing device, then camels, then a city whose name has survived and one whose name has not.',
+      },
+      {
+        theme: 32,
+        idea: 'What he heard on arrival: “On the very day of my arrival in the city of Thebes, one of the beings of our tribe there told me, among other things, that the Earth-beings of that locality had devised a new system for observing other cosmic concentrations from their planet, and in order to put it into effect were then building the required structures, and, as everybody was saying, this new system offered advantages and possibilities hitherto unparalleled on the Earth.”',
+        plain: 'A new system, under construction, and everybody saying it was unparalleled. The report comes secondhand, from a tribesman who saw it.',
+      },
+      {
+        theme: 32,
+        idea: 'And why it mattered to him: “from his account of certain details of this new construction it seemed to me that these terrestrial beings had perhaps found a way of overcoming a difficulty to which I myself had just been giving a great deal of thought while completing the building of my observatory on the planet Mars.”',
+        plain: 'A difficulty Beelzebub was himself working on. The interest is professional, not sentimental.',
+      },
+      {
+        theme: 32,
+        idea: 'So he changed plan: “I decided to postpone for a while my original intention of immediately going farther south on that continent to collect the apes I needed, and to go instead to the place where those structures were being erected, in order to find out all about it for myself.”',
+        plain: 'He postponed the whole purpose of the descent to look at a building. The chapter is explicit that the detour was a choice.',
+      },
+      {
+        theme: 32,
+        idea: 'The location and its names: “The district where the work was being carried on—both for this new ’observatory,’ as they called it, and for other buildings designed for the welfare of their being-existence—was then named ’Avazlin’; a few years later it came to be called ’Caironana,’ and today it is referred to simply as the ’outskirts of Cairo.’”',
+        plain: 'Avazlin, then Caironana, then the outskirts of Cairo. Three names for one district, given in that order.',
+      },
+      {
+        theme: 32,
+        idea: 'And the builders: “These great artifacts were begun long before my fourth flight to the Earth by one of their ’pharaohs’—a title given to their kings by the beings of that region—and at the time of my first visit to this place they were being completed by his grandson, also a pharaoh.”',
+        plain: 'Begun by a pharaoh, completed by his grandson. The work outlasted its initiator, as the chapter keeps observing.',
+      },
+      {
+        theme: 33,
+        idea: 'The state of the building: “Although the observatory that interested me was not quite finished, observations of the visibility of cosmic concentrations could be made from it, and the results issuing from these concentrations as well as the reciprocal action of these results could be studied.”',
+        plain: 'Unfinished, and already usable. Beelzebub notes both facts without choosing between them.',
+      },
+      {
+        theme: 33,
+        idea: 'The two names for one occupation, and the reason for the change: “At that period on the Earth the beings occupied with such observations and studies were called ’astrologers.’ But later, when that psychic disease of your favorites called ’wiseacring’ was finally fixed in them, and these specialists ’shriveled and shrank,’ becoming ’specialists’ only in giving names to remote cosmic concentrations, they came to be called ’astronomers.’”',
+        plain: 'Astrologers became astronomers when the occupation shrank to naming things. Beelzebub puts the change down to a fixed psychic disease.',
+      },
+      {
+        theme: 33,
+        idea: 'And what the change measures: “The difference in value and significance for the beings around them between the professionals of that time and those who supposedly follow the same occupation today may show you the extent of the decline that has steadily taken place in the crystallization of data engendering ’sane logical mentation,’ which your favorites as three-brained beings ought to have in their common presence.”',
+        plain: 'The same capacity is measured here by comparing two job titles for one occupation.',
+      },
+      {
+        theme: 34,
+        idea: 'The observation was only part of the job: “At that period, the terrestrial three-brained beings of responsible age called ’astrologers,’ besides making observations and investigations of various other cosmic concentrations for the purpose of a more detailed study of the branch of general learning they represented, took upon themselves several other definite essence-obligations toward their fellow beings.”',
+        plain: 'Essence-obligations toward their fellow beings. The obligations are stated as part of the profession, not as a side activity.',
+      },
+      {
+        theme: 34,
+        idea: 'The first obligation: “One of their fundamental obligations was to advise, as our ’zirlikners’ do, all the conjugal pairs in their ’flock,’ according to their types, about the time and form of the process of the sacred ’elmooarno’ for the purpose of a desirable and corresponding conception of their results.”',
+        plain: 'He compares them to zirlikners — healers — and the advice concerns the timing and form of a sacred process.',
+      },
+      {
+        theme: 34,
+        idea: 'And the follow-through: “when these results were actualized or, as they say, ’new-born,’ the astrologers had to draw up for each of them an ’oblekioonerish,’ that is, what your favorites call a ’horoscope’”',
+        plain: 'A document drawn up for every new-born being. The horoscope is not a prediction here; it is a record.',
+      },
+      {
+        theme: 34,
+        idea: 'And the specificity of the guidance: “As soon as a function became disharmonized in the presence of any being, or was only just beginning to be so, he would apply to the astrologer of his district, who, on the basis of the oblekioonerish and of the variations expected according to calculation in the atmospheric processes caused by the action of other planets of their solar system, would indicate just what the disharmonized being should do with his planetary body at certain definite periods of the krentonalnian movement of that planet, as for instance, in what direction to lie down, how to breathe, what movements it was preferable to make, with which types of beings to avoid relations, and many other things of this kind.”',
+        plain: 'Which direction to lie down, how to breathe, what movements to make, which types to avoid. The advice is physical and specific.',
+      },
+      {
+        theme: 35,
+        idea: 'The obligation continued for life: “And from then on they or their deputies guided those young beings during the whole period of their formation up to responsible age, as well as during their responsible existence itself, giving them corresponding indications on the basis of the oblekioonerish and of the cosmic laws, constantly explained by them, relating to the action of the results of other large cosmic concentrations on the process of being-existence on all planets.”',
+        plain: 'Guidance from formation through responsible age and beyond, with the cosmic laws constantly explained.',
+      },
+      {
+        theme: 35,
+        idea: 'The point of the whole arrangement is that the knowledge was transmitted rather than hoarded: the indications were “constantly explained by them.”',
+        plain: 'The laws were explained, not merely applied. A profession that teaches is different from one that consults.',
+      },
+      {
+        theme: 36,
+        idea: 'The seventh year: “Besides all this, the astrologers assigned to the beings of their flock in the seventh year of their existence, again on the basis of their oblekioonerish, corresponding mates of the opposite sex for the purpose of fulfilling one of the chief being-duties, that is, the continuation of the species or, as your favorites would say, they assigned them ’husbands’ and ’wives.’”',
+        plain: 'Mates assigned in the seventh year, on the basis of the same document. Beelzebub gives the contemporary word and keeps his own.',
+      },
+      {
+        theme: 36,
+        idea: 'The knowledge behind the assignments: “Thanks to the practical knowledge acquired over many centuries and transmitted from generation to generation, they knew which types of the passive sex corresponded to which types of the active sex.”',
+        plain: 'Practical knowledge acquired over centuries and transmitted. The matches worked because the knowledge was accumulated, not inspired.',
+      },
+      {
+        theme: 37,
+        idea: 'The concession: “Justice must be done to your favorites of that period as long as these astrologers existed among them, they followed their counsels very strictly and entered into conjugal unions only according to their indications.”',
+        plain: 'Justice must be done to them. Beelzebub credits the obedience even while describing a system in which spouses were assigned.',
+      },
+      {
+        theme: 37,
+        idea: 'And the result: “at that period, in regard to their conjugal unions they always corresponded to each other according to their types, just as they do on all other planets inhabited by keschapmartnian beings.”',
+        plain: 'They corresponded according to type, as on all other such planets. The standard is comparison with the rest of the Universe.',
+      },
+      {
+        theme: 37,
+        idea: 'The explanation of why it worked, offered without flattery: “Far as they were from knowing many trogoautoegocratic cosmic truths, the ancient terrestrial astrologers made these matches successfully because they had at least a thorough knowledge of the laws governing the influence of the different planets of their solar system on the beings breeding on their own planet.”',
+        plain: 'Far from knowing many trogoautoegocratic truths, and still successful. Practical knowledge of planetary influence was enough.',
+      },
+      {
+        theme: 37,
+        idea: 'And the contrast with the present, with a saying attached: “which is the opposite of what happens there today when your favorites are united in conjugal pairs who almost never correspond in type; so that throughout their entire existence about half of the so-called ’inner life’ of these couples is spent on” what Mullah Nasr Eddin expresses as: “’What a good husband he is, and what a good wife she is, whose whole inner world is not taken up with the constant nagging of the other half!’”',
+        plain: 'Half the inner life of a modern couple spent on nagging, because the pairs do not correspond. The chapter measures the loss in percentage of inner life.',
+      },
+      {
+        theme: 38,
+        idea: 'The counterfactual, stated plainly: “if these astrologers had continued to exist and practice there, they surely would have acquired such experience that the existence of the beings of this unfortunate planet would gradually have come to bear some resemblance, at least in their family relations, to that of similar beings on other planets of our Great Universe.”',
+        plain: 'Had they continued, family relations on Earth would have begun to resemble those elsewhere. Beelzebub states the counterfactual and moves on.',
+      },
+      {
+        theme: 38,
+        idea: 'And what happened instead: “But this beneficial practice, established in the process of their existence, your favorites have thrown—as they have all their other good attainments, without even having had time to make real use of it—to the ’gluttonous swine’ of our venerable Mullah Nasr Eddin.”',
+        plain: 'Thrown away without time to make real use of it. The parenthetical is the whole indictment.',
+      },
+      {
+        theme: 38,
+        idea: 'The mechanism of the loss: “As usually happens there, these astrologers began gradually to ’shrink,’ and finally, as is said, they ’vanished.’”',
+        plain: 'Shrink, then vanish. Beelzebub gives the two verbs and adds that it is as usual.',
+      },
+      {
+        theme: 38,
+        idea: 'And the replacement, described from the point of view of the people it replaced: “as the ordinary beings around them soon noticed that their ’observations’ and ’studies’ consisted merely in inventing names for various remote suns and planets—meaning nothing to them—among the milliards in the Universe, and in supposedly measuring, by a method known to these professionals alone, the distances between the cosmic points seen from their planet through those ’playthings’ of theirs, which they also call ’telescopes,’ they gave them, as I have already told you, the name of ’astronomers.’”',
+        plain: 'The naming came from the public, not from the profession. Inventing names meaning nothing to anyone, by a method known only to them.',
+      },
+      {
+        theme: 39,
+        idea: 'Beelzebub then explains what the contemporary work actually produces: “you should know about the existence of a ’something’ that is actualized for these terrestrial types, as it is in general for every cosmic unit, and that serves for beings with Objective Reason as an ’initiating factor’ for comprehending the sense and meaning of any cosmic result.”',
+        plain: 'A something actualized for them, serving as an initiating factor. He is describing a product, not a practice.',
+      },
+      {
+        theme: 39,
+        idea: 'And what that something is: “a wiseacring ’map’—named by them, of course unconsciously, an ’inventory of the heavenly spaces.’”',
+        plain: 'An inventory of the heavenly spaces, named unconsciously. Beelzebub finds the name more revealing than the map.',
+      },
+      {
+        theme: 39,
+        idea: 'The conclusion he draws from the name alone: “There is no need to draw any other logical conclusion about this ’initiating factor’ actualized specially for them, the very name of this map of theirs is enough to show that its designations can only be relative.”',
+        plain: 'The designations can only be relative. The name settles it; no further argument is needed.',
+      },
+      {
+        theme: 39,
+        idea: 'And the limitation, stated with a joke about time: “your favorites can see only those suns and planets that, fortunately for them, do not change too rapidly the course of their falling in relation to their own planet, thus making it possible for them over long periods of time—long, of course, as compared with the brevity of their own existence—to observe and, as they pompously put it, ’mark down their positions.’”',
+        plain: 'They can only see things that do not move too fast, over periods that are long only compared to a human life. They write down their positions.',
+      },
+      {
+        theme: 40,
+        idea: 'The dismissal: “whatever may result from the activities of these contemporary representatives of ’science,’ please don’t hold it against them. If they bring no good at all to your favorites, at least they do them no great harm. After all, they have to be occupied with something.”',
+        plain: 'They have to be occupied with something. The tolerance is not approval; it is the absence of a worse alternative.',
+      },
+      {
+        theme: 40,
+        idea: 'And the detail that identifies them: “It is not for nothing that they wear spectacles made in Germany and special smocks sewn in England. Let them be! Let them be occupied with this, God bless them!”',
+        plain: 'Spectacles from one country, smocks from another. Two national specialties, worn by one profession.',
+      },
+      {
+        theme: 40,
+        idea: 'The warning attached to the dismissal: “Otherwise, like most of the other freaks there who are concerned, as they say, with ’higher matters,’ they will, out of boredom, busy themselves with the struggle of ’five against one’. And everyone knows that beings who are occupied with this exercise always radiate vibrations very harmful for those around them.”',
+        plain: 'Left idle they will take up five against one, and that exercise radiates vibrations very harmful for those around them.',
+      },
+      {
+        theme: 41,
+        idea: 'The connection Beelzebub draws between the buildings and the society: “the ’conscious power’ of the three-brained beings manifested in the creation of those great artifacts that I saw with my own eyes—unparalleled before and after that period—was also a result of the attainments of ordinary three-brained beings, members of the learned Society of Akhldanns, which was formed on the continent of Atlantis before the second great terrestrial catastrophe.”',
+        plain: 'The structures he came to see were built by descendants of a society founded on Atlantis. The chapter says so before explaining it.',
+      },
+      {
+        theme: 41,
+        idea: 'And the reason the history must be told: “It is absolutely necessary to inform you of this history, because in the course of my further explanations about those three-brained beings of the planet Earth who have taken your fancy I shall probably have to refer more than once to that society of learned beings.”',
+        plain: 'He flags it as a reference he will need later. The digression is load-bearing.',
+      },
+      {
+        theme: 41,
+        idea: 'The principle the history is meant to establish: “if something is attained by the three-brained beings on your planet thanks to their being-partkdolgduty’—that is to say, their conscious labor and intentional suffering—not only are these attainments utilized by them for the welfare of their own being but also, as with us, a certain part of these attainments is transmitted by heredity and becomes the property of their direct descendants.”',
+        plain: 'Partkdolgduty is glossed here as conscious labor and intentional suffering, and a part of what it attains is inherited.',
+      },
+      {
+        theme: 41,
+        idea: 'And the proof that the principle held even under catastrophe: “although abnormal conditions of ordinary being-existence had begun to be established even before the disappearance of the continent of Atlantis, and although after the second great catastrophe they worsened to such an extent that the ableness to manifest the possibilities proper to the presence of three-brained beings was soon totally crushed in them, nevertheless, at least part of their scientific attainments passed by inheritance, even though mechanically, to their remote posterity.”',
+        plain: 'The ableness was totally crushed, and part of the attainment still passed on — mechanically. The word mechanically is the important one.',
+      },
+      {
+        theme: 42,
+        idea: 'The founding is dated: “this learned Society of Akhldanns, which arose on the continent of Atlantis and was composed of three-brained beings of the Earth, was founded 735 years before the second transapalnian perturbation.”',
+        plain: '735 years before the perturbation. A specific figure, given once and not repeated.',
+      },
+      {
+        theme: 42,
+        idea: 'And the founder: “It was founded on the initiative of a being there named Belcultassi, who was able to bring the perfecting of his highest being-part to the Being of a Sacred Eternal Individual, and this highest part of his now dwells on the Holy Planet Purgatory.”',
+        plain: 'The founder attained the Being of a Sacred Eternal Individual, and that highest part of him now dwells on the Holy Planet Purgatory.',
+      },
+      {
+        theme: 42,
+        idea: 'The originating experience: “one day while this future Sacred Individual was engaged in contemplation, according to the practice of every normal being, and by association his thoughts were concentrated on himself, that is, on the meaning and aim of his existence, he suddenly sensed and cognized that the functioning of the whole of him had been proceeding until then not as it should have proceeded according to sane logic.”',
+        plain: 'The realization is that everything had been proceeding not as it should. It arrives during ordinary contemplation, not as a reward for extraordinary effort.',
+      },
+      {
+        theme: 42,
+        idea: '“This unexpected realization shocked him so profoundly that thereafter he devoted the whole of himself exclusively to becoming able at any cost to unravel this and understand it.”',
+        plain: 'Exclusively, and at any cost. The chapter does not soften the commitment.',
+      },
+      {
+        theme: 42,
+        idea: 'The first step is not observation but a prerequisite for it: “he decided to attain without delay the ’potency’ that would give him the force and the possibility to be absolutely sincere with himself, that is, to be able to overcome those impulses which had become habitual in the functioning of his common presence from the many heterogeneous associations arising in him from all sorts of accidental shocks, coming from outside and also engendered within, namely, the impulses called ’self-love,’ ’pride,’ ’vanity,’ and so on.”',
+        plain: 'Sincerity with oneself is treated as an attainment to be acquired, not a disposition to be assumed. The obstacles are named: self-love, pride, vanity.',
+      },
+      {
+        theme: 42,
+        idea: 'And the method that followed: “when, after incredible what are called ’organic’ and ’psychic’ efforts, he had attained this, he began, without mercy for these being-impulses that had become inherent in his presence, to think and recall just which being-impulses had arisen in him on just what occasions in the course of his past existence, and how he had, consciously or unconsciously, reacted to them.”',
+        plain: 'Without mercy for the impulses. The recall is of occasions and reactions, pair by pair.',
+      },
+      {
+        theme: 42,
+        idea: 'The finding of that self-observation: “having in this way recalled all his former perceptions, experiencings, and manifestations, clearly realized that his external manifestations did not correspond at all either to his perceptions or to the definite impulses formed in him.”',
+        plain: 'The manifestations did not correspond at all to the perceptions or to the impulses. Not slightly — at all.',
+      },
+      {
+        theme: 42,
+        idea: 'And the conclusion: “These conscious observations and impartial verifications at last convinced Belcultassi that in his common presence something was proceeding not as it should proceed according to sane being-logic.”',
+        plain: 'Sane being-logic. The same standard he applies to everyone else in the book.',
+      },
+      {
+        theme: 43,
+        idea: 'The next move is the one that distinguishes this from introspection: “although Belcultassi had become convinced of the accuracy of his observations of himself, he doubted the validity of his own sensations and understanding, and even the normality of his own psychic organization. He therefore set himself the task of verifying first of all whether he was in general normal in sensing and understanding everything in this way and not otherwise.”',
+        plain: 'He questions his own normality before trusting his own observations. The doubt is methodical, not emotional.',
+      },
+      {
+        theme: 43,
+        idea: 'And the method of verification: “he decided to find out whether others sensed and cognized things in the same way he did. With this aim he began inquiring among his friends and acquaintances, trying to learn from them how they sensed all this, and how they cognized their perceptions and manifestations, both past and present—doing so of course very discreetly, to avoid touching those impulses inherent in them of self-love, pride, and so on.”',
+        plain: 'Discreetly, to avoid touching other people’s self-love and pride. The technique is stated as carefully as the finding.',
+      },
+      {
+        theme: 43,
+        idea: 'The result: “Thanks to his inquiries, Belcultassi gradually succeeded in evoking sincerity in his friends and acquaintances, and as a result he learned that they all sensed and saw everything in themselves the same way that he did.”',
+        plain: 'They all saw the same thing. Sincerity had to be evoked first — it is not what people produce by default.',
+      },
+      {
+        theme: 43,
+        idea: 'And the group that formed around it: “Now among these friends and acquaintances of his were several serious beings not yet entirely enslaved by the action of the consequences of the properties of the organ kundabuffer, and they also, having penetrated to the gist of the matter, became very deeply interested in it, and continued to verify what proceeded in themselves and independently to observe those around them.”',
+        plain: 'Not yet entirely enslaved by kundabuffer. The chapter names the degree of enslavement rather than assuming it is total.',
+      },
+      {
+        theme: 43,
+        idea: 'The founding of the society: “Shortly afterward, again on the initiative of Belcultassi, they began to meet together from time to time to share their observations and findings. As a result of prolonged verifications, observations, and impartial conclusions, this entire group of terrestrial beings became absolutely convinced, as Belcultassi was, that they were not as they ought to be.”',
+        plain: 'The conclusion is not that they were bad. It is that they were not as they ought to be — a gap, not a verdict.',
+      },
+      {
+        theme: 44,
+        idea: 'The name and its meaning: “The word ’akhldann’ then expressed the following concept: ’the striving to become aware of the sense and aim of the Being of beings.’”',
+        plain: 'The striving to become aware of the sense and aim of the Being of beings. A striving, not an attainment.',
+      },
+      {
+        theme: 44,
+        idea: 'And the leadership: “From the day of the founding of this society, Belcultassi himself stood at its head, and the activities of its members were carried out under his general guidance. For many of their years the society existed under the same name, and its members were called ’Akhldannsovors’; but later, when for purposes of a general character they divided up into a number of independent groups, the members came to be called by the names of their different groups.”',
+        plain: 'One name for many years, then names by group. The division was for convenience of study, not for schism.',
+      },
+      {
+        theme: 44,
+        idea: 'The reason for dividing: “when they began to put into practice this task decided on by their Reason, they soon realized that in order to fulfill it they must first collect more detailed information in various special branches of knowledge. And as it proved impossible for each of them individually to acquire all the necessary specialized knowledge, they divided up for convenience into a number of groups, so that each group could study one of the special branches of knowledge required for their common aim.”',
+        plain: 'The division into groups followed from impossibility, not from ambition. The common aim stayed single.',
+      },
+      {
+        theme: 44,
+        idea: 'The first section: “The members of the first group of the Akhldann Society were called ’Akhldann-fokhsovors,’ which meant that they studied the presence of their own planet and the reciprocal action of its separate parts.”',
+        plain: 'Fokhsovors studied their own planet and the reciprocal action of its parts.',
+      },
+      {
+        theme: 44,
+        idea: 'The second and third: “The members of the second section were called ’Akhldann-strassovors,’ and this meant that they studied the ’radiations’ of all the other planets of their solar system and the reciprocal action of these radiations.” And “the members belonging to the third section were called ’Akhldann-metrosovors,’ which meant beings occupied with the study of that branch of knowledge similar to our ’silkoornano,’ corresponding in part to what your contemporary favorites call ’mathematics.’”',
+        plain: 'Strassovors on planetary radiations; metrosovors on the branch corresponding in part to mathematics.',
+      },
+      {
+        theme: 44,
+        idea: 'The fourth and fifth: “The members of the fourth group were called ’Akhldann-psychosovors,’ a name designating those members of the society who made observations of the perceptions, experiencings, and manifestations of beings like themselves—observations that they verified statistically.” And “The members of the fifth group were called ’Akhldann-harnosovors,’ which meant that they were occupied with the study of the branch of knowledge that combined the two contemporary terrestrial sciences called by your favorites ’chemistry’ and ’physics.’”',
+        plain: 'Psychosovors observed beings like themselves and verified statistically. Harnosovors combined what are now two separate sciences.',
+      },
+      {
+        theme: 44,
+        idea: 'The sixth and seventh: “The members belonging to the sixth section were called ’Akhldann-mistessovors,’ that is to say, beings who studied all kinds of outer events, whether actualized consciously or arising by themselves, and further studied which of these events were erroneously perceived by beings, and in what circumstances.” And the seventh, “called ’Akhldann-gezpoodjnisovors.’ These members of the Akhldann Society devoted themselves to the study of those manifestations of the three-brained beings of their planet proceeding in them not as a result of various functionings coming from impulses of different kinds engendered by data already present in them, but as a result of cosmic influences coming from outside and not depending on the beings themselves.”',
+        plain: 'The sixth studied which events were erroneously perceived and in what circumstances. The seventh studied what happens to beings from outside, independent of anything in them.',
+      },
+      {
+        theme: 45,
+        idea: 'The achievement: “it was then that genuine Objective Science arose there for the first time, and developed normally until the second great catastrophe to their planet—certain of its branches even developing at an unprecedented rate. Consequently, during that period many objective cosmic truths, great and small, gradually became evident to those three-brained beings who have taken your fancy.”',
+        plain: 'Genuine Objective Science arose for the first time, and developed normally until the catastrophe. The qualifier genuine is Beelzebub’s.',
+      },
+      {
+        theme: 45,
+        idea: 'And the measurement: “The three-brained beings of your planet who became members of this society actually approached Objective Knowledge to a degree that had never been reached before and perhaps will never be reached again.”',
+        plain: 'A degree never reached before and perhaps never again. The chapter states the ceiling and then states that it was reached.',
+      },
+      {
+        theme: 46,
+        idea: 'The timing of the end is the cruel part: “just at the moment when, after incredible being-efforts by the members of that great society, the required tempo of work had finally been established—both with regard to the conscious discernment of themselves and the unconscious preparation for the welfare of their descendants—just at the height of all their efforts, as I said, certain of them ascertained that something serious was soon to befall their planet.”',
+        plain: 'At the height of all their efforts, and at exactly that moment, certain of them ascertained that something serious was coming.',
+      },
+      {
+        theme: 46,
+        idea: 'What they did with the knowledge: “In order to determine the character of the serious event they anticipated, they dispersed over the whole planet and, shortly afterward, as you already know, the second transapalnian perturbation occurred to that ill-fated planet of yours.”',
+        plain: 'They dispersed to determine the character of the event. The dispersal is what scattered them.',
+      },
+      {
+        theme: 46,
+        idea: 'The survivors: “after this catastrophe, a number of the members of that great learned society who had survived gradually came together again and, having lost their native land, first settled with other surviving beings in the center of the continent of Grabontzi, but later, when they had somewhat come to themselves after this ’cataclysm not according to law,’ they jointly decided to try to reestablish their society.”',
+        plain: 'A cataclysm not according to law, and a joint decision to try again. The word jointly matters — this was not a private continuation.',
+      },
+      {
+        theme: 46,
+        idea: 'And why the first settlement failed: “on that part of the surface of the continent of Grabontzi the abnormal conditions of being-existence already established before the catastrophe had by this time begun to ’boil furiously’; and so these surviving members of the Akhldann Society looked for another place on that continent for their permanent existence more suitable for carrying on their work, which demanded complete seclusion.”',
+        plain: 'The conditions had begun to boil furiously. The work demanded complete seclusion, so they moved again.',
+      },
+      {
+        theme: 47,
+        idea: 'The new place and its names: “They found a suitable place in the valley of the large river flowing northward on that continent and they all migrated there with their families, in order to continue in seclusion to fulfill the tasks undertaken by their society.” The region “they first named ’Sakronakari.’ This name was afterward changed several times and today that region is called ’Egypt,’ while the great river then known as ’Nipilhooatchi,’ is now, as I have already said, called the ’Nile.’”',
+        plain: 'Sakronakari became Egypt; Nipilhooatchi became the Nile. Two names given, two lost.',
+      },
+      {
+        theme: 47,
+        idea: 'The tribesmen were already there: “Not long after these former members of the learned Society of Akhldanns had settled on this part of the surface of the planet Earth, all the beings of our tribe then existing on that planet migrated to the same place.”',
+        plain: 'The tribe migrated to the same place not long after. The two groups were drawn together by the same requirement.',
+      },
+      {
+        theme: 47,
+        idea: 'The instruction that brought them: “just before the second transapalnian perturbation, our ’pythoness’ during a prophecy had insisted that for the continuation of their existence on that planet all the beings of our tribe should migrate without delay to a definite part of the same continent, now called ’Africa.’”',
+        plain: 'A pythoness insisted, and the tribe migrated without delay. Beelzebub reports the instruction and the obedience.',
+      },
+      {
+        theme: 47,
+        idea: 'The depth of the relation: “Our friendly relations with many of the former members of the Society of Akhldanns had begun on the continent of Atlantis and went back almost to the founding of that society.” And the meetings “were held in one of the chapter halls of the principal ’cathedral’ of the Society of Akhldanns, and from that time on good relations were established between the beings of our tribe and certain members of that society.”',
+        plain: 'The relations went back almost to the founding of the society, and the tribe’s general meetings were held in the society’s principal cathedral.',
+      },
+      {
+        theme: 47,
+        idea: 'And the durability: “the relations of the beings of our tribe with those former members who had by chance survived, and also with their descendants, lasted without interruption almost until the departure of our tribe from your planet.”',
+        plain: 'Without interruption, almost until the departure of the tribe. A relation that outlasted the society that produced it.',
+      },
+      {
+        theme: 48,
+        idea: 'How the history was recovered: “I must first tell you that I learned about the history of this society through what are called ’teleoghinaras,’ also found in the atmosphere of your planet Earth.”',
+        plain: 'Not from living members. From the atmosphere.',
+      },
+      {
+        theme: 48,
+        idea: 'The definition: “A ’teleoghinara’ is a materialized idea or thought, which after its arising exists almost eternally in the atmosphere of the planet where it appeared.”',
+        plain: 'A materialized idea, existing almost eternally in the atmosphere. The atmosphere is a record here.',
+      },
+      {
+        theme: 48,
+        idea: 'And the condition for producing one: “’Teleoghinaras’ can be formed from being-contemplation of a quality such as only those three-brained beings have and can actualize who have coated in their presences their higher being-bodies, and have brought the perfecting of the Reason of these higher being-parts up to the degree of the sacred ’Martfotai’”',
+        plain: 'Only beings who have coated their higher being-bodies and brought them up to Martfotai can form one. The record requires an attainment to write it.',
+      },
+      {
+        theme: 48,
+        idea: 'The sequence: “a sequence of being-ideas materialized in this way concerning a given event is called a ’korkaptilnian thought-tape.’”',
+        plain: 'A sequence of such ideas concerning one event is a thought-tape. The unit of record is an event, not a person.',
+      },
+      {
+        theme: 48,
+        idea: 'Who fixed these ones: “The ’korkaptilnian thought-tapes’ concerning the arising of the learned Society of Akhldanns were, as I found out much later, intentionally fixed by a certain eternal Individual, Asoochilon, now a saint, who became coated in the common presence of a three-brained being named Tetetos, who arose on the continent of Atlantis and existed there four centuries before the second great transapalnian perturbation.”',
+        plain: 'Fixed intentionally by an eternal Individual, coating a being named Tetetos, four centuries before the perturbation. It was known in advance what would need recording.',
+      },
+      {
+        theme: 48,
+        idea: 'Their permanence: “These ’korkaptilnian thought-tapes’ are never destroyed as long as the given planet remains in the same ’tempo of movement’ as at the moment of their arising, and they are subject to none of those transformations, whatever the cosmic cause, to which all other cosmic substances and crystallizations are periodically subject.”',
+        plain: 'Never destroyed, so long as the planet keeps the same tempo of movement. Everything else on the planet is periodically transformed; these are not.',
+      },
+      {
+        theme: 48,
+        idea: 'And who can read them: “however long a time may have passed, every three-brained being who has acquired in his presence the ableness to enter into the being-state called ’soorptakalknian contemplation’ can perceive these ’korkaptilnian thought-tapes’ and become aware of their contents.”',
+        plain: 'Any three-brained being who has acquired soorptakalknian contemplation can read them. The record is permanent; access to it is earned.',
+      },
+      {
+        theme: 49,
+        idea: 'The invention that solved the limitation: “To compensate for the limitation of their organ of visual perception they invented the following: instead of placing their ’teskooano,’ or telescope, on the surface of the planet, as was the custom in those days and still is, they placed it very deep within the planet, according to an idea which, by the way, had also come down to them from their remote ancestors, and carried out their observations of cosmic concentrations found beyond the atmosphere of the Earth through specially hollowed-out ’shafts.’”',
+        plain: 'Put the telescope deep inside the planet and look out through shafts. The idea came down from remote ancestors, and Beelzebub says so.',
+      },
+      {
+        theme: 49,
+        idea: 'The construction: “The observatory I then saw had five of these shafts. Each of them opened toward the horizon from a different point in the space occupied by the observatory, but they all converged at a small underground hollow, something like a ’cave’”',
+        plain: 'Five shafts, five different orientations, converging at one underground hollow. The design is described as Beelzebub saw it.',
+      },
+      {
+        theme: 49,
+        idea: 'And the selection rule: “They made their observations through any one of the five shafts, which looked out in different directions toward the horizon, according to the given position of their planet in the process of the ’common-cosmic harmonious movement’ in relation to the cosmic concentration being observed.”',
+        plain: 'Which shaft to use depended on the planet’s position relative to the object. Five directions, one choice at a time.',
+      },
+      {
+        theme: 49,
+        idea: 'Beelzebub’s honest assessment: “although the chief particularity of the observatory erected by the three-brained beings of the future Egypt was not new to me, since this principle had also been applied in my observatory on Mars—the only difference being that my seven long tubes were placed not within the planet but on its surface—nevertheless all their innovations were so interesting that, for any eventuality, I even made a detailed sketch of everything I saw during my stay there, and later made use of some of it in my own observatory.”',
+        plain: 'Not new to him — he had seven tubes on the surface, they had five shafts inside — and he copied some of it anyway. The admission costs him nothing and the detail is useful.',
+      },
+      {
+        theme: 49,
+        idea: 'The rest of the site: “all these separate, still unfinished structures were laid out not far from the observatory itself and, as I learned upon examining them under the guidance of the chief builder, a friend of one of our tribe, they were intended partly for the observation of other suns and planets of our Great Universe, and partly for determining and intentionally directing the currents of the surrounding atmosphere so as to obtain the ’climate’ desired.”',
+        plain: 'Partly for observation, partly for directing the currents of the atmosphere so as to obtain the climate desired. The tool and the environment, together.',
+      },
+      {
+        theme: 50,
+        idea: 'The first level of sight: “at the beginning, while they were still existing normally in a manner becoming to all three-brained beings in general and while they still had what is called ’olooestesnokhnian sight,’ they could perceive with their own eyes the visibility of all great and small cosmic concentrations existing beyond them during any process of the Omnipresent Okidanokh taking place in their atmosphere up to a distance proper to the vision of ordinary three-brained beings.”',
+        plain: 'Olooestesnokhnian sight: cosmic concentrations visible directly, at a distance proper to ordinary three-brained vision.',
+      },
+      {
+        theme: 50,
+        idea: 'The second level, attained rather than inherited: “those who had consciously perfected themselves and who had thereby brought the sensitivity of perception of their organ of sight up to what is called the ’olooessultratesnokhnian state,’ acquired, as do three-brained beings everywhere else, the possibility of perceiving, at that same distance, the visibility of all cosmic units whose arising and further existence depend upon crystallizations coming directly from the sacred Theomertmalogos, that is to say, from the emanations of our Most Holy Sun Absolute.”',
+        plain: 'Olooessultratesnokhnian: perceiving what depends on crystallizations from Theomertmalogos. Attained by conscious perfection, and available to three-brained beings everywhere.',
+      },
+      {
+        theme: 50,
+        idea: 'The degradation: “when the abnormal conditions of ordinary being-existence had become fixed there, and when, for reasons I have already told you about, Great Nature was compelled, among other restrictive measures, to degrade the functioning of their organ of sight to what is called the ’koritesnokhnian’ level—proper only to the presence of one-brained and two-brained beings—from that time on the three-brained beings there were able to perceive the visibility of any great or small cosmic concentrations situated beyond them only when the sacred process of ’Aieioiuoa’ proceeded in the ’omnipresent active element’ Okidanokh in the atmosphere of their planet or, as they say, according to their understanding and perceptions, in the ’dark of night.’”',
+        plain: 'The functioning was degraded to the koritesnokhnian level, proper only to one-brained and two-brained beings. Sight now works only in the dark of night. Great Nature was compelled.',
+      },
+      {
+        theme: 51,
+        idea: 'The law behind the limitation: “the results of any manifestation of the Omnipresent Okidanokh are perceived only when the organ of sight is in immediate contact with the vibrations formed in beings which actualize the functioning of that being-organ”',
+        plain: 'Perception requires immediate contact with vibrations formed in the being. Not contact with the object.',
+      },
+      {
+        theme: 51,
+        idea: 'And its consequence, stated twice: “the results of any manifestation of the Omnipresent Okidanokh are perceived only when they take place within certain limits—depending upon the quality of perception attained by the given organ—and beyond these limits what is called the ’momentum of the impulse’ dies down; or, to put it otherwise, these beings perceive the visibility of objects only when they are almost next to them.”',
+        plain: 'Beyond certain limits the momentum of the impulse dies down. Beelzebub restates it plainly: they see objects only when they are almost next to them.',
+      },
+      {
+        theme: 51,
+        idea: 'The saying offered for the case: “This wise saying of his, seldom used there, consists of the following words: ’Show me the elephant the blind man has seen—and then I will believe that you really see a fly.’”',
+        plain: 'Show me the elephant the blind man has seen, and then I will believe you see a fly. Beelzebub notes the saying is seldom used there.',
+      },
+      {
+        theme: 52,
+        idea: 'The figure at the entrance: “at the main entrance to that vast enclosure they had erected a rather large stone figure—large of course in comparison with the size of their presences—called the ’Sphinx,’ which strongly reminded me of the statue I had seen on my first descent in person to your planet in the city of Samlios, just opposite the enormous building belonging to the learned Society of Akhldanns, which was then known as the ’principal cathedral’ of this society.”',
+        plain: 'A stone figure at the entrance called the Sphinx, reminding him of a statue in Samlios. The reminder is what links the two sites.',
+      },
+      {
+        theme: 52,
+        idea: 'And the earlier statue: “The statue I saw in the city of Samlios and which greatly interested me was the emblem of the society, and was called ’Conscience.’”',
+        plain: 'The emblem of the society was called Conscience. Beelzebub gives the name and does not comment.',
+      },
+      {
+        theme: 52,
+        idea: 'The principle of the emblem: “It represented an allegorical being, each part of whose planetary body represented one part of the planetary body of some definite form of being existing on the Earth, which, according to the notions crystallized in the three-brained beings there, expressed to perfection one or another being-function.”',
+        plain: 'Each part of the figure is a different animal, and each animal expresses one being-function to perfection. The emblem is a diagram of requirements.',
+      },
+      {
+        theme: 53,
+        idea: 'The construction of the figure: “The mass of the planetary body of this allegorical being was represented by the ’trunk’ of a terrestrial being of definite form called ’bull.’” It “rested on the four legs of another form of being existing there called ’lion’; and to the part of the trunk called the ’back’ were attached two large wings, similar in appearance to those of a powerful bird-being breeding there called ’eagle.’” And “at the place where the head should have been, there were fixed to the bull’s trunk by means of a piece of ’amber’ two breasts representing the ’breasts of a virgin.’”',
+        plain: 'Bull trunk, lion legs, eagle wings, and — where the head should be — a virgin’s breasts fixed on with amber. Four animals and one absence.',
+      },
+      {
+        theme: 53,
+        idea: 'The stated purpose: “’This allegorical figure is the emblem of the Society of Akhldanns, and serves as a stimulus for all its members constantly to recall and awaken in themselves the impulses corresponding to those it represents.’”',
+        plain: 'A stimulus to recall and awaken impulses. The emblem is a tool, not a decoration.',
+      },
+      {
+        theme: 53,
+        idea: 'And the mechanism by which it works: “’Each part of this allegorical figure arouses in every member of our society, in the three independently associating parts of his common presence, that is, in the body, in the thoughts, and in the feelings, a shock calling forth corresponding associations for the separate realizations which, in their totality, alone make it possible for us to rid ourselves little by little of the maleficent factors present in every one of us, both those factors transmitted by heredity and those we have ourselves acquired, which gradually engender within us undesirable impulses, as a consequence of which we are not what we might be.’”',
+        plain: 'A shock in body, thoughts and feelings, calling forth associations. The maleficent factors are both inherited and acquired, and the result of them is stated as “we are not what we might be.”',
+      },
+      {
+        theme: 53,
+        idea: 'The condition attached: “’This emblem of ours constantly reminds us and indicates to us that it is possible to attain freedom from those factors only if we unremittingly compel our common presences to think, feel, and act under all circumstances in accordance with what is expressed in this allegorical figure.’”',
+        plain: 'Unremittingly, and under all circumstances. The word compel is in the original.',
+      },
+      {
+        theme: 53,
+        idea: 'The bull: “’The trunk of this allegorical being, represented by that of a bull, means that the factors crystallized in us, both inherited and personally acquired, which engender in our presences those maleficent impulses can be regenerated only by indefatigable labors—those labors for which, among all the beings of our planet, the ”bull“ is particularly fitted.’”',
+        plain: 'The bull means indefatigable labors. The factors can be regenerated only by labour, and the bull is the animal fitted for it.',
+      },
+      {
+        theme: 53,
+        idea: 'The lion: “’That this trunk rests on the legs of a lion means that these labors must be performed with the awareness and feeling of courage and of faith in one’s ”might“—that property possessed in the highest degree, among all the beings of the Earth, by the being to whom these legs belong, the mighty ”lion.“’”',
+        plain: 'The lion means courage and faith in one’s might. Work alone is not enough; it must rest on something.',
+      },
+      {
+        theme: 53,
+        idea: 'The eagle: “’The wings of the strongest and highest-soaring of birds, the ”eagle,“ attached to the bull’s trunk, constantly remind the members of our society that, during these labors, and while experiencing this inner psychic property of self-respect, one must meditate unceasingly on questions not concerned with the manifestations directly required for ordinary being-existence.’”',
+        plain: 'The eagle means unceasing meditation on questions not required for ordinary being-existence. Work, courage, and a horizon beyond the work.',
+      },
+      {
+        theme: 53,
+        idea: 'The head: “’As regards the strange image of the head of our allegorical being in the form of the ”breasts of a virgin,“ this means that ”love“ should predominate always and in everything during the inner and outer functionings evoked by one’s consciousness—such a love as can arise and exist only in the presence of concentrations formed in the lawful parts of every whole responsible being in whom the hopes of our Common Father are placed.’”',
+        plain: 'The head is replaced by love, and the love specified is one that can only arise in lawful parts. The absence of a head is the point.',
+      },
+      {
+        theme: 53,
+        idea: 'And the amber: “’And that the head is fixed to the trunk of the bull with amber signifies that this love should be strictly impartial, that is to say, completely separated from all the other functions proceeding in every whole responsible being.’” The material is explained too: “amber is one of the seven planetary formations in the arising of which the ’omnipresent active element’ Okidanokh enters with its three separate, independent, and sacred parts in equal proportions.”',
+        plain: 'Amber is chosen because Okidanokh enters it with its three parts in equal proportions — which is why it signifies impartial love. The material carries the meaning.',
+      },
+      {
+        theme: 54,
+        idea: 'The memory the visit summoned: “there were gradually revived in me—as a result of the manifestations of my being-Reason and due to the effect of various associations aroused by the visual impressions of the environment of that region—all the scenes and the whole series of associative thoughts evoking a certain being-experiencing of mine that occurred during my last stay there when I visited contemporary Egypt and was sitting one day absorbed in thought at the foot of one of those ancient structures which have chanced to survive from that period and are called today the ’pyramids.’”',
+        plain: 'Sitting at the foot of what are now called the pyramids, and the association returns. Beelzebub names the modern name once, for the reader’s benefit.',
+      },
+      {
+        theme: 54,
+        idea: 'The first reflection, and the concession it contains: “If not even one of the benefits for ordinary being-existence formerly attained by the Reason of the beings of the continent of Atlantis has come down by inheritance to contemporary beings of your planet, this could perhaps be logically justified by the simple fact that, for cosmic reasons neither issuing from the three-brained beings there nor in any way depending upon them, the second great cataclysm not according to law occurred, in which not only this continent itself perished but also almost everything existing upon it.”',
+        plain: 'The loss of Atlantis is explicable — the continent and almost everything on it perished, for reasons not depending on the beings. Beelzebub grants the excuse fully.',
+      },
+      {
+        theme: 54,
+        idea: 'And then the second reflection, which removes it: “But Egypt! Was not its magnificence still quite recent? There is no denying it.”',
+        plain: 'But Egypt. Two sentences, and the excuse is gone. There is no denying it.',
+      },
+      {
+        theme: 54,
+        idea: 'The facts that make the question sharp: “As a result of the third small catastrophe to that ill-fated planet, and of the fifth—about which I will speak later—this part of its surface was covered with sand. Nevertheless, the three-brained beings dwelling there did not perish, but were only scattered over various other parts of the same continent, and so in whatever new conditions they found themselves, there should have been preserved in their presence the crystallized results of the factors perfected for normal ’being-logical mentation,’ transmitted to them by heredity.”',
+        plain: 'Covered with sand, but the beings did not perish — only scattered. So the inheritance should have survived. Beelzebub states the expectation before the failure.',
+      },
+      {
+        theme: 55,
+        idea: 'The investigation and its result: “I wished to clarify for myself the true cause of this lamentable fact, and as a result of careful investigations I finally understood and became aware with my whole being that this abnormality is due exclusively to one aspect of the chief particularity of their strange psyche, that particularity which has become a completely crystallized, inseparable part of their common presence and serves as a factor for the periodic arising in them of the ’urgent need to destroy everything outside themselves.’”',
+        plain: 'Exclusively one aspect of one particularity of psyche. Beelzebub says he investigated carefully and then names a single cause.',
+      },
+      {
+        theme: 55,
+        idea: 'The mechanism: “when this particularity of their psyche—horrifying for every being with Reason—reaches its climax and those three-brained beings begin to manifest it outwardly, that is to say, when they begin to carry out the process of reciprocal destruction on some part of the surface of their planet, then, at the same time, just in passing, as it were, with no deliberate aim and even without what is called ’organic need,’ they also destroy everything that comes within range of their organ of sight.”',
+        plain: 'Just in passing, with no deliberate aim and without organic need. The destruction of the past is a side effect of the destruction of the present.',
+      },
+      {
+        theme: 55,
+        idea: 'And the scope: “At the height of these psychopathic paroxysms, the beings between whom this terrible process takes place destroy not only each others’ intentionally produced objects but also works of the beings of former ages that have chanced to survive and reach them intact.”',
+        plain: 'Not only each other’s objects but the works of former ages that survived to reach them. The chapter’s answer to the question of where the inheritance went is not decay. It is interruption.',
+      },
+      {
+        theme: 56,
+        idea: 'The stay and what came of it: “at the period of my fourth sojourn on the surface of your planet, and after my arrival in the country now known as ’Egypt,’ I stayed there several days among the remote descendants of the members of the learned Society of Akhldanns, and became acquainted with certain results of their being-partkdolgduty that had survived for the welfare of their descendants.”',
+        plain: 'Several days among the descendants, and results of their partkdolgduty that had survived for their descendants’ welfare. The inheritance is real, if partial.',
+      },
+      {
+        theme: 56,
+        idea: 'The capture: “Then, accompanied by two members of our tribe, I went to the southern countries of this continent where, with the help of the local three-brained beings, I captured the desired number of ape-beings.”',
+        plain: 'The desired number. Beelzebub never says how many, and the chapter does not treat the question as interesting.',
+      },
+      {
+        theme: 56,
+        idea: 'The extraction: “Having accomplished this, I signaled telepathically to our ship Occasion, which descended to us, it must be said, on the first very dark night.”',
+        plain: 'He signalled telepathically, and the ship came on the first very dark night. The qualifier it must be said suggests Beelzebub found the timing characteristically convenient.',
+      },
+      {
+        theme: 56,
+        idea: 'The return journey: “when we had loaded the ape-beings into the special compartment of the ship that had been arranged for Gornahoor Harharkh under his own direction, we reascended to the planet Mars, and three Martian days later, taking the apes with me, I ascended on the same ship to the planet Saturn.”',
+        plain: 'The apes go into the compartment built for the Saturn being. The chapter closes the loop it opened in theme 2.',
+      },
+      {
+        theme: 56,
+        idea: 'And the reason for hurrying: “Though we had decided to carry out the experiments on the apes only in the following year, when they would have become thoroughly acclimatized and adapted to their new conditions of existence, I ascended to the planet Saturn without delay, because at my last meeting with Gornahoor Harharkh I had promised him to be present at a family solemnity that was soon to take place.”',
+        plain: 'He breaks his own scientific schedule for a family commitment. The chapter records the trade-off without apology.',
+      },
+      {
+        theme: 57,
+        idea: 'The solemnity: “This family solemnity, called a ’khri-khra-khri,’ was the consecration by the beings around Gornahoor Harharkh of his recently arisen first heir.”',
+        plain: 'A consecration of a recently arisen first heir. The name is given as it is pronounced.',
+      },
+      {
+        theme: 57,
+        idea: 'And the duty Beelzebub undertook: “I had promised to attend this family solemnity in order to take upon myself toward this first heir of his what is called the ’alnatoorornian being-duty.’”',
+        plain: 'The alnatoorornian being-duty, taken toward the heir. Beelzebub names the duty and does not explain it here.',
+      },
+      {
+        theme: 58,
+        idea: 'The survival of the form: “the ceremony for assuming this being-duty also took place in ancient times among the three-brained beings of your planet and has even come down to your contemporary favorites but, just as in everything else, they have kept only the external form of this serious and important procedure.”',
+        plain: 'Just as in everything else, they have kept only the external form. The formula recurs at the end of a chapter about lost inheritances.',
+      },
+      {
+        theme: 58,
+        idea: 'And the modern names: “The beings who, as it were, take this obligation upon themselves are called by your contemporary favorites ’godfathers’ and ’godmothers.’”',
+        plain: 'Godfathers and godmothers. The chapter has now traced one procedure from its function to its name and stopped at the name.',
+      },
+      {
+        theme: 58,
+        idea: 'The heir is named, and the chapter ends: “This first heir of Gornahoor Harharkh was then named Raoorkh.”',
+        plain: 'Raoorkh. The chapter ends on a name rather than on a conclusion.',
       },
     ],
   },

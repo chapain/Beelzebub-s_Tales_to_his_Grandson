@@ -477,6 +477,55 @@ check(
 for (let i = 0; i < ch29slides + 2; i++) await key('ArrowRight');
 check('chapter 29 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 23: rebuilt from the fourth-sojourn material ---
+const { tales3: t3b } = await server.ssrLoadModule('/src/data/tales3.ts');
+const ch23 = t3b.find((c) => c.id === 'tales-23');
+check('chapter 23 exists', !!ch23);
+const ch23slides = ch23.themes.length + ch23.cards.length;
+check('chapter 23 has 59 themes', ch23.themes.length === 59, ch23.themes.length + ' themes');
+check('chapter 23 has 205 cards', ch23.cards.length === 205, ch23.cards.length + ' cards');
+check(
+  'every chapter 23 card points at a real theme',
+  ch23.cards.every((c) => c.theme >= 0 && c.theme < ch23.themes.length),
+);
+check(
+  'every chapter 23 theme has at least one card',
+  ch23.themes.every((_, ti) => ch23.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 23 themes are balanced',
+  Math.max(...ch23.themes.map((_, ti) => ch23.cards.filter((c) => c.theme === ti).length)) <= 10,
+);
+check(
+  'chapter 23 titles are unique',
+  new Set(ch23.themes.map((t) => t.title)).size === ch23.themes.length,
+);
+check(
+  'chapter 23 carries the Ape-question through-line',
+  ch23.cards.some((c) => c.idea.includes('Gornahoor Harharkh')) &&
+    ch23.cards.some((c) => c.idea.includes('teskooano')) &&
+    ch23.cards.some((c) => c.idea.includes('exio\u00ebhary')) &&
+    ch23.cards.some((c) => c.idea.includes('Menitkel')),
+);
+check(
+  'chapter 23 keeps the Akhldann material',
+  ch23.cards.some((c) => c.idea.includes('Society of Akhldanns')) &&
+    ch23.cards.some((c) => c.idea.includes('Belcultassi')) &&
+    ch23.cards.some((c) => c.idea.includes('korkaptilnian thought-tape')) &&
+    ch23.cards.some((c) => c.idea.includes('oblekioonerish')),
+);
+await go('#/read/tales/23');
+check(
+  'chapter 23 view shows its title',
+  text().includes('The Fourth Personal Sojourn of Beelzebub on the Planet Earth'),
+);
+check(
+  'chapter 23 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch23.themes.length}`) && text().includes(`1 / ${ch23slides}`),
+);
+for (let i = 0; i < ch23slides + 2; i++) await key('ArrowRight');
+check('chapter 23 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));

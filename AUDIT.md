@@ -1333,3 +1333,294 @@ source prints "vet" for "yet" and "other" for "her."
 After chapter 29, **3,986 cards** are in the app and **13 chapters** remain
 above 1,200 book characters per card, needing about **317** more quote-verified
 cards. Worst first: 23, 19, 27, 21, 44, 32, 20, 18, 22, 1, 46, 26, 17.
+
+---
+
+## Round 12 — chapter 23, "The Fourth Personal Sojourn"
+
+Chapter 23 carried 65,575 book characters on 11 cards, 5,961 apiece. It now
+carries **59 themes and 205 cards**, of which **198 carry verbatim quotations**
+that check against `beelzebub.txt`. `chk.py` reports nothing outside the
+chapter.
+
+The old version's five themes were plausible summaries of nothing. Its cards
+said the society "survived the catastrophe, and its former members settled"
+somewhere, and described the observatory as "a new system for observing other
+cosmic concentrations from the planet." Both are true and both are empty. The
+chapter's actual content is much more specific, and specificity is what the
+deck is for.
+
+### A note on process, because it caught something
+
+The first splice of this chapter put chapter 29's themes into chapter 23's
+slot. The generator script had been derived from chapter 29's by `sed`, and the
+`sed` expression list covered the card imports but not the themes import — so
+`from themes29 import THEMES` survived into `gen23.py`. The body passed TSC and
+passed the quote check, because the *cards* were correct and only the theme
+titles and summaries were wrong.
+
+What caught it was a structural assertion I added afterwards: counting themes
+in the spliced slice and comparing against the expected 59. The slice had 54.
+Two lessons, and the second is the one that matters. First, derived scripts
+need the same review as new ones. Second — and this is the round's real
+finding — **a quote check does not detect a wrong header.** The verifier can
+tell you that every quotation is in the book. It cannot tell you that the
+chapter is about something else. Structural counts are not a formality either.
+
+The chapter was restored from backup, the generator fixed, an assertion added
+(`len(THEMES)==59`, `len(ALL)==205`), and the splice redone.
+
+### What the chapter actually contains
+
+It opens with the fourth descent, made "at the request of my essence-friend
+Gornahoor Harharkh" — a Saturn being whose route to Mars required a special
+compartment in the ship *Occasion*, "equipped with every sort of apparatus for
+elaborating the substances that make up the atmosphere of the planet Saturn."
+On Mars that friend devised the **teskooano**, which "increases the visibility
+of remote cosmic concentrations 7,000,285 times," and it was through it that
+the two of them noticed something about the beings of Earth.
+
+The narrative is then interrupted by a *leitoochanbros* — "a sort of metal
+plate on which is recorded the text of an etherogram" — reporting that the
+beings of Earth are "once more troubled by the 'ape question.'" The mechanism
+behind the recurrence is named: a crystallized factor "producing from time to
+time a 'crescendo impulse,' under the action of which they wish to find out at
+any cost whether they have descended from these apes or the apes have descended
+from them."
+
+The first occurrence belonged to **Menitkel**, who "became a learned being
+because, in the first place, his childless aunt was an excellent 'matchmaker' ...
+and because, in the second place ... he was given as a birthday present a book
+entitled *Manual of Bon Ton and Love-Letter Writing*." Financially secure
+"thanks to an inheritance from his uncle, a former pawnbroker," he "compiled,
+out of boredom," a massive work proving that apes descended from people who
+had "gone wild." His audience "believed implicitly this Auntie's darling,
+without any 'essence-criticism' whatsoever." The idea fixed "another abnormal
+so-called 'dictatorial factor'" in the instincts, producing "the false feeling
+that these ape-beings were sacred," and it "passed by heredity from generation
+to generation."
+
+It survived "nearly two of their centuries" and then disappeared — not because
+it was refuted, but because of "the seventh planetary process of reciprocal
+destruction."
+
+Then Europe, and **Darwin**, who "basing his theory on that same logic of
+them, set about 'proving' exactly the opposite of what Menitkel had said."
+Beelzebub's verdict on both: "'Luck smiled on them both, for they both managed
+to find the authentic godmother of the incomparable Scheherazade on an old
+dunghill.'" And his answer: "neither are your favorites descended from apes nor
+are apes descended from them, but the cause of the arising of these apes is in
+this case—as in every other misunderstanding there—their women."
+
+### The origin of the apes, stated as mechanism
+
+The chapter then does something rare: it gives a complete causal account.
+
+No ape-being "ever existed before the second 'transapalnian perturbation'."
+Two independent sources produced it — "the same lack of foresight on the part
+of certain Most High, Most Saintly Cosmic Individuals," and "those abnormal
+conditions of ordinary being-existence established by your favorites
+themselves." During the perturbation, survivors "were compelled for a number of
+their years to exist apart, that is to say, without the opposite sex."
+
+The substance involved is **exioëhary**, "almost everywhere called 'exioëhary,'
+but your favorites on the planet Earth call it 'sperm.'" In three-brained
+beings it "also arises in order that they may consciously transform it for
+coating their higher being-bodies." The impulse called **pleasure** caused most
+of them to remove it "for the satisfaction of this impulse alone," and to stop
+using it consciously for coating higher being-bodies; when they did not remove
+it mechanically they "experienced a sensation called 'sirklinimana,' a state
+they describe as 'feeling out of sorts.'"
+
+The men "had recourse to the antinatural means called 'moordoorten' and
+'androperasty' ... and these antinatural means fully satisfied them." The women
+were "not sufficiently satisfying" by them, "and so the poor 'women-orphans' of
+that time, already more cunning and inventive than the men, began to seek out
+beings of other forms." Hence the species that are "neither fish nor fowl."
+
+The reason such a blending is normally impossible is given as law: male
+exioëhary carries the localized "holy affirming" force of Triamazikamno, female
+exioëhary the "holy denying," and a new being requires the third, the "holy
+reconciling" force. On normal planets a three-brained male's substance "can
+never be blended ... with the exioëhary formed in the presence of a two-brained
+keschapmartnian being of the opposite sex." But under the law of "the affinity
+of the numbers of the totality of vibrations" — a law that "arose ... after the
+fundamental sacred law of Triamazikamno had been modified by our Creator in
+order to render the Heropass harmless" — the reverse combination "can
+sometimes, in certain surrounding conditions, blend quite well."
+
+The result: "a phenomenon very rare in the Universe ... a blending of the
+exioëhary of two keschapmartnian beings of different brain systems and of
+opposite sexes." And the explanation of the resemblance Beelzebub observed
+personally: each ape species' "outer functioning and the so-called 'automatic
+postures' ... are exactly like those in the common presence of certain
+normally arisen quadruped beings there," while "the 'psychic features' of all
+the different species of these apes ... are absolutely identical, even down to
+minute details, with those of the psyche of the three-brained beings of the
+'female sex' there." The outer form follows the active partner; the inner form
+follows the human one.
+
+Then the smile: "At this point in his tales Beelzebub became silent. After a
+long pause he looked at his favorite Hassein with a smile that clearly
+expressed a double meaning."
+
+### Astrologers, and what the change to astronomers measures
+
+In the future Egypt Beelzebub postponed the whole purpose of his descent to
+inspect a building. The district "was then named 'Avazlin'; a few years later
+it came to be called 'Caironana,' and today it is referred to simply as the
+'outskirts of Cairo.'"
+
+The observatory had **five shafts** placed "very deep within the planet,"
+converging "at a small underground hollow, something like a 'cave'" — an idea
+"which had also come down to them from their remote ancestors." Beelzebub
+admits the principle was not new to him, since his own observatory on Mars used
+seven tubes on the surface, "nevertheless all their innovations were so
+interesting that ... I even made a detailed sketch of everything I saw."
+
+The reason such devices were needed is a degradation: the organ of sight had
+been lowered "to what is called the 'koritesnokhnian' level—proper only to the
+presence of one-brained and two-brained beings," so that beings "perceive the
+visibility of objects only when they are almost next to them." The saying
+offered for the case: "'Show me the elephant the blind man has seen—and then I
+will believe that you really see a fly.'"
+
+The **astrologers** were not only observers. They advised every conjugal pair
+"according to their types, about the time and form of the process of the sacred
+'elmooarno'"; drew up an **oblekioonerish** — "what your favorites call a
+'horoscope'" — for each new-born being; guided them through formation and
+responsible existence; indicated "in what direction to lie down, how to
+breathe, what movements it was preferable to make"; and "assigned to the beings
+of their flock in the seventh year of their existence ... corresponding mates
+of the opposite sex."
+
+"Justice must be done to your favorites of that period": while the astrologers
+existed, "they followed their counsels very strictly." The matches worked
+"because they had at least a thorough knowledge of the laws governing the
+influence of the different planets of their solar system." Today pairs "almost
+never correspond in type; so that throughout their entire existence about half
+of the so-called 'inner life' of these couples is spent on" nagging.
+
+And then: "this beneficial practice ... your favorites have thrown—as they have
+all their other good attainments, without even having had time to make real use
+of it—to the 'gluttonous swine.'" The astrologers "began gradually to 'shrink,'
+and finally, as is said, they 'vanished.'" Their replacements were named by the
+public, because "their 'observations' and 'studies' consisted merely in
+inventing names for various remote suns and planets—meaning nothing to
+them." Beelzebub's assessment of the contemporary product is a map "named by
+them, of course unconsciously, an 'inventory of the heavenly spaces,'" whose
+"very name ... is enough to show that its designations can only be relative."
+His dismissal: "they wear spectacles made in Germany and special smocks sewn in
+England. Let them be! Let them be occupied with this, God bless them!" —
+because otherwise "they will, out of boredom, busy themselves with the struggle
+of 'five against one.'"
+
+### The Society of Akhldanns
+
+Founded "735 years before the second transapalnian perturbation" on the
+initiative of **Belcultassi**, "who was able to bring the perfecting of his
+highest being-part to the Being of a Sacred Eternal Individual, and this
+highest part of his now dwells on the Holy Planet Purgatory."
+
+His method is set out with unusual precision. First a prerequisite: "the
+'potency' that would give him the force and the possibility to be absolutely
+sincere with himself, that is, to be able to overcome those impulses ...
+namely, the impulses called 'self-love,' 'pride,' 'vanity.'" Then recall:
+"which being-impulses had arisen in him on just what occasions ... and how he
+had, consciously or unconsciously, reacted to them." The finding: "his external
+manifestations did not correspond at all either to his perceptions or to the
+definite impulses formed in him."
+
+Then the step that separates this from introspection: "he doubted the validity
+of his own sensations and understanding, and even the normality of his own
+psychic organization." So he inquired among friends, "very discreetly, to avoid
+touching those impulses inherent in them of self-love, pride, and so on," and
+"learned that they all sensed and saw everything in themselves the same way
+that he did."
+
+The society's name: "'the striving to become aware of the sense and aim of the
+Being of beings.'" It divided into **seven sections**, each with a designation —
+fokhsovors (their own planet), strassovors (planetary radiations), metrosovors
+(the branch corresponding in part to mathematics), psychosovors (observations
+of beings like themselves, "verified statistically"), harnosovors (chemistry
+and physics combined), mistessovors (which outer events "were erroneously
+perceived by beings, and in what circumstances"), and gezpoodjnisovors
+(manifestations arising "from cosmic influences coming from outside and not
+depending on the beings themselves").
+
+"Here you should note, my boy, that it was then that genuine Objective Science
+arose there for the first time." And the measurement: "The three-brained beings
+of your planet who became members of this society actually approached Objective
+Knowledge to a degree that had never been reached before and perhaps will never
+be reached again."
+
+How Beelzebub knows any of this: **teleoghinaras**, "a materialized idea or
+thought, which after its arising exists almost eternally in the atmosphere of
+the planet where it appeared," and sequences of them called **korkaptilnian
+thought-tapes**. These particular tapes "were ... intentionally fixed by a
+certain eternal Individual, Asoochilon," coating a being named Tetetos, "four
+centuries before the second great transapalnian perturbation." They "are never
+destroyed as long as the given planet remains in the same 'tempo of movement,'"
+and can be read by "every three-brained being who has acquired ... the ableness
+to enter into the being-state called 'soorptakalknian contemplation.'"
+
+### The emblem, and the answer to the question the chapter asks
+
+At the entrance to the enclosure stood a stone figure "called the 'Sphinx,'"
+which reminded Beelzebub of the society's emblem in Samlios, "called
+'Conscience'": a bull's trunk resting on lion legs, with eagle wings on the
+back and, "at the place where the head should have been," two breasts "fixed
+to the bull's trunk by means of a piece of 'amber.'"
+
+The explanation, given by a learned member, is a program rather than a symbol:
+the bull means "indefatigable labors"; the lion means "courage and of faith in
+one's 'might'"; the eagle means one "must meditate unceasingly on questions not
+concerned with the manifestations directly required for ordinary being-
+existence"; the breasts mean that "'love' should predominate always and in
+everything"; and the amber means "that this love should be strictly impartial" —
+amber being chosen because "Okidanokh enters with its three separate,
+independent, and sacred parts in equal proportions."
+
+The purpose: "a shock calling forth corresponding associations for the separate
+realizations which, in their totality, alone make it possible for us to rid
+ourselves little by little of the maleficent factors present in every one of
+us, both those factors transmitted by heredity and those we have ourselves
+acquired, as a consequence of which we are not what we might be." And the
+condition: "only if we unremittingly compel our common presences to think,
+feel, and act under all circumstances."
+
+The chapter's closing movement is a memory. Sitting "at the foot of one of
+those ancient structures ... called today the 'pyramids,'" Beelzebub reflects
+that the loss of Atlantis is explicable — the continent and almost everything
+on it perished. "But Egypt! Was not its magnificence still quite recent?
+There is no denying it." The beings there "did not perish, but were only
+scattered," so the inheritance should have survived.
+
+The investigation produced one cause: "this abnormality is due exclusively to
+one aspect of the chief particularity of their strange psyche ... the 'urgent
+need to destroy everything outside themselves.'" And the mechanism is the
+detail that matters: when reciprocal destruction reaches its climax, "just in
+passing, as it were, with no deliberate aim and even without what is called
+'organic need,' they also destroy everything that comes within range of their
+organ of sight." At "the height of these psychopathic paroxysms" they destroy
+"not only each others' intentionally produced objects but also works of the
+beings of former ages that have chanced to survive and reach them intact."
+
+The inheritance was not decayed. It was destroyed in passing, by beings who
+were not aiming at it.
+
+The chapter ends as it began, with an errand: the apes captured, loaded "into
+the special compartment of the ship that had been arranged for Gornahoor
+Harharkh under his own direction," and Beelzebub ascending to Saturn early
+because "at my last meeting with Gornahoor Harharkh I had promised him to be
+present at a family solemnity." That solemnity, a *khri-khra-khri*, was "the
+consecration ... of his recently arisen first heir," and Beelzebub undertook
+toward the heir "the 'alnatoorornian being-duty.'" The ceremony "has even come
+down to your contemporary favorites but, just as in everything else, they have
+kept only the external form." The beings who take it "are called by your
+contemporary favorites 'godfathers' and 'godmothers.'" The heir "was then named
+Raoorkh."
+
+After chapter 23, **4,180 cards** are in the app and **12 chapters** remain
+above 1,200 book characters per card, needing about **265** more quote-verified
+cards. Worst first: 19, 27, 21, 44, 32, 20, 18, 22, 1, 46, 26, 17.
