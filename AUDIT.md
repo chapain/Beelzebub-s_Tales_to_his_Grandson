@@ -1662,7 +1662,7 @@ the **Oxoseria** (now the Amu Darya, diverted north by a minor tremor into the
 hollow that became the Aral Sea), and reaches **Koorkalai** in **Tikliamish**.
 The three groups of Ashhark — Tikliamish (now the Karakum), Maralpleicie (the
 Gobi) and Pearl-land (Hindustan) — shared one crystallized striving: *"instead
-of the impulse called 'needful striving for self-perfection,' … a also needful
+of the impulse called 'needful striving for self-perfection,' … an also needful
 but very strange striving … to have all the other beings of their planet
 consider their country the 'center of culture' of the whole Earth."*
 
