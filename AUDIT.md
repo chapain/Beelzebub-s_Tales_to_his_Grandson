@@ -740,3 +740,60 @@ Two defects worth recording, both from the draft tooling rather than the text:
   quoting it.
 
 `tsc --noEmit`, `npm test`, `npm run build` green at every commit.
+
+---
+
+## Round 6 — proportionate coverage, continued (38, 37)
+
+Round 5 fixed the criterion — every chapter should sit near chapter 42's density
+of roughly 1,052 book characters per card — and rebuilt four chapters. Round 6
+continues worst-first.
+
+| Chapter | Book chars | Cards before | Cards after | Themes |
+|---|---|---|---|---|
+| 38 — Religion | 83,499 | 7 | 261 | 40 |
+| 37 — France | 52,067 | 5 | 199 | 34 |
+
+Both were read in full before drafting. Chapter 38 in four slices of roughly
+thirteen thousand characters; chapter 37 the same. Every draft went through
+`/tmp/bfrag.py <n> <body.ts>`, which splits each quoted phrase of twenty or more
+characters on `…` and requires every resulting fragment of eight or more
+normalized characters to occur in that chapter's own raw text.
+
+- Chapter 38: 252 verbatim + 13 ellipsis-joined, 0 mismatches.
+- Chapter 37: 176 verbatim + 7 ellipsis-joined, 0 mismatches.
+
+Three kinds of defect surfaced and were fixed in the summaries, never in the
+quotations:
+
+- **Borrowed proper nouns.** `chk.py` flags any capitalized word in a chapter
+  that does not occur in that chapter's source. Chapter 38 had picked up
+  "Tibetans"; chapter 37 picked up "Central Asia", "Europeans", "Polish",
+  "Jewish" and a sentence-initial "Destroying". Each was reworded to the book's
+  own vocabulary — chapter 37 now says the women were "Poles", "Viennese",
+  "Jews" and "Italians", exactly as the text has them.
+- **A page break inside a quotation.** The raw text prints
+  "to re- ===page 629=== sponding only to the sum…". The fragment spanning the
+  break cannot be quoted as one piece, so the card quotes the two halves
+  separately and joins them with narration.
+- **OCR word variance.** The text reads "the sum of these false and **fantastic**
+  ideas" where a later sentence has "fantastical". The quote follows the
+  occurrence being quoted.
+
+Chapter 37's structure is worth noting because it is not the shape of the other
+chapters. It is not a survey of French life but an explanation of an error: how
+beings from every other community came to hold a fixed opinion about the French
+that is "so contrary to reality". The chapter answers in two layers — the visible
+one, that visitors to Paris see a city built for them by other foreigners and
+call it French, and the deeper one, that "education" removes the being-need to
+sense anything for oneself. The evening in Montmartre that supplies the evidence
+is itself an inventory of non-French enterprises: a Spanish Jew's brothel, Italian
+waiters, Russian actors, an American dancing school, and a garment made in
+Germany, labelled in Paris, and sold in New York.
+
+After these two chapters, **2,367 cards** are in the app and **18 chapters**
+remain above 1,200 book characters per card, needing about **582** more
+quote-verified cards. Worst first: 31, 24, 41, 39, 29, 23, 19, 27, 21, 44, 32,
+20, 18, 22, 1, 46, 26, 17.
+
+`tsc --noEmit`, `npm test`, `npm run build` green at every commit.

@@ -255,6 +255,32 @@ check(
 for (let i = 0; i < ch38slides + 2; i++) await key('ArrowRight');
 check('chapter 38 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 37: rebuilt from "France" ---
+const ch37 = tales5.find((c) => c.id === 'tales-37');
+check('chapter 37 exists', !!ch37);
+const ch37slides = ch37.themes.length + ch37.cards.length;
+check('chapter 37 has 34 themes', ch37.themes.length === 34, ch37.themes.length + ' themes');
+check('chapter 37 has 199 cards', ch37.cards.length === 199, ch37.cards.length + ' cards');
+check(
+  'every chapter 37 card points at a real theme',
+  ch37.cards.every((c) => c.theme >= 0 && c.theme < ch37.themes.length),
+);
+check(
+  'every chapter 37 theme has at least one card',
+  ch37.themes.every((_, ti) => ch37.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 37 themes are balanced',
+  Math.max(...ch37.themes.map((_, ti) => ch37.cards.filter((c) => c.theme === ti).length)) <= 13,
+);
+await go('#/read/tales/37');
+check(
+  'chapter 37 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch37.themes.length}`) && text().includes(`1 / ${ch37slides}`),
+);
+for (let i = 0; i < ch37slides + 2; i++) await key('ArrowRight');
+check('chapter 37 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
