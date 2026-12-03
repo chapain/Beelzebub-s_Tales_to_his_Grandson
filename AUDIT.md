@@ -797,3 +797,52 @@ quote-verified cards. Worst first: 31, 24, 41, 39, 29, 23, 19, 27, 21, 44, 32,
 20, 18, 22, 1, 46, 26, 17.
 
 `tsc --noEmit`, `npm test`, `npm run build` green at every commit.
+
+Chapter 31 — “The sixth and last sojourn of Beelzebub on the planet Earth” —
+followed, from 6 cards to **228 cards across 46 themes**. 174 verbatim
+quotations plus 5 joined with ellipses, 0 mismatches.
+
+This chapter turned out to be the hinge of the whole Second Book, and the old
+six cards had it backwards: they described Beelzebub as becoming a
+“physician-hypnotist.” He never does. He becomes a physician, and he says why
+in one sentence — the profession “makes it possible, now and then, automatically
+to establish relations in which they can be sincere up to a certain degree.”
+The research requires sincerity, the subconscious opens only to a being’s own
+voluntary help, and sincerity had atrophied everywhere except at a sickbed.
+Hypnotism is the *next* chapter.
+
+Three findings in it are load-bearing for everything after:
+
+- The causes of the strangeness of the human psyche lie not in the waking
+  consciousness but in “the consciousness which . . . remains in them in its
+  primitive state and is called by them the ‘subconscious’” — the part Ashiata
+  Shiemash first observed, in which “there are not yet atrophied the data for
+  the fourth sacred impulse, named ‘Objective Conscience.’”
+- Sincerity has atrophied in two distinct ways with two distinct causes:
+  towards oneself, through the suppression of self-criticism; towards others,
+  through the division into castes, which leaves only “haughtiness” or
+  “servility” and paralyses every relation “on equal terms.”
+- Of “many thousands of medications known and prescribed by contemporary
+  physicians, only three—and even these only sometimes—produce certain real
+  results”: opium, castor oil, and what is extracted from the cinchona tree.
+
+The Moscow pharmacist is the chapter’s set piece, and the reason it works is
+that Beelzebub lets the tradesman state the book’s own thesis: “none of the
+remedies known to contemporary medicine can be of any use without faith in
+them. And faith in a remedy arises in a person only when the remedy is well
+known and everybody says that it is very good for this or that illness.” The
+analytical chemist who copies a formula from a German guide and “deliberately
+increas[es] or decreas[es] some of the figures, but of course only very
+slightly so that it won’t hit you in the eye” is the same argument in another
+key: the document exists, the function does not.
+
+Ahoon’s story closes the chapter and is the only place in the book where the
+narrator hands the tale to another being, who tells it “again imitating the
+style of Beelzebub and even his very intonation.” A woman in labour, three men
+called “doctor,” and a birth that happens in solitude because the title was
+shared with philosophy and law.
+
+After chapters 37 and 31, **2,589 cards** are in the app and **17 chapters**
+remain above 1,200 book characters per card, needing about **542** more
+quote-verified cards. Worst first: 24, 41, 39, 29, 23, 19, 27, 21, 44, 32, 20,
+18, 22, 1, 46, 26, 17.

@@ -281,6 +281,32 @@ check(
 for (let i = 0; i < ch37slides + 2; i++) await key('ArrowRight');
 check('chapter 37 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 31: rebuilt from "The sixth and last sojourn" ---
+const ch31 = tales4.find((c) => c.id === 'tales-31');
+check('chapter 31 exists', !!ch31);
+const ch31slides = ch31.themes.length + ch31.cards.length;
+check('chapter 31 has 46 themes', ch31.themes.length === 46, ch31.themes.length + ' themes');
+check('chapter 31 has 228 cards', ch31.cards.length === 228, ch31.cards.length + ' cards');
+check(
+  'every chapter 31 card points at a real theme',
+  ch31.cards.every((c) => c.theme >= 0 && c.theme < ch31.themes.length),
+);
+check(
+  'every chapter 31 theme has at least one card',
+  ch31.themes.every((_, ti) => ch31.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 31 themes are balanced',
+  Math.max(...ch31.themes.map((_, ti) => ch31.cards.filter((c) => c.theme === ti).length)) <= 13,
+);
+await go('#/read/tales/31');
+check(
+  'chapter 31 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch31.themes.length}`) && text().includes(`1 / ${ch31slides}`),
+);
+for (let i = 0; i < ch31slides + 2; i++) await key('ArrowRight');
+check('chapter 31 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
