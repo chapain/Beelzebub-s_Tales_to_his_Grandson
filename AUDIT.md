@@ -2162,3 +2162,80 @@ can be fixed mechanically:
 `meetings.ts` (11 chapters, 77 cards) and `life.ts` (8 chapters, 55 cards)
 remain near-total paraphrase — 3 quoted cards each — and no checker exists for
 either source text.
+
+## Round 19 — the second and third series: what is actually required
+
+After Round 18 closed the `plain:`/`idea:` inversion across the 48 *Beelzebub*
+chapters, the remaining work was measured rather than estimated.
+
+### `meetings.ts` — a full rebuild, not a quote-format pass
+
+`google_drive/text/meetings.txt` is 655,780 characters. The eleven deck
+chapters map onto its headings as follows, and every span was verified to
+resolve:
+
+| deck chapter | source heading | source chars | cards at the 1,052 floor |
+|---|---|---|---|
+| meetings-1  | INTRODUCTION                 |  67,260 |  64 |
+| meetings-2  | MY FATHER                    |  33,988 |  32 |
+| meetings-3  | MY FIRST TUTOR               |  15,827 |  15 |
+| meetings-4  | BOGACHEVSKY                  |  40,506 |  38 |
+| meetings-5  | MR. X OR CAPTAIN POGOSSIAN   |  63,910 |  61 |
+| meetings-6  | ABRAM YELOV                  |  18,917 |  18 |
+| meetings-7  | PRINCE YURI LUBOVEDSKY       | 126,630 | 120 |
+| meetings-8  | EKIM BEY                     |  46,198 |  44 |
+| meetings-9  | PIOTR KARPENKO               |  54,640 |  52 |
+| meetings-10 | PROFESSOR SKRIDLOV           |  46,020 |  44 |
+| meetings-11 | THE MATERIAL QUESTION        | 137,362 | 131 |
+| **total**   |                              | **651,258** | **619** |
+
+The file currently holds **77 cards, of which 0 carry a verbatim quotation** —
+8,457 source characters per card, eight times the floor. So this is not the
+kind of pass Round 18 was; it is a rebuild from near zero.
+
+Note the source also contains headings the deck does not use as chapters:
+`I AM THOU, THOU ART I` (1677), `VITVITSKAIA` (4103), `SOLOVIEV` (4531),
+`THE DEATH OF SOLOVIEV` (5562), and the poster text from 8650 onward. The
+deck's meetings-7 span deliberately runs 3957–5975 so that the Soloviev
+material stays inside it.
+
+### Matching cards back to source does not work, for either book
+
+Two independent trials, both negative:
+
+- *Beelzebub*, quote-free cards matched to a source sentence: **3/97** on
+  ch. 20, **79/176** on ch. 39, **30/104** on ch. 24, **1/33** on ch. 28.
+- *Meetings*, all 77 cards: **6/77 (8%)**.
+
+The existing commentary is too far from the source's wording to recover a
+quotation reliably, so none of it was auto-filled. What *did* work and is worth
+reusing is the Round 18 method for ch. 15: author `(start, end)` anchors into
+the source and let the extractor pull the text, which makes verbatim accuracy
+structural instead of typed. `/tmp/mk15.py` is the template.
+
+### Tooling built this round
+
+- `/tmp/msrc.py` — Meetings source map: `SPAN[n]` line ranges, `chapter(n)`,
+  `norm()`, `FLAT[n]`, and `ok(quote, n)`.
+- `/tmp/mpcheck.py` — the Meetings analogue of `pcheck.py`; verifies every
+  curly-double quotation of 20+ characters against the chapter span, and
+  accepts `…`-joined fragments in order as honest elisions.
+- `/tmp/mmatch.py` — the failed matcher, kept only as evidence of the negative
+  result.
+
+### `life.ts` — cannot be brought to this standard
+
+There is no source text for *Life Is Real Books and Recordings* anywhere in
+`google_drive/text/`; the directory holds only `beelzebub.txt` and
+`meetings.txt`. Its 55 cards (2 quoted) therefore cannot be checked verbatim
+against anything. Any quotation added would be unverifiable by construction,
+and asserting one would be worse than leaving the paraphrase in place. This
+needs the source added to the Drive before the chapter can be rebuilt.
+
+### Still open after Round 19
+
+1. **1,070 *Beelzebub* cards** — 848 with no quotation, 222 quoted in both
+   fields. Worst: ch. 39 (176 + 12), ch. 24 (104), ch. 41 (98 + 1), ch. 20
+   (97), ch. 42 (178), ch. 31 (52).
+2. **`meetings.ts`** — rebuild to ~619 cards with verbatim quotations.
+3. **`life.ts`** — blocked on a missing source text.
