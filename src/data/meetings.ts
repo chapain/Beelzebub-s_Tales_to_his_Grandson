@@ -11,57 +11,234 @@ export const meetings: Chapter[] = [
     gist: 'The author speaks in his own voice about the question that drove him: what is the purpose of life? He describes the map that started his search, the companions who joined him, and the school he says he found.',
     themes: [
       {
-        title: 'The question of questions',
-        summary: 'What is the purpose of human life, and why are we here?',
+        title: 'A month of rest',
+        summary: 'A month spent, as planned, drinking down the calvados — except that the calvados turned out to be only fifteen bottles.',
       },
       {
-        title: 'The map of pre-sand Egypt',
-        summary: 'An old map that showed a region that no longer exists.',
+        title: 'The purpose of the second series',
+        summary: 'To give a form understandable to everyone, so that a real world may be set up in consciousness instead of an illusory one.',
       },
       {
-        title: 'The Seekers after Truth',
-        summary: 'A small band of companions who set out to look for the sources of knowledge.',
+        title: 'The ancient saying',
+        summary: 'The saying chosen to open the second series: preserve intact both the wolf and the sheep confided to his care.',
       },
       {
-        title: 'The school and the Institute',
-        summary: 'What the search led to, and what the author built as a result.',
+        title: 'The river riddle',
+        summary: 'A wolf, a goat and a cabbage, a boat that carries only one, and an extra crossing that cannot be avoided.',
+      },
+      {
+        title: 'The manuscript in the park',
+        summary: 'A synopsis written in the first two years, read in the park, and found to be of no use at all.',
+      },
+      {
+        title: 'The three series',
+        summary: 'From a synopsis understandable only to himself, to thirty-six books, to three series attained by quality alone.',
+      },
+      {
+        title: 'The Persian’s verdict',
+        summary: 'An elderly, intelligent Persian on European civilization: an empty and abortive interval.',
+      },
+      {
+        title: 'Word prostitution',
+        summary: 'What contemporary literature has to give: nothing whatever, except the development of word prostitution.',
+      },
+      {
+        title: 'The three categories',
+        summary: 'Scientific books, narratives, and descriptions — each of the three judged in turn.',
+      },
+      {
+        title: 'Grammar',
+        summary: 'The claim that grammars are constructed artificially by people illiterate in real life, and that they distort meaning.',
+      },
+      {
+        title: 'Myan-diaram',
+        summary: 'A Persian word meaning ‘I say’ for which modern Russian has no corresponding word at all.',
+      },
+      {
+        title: 'The two sparrows',
+        summary: 'An anecdote in which the old sparrow compares the noise of the old vehicles with the smell of the new ones.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'The book begins in the author’s own voice, not with a tale.',
-        plain: 'This is an autobiography, but an unusual one. It is written to show how a search for real knowledge is actually carried out.',
+        idea: 'The month: “EXACTLY A MONTH HAS ELAPSED since I finished the first series of my writings—just that period of the flow of time which I intended to devote exclusively to resting the parts of my common presence subordinate to my pure reason”',
+        plain: 'Exactly a month since finishing the first series, the period of the flow of time intended exclusively for resting the parts of the common presence subordinate to pure reason.',
       },
       {
         theme: 0,
-        idea: 'The central question is the purpose of human life.',
-        plain: 'Everything else follows from it. Until a person has a real answer, the rest of their activity has no centre.',
+        idea: 'The word given: “As I wrote in the last chapter of the first series,1 I had given myself my word that during the whole of this time I would do no writing whatsoever, but would only, for the well-being of the most deserving of these subordinate parts, slowly and gently drink down all the bottles of old calvados now at my disposal by the will of fate in the wine-cellar of the Prieuré, and specially provided the century before last by people who understood the true sense of life”',
+        plain: 'The word given was to do no writing whatsoever, but only slowly and gently drink down all the bottles of old calvados in the wine-cellar of the Prieuré.',
+      },
+      {
+        theme: 0,
+        idea: 'The decision: “Today I have decided, and now I wish—without forcing myself at all, but on the contrary with great pleasure—to set to work at my writing again, of course with the help of all the corresponding forces and also, this time, with the help of the law-conformable cosmic results flowing in from all sides upon my person from the good wishes of the readers of the first series”',
+        plain: 'Deciding to set to work again without forcing himself but with great pleasure, with the help of the corresponding forces and of the good wishes of the readers.',
       },
       {
         theme: 1,
-        idea: 'As a boy the author found an old map of “pre-sand Egypt” that showed a region which no longer exists.',
-        plain: 'The map suggested that the desert had once been something else, and that knowledge had existed there which had since been lost.',
+        idea: 'The aim: “I now propose to give a form understandable for everyone to everything I have written down for the second series, in the hope that these ideas may serve as preparatory constructive material for setting up in the consciousness of creatures similar to myself a new world—a world in my opinion real, or at least one that can be perceived as real by all degrees of human thinking without the 1 All and Everything: Beelzebub’s Tales to His Grandson, p. 1236. slightest impulse of doubt, instead of the illusory world which contemporary people picture to themselves”',
+        plain: 'Giving a form understandable for everyone to everything written for the second series, in the hope that the ideas may serve as preparatory constructive material for setting up in consciousness a new world that can be perceived as real by all degrees of human thinking.',
+      },
+      {
+        theme: 1,
+        idea: 'The mind of contemporary man: “And indeed, the mind of contemporary man, of whatever level of intellectuality, is only able to take cognizance of the world by means of data which, whenever accidentally or intentionally activated, arouse in him all sorts of fantastic impulses. And these impulses, by constantly affecting the tempo of all the associations flowing in him, gradually disharmonize the whole of his functioning, with such sorrowful results that it is impossible for any man, if he is able to isolate himself even a little from the influences of the established abnormal conditions of our ordinary life and is willing to think about it seriously, not to be terrified—as, for example, by the shortening of our life with each decade”',
+        plain: 'The mind takes cognizance of the world only by means of data which arouse fantastic impulses, and these gradually disharmonize the whole of his functioning, with results that include the shortening of life with each decade.',
       },
       {
         theme: 2,
-        idea: 'He gathered a group of companions who called themselves Seekers after Truth.',
-        plain: 'They were not tourists. They were people who had decided to spend their lives looking for the sources of a real knowledge.',
+        idea: 'The saying: “This ancient saying, chosen by me for the beginning of the second series of my writings, is formulated thus: Only he will deserve the name of man and can count upon anything prepared for him from Above, who has already acquired corresponding data for being able to preserve intact both the wolf and the sheep confided to his care”',
+        plain: 'Only he will deserve the name of man and can count upon anything prepared for him from Above, who has acquired corresponding data for preserving intact both the wolf and the sheep confided to his care.',
       },
       {
         theme: 2,
-        idea: 'They travelled for years through the East, often in great hardship.',
-        plain: 'The search took them through Egypt, the Middle East, Persia, India and Central Asia. They learned from teachers and communities that were hard to find.',
+        idea: 'The analysis: “A ‘psycho-associative philological analysis’ of this saying of our ancestors which was made by certain learned men of our times—of course not from among those breeding on the continent of Europe— clearly showed that the word ‘wolf’ symbolizes the whole of the fundamental and reflex functioning of the human organism and the word ‘sheep’ the whole of the functioning of a man’s feeling. As for the functioning of a man’s thinking, this is represented in the saying by the man himself, a man who, in the process of his responsible life, owing to his conscious labours and voluntary sufferings, has acquired in his common presence corresponding data for always being able to create conditions for a possible existence together of these two heterogeneous and mutually alien lives”',
+        plain: 'The word ‘wolf’ symbolizes the fundamental and reflex functioning of the organism, the word ‘sheep’ the functioning of feeling, and the man himself represents thinking.',
       },
       {
         theme: 3,
-        idea: 'The author says the search led him to a school he calls the Sarmoung.',
-        plain: 'He describes it as a place where the knowledge was still alive and could be learned in practice, not only in theory.',
+        idea: 'The problem: “The question posed by this tricky problem is to find out how a man who has in his possession a wolf, a goat and, in the present case, a cabbage, can transfer them across a river from one bank to the other, if one takes into consideration, on the one hand, that his boat can carry only the load of himself and one of the three objects at a time, and on the other hand, that without his direct observation and influence the wolf can always destroy the goat, and the goat the cabbage”',
+        plain: 'How a man with a wolf, a goat and a cabbage can cross a river if the boat carries only himself and one object, and the wolf will destroy the goat and the goat the cabbage.',
       },
       {
         theme: 3,
-        idea: 'The introduction ends with the founding of the Institute for the Harmonious Development of Man.',
-        plain: 'The long search became a school. Everything in the first series of his writings is an attempt to explain what that school teaches.',
+        idea: 'The answer: “And the correct answer to this popular riddle clearly shows that a man can achieve this not solely by means of the ingenuity which every normal man should have, but that in addition he must not be lazy nor spare his strength, but must cross the river an extra time for the attainment of his aim”',
+        plain: 'Not solely by ingenuity which every normal man should have, but also by not being lazy nor sparing his strength — he must cross the river an extra time.',
+      },
+      {
+        theme: 3,
+        idea: 'The application: “Returning to the meaning of the ancient saying chosen by me, and keeping in mind the gist of the correct solution of this popular riddle, then, if one thinks about it without any of the preconceptions always arising from the results of the idle thoughts usual to contemporary man, it is impossible not to admit with one’s mind and agree with one’s feelings that anyone calling himself a man must never be lazy, but, constantly devising all sorts of compromises, must struggle with his self-avowed weaknesses in order to attain the aim he has set himself: to preserve intact these two independent animals confided to the care of his reason, and which are, by their very essence, opposite to each other”',
+        plain: 'Anyone calling himself a man must never be lazy, but must constantly devise compromises and struggle with his self-avowed weaknesses to attain his aim.',
+      },
+      {
+        theme: 4,
+        idea: 'The park: “Having yesterday finished this, as I called it, ‘wiseacring for the swing of thought’, this morning I took with me the manuscript of a synopsis I had written in the first two years of my activities as a writer, which I intended to use as material for the beginning of this second series, and went into the park to sit down and work in the shade of the historic avenue of trees. After reading the first two or three pages, forgetting everything around me, I became deeply thoughtful, pondering on how to continue further; and I sat there without writing a single word until very late in the evening”',
+        plain: 'Taking the manuscript of a synopsis into the park to work in the shade, he read two or three pages and sat without writing a single word until very late.',
+      },
+      {
+        theme: 4,
+        idea: 'The coffee: “I was so wrapped up in these reflections that I did not once notice that the youngest of my nieces, the one whose task it is to see that the Arabian coffee which I usually take, particularly when doing any intensely active physical or mental work, does not become quite cold in the cup, changed it, as I afterwards learned, twenty-three times”',
+        plain: 'So wrapped up that he did not notice his youngest niece change the Arabian coffee twenty-three times so that it would not become cold.',
+      },
+      {
+        theme: 4,
+        idea: 'The realization: “In order that you may understand the seriousness of this engrossed thoughtfulness of mine, and picture to yourself, if only approximately, the difficulty of my situation, I must tell you that after I had read these pages and remembered by association the entire contents of the manuscript I had intended to make use of as an introduction, it became quite clear to me that all this over which I had, as is said, ‘panted’ during so many sleepless nights, would now, after the changes and additions I had made in the final editing of the first series, be of no use at all. When I understood this I experienced, for about half an hour, the state which Mullah Nassr Eddin defines by the words ‘to feel oneself plunged in galoshes up to the eyebrows’; and I was ready at first to resign myself, and came to the decision to rewrite this entire chapter from beginning to end”',
+        plain: 'All the material he had panted over during so many sleepless nights would now be of no use at all, and for about half an hour he felt as Mullah Nassr Eddin defines it: plunged in galoshes up to the eyebrows.',
+      },
+      {
+        theme: 5,
+        idea: 'The first version: “In fact, what I had written during the first two years of this new profession of mine—which I was forced to adopt—could no longer correspond to what was now required, since I had then put down everything as a first version in the form of a synopsis understandable only to myself, intending to develop all this material in thirty-six books, devoting each book to one special question”',
+        plain: 'Everything put down as a first version in the form of a synopsis understandable only to himself, intending to develop the material in thirty-six books, one special question to a book.',
+      },
+      {
+        theme: 5,
+        idea: 'The change: “But since, little by little, I had become more adroit in the art of concealing serious thoughts in an enticing, easily grasped outer form, and in making all those thoughts which I term ‘discernible only with the lapse of time’ ensue from others usual to the thinking of most contemporary people, I changed the principle I had been following and, instead of seeking to achieve the aim I had set myself in writing by quantity, I adopted the principle of attaining this by quality alone”',
+        plain: 'Becoming more adroit in concealing serious thoughts in an enticing, easily grasped outer form, he changed from attaining the aim by quantity to attaining it by quality alone.',
+      },
+      {
+        theme: 6,
+        idea: 'Who he was: “In this connection, as I have already said, I introduced the speech which I had heard long ago in my youth, when I was in Persia for the first time and happened one day to be in a gathering of Persian intelligentsia where contemporary literature was being discussed. One of those who spoke a great deal that day was the elderly, intelligent Persian whom I have mentioned—intelligent not in the European sense of the word, but in the sense in which it is understood on the continent of Asia”',
+        plain: 'An elderly, intelligent Persian heard in his early youth at a gathering of Persian intelligentsia, intelligent not in the European sense but in the Asian sense: not only by knowledge but by being.',
+      },
+      {
+        theme: 6,
+        idea: 'The verdict: “It is a great pity that the present period of culture, which we call and which people of subsequent generations will of course also call the “European civilization”, is, in the whole process of the perfecting of humanity, as it were, an empty and abortive interval. And this is because, in respect of the development of the mind, that chief impeller to self-perfection, the people of our civilization cannot transmit by inheritance anything of value to their descendants”',
+        plain: 'The present period of culture is, in the whole process of the perfecting of humanity, as it were an empty and abortive interval, because in respect of the development of the mind the people of this civilization cannot transmit by inheritance anything of value.',
+      },
+      {
+        theme: 7,
+        idea: 'The cause: “But what has the literature of contemporary civilization to give? Nothing whatever, except the development of, so to say, “word prostitution”. ‘The fundamental cause of this corruption of present-day literature is, in my opinion, that the whole attention in writing has gradually, of itself, come to be concentrated not on the quality of the thought and the exactitude with which it is transmitted, but only on the striving for exterior polish or, as is otherwise said, beauty of style—thanks to which there has finally resulted what I called word prostitution”',
+        plain: 'Nothing whatever except the development of word prostitution, the fundamental cause being that attention has come to be concentrated not on the quality of the thought but only on exterior polish.',
+      },
+      {
+        theme: 7,
+        idea: 'The whole day: “And in fact you can spend a whole day reading a lengthy book and not know what the writer wished to say, and only when you have nearly finished, after having wasted so much of your time— already insufficient for the fulfilment of the necessary obligations of life—do you discover that all this music was built up on an infinitesimal, almost null idea”',
+        plain: 'One can spend a whole day reading a lengthy book and not know what the writer wished to say, and only at the end discover that all this music was built up on an infinitesimal, almost null idea.',
+      },
+      {
+        theme: 8,
+        idea: 'The categories: “All contemporary literature falls by content into three categories: the first covers what is called the scientific field, the second consists of narratives, and the third of what are called descriptions”',
+        plain: 'All contemporary literature falls by content into three categories: the scientific field, narratives, and descriptions.',
+      },
+      {
+        theme: 8,
+        idea: 'The scientific: “The scientific books usually contain collections of all sorts of old hypotheses already obvious to everyone, but combined in different ways and applied to various new subjects”',
+        plain: 'Collections of all sorts of old hypotheses already obvious to everyone, but combined in different ways and applied to various new subjects.',
+      },
+      {
+        theme: 8,
+        idea: 'The narratives: “In the narratives or, as they are otherwise called, novels—to which bulky volumes are also devoted—for the most part there are descriptions, without sparing any details, of how some John Jones and Mary Smith attain the satisfaction of their “love”—that sacred feeling which has gradually degenerated in people, owing to their weakness and will-lessness, and has now in contemporary man turned completely into a vice, whereas the possibility of its natural manifestation was given to us by our Creator for the salvation of our souls and for the mutual moral support necessary for a more or less happy life together”',
+        plain: 'For the most part descriptions, without sparing any details, of how some John Jones and Mary Smith attain the satisfaction of their ‘love’, a feeling given for the salvation of our souls.',
+      },
+      {
+        theme: 8,
+        idea: 'The descriptions: “The third category of books gives descriptions of travels, of adventures, and of the flora and fauna of the most diverse countries. Works of this kind are generally written by people who have never been anywhere and have never in reality seen anything, by people who, as is said, have never crossed their own doorsteps; with very few exceptions, they simply give rein to their imagination or copy various fragments from books written by others, former fantasists just like themselves”',
+        plain: 'Works generally written by people who have never been anywhere and never crossed their own doorsteps, giving rein to imagination or copying fragments from other fantasists.',
+      },
+      {
+        theme: 9,
+        idea: 'The harm: “Strange as it may seem to you, in my opinion a great deal of harm to contemporary literature has been brought about by grammars, namely, the grammars of the languages of all the peoples who take part in what I call the “common malphonic concert”',
+        plain: 'A great deal of harm has been brought about by grammars, namely those of the languages of all the peoples who take part in the ‘common malphonic concert’ of contemporary civilization.',
+      },
+      {
+        theme: 9,
+        idea: 'Artificial: “The grammars of their different languages are, in most cases, constructed artificially, and have been composed and continue to be altered chiefly by a category of people”',
+        plain: 'Constructed artificially and composed and altered chiefly by people who, in respect of understanding real life, are quite illiterate.',
+      },
+      {
+        theme: 9,
+        idea: 'Formed by life: “On the other hand, among all the peoples of past epochs, as ancient history very definitely shows us, grammar was always formed gradually by life itself, according to the different stages of their development, the climatic conditions of their chief place of existence and the predominant means of obtaining food”',
+        plain: 'Grammar was always formed gradually by life itself, according to the stages of development, the climatic conditions and the predominant means of obtaining food.',
+      },
+      {
+        theme: 9,
+        idea: 'The distortion: “In present-day civilization the grammars of certain languages so greatly distort the meaning of what the writer wishes to transmit, that the reader, especially if he is a foreigner, is deprived of the last possibility of grasping even the few minute thoughts which, if expressed differently, that is, without this grammar, might perhaps still be understood”',
+        plain: 'The grammars so greatly distort the meaning that the reader, especially a foreigner, is deprived of the last possibility of grasping even the few minute thoughts.',
+      },
+      {
+        theme: 10,
+        idea: 'The thinking: “As one who has now become to some degree a “linguist”, I consider it necessary to remark here, by the way, that it is never possible to think in a foreign language, even though knowing it to perfection, if one continues to speak one’s native language or some other language in which one is accustomed to thinking”',
+        plain: 'It is never possible to think in a foreign language, even knowing it to perfection, if one continues to speak one’s native language or another in which one is accustomed to thinking.',
+      },
+      {
+        theme: 10,
+        idea: 'The study: “Becoming interested in this, and being free of all life obligations, I began to study Russian grammar, and later the grammars of several other modern languages. I then understood that the cause of the incongruities I had noticed lay precisely in these artificially composed grammars of theirs, and there began to be formed in me the firm conviction which I have just expressed to you: that the grammars”',
+        plain: 'Studying Russian grammar and later those of several other modern languages, he understood that the cause of the incongruities lay precisely in the artificially composed grammars.',
+      },
+      {
+        theme: 10,
+        idea: 'The example: “Once, when I was conversing in Russian and, as usual, was translating my thoughts, which formed themselves Persian fashion, I found it necessary to use an expression which we Persians often employ in conversation, myan-diaram, which means in French je dis and in English “I say”. But try as I might, searching my memory for a corresponding word in Russian, I could not find one, in spite of my knowing by this time almost all the words of this language used either in literature or for the ordinary mutual relations of people of all levels of intellectuality”',
+        plain: 'An expression Persians often employ, myan-diaram, meaning ‘I say’, for which no corresponding Russian word could be found at all.',
+      },
+      {
+        theme: 10,
+        idea: 'The substitute: “Not finding a corresponding word for this simple expression so often used by us, I of course at first decided that I simply did not yet know it, and I began to search in my numerous dictionaries and to inquire of certain people who were considered authorities, for some Russian word which would correspond to this Persian meaning of mine. However, it turned out that in modern Russian there is no such word at all, but instead a word is used, namely, yah gohvahriou, which means in Persian myan-soil-yaram, in French je parle and in English “I speak”. ‘Since you Persians have the same sort of thinking faculty as I have for digesting the meaning conveyed by words, I therefore ask you: could I, or any other Persian, on reading in contemporary Russian literature a word corresponding to the meaning of soil-yaram, accept it without instinctive disturbance as having the same meaning as the word diorama Of course not: soil-yaram and diaram—or “speak” and “say”',
+        plain: 'Instead a word is used meaning ‘I speak’, and ‘speak’ and ‘say’ are two quite different experienced actions.',
+      },
+      {
+        theme: 10,
+        idea: 'The lost word: “And my study of its history proved to me that formerly it had contained exactly corresponding words for all the experienced actions already fixed in the process of the life of people. And it was only when this language, having reached a relatively high degree of development in the course of centuries, became in its turn an object for the “sharpening of the beaks of ravens”, that is to say, an object of wiseacring for various illiterate upstarts, that many words were distorted or even entirely ceased to be used, merely because their consonance did not answer to the requirements of civilized grammar”',
+        plain: 'Formerly the language contained exactly corresponding words for all the experienced actions fixed in the life of people, and only later were many distorted or ceased to be used.',
+      },
+      {
+        theme: 11,
+        idea: 'The purpose: “In my opinion, the quintessence of an idea can sometimes be very well transmitted to others by means of certain anecdotes and proverbs formed by life. ‘So, in the present case, in order to show the difference between (he literature of former civilizations and the contemporary, I wish to make use of an anecdote very widely known among us in Persia, entitled “The Conversation of the Two Sparrows”',
+        plain: 'The quintessence of an idea can often be transmitted by anecdotes and proverbs formed by life, and the anecdote chosen is ‘The Conversation of the Two Sparrows’.',
+      },
+      {
+        theme: 11,
+        idea: 'The burning question: “In this anecdote it is said that once upon a time on the cornice of a high house sat two sparrows, one old, the other young. ‘They were discussing an event which had become the “burning question of the day” among the sparrows, and which had resulted from the mullah’s housekeeper having just previously thrown out of a window, on to a place where the sparrows gathered to play, something looking like left-over porridge, but which turned out to be chopped cork; and several of the young and as yet inexperienced sparrows had sampled it, and almost burst”',
+        plain: 'Two sparrows on a cornice discussing the burning question of the day: something looking like left-over porridge which turned out to be chopped cork, of which several young sparrows had sampled and almost burst.',
+      },
+      {
+        theme: 11,
+        idea: 'The old sparrow: “While talking about this the old sparrow, suddenly ruffling himself up, began with a pained grimace to search under his wing for the fleas tormenting him, and which in general breed on underfed sparrows; and having caught one, he said with a deep sigh: ‘ “Times have changed very much—there is no longer a living to be had for our fraternity”',
+        plain: 'The old sparrow searching under his wing for the fleas that breed on underfed sparrows, and sighing that there is no longer a living to be had for their fraternity.',
+      },
+      {
+        theme: 11,
+        idea: 'The meaning: “This tale, as is surely evident to you, refers to the old horse-drawn vehicles and to the present-day automobiles; and although these latter, as the old sparrow said, produce even more noise, rumblings, rattlings, and smell than the former, in spite of all this they have no significance whatever for the feeding of sparrows. ‘And without food, as you yourself will understand, it is difficult even for sparrows to bring forth a healthy posterity. ‘This anecdote seems to me an ideal illustration of what I wished to point out about the difference between contemporary civilization and the civilization of past epochs. ‘In the present civilization, as in former civilizations, literature exists for the purpose of the perfecting of humanity in general, but in this field also—as in everything else contemporary—there is nothing substantial for our essential aim. It is all exterior: all only, as in the tale of the old sparrow, noise, rattling, and a nauseous smell”',
+        plain: 'The tale refers to the old horse-drawn vehicles and the present-day automobiles, which produce more noise and smell but have no significance whatever for the feeding of sparrows.',
       },
     ],
   },
