@@ -40,7 +40,7 @@ export function Glossary() {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search terms…"
-          className="w-full rounded-full border border-line bg-surface py-2 pr-4 pl-9 text-sm outline-none placeholder:text-muted focus:border-accent/60"
+          className="w-full rounded-full border border-line bg-surface py-2.5 pr-4 pl-9 text-base outline-none placeholder:text-muted focus:border-accent/60 sm:py-2 sm:text-sm"
         />
       </label>
 

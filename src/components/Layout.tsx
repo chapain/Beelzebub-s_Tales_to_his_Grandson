@@ -28,7 +28,7 @@ export function Layout({ route, navigate, theme, onCycleTheme, children }: Layou
 
   return (
     <div className="flex min-h-dvh flex-col">
-      <header className="sticky top-0 z-30 border-b border-line/80 bg-paper/90 backdrop-blur">
+      <header className="sticky top-0 z-30 border-b border-line/80 bg-paper/90 pt-[env(safe-area-inset-top)] backdrop-blur">
         <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-4 px-4 sm:px-6">
           <button type="button" onClick={() => navigate('/')} className="flex items-center gap-2 text-left">
             <ScrollText className="h-4 w-4 text-accent" />
@@ -73,13 +73,13 @@ export function Layout({ route, navigate, theme, onCycleTheme, children }: Layou
       </footer>
 
       {/* Bottom navigation on small screens */}
-      <nav className="fixed inset-x-0 bottom-0 z-30 flex border-t border-line bg-paper/95 backdrop-blur md:hidden">
+      <nav className="fixed inset-x-0 bottom-0 z-30 flex border-t border-line bg-paper/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden">
         {NAV.map(({ to, label, icon: Icon }) => (
           <button
             key={to}
             type="button"
             onClick={() => navigate(to)}
-            className={`flex flex-1 flex-col items-center gap-1 py-2.5 text-[11px] ${
+            className={`flex min-h-14 flex-1 flex-col items-center justify-center gap-1 py-2 text-[11px] ${
               isActive(to) ? 'text-accent' : 'text-muted'
             }`}
           >

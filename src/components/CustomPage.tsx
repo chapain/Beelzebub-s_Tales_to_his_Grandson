@@ -87,7 +87,7 @@ export function CustomPage({
             <select
               value={book}
               onChange={(e) => setBook(e.target.value as BookId)}
-              className="mt-1 w-full rounded-xl border border-line bg-paper px-3 py-2 text-sm outline-none focus:border-accent/60"
+              className="mt-1 w-full rounded-xl border border-line bg-paper px-3 py-2.5 text-base outline-none focus:border-accent/60 sm:py-2 sm:text-sm"
             >
               {BOOKS.map((b) => (
                 <option key={b.id} value={b.id}>
@@ -103,7 +103,7 @@ export function CustomPage({
               min={1}
               value={n}
               onChange={(e) => setN(Math.max(1, Number(e.target.value) || 1))}
-              className="mt-1 w-full rounded-xl border border-line bg-paper px-3 py-2 text-sm outline-none focus:border-accent/60"
+              className="mt-1 w-full rounded-xl border border-line bg-paper px-3 py-2.5 text-base outline-none focus:border-accent/60 sm:py-2 sm:text-sm"
             />
           </label>
         </div>
@@ -115,7 +115,7 @@ export function CustomPage({
             value={title}
             onChange={(e) => setTitle(e.target.value)}
             placeholder="Chapter title"
-            className="mt-1 w-full rounded-xl border border-line bg-paper px-3 py-2 text-sm outline-none focus:border-accent/60"
+            className="mt-1 w-full rounded-xl border border-line bg-paper px-3 py-2.5 text-base outline-none focus:border-accent/60 sm:py-2 sm:text-sm"
           />
         </label>
 
@@ -142,7 +142,7 @@ export function CustomPage({
             onChange={(e) => setText(e.target.value)}
             rows={10}
             placeholder="Paste the chapter here…"
-            className="mt-1 w-full resize-y rounded-xl border border-line bg-paper p-3 font-serif text-sm leading-relaxed outline-none focus:border-accent/60"
+            className="mt-1 w-full resize-y rounded-xl border border-line bg-paper p-3 font-serif text-base leading-relaxed outline-none focus:border-accent/60 sm:text-sm"
           />
         </div>
 
@@ -228,7 +228,7 @@ export function CustomPage({
                   <button
                     type="button"
                     onClick={() => navigate(`/read/custom/${c.book}/${c.n}`)}
-                    className="rounded-full border border-accent/40 px-3 py-1.5 text-xs text-accent-ink hover:bg-accent-soft"
+                    className="rounded-full border border-accent/40 px-4 py-2 text-xs text-accent-ink hover:bg-accent-soft"
                   >
                     Read
                   </button>
@@ -238,7 +238,7 @@ export function CustomPage({
                       await deleteCustom(c.key);
                       refresh();
                     }}
-                    className="rounded-lg p-1.5 text-muted hover:bg-accent-soft hover:text-red-600"
+                    className="rounded-lg p-2 text-muted hover:bg-accent-soft hover:text-red-600"
                     aria-label={`Delete ${c.title}`}
                   >
                     <Trash2 className="h-4 w-4" />

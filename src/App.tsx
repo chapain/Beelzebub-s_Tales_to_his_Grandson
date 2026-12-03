@@ -16,6 +16,9 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.dataset.theme = settings.theme;
+    // Match the status bar / app chrome to the reading theme.
+    const paper = window.getComputedStyle(document.documentElement).getPropertyValue('--c-paper').trim();
+    if (paper) document.querySelector('meta[name="theme-color"]')?.setAttribute('content', paper);
   }, [settings.theme]);
 
   const [pathPart, queryPart] = route.split('?');

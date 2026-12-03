@@ -57,7 +57,7 @@ function NotePanel({ sentenceIndex, note, onSave, onExplain, busy, error, aiRead
             onChange={(e) => setDraft(e.target.value)}
             rows={3}
             placeholder="Write what this sentence means in your own words…"
-            className="mt-3 w-full resize-y rounded-xl border border-line bg-paper p-3 text-sm leading-relaxed outline-none focus:border-accent/60"
+            className="mt-3 w-full resize-y rounded-xl border border-line bg-paper p-3 text-base leading-relaxed outline-none focus:border-accent/60 sm:text-sm"
           />
           <div className="mt-2 flex justify-end gap-2">
             {note && (
@@ -232,11 +232,12 @@ export function CustomReader({
     <button
       type="button"
       onClick={explainAll}
-      className="hidden items-center gap-1 rounded-lg bg-accent-soft px-2 py-1 text-[11px] text-accent-ink hover:opacity-90 lg:inline-flex"
+      className="inline-flex items-center gap-1 rounded-lg bg-accent-soft px-2 py-1 text-[11px] text-accent-ink hover:opacity-90"
       title={`Generate paraphrases for ${missingCount} sentences`}
     >
       <Sparkles className="h-3 w-3" />
-      Explain all ({missingCount})
+      <span className="hidden sm:inline">Explain all</span>
+      <span>({missingCount})</span>
     </button>
   ) : null;
 

@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { Trash2 } from 'lucide-react';
+import { Download, Trash2 } from 'lucide-react';
+import { useInstall } from '../lib/pwa';
 import { clearAllLocalData, useAiConfig, useSettings, type ThemeName } from '../lib/storage';
 
 const THEMES: { id: ThemeName; label: string; swatch: string }[] = [
@@ -12,6 +13,7 @@ export function Settings() {
   const [settings, setSettings] = useSettings();
   const [ai, setAi] = useAiConfig();
   const [confirmReset, setConfirmReset] = useState(false);
+  const { canInstall, installed, ios, install } = useInstall();
 
   return (
     <div className="mx-auto max-w-2xl">
@@ -22,13 +24,13 @@ export function Settings() {
 
       <section className="mt-8 rounded-2xl border border-line bg-surface p-5">
         <h2 className="font-serif text-lg">Theme</h2>
-        <div className="mt-3 flex gap-3">
+        <div className="mt-3 flex flex-wrap gap-2 sm:gap-3">
           {THEMES.map((t) => (
             <button
               key={t.id}
               type="button"
               onClick={() => setSettings((s) => ({ ...s, theme: t.id }))}
-              className={`flex items-center gap-2 rounded-full border px-4 py-2 text-sm transition-colors ${
+              className={`flex min-h-10 items-center gap-2 rounded-full border px-3 py-2 text-sm transition-colors sm:px-4 ${
                 settings.theme === t.id ? 'border-accent bg-accent-soft text-accent-ink' : 'border-line hover:border-accent/40'
               }`}
             >
@@ -45,7 +47,7 @@ export function Settings() {
               key={n}
               type="button"
               onClick={() => setSettings((s) => ({ ...s, fontSize: n }))}
-              className={`h-9 w-9 rounded-full border text-sm transition-colors ${
+              className={`h-10 w-10 rounded-full border text-sm transition-colors ${
                 settings.fontSize === n ? 'border-accent bg-accent-soft text-accent-ink' : 'border-line hover:border-accent/40'
               }`}
             >
@@ -81,7 +83,7 @@ export function Settings() {
             type="url"
             value={ai.endpoint}
             onChange={(e) => setAi((c) => ({ ...c, endpoint: e.target.value }))}
-            className="mt-1 w-full rounded-xl border border-line bg-paper px-3 py-2 text-sm outline-none focus:border-accent/60"
+            className="mt-1 w-full rounded-xl border border-line bg-paper px-3 py-2.5 text-base outline-none focus:border-accent/60 sm:py-2 sm:text-sm"
           />
         </label>
         <label className="mt-3 block">
@@ -90,7 +92,7 @@ export function Settings() {
             type="text"
             value={ai.model}
             onChange={(e) => setAi((c) => ({ ...c, model: e.target.value }))}
-            className="mt-1 w-full rounded-xl border border-line bg-paper px-3 py-2 text-sm outline-none focus:border-accent/60"
+            className="mt-1 w-full rounded-xl border border-line bg-paper px-3 py-2.5 text-base outline-none focus:border-accent/60 sm:py-2 sm:text-sm"
           />
         </label>
         <label className="mt-3 block">
@@ -101,7 +103,7 @@ export function Settings() {
             onChange={(e) => setAi((c) => ({ ...c, apiKey: e.target.value }))}
             placeholder="sk-…"
             autoComplete="off"
-            className="mt-1 w-full rounded-xl border border-line bg-paper px-3 py-2 text-sm outline-none focus:border-accent/60"
+            className="mt-1 w-full rounded-xl border border-line bg-paper px-3 py-2.5 text-base outline-none focus:border-accent/60 sm:py-2 sm:text-sm"
           />
         </label>
       </section>
@@ -139,7 +141,34 @@ export function Settings() {
         )}
       </section>
 
-      <section className="mt-6 rounded-2xl border border-line bg-surface p-5">
+      {canInstall && !installed && (
+        <section className="mt-6 rounded-2xl border border-line bg-surface p-5">
+          <h2 className="font-serif text-lg">Install as an app</h2>
+          <p className="mt-1 text-sm leading-relaxed text-muted">
+            Add the reader to your home screen. It opens full screen and keeps working without a connection.
+          </p>
+          <button
+            type="button"
+            onClick={install}
+            className="mt-3 inline-flex min-h-10 items-center gap-2 rounded-full bg-accent px-4 py-2 text-sm text-white"
+          >
+            <Download className="h-4 w-4" />
+            Install
+          </button>
+        </section>
+      )}
+
+      {ios && !installed && !canInstall && (
+        <section className="mt-6 rounded-2xl border border-line bg-surface p-5">
+          <h2 className="font-serif text-lg">Add to your home screen</h2>
+          <p className="mt-1 text-sm leading-relaxed text-muted">
+            In Safari, tap the Share button and choose “Add to Home Screen”. The reader then opens full screen and works
+            without a connection.
+          </p>
+        </section>
+      )}
+
+      <section className="mt-6 hidden rounded-2xl border border-line bg-surface p-5 sm:block">
         <h2 className="font-serif text-lg">Keyboard shortcuts</h2>
         <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
           {[
