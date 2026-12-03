@@ -921,3 +921,79 @@ After chapter 24, **2,900 cards** are in the app and **16 chapters** remain
 above 1,200 book characters per card, needing about **488** more quote-verified
 cards. Worst first: 41, 39, 29, 23, 19, 27, 21, 44, 32, 20, 18, 22, 1, 46, 26,
 17.
+
+### Round 9 — chapter 41, "The Bukharian Dervish Hadji Asvatz Troov"
+
+The largest chapter in the book by a wide margin — 79,065 characters, carried
+by nine cards, or 7,143 apiece. It is now **65 themes and 363 cards**, with
+275 quoted fragments of which 273 are verbatim and two are deliberate
+ellipsis-joins. `chk.py 41` reports no proper nouns and no numerals the
+chapter does not contain.
+
+The chapter had been reduced to a travelogue and an instrument. Read whole it
+is a story about **substitution**, and it is the saddest thing in the book.
+
+Hadji Asvatz Troov was a very rich man — ten caravans of a thousand camels
+each, the best harem in Asia — and the wealth curdled. "At night when I lay
+down to sleep I thought with horror that it would all be repeated the next
+day." He decided to kill himself, and on the last evening remembered that he
+had not taken a last look at "the being who was half the cause of the creation
+and formation of my life." His mother was still alive. The recollection
+reversed everything: "From that hour my mother became for me the source of my
+life." She died ten years later, and the emptiness returned.
+
+What replaced her is the chapter. A wandering dervish told him "There is only
+one way out for you—devote yourself to religion," and he distributed his
+wealth in a day, left the country in a fortnight, and failed out of two
+brotherhoods before finding a monastery whose sheikh set him to building a
+mechanical dulcimer. From that instrument came a discovery about tuning, from
+the discovery forty years of work, and from the forty years a divinity: "This
+science took the place of my mother for me and during many years has proved
+just as sustaining, true, and faithful as my own mother had been."
+
+And on the day Beelzebub arrives, it fails. The demonstration is exact — a
+boil to be formed on each guest's left leg, an inch below the knee and half an
+inch to the left of the middle. It appears on the dervish Bogga Eddin. It does
+not appear on Beelzebub at all. Troov leaps from his seat "like a young man,"
+cries "This cannot be!", and stares with the eyes of a madman.
+
+The null result is the confirmation, and Beelzebub knows it in three sentences:
+the absence of the boil proves the truth and precision of the science still
+more, because a being with the consequences of kundabuffer still crystallized
+would have produced the boil. He cannot say so. Troov has become *kalmanuior*
+and sincerity is permitted — but not in front of Bogga Eddin, an ordinary being
+to whom the tribe is under oath from Above, on the initiative of the Very
+Saintly Ashiata Shiemash, never to communicate true information. True
+information gives only "mental knowledge," and mental knowledge lessens the
+chance of "knowledge of being," which is the sole means left. So Beelzebub
+promises an answer later, and Troov puts his hand over his heart.
+
+The surrounding material is the best experimental writing in the book: the
+felted chamber that admits no vibration, not even breathing; the vibrometers
+on the strings of a grand piano bought at the auction of a Russian general's
+possessions; the siren that counts only the flow of air and therefore cannot
+count vibrations; the pot of flowers that survives ten minutes of five tones
+from the pipes and is reduced to withered stalks in ten minutes of the same
+five tones from the piano; the "subjective chord of vibrations" of a dog, a
+sheep and a goat, against which "many men" now rate lower; the *chaltandr*
+tent; and the finding that "the most harmful vibrations for contemporary
+terrestrial three-brained beings are the ones produced in them by what they
+call 'medical remedies.'"
+
+The second half belongs to the young European who brought a Roentgen apparatus
+up a mountain on camels. He had discovered a cure for cancer that required the
+healer to elaborate the vibrations consciously, and which therefore worked in
+his hands and no one else's. Conditions forbade its use; he waited; then an
+automobile knocked him down during a demonstration and he lay unconscious for
+months, unable to direct his wife's life consciously, and her disease
+accelerated. When he woke it was too late for the cure, so he used X-rays —
+which shrank the primary concentration and seeded new ones. He came to the
+cave to find out why. The answer cost him a permanent electric supply: three
+kinds of ore from abandoned mines, laid in a certain order in the bed of the
+underground stream, terminals, modified accumulators, and condensers of
+goatskins, clay, crushed zinc ore and pine resin. The current had insufficient
+amperage but absolutely uniform vibration, and it lights the cave to this day.
+
+After chapter 41, **3,254 cards** are in the app and **15 chapters** remain
+above 1,200 book characters per card, needing about **435** more quote-verified
+cards. Worst first: 39, 29, 23, 19, 27, 21, 44, 32, 20, 18, 22, 1, 46, 26, 17.

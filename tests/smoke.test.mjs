@@ -346,6 +346,44 @@ check(
 for (let i = 0; i < ch24slides + 2; i++) await key('ArrowRight');
 check('chapter 24 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 41: rebuilt from the Bukharian dervish material ---
+const ch41 = tales5.find((c) => c.id === 'tales-41');
+check('chapter 41 exists', !!ch41);
+const ch41slides = ch41.themes.length + ch41.cards.length;
+check('chapter 41 has 65 themes', ch41.themes.length === 65, ch41.themes.length + ' themes');
+check('chapter 41 has 363 cards', ch41.cards.length === 363, ch41.cards.length + ' cards');
+check(
+  'every chapter 41 card points at a real theme',
+  ch41.cards.every((c) => c.theme >= 0 && c.theme < ch41.themes.length),
+);
+check(
+  'every chapter 41 theme has at least one card',
+  ch41.themes.every((_, ti) => ch41.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 41 themes are balanced',
+  Math.max(...ch41.themes.map((_, ti) => ch41.cards.filter((c) => c.theme === ti).length)) <= 11,
+);
+check(
+  'chapter 41 titles are unique',
+  new Set(ch41.themes.map((t) => t.title)).size === ch41.themes.length,
+);
+check(
+  'chapter 41 carries the dervish through-line',
+  ch41.cards.some((c) => c.plain.includes('Hadji Asvatz Troov')) &&
+    ch41.cards.some((c) => c.plain.includes('shat-chai-mernis')) &&
+    ch41.cards.some((c) => c.plain.includes('vibrometer')),
+);
+await go('#/chapter/tales/41');
+check('chapter 41 view shows its title', text().includes('The Bokharian Dervish Hadji-Asvatz-Troov'));
+await go('#/read/tales/41');
+check(
+  'chapter 41 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch41.themes.length}`) && text().includes(`1 / ${ch41slides}`),
+);
+for (let i = 0; i < ch41slides + 2; i++) await key('ArrowRight');
+check('chapter 41 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
