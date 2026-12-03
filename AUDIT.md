@@ -1875,3 +1875,46 @@ the order the files were written in.
 Deck total is now **4,540 cards**. Chapters still above 1,200 book characters
 per card: **10**, needing about **272** more. Worst first: 21, 44, 32, 20, 18,
 22, 1, 46, 26, 17.
+
+## Round 15 — chapters 28 and 46
+
+**Chapter 28** — *The Chief Culprit in the Destruction of All the Very Saintly Labors of
+Ashiata Shiemash* (last chapter of the First Book). Rebuilt from the source in full.
+26 themes / 26 cards replaced by **13 themes / 259 cards**, of which **226 carry a
+verbatim quotation** (`pcheck.py`: 226 OK / 0 BAD).
+
+Covers, in source order: the clearing of the learned beings of Babylon; the naming of
+Lentrohamsanin of Kronbookhon as the real cause; his birth, education and the hundred
+buffalo hides; the kashireitleer and the full text of its inscription (the sand-into-bread
+test, "all for one and one for all", "first we must destroy everything that is old", and
+the universal, direct, equal and open ballot); the banquet and the proclamation of a
+Messiah of divine consciousness; the reciprocal "praising to the skies"; the division into
+two parties and the first civil war; the horde, the republic, and the war on neighbouring
+communities; the great-grandson's papyrus at Babylon and the Legomonists, Neomothists and
+Paleomothists; the Persian king's crackdown and Alexander of Macedonia's clean sweep; and
+finally the promised definition of **hasnamuss** — the seven naloo-ossnian impulses, the
+four kinds of individual, the four retributions, the four disharmonized planets (Retribution,
+Remorse of Conscience, Repentance, Self-Reproach), the 313 Eternal Hasnamuss Individuals and
+the two who arose on the Earth.
+
+**Chapter 46** — *Beelzebub Explains to His Grandson the Significance of the Form and
+Sequence Which He Chose…* Rebuilt in full. 24 themes / 24 cards replaced by
+**10 themes / 158 cards**, of which **132 carry a verbatim quotation** (0 BAD).
+
+Covers Hassein's tears after the sacred absorption and his own diagnosis of the new tempo;
+the inscription over the entrance of the Holy Planet Purgatory; Beelzebub's two principles
+(nothing as personal opinion, and a definite intentional sequence); the **Reason of knowing**
+against the **Reason of understanding**, with the three factors of Triamazikamno on each side;
+**autokolitzikners** formed only from **partkdolgduty**, and the **zernofookalnian friction**
+that yields *abrustdonis* and *helkdonis*; the filing of impressions at random and the decay
+rate that depends on the quantity and quality of impulses; Mullah Nasr Eddin's saying about
+what is needed as soon as it seems filthy; the counterfactual of having given only opinions;
+the strict command to let certain functions rest; justice toward the unconscious part of a
+being; and **dezonakooasanz** — becoming lopsided — against the equal functioning of the
+thinking, feeling and moving centers.
+
+Verification for both: `pcheck.py` 0 BAD, `tsc --noEmit` clean, `chk.py` reports no
+misplaced proper nouns, no non-verbatim quoted phrases and no numbers foreign to the
+chapter; `npm test` ALL PASS and `npm run build` succeeds.
+
+Deck: **5,918 cards / 48 chapters**.
