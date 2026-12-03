@@ -125,6 +125,32 @@ check(
 for (let i = 0; i < ch30slides + 2; i++) await key('ArrowRight');
 check('chapter 30 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 34: rebuilt from the Russia material ---
+const ch34 = tales4.find((c) => c.id === 'tales-34');
+check('chapter 34 exists', !!ch34);
+const ch34slides = ch34.themes.length + ch34.cards.length;
+check('chapter 34 has 19 themes', ch34.themes.length === 19, ch34.themes.length + ' themes');
+check('chapter 34 has 163 cards', ch34.cards.length === 163, ch34.cards.length + ' cards');
+check(
+  'every chapter 34 card points at a real theme',
+  ch34.cards.every((c) => c.theme >= 0 && c.theme < ch34.themes.length),
+);
+check(
+  'every chapter 34 theme has at least one card',
+  ch34.themes.every((_, ti) => ch34.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 34 themes are balanced',
+  Math.max(...ch34.themes.map((_, ti) => ch34.cards.filter((c) => c.theme === ti).length)) <= 19,
+);
+await go('#/read/tales/34');
+check(
+  'chapter 34 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch34.themes.length}`) && text().includes(`1 / ${ch34slides}`),
+);
+for (let i = 0; i < ch34slides + 2; i++) await key('ArrowRight');
+check('chapter 34 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
