@@ -1607,57 +1607,334 @@ export const meetings: Chapter[] = [
     gist: 'One of the companions who wanted to seek the truth, but who was tempted to use knowledge as a way of making money. The chapter is a warning about what happens when wisdom is sold.',
     themes: [
       {
-        title: 'The companion',
-        summary: 'A man who wanted to seek the truth with the author and the others.',
+        title: 'Ekim Bey',
+        summary: 'A man whose later life was arranged down to the smallest detail like the author’s own, and who lives in a small place in Egypt.',
       },
       {
-        title: 'The temptation',
-        summary: 'The idea that spiritual knowledge could be turned into a business.',
+        title: 'Constantinople, without ‘dough’',
+        summary: 'A period of being chased about like a harassed dog, living with dervish zealots, and recognising that there would soon be no money.',
       },
       {
-        title: 'The dervish',
-        summary: 'A Persian dervish who worked with oil, and who challenged the author’s ideas about health.',
+        title: 'The coin-catcher',
+        summary: 'Learning to dive below the Admiralty, and a chaplet of amber found at the bottom of deep water.',
       },
       {
-        title: 'The lesson',
-        summary: 'Money should be made in the ordinary ways, never by selling the truth.',
+        title: 'The pasha’s house',
+        summary: 'Fainting on the steps after delivering the chaplet, and being carried back to the house where the pasha’s son came to help.',
+      },
+      {
+        title: 'Suram',
+        summary: 'A summer with Pogossian, Yelov and Karpenko, and the discussion of Prince Yuri Lubovedsky’s expedition.',
+      },
+      {
+        title: 'The Persian dervish',
+        summary: 'A man in rags, barefoot, in unpolished Persian, who turned the author’s whole outlook on life upside down.',
+      },
+      {
+        title: 'Artificial breathing',
+        summary: 'The longest explanation in the chapter: why forced breathing harms the organism a thousand times more than bad chewing.',
+      },
+      {
+        title: 'Ekim Bey’s request',
+        summary: 'The last evening, and an unexpected request in a humble voice unusual for him.',
+      },
+      {
+        title: 'The power of human thought',
+        summary: 'The property that whenever a man thinks of something outside himself his muscles strain in that direction.',
+      },
+      {
+        title: 'The alphabet experiment',
+        summary: 'An alphabet written on a sheet of paper and a hand moved over it, trembling at the letters of the subject’s name.',
+      },
+      {
+        title: 'The letters, and Tashkent',
+        summary: 'Heaps of letters from pashas and young women, and finally a demonstration as an Indian fakir to raise money.',
+      },
+      {
+        title: 'Europe and Asia',
+        summary: 'The closing claim: no one in Europe knows or has any idea about Asia.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Ekim Bey was one of the companions who wanted to seek the truth with the author.',
-        plain: 'He had ability and energy, and he was genuinely interested in the search. That is what made his later choice so instructive.',
+        idea: 'The opening: “I WISH TO DEVOTE THIS CHAPTER to my reminiscences of another man whom I consider remarkable, and whose manner of life in his later years, either by the will of fate or thanks to the laws operating in a ‘self-developed individuality’, was arranged down to the smallest detail like my own”',
+        plain: 'Another remarkable man whose manner of life in his later years, by the will of fate or by the laws operating in a ‘self-developed individuality’, was arranged down to the smallest detail like the author’s own.',
+      },
+      {
+        theme: 0,
+        idea: 'The health: “At the present time this man is in good health from the ordinary point of view, but according to my view, and speaking between ourselves, only his physical body is in good health”',
+        plain: 'In good health from the ordinary point of view, but speaking between ourselves, only his physical body is in good health.',
+      },
+      {
+        theme: 0,
+        idea: 'The friendship: “It is interesting to note that, contrary to the generally accepted opinion that people belonging to two different nationalities which have been engaged in centuries of racial struggle ought to feel towards each other instinctive hostility and even hate, and in spite of the difference of upbringing in family traditions and religious convictions, nevertheless, between Ekim Bey and myself, after our first meeting in early youth in quite unusual circumstances, there gradually arose a close friendship; and later, when through all kinds of trivial incidents our inner worlds had been drawn together like two ‘arisings from the same source’, our feeling for each other was like that of brothers”',
+        plain: 'Two nationalities engaged in centuries of racial struggle ought to feel instinctive hostility, yet their inner worlds were drawn together like two ‘arisings from the same source’.',
+      },
+      {
+        theme: 0,
+        idea: 'The old age: “At the present time, rewarded for his past merits by many decorations which have proved to be ‘not ephemeral’, he somehow lives out his remaining years in a small and insignificant place in Egypt, with the title of the Great Turkish Pasha. It must be said that he chose such a solitary spot as his dwelling-place for his old age, in spite of having the means to live wherever he pleased and to enjoy all the comforts of present-day life, chiefly because he wished to avoid the importunities of idle people and their curiosity—a property unworthy of man which has become inherent in most of our contemporaries”',
+        plain: 'Living in a small insignificant place in Egypt with the title of the Great Turkish Pasha, chosen chiefly to avoid the importunities of idle people and their curiosity.',
       },
       {
         theme: 1,
-        idea: 'He was drawn to the idea of using spiritual knowledge to make money.',
-        plain: 'The temptation is a subtle one. It does not feel like a betrayal; it feels like a clever use of what one knows.',
+        idea: 'The earlier period: “Before describing the circumstances in which I met him, I must say that, in the period before my first visit to Echmiadzin and my meeting with Pogossian, related in a previous chapter, when I was still being chased about everywhere like a harassed dog, seeking answers to the questions arising in my brain—which according to the notions of most contemporary people had become sick with psychopathy—I also happened to go to Constantinople, drawn by rumours of numerous marvels supposed to be performed by the dervishes there. On my arrival at Constantinople I arranged to stay in the district called Pera and went from there to visit the monasteries of various dervish orders. Living at that time in the company of these ‘dervish zealots’, and of course not being occupied with anything practical and thinking about nothing except all kinds of dervish nonsense”',
+        plain: 'Still being chased about everywhere like a harassed dog, seeking answers to questions that most people considered sick with psychopathy.',
       },
       {
         theme: 1,
-        idea: 'The author warned him that this was the wrong use of wisdom.',
-        plain: 'Knowledge of this kind is not a product. To sell it is to destroy both the knowledge and the person who sells it.',
+        idea: 'The recognition: “Living at that time in the company of these ‘dervish zealots’, and of course not being occupied with anything practical and thinking about nothing except all kinds of dervish nonsense, one gloomy day, I clearly recognized without any illusions that very soon I would have absolutely no what-is-called ‘dough’. After realizing this fact, I went about for a couple of days far from care-free, while all the time thoughts swarmed beneath my cranium, like the favourite flies of Spanish mules, about how to get hold of that contemptible something which for contemporary man is almost the sole stimulus of his life”',
+        plain: 'One gloomy day he clearly recognized without illusions that very soon there would be absolutely no ‘dough’, and went about for a couple of days far from care-free.',
       },
       {
         theme: 2,
-        idea: 'On an expedition to the Persian Gulf they met a Persian dervish who worked with oil.',
-        plain: 'The dervish challenged the author’s ideas about health and the body. He was a practical man, and his questions were not easy to answer.',
+        idea: 'The boys: “Near this landing stage, around the arriving and departing steamers, I saw boys swimming about and diving for coins thrown by people from the steamers. This interested me a great deal. I went nearer and looked on. Without any hurry the boys very skilfully retrieved the coins thrown by the passengers in different places, without missing a single one. I watched for a long time, admiring the ease and dexterity of these boys, who were of various ages, from eight to about eighteen”',
+        plain: 'Boys of various ages swimming and diving for coins thrown from the steamers, retrieving them skilfully without missing a single one.',
+      },
+      {
+        theme: 2,
+        idea: 'The thought: “Suddenly the thought entered my head: ‘Why should not I also take up this profession? Am I any worse than these boys?’ And on the following day I went to the shore of the Golden Horn, to a place just below the Admiralty, to learn how to dive”',
+        plain: '‘Why should not I also take up this profession? Am I any worse than these boys?’ And the next day he went to the shore of the Golden Horn to learn to dive.',
+      },
+      {
+        theme: 2,
+        idea: 'The teacher: “While practising my diving I even chanced to come across a teacher, a certain Greek, an expert, who used to go there to bathe. He taught me of his own accord some of the details of this ‘great wisdom’ and the rest I drew out of him by cunning—then already proper to me—over a cup of coffee which we took after bathing, in a Greek cafe near by. Of course, I will not go into details as to who paid for the coffee”',
+        plain: 'A Greek expert who taught him some details of his own accord, and the rest drawn out over a cup of coffee in a Greek cafe.',
+      },
+      {
+        theme: 2,
+        idea: 'The eyes: “At first it was very difficult. One had to dive down with open eyes and the sea-water irritated the membranes of my eyes, causing sharp pain, especially at night. But soon they grew accustomed to it and I began to see as freely in the water as in the air”',
+        plain: 'The sea-water irritated the membranes of the eyes at first, especially at night, but soon he saw as freely in the water as in the air.',
+      },
+      {
+        theme: 2,
+        idea: 'The physics: “It must be said that when a coin is thrown into the water it begins to sink very quickly, but the further from the surface the more slowly it sinks, so if the water is very deep it takes a long time before it finally reaches the bottom. In such a case, before diving, one has only to note well the place where the coin fell, and then it is not difficult to see it in the water and go after it”',
+        plain: 'A coin sinks quickly at first and more slowly the further it goes, so in deep water one has only to note where it fell.',
+      },
+      {
+        theme: 2,
+        idea: 'The chaplet: “One day, a passenger, occupied with his thoughts, was leaning over the side of a ship watching the coin-catchers, when he inadvertently let fall from his hands what is called a chaplet, an appurtenance indispensable for every serious Asiatic for those intervals when he is not fulfilling his life obligations. He immediately called to the diving-boys to get the chaplet, but in spite of their attempts they could not find it, since, being far from the ship, they had not noticed where it fell. Evidently the chaplet was very valuable, as the passenger promised to pay the finder twenty-five Turkish pounds. After the steamer had left, all the coin-catchers searched for a long time, but their efforts were fruitless. The water was deep and, as they expressed it, to grope all over the bottom was impossible”',
+        plain: 'A passenger dropped his chaplet, twenty-five Turkish pounds were offered, and the boys could not find it because the water was deep.',
+      },
+      {
+        theme: 2,
+        idea: 'The sledge-hammers: “Just as I reached it I caught a glimpse of something that looked like a chaplet. Swimming back to the surface, I remembered the chaplet for which twenty-five pounds had been offered. Having noted the spot, I dived down again without telling anyone, and when I realized that it was impossible to reach the bottom in the ordinary way, I brought with me the next day some heavy sledge­ hammers which I had hired from a blacksmith, and, tying them round my body, dived down with this weight. I soon found the chaplet, which turned out to be of amber, set with small diamonds and garnets”',
+        plain: 'He dived without telling anyone, then hired heavy sledge-hammers from a blacksmith, tied them round his body, and found the chaplet of amber set with small diamonds and garnets.',
       },
       {
         theme: 3,
-        idea: 'Ekim Bey went his own way and built a business on the claim of spiritual powers.',
-        plain: 'For a time it worked, because people want to believe. The success was the most dangerous part.',
+        idea: 'The refusal: “When I handed him the chaplet he was so sincerely overjoyed and so simple in his manner towards me that I was deeply moved, and did not wish for anything in the world to accept the promised reward”',
+        plain: 'So sincerely overjoyed and so simple in his manner that he did not wish for anything in the world to accept the promised reward.',
       },
       {
         theme: 3,
-        idea: 'It ended in failure, because the claim could not be sustained.',
-        plain: 'A business built on a false promise has to keep increasing the promise. Eventually there is nowhere left to go.',
+        idea: 'The collapse: “But on the way to the steamer I felt so ill that I had to sit down on the steps of a house, where I lost consciousness. Passers-by noticed my condition and, as I was not far from the pasha’s house, the news soon reached him that a boy had suddenly been taken ill. Hearing that the boy was the one who had brought him the chaplet, the pasha himself came quickly with his servants and gave orders for me to be carried to his house”',
+        plain: 'Felt so ill on the way to the steamer that he sat down on the steps and lost consciousness, and the pasha sent for a military physician.',
       },
       {
         theme: 3,
-        idea: 'The lesson is that money should be made in the ordinary ways, not by selling truth.',
-        plain: 'The author himself was a businessman all his life. What he objects to is not commerce but the use of the teaching as bait.',
+        idea: 'The illness: “That night all my skin began to crack and burn unbearably; evidently, being unaccustomed to long immersion in sea-water, it could not tolerate the action of the salt. I was put in a wing of the house and an old woman named Fatma Badji was appointed to take care of me. The pasha’s son, a student in a German military school, also came and helped the old woman look after me”',
+        plain: 'The skin cracked and burned unbearably from long immersion in sea-water, and an old woman named Fatma Badji was appointed to take care of him.',
+      },
+      {
+        theme: 3,
+        idea: 'Ekim Bey appears: “The pasha’s son, a student in a German military school, also came and helped the old woman look after me. This was Ekim Bey, who later became my bosom friend. While I was getting better we conversed and chatted about all kinds of things, but gradually our talks began to take a philosophical turn, and when I had recovered we parted as friends, and from then on kept up an uninterrupted correspondence”',
+        plain: 'The pasha’s son, a student in a German military school, came and helped look after him — this was Ekim Bey, who later became the bosom friend.',
+      },
+      {
+        theme: 4,
+        idea: 'The letter: “Four years passed. One day, in the Caucasus, I received a letter from him in which he wrote that he was already a physician and would like to see me, and at the same time to visit the Caucasus which had interested him for a long time, and he asked when and where he could meet me. I was living that summer in the town of Suram, where I was at work making objects in pIaster-of-Paris. I sent him a telegram that I was impatiently awaiting his arrival”',
+        plain: 'A letter from him saying he was already a physician and would like to see the author and visit the Caucasus, which had interested him for a long time.',
+      },
+      {
+        theme: 4,
+        idea: 'The summer: “We spent the entire summer in Suram, from where we frequently made short excursions, usually on foot. We climbed the Suram mountain pass, and explored the environs of Borzhom and Mikhaïlov in order to come in contact with the people in these places who had not yet been exposed to the effects of contemporary civilization, and once we even visited the famous Khevsurs, who have driven all the learned ethnographers mad”',
+        plain: 'Excursions on foot, the Suram mountain pass, Borzhom and Mikhaïlov to meet people not yet exposed to contemporary civilization, and the famous Khevsurs.',
+      },
+      {
+        theme: 4,
+        idea: 'Drawn in: “Ekim Bey, living several months in such conditions with us— young men of his own age who were already thoroughly stuffed with all kinds of Don Quixotic aspirations—and taking part in all our exchanges of opinion, was willy-nilly drawn into our ‘psychopathy’ and, like us, burned with eagerness to jump over his own knees”',
+        plain: 'Living among young men stuffed with Don Quixotic aspirations and taking part in all their exchanges, he was willy-nilly drawn into their ‘psychopathy’.',
+      },
+      {
+        theme: 4,
+        idea: 'The proposal: “The four of us, Pogossian, Yelov, Karpenko and I, were at that time having many discussions about a proposal made to us a short time before by Prince Yuri Lubovedsky, to join him and his friends in a big expedition on foot, starting from the frontier town of Nakhichevan and crossing Persia to the Persian Gulf. These discussions of ours, and all the perspectives opened up by this kind of travel, interested Ekim Bey so much that he asked us to put in a word with the prince for him to be allowed to join this expedition, and he began to think out how to obtain his father’s permission and a year’s leave of absence from his superiors”',
+        plain: 'Discussions about Prince Yuri Lubovedsky’s proposal for an expedition on foot from Nakhichevan across Persia to the Gulf, and Ekim Bey asking to be put in a word.',
+      },
+      {
+        theme: 5,
+        idea: 'The detour: “While in Tabriz we had heard a great deal about a certain Persian dervish, supposedly a performer of extraordinary miracles, and our interest was aroused. A little later in our journey we again heard about him from a certain Armenian priest, and we then decided, although he lived in a place a good deal out of our way, to change the route we had planned in order to see him and find out for ourselves who and what he was”',
+        plain: 'Hearing about a dervish supposedly a performer of extraordinary miracles, they changed the planned route to see him, though he lived a good deal out of the way.',
+      },
+      {
+        theme: 5,
+        idea: 'The man: “We saw a man of fairly advanced age, dressed in rags, barefoot and seated cross-legged on the ground. Near him sat a number of young Persians who, as we discovered later, were his pupils”',
+        plain: 'A man of fairly advanced age, dressed in rags, barefoot, seated cross-legged on the ground, with young Persians beside him who were his pupils.',
+      },
+      {
+        theme: 5,
+        idea: 'The first impression: “At first he received us rather coldly and showed little inclination to talk, but later, when he found that we had come a considerable distance especially to talk with him, he became more cordial. He expressed himself very simply, in unpolished language, and at the beginning gave the impression, at least to me personally, of being an ignorant man, that is to say, uneducated in the European sense of the word”',
+        plain: 'Cold at first, then cordial once he saw they had come a considerable distance, and expressing himself in unpolished language that suggested an ignorant man.',
+      },
+      {
+        theme: 5,
+        idea: 'The dialect: “The conversation with the dervish was conducted in Persian, but in a particular dialect which none of our company knew except myself, Dr. Sari-Ogli and one other who was not very fluent in it. Consequently Sari-Ogli and I asked the questions, immediately translating all that was said for the benefit of the others”',
+        plain: 'In a particular dialect none of the company knew except the author, Dr. Sari-Ogli and one other, so the two of them asked the questions and translated.',
+      },
+      {
+        theme: 5,
+        idea: 'The question: “Seeing this, the dervish asked me: ‘Tell me, young stranger, why are you eating like that?’ I was so sincerely astonished by this question—which seemed to me very strange and to say not very much for his knowledge—that I even had no desire to reply to him, and thought that we had made such a long detour in vain, to meet a man who was not worth talking with seriously”',
+        plain: 'The question about the slow mastication, asked while the author was following Hatha Yoga, astonished him so much that he thought the detour had been made in vain.',
+      },
+      {
+        theme: 5,
+        idea: 'The saying: “Shaking his head, the old man slowly and with conviction uttered the following saying which is known throughout Persia: Let God kill him who himself does not know and yet presumes to show others the way to the doors of His Kingdom”',
+        plain: 'The saying known throughout Persia: let God kill him who himself does not know and yet presumes to show others the way to the doors of His Kingdom.',
+      },
+      {
+        theme: 5,
+        idea: 'The inner muscles: “This is only for the development of arms, legs and in general the external muscles,’ said the old man, ‘but you have also inner muscles which are not affected at all by your mechanical movements”',
+        plain: 'Gymnastics develop only the external muscles, but there are inner muscles not affected at all by mechanical movements.',
+      },
+      {
+        theme: 5,
+        idea: 'The reversal: “These simple, obvious and consistent words of the old man made me completely change my first opinion of him. Until then I had put questions to him out of curiosity, but from that moment I felt a serious interest in him, and began to listen with the greatest attention to everything he said”',
+        plain: 'The words made him completely change his first opinion, and he began to listen with the greatest attention to everything the dervish said.',
+      },
+      {
+        theme: 6,
+        idea: 'The question: “When the dervish had finished speaking about artificial mastication, and the different means of assimilating food and its automatic transformation in us according to law, I said: ‘Be so kind, Father, and also explain to me what you think of what is called artificial breathing. Believing it useful, I practise it according to the instructions of the yogis, namely, after breathing in the air, I hold it a certain time, and then slowly exhale it. Perhaps this also should not be done”',
+        plain: 'Asking what he thought of artificial breathing, practised according to the yogis by holding the breath and exhaling slowly.',
+      },
+      {
+        theme: 6,
+        idea: 'The reply: “That is why it is a thousand times better to do nothing with our organism. Better leave it damaged than try to repair it without knowing how”',
+        plain: 'Harming oneself with chewing is harmful, but the breathing practice harms a thousand times more; better leave the organism damaged than try to repair it without knowing how.',
+      },
+      {
+        theme: 6,
+        idea: 'Air as food: “Breathing, as every sane thinking man should understand, is also a process of feeding, but on another sort of food. Air, just like our ordinary food, entering the body and being digested there, disintegrates into its component parts, which form new combinations with each other as well as with the corresponding elements of certain substances which are already present. In this way those indispensable new substances are produced which are continuously being consumed in the various unceasing life processes in the organism of man”',
+        plain: 'Air is also a process of feeding, on another sort of food: entering, being digested, disintegrating into component parts and forming new combinations.',
+      },
+      {
+        theme: 6,
+        idea: 'The bread: “Let us take the most simple example. You have to bake bread. For this you must first of all prepare the dough. But to make dough you must take definite proportions of flour and water. If there is too little water, you will get, instead of dough, something that will crumble at the first touch. If you take too much water, you will simply get a mash, such as is used for feeding cattle. It is the same in either case. You will not get the dough necessary for baking bread”',
+        plain: 'Too little water and the dough crumbles at the first touch; too much and you get mash for feeding cattle. Neither gives dough for bread.',
+      },
+      {
+        theme: 6,
+        idea: 'Mechanical breathing: “When you breathe in the ordinary way, you breathe mechanically. The organism, without you, takes from the air the quantity of substances that it needs. The lungs are so constructed that they are accustomed to work with a definite amount of air. But if you increase the amount of air, the composition of what passes through the lungs is changed, and the further inner processes of mixing and balancing must also inevitably be changed”',
+        plain: 'Breathing mechanically, the organism takes what it needs without you; increase the amount of air and the composition changes, and so must the inner processes.',
+      },
+      {
+        theme: 6,
+        idea: 'The harmful substances: “You should bear in mind that besides substances necessary for the organism, the air contains others which are unnecessary and even harmful. ‘Well then, artificial breathing, that is to say, a forced modification of natural breathing, facilitates the penetration into the organism of these numerous substances in the air which are harmful to life, and at the same time upsets the quantitative and qualitative balance of the useful substances”',
+        plain: 'The air contains substances unnecessary and even harmful, and artificial breathing facilitates their penetration while upsetting the balance of the useful.',
+      },
+      {
+        theme: 6,
+        idea: 'The hunger: “But do you know yourself so well? Do you know, for example, that the stomach needs food not only for nourishment but also because it is accustomed to taking in a certain quantity of food? We eat chiefly to gratify our taste and to obtain the accustomed sensation of pressure which the stomach experiences when it contains this particular quantity of food. In the walls of the stomach there branch out what-are-called wandering nerves which, beginning to function when there is not a certain pressure, give rise to the sensation we call hunger. Thus, we have different hungers: a so­ called bodily or physical hunger, and, if it may be so expressed, a nervous or psychic hunger”',
+        plain: 'The stomach needs food also because it is accustomed to a certain quantity, and wandering nerves give rise to the sensation we call hunger.',
+      },
+      {
+        theme: 7,
+        idea: 'The week: “We stayed not two days, as we intended, but a whole week, and every evening we all went to this dervish and conversed with him, and afterwards, until late each night, Sari-Ogli and I repeated to our comrades everything that had been said”',
+        plain: 'They stayed a whole week instead of two days, went every evening, and Sari-Ogli and the author repeated everything to the comrades until late at night.',
+      },
+      {
+        theme: 7,
+        idea: 'The request: “Good Father! During these days I have become convinced with the whole of my being that you . . ‘ Interrupting himself at this point, he hurriedly asked Sari-Ogli and me not to hinder him from speaking for himself and to correct him only when the expressions he used had a special meaning in the local dialect which might change the sense of what he was saying. Then he continued: ‘. . . that you are the very man I have instinctively been searching for, a man to whom I could wholly entrust the guidance of my inner world, in order to regulate and neutralize the struggle which has recently arisen in me between two totally opposite strivings”',
+        plain: 'In a humble voice unusual for him: you are the very man I have instinctively been searching for, to whom I could wholly entrust the guidance of my inner world.',
+      },
+      {
+        theme: 7,
+        idea: 'The withholding: “To this unexpected and high-sounding request of Ekim Bey, this venerable man, the Persian dervish, replied with precision and in great detail. I will not record here, in this second series of my writings, what he then explained, considering it premature for serious readers and, as regards the correct sequential perception of all my writings, even harmful to the aim of genuine understanding. I have therefore decided, with a clear conscience, to expound the quintessence of these explanations only later, in a corresponding chapter of the third series of my writings, entitled The physical body of man, its needs according to law, and possibilities of manifestation”',
+        plain: 'The dervish replied with precision and in great detail, but the author decided to expound the quintessence only later, in the third series.',
+      },
+      {
+        theme: 8,
+        idea: 'The reputation: “I must not fail to mention his ardent interest in hypnotism and everything relating to it. He was particularly interested in those phenomena which in their totality are called the ‘power of human thought’ and the study of which is a distinct branch of the contemporary science of hypnotism. And indeed he obtained, especially in the said branch, unprecedented practical results. Thanks chiefly to the experiments he performed on people in order to elucidate from every aspect the various manifestations of the power of human thought, he was reputed by those round him to be a redoubtable magician and wizard”',
+        plain: 'His ardent interest in hypnotism and in the ‘power of human thought’ gave him unprecedented practical results, and he was reputed a redoubtable magician.',
+      },
+      {
+        theme: 8,
+        idea: 'The false conception: “I think that the main cause of this false conception which people formed of him was not his deep knowledge and the extraordinary development of inner forces he had achieved, but simply his understanding of one property of the functioning of man’s organism, which might be connected to a certain degree with the servility of human nature”',
+        plain: 'The cause was not his deep knowledge but his understanding of one property of the organism that might be connected with the servility of human nature.',
+      },
+      {
+        theme: 8,
+        idea: 'The property: “This property, which is inherent in every ordinary man, to whichever class he may belong and whatever his age, is that, whenever he thinks about something concrete outside himself, then his muscles instantly strain, that is to say vibrate, in the direction taken by his thoughts. For example, if he thinks about America and his thoughts are turned in the direction where, according to his notions, America lies, certain of his muscles, particularly, so to say, the fine ones, vibrate towards the same place; in other words, their entire tension strains in that direction”',
+        plain: 'Whenever a man thinks about something concrete outside himself, his muscles instantly strain and vibrate in the direction taken by his thoughts.',
+      },
+      {
+        theme: 8,
+        idea: 'The second floor: “In the same way, if the thoughts of a man are turned towards the second floor of a house when he himself is on the first floor, certain of his muscles are strained and, as it were, raised upwards; in short, a movement of the thoughts in a definite direction is always accompanied by a tension of the muscles in the same direction”',
+        plain: 'Thinking of the second floor while on the first, certain muscles are strained and as it were raised upwards.',
+      },
+      {
+        theme: 9,
+        idea: 'The fakirs: “Everyone has probably happened to see, in some theatre or circus or other public place, how various so-called Indian fakirs, conjurors, wonder-workers and other remarkable exponents of the secrets of supernatural knowledge, astonish people with their magical phenomena, finding hidden objects or performing some other action previously decided upon by the audience. In accomplishing these miraculous feats these magicians hold the hand of one of the spectators, who of course is thinking about the action decided on, and, simply by means of the unconscious indications or shocks received from the person’s hand, they ‘guess’ the action and carry it out. They can do this not because they possess some special knowledge, but merely because they know the secret of this property of man”',
+        plain: 'Fakirs hold a spectator’s hand and ‘guess’ the action decided on, not from special knowledge but from knowing this property of man.',
+      },
+      {
+        theme: 9,
+        idea: 'The hat: “For instance, if the idea is that the magician should pick up a hat lying on the table, then, even if the person knows the trick and tries hard to think about the shoes lying under the couch, he will still unconsciously be thinking about the hat, and the muscles which guide the magician will tense in that direction, as they are subject more to the sub-consciousness than to the consciousness”',
+        plain: 'Even trying hard to think about the shoes under the couch, he will still unconsciously think about the hat, because those muscles are subject to the subconscious.',
+      },
+      {
+        theme: 9,
+        idea: 'The sheets: “He proceeded as follows: On a sheet of paper divided into squares he wrote the entire alphabet in order, and on the bottom line all the numbers from one to nine followed by nought. He prepared several such sheets and on each sheet he wrote the alphabet of a different language”',
+        plain: 'The entire alphabet in order on a sheet divided into squares, with the numbers one to nine and nought on the bottom line, and a sheet for each different language.',
+      },
+      {
+        theme: 9,
+        idea: 'The start: “Thanks to the mentioned human property, when the hand passed over the letter with which the name began it gave an involuntary start. Ekim Bey, knowing the significance of this movement, perceived it and continued: ‘The first letter of your name is . .’ and he pronounced the letter over which the hand had trembled and wrote it down”',
+        plain: 'The hand gave an involuntary start over the letter the name began with, and he perceived it and wrote the letter down.',
+      },
+      {
+        theme: 9,
+        idea: 'The rest: “Then he said, ‘Your name is Stephen. Now I must find out how old you are,’ and he began to move the hand over the numbers. He then discovered whether the man was married or not, how many children there were, the name of each child, the name of his wife, the name of his greatest enemy, greatest friend and so on and so forth”',
+        plain: 'After the name came the age, whether married, how many children, their names, the wife’s name, and the greatest enemy and friend.',
+      },
+      {
+        theme: 10,
+        idea: 'The letters: “Many people, not only Turks but also people from other countries, chiefly from Europe, began to write to him and pester him with all kinds of requests. Some begged him to foretell their future from their handwriting; others, to remedy their unrequited love; yet others to cure them from a distance of their chronic ailments. He received letters from pashas, generals, officers, mullahs, teachers, priests, merchants, and from women of every age, but especially from young women of all nationalities. In short, there were such heaps of these letters with different kinds of requests that, if Ekim Bey had wished to send even empty replies to each of the writers, he would have had to have no less than fifty secretaries”',
+        plain: 'Letters from pashas, generals, officers, mullahs, teachers, priests, merchants and women of every age — so many that fifty secretaries would be needed to answer them.',
+      },
+      {
+        theme: 10,
+        idea: 'The weariness: “He ultimately grew so weary of it all that he even gave up his well­ loved work as a physician and left the places where he was known”',
+        plain: 'So weary of it that he gave up his well-loved work as a physician and left the places where he was known.',
+      },
+      {
+        theme: 10,
+        idea: 'The money: “In Margelan we bought our railway tickets to Krasnovodsk and were already seated in the train when we found, to our great distress, that we had not enough money for the rest of our trip nor even for the next day’s food. Moreover, during our travels through Kashgar our clothes had become so shabby that we were not fit to be seen in public, so money was also needed for buying clothes”',
+        plain: 'Not enough money for the rest of the trip nor even for the next day’s food, and clothes so shabby they were not fit to be seen in public.',
+      },
+      {
+        theme: 10,
+        idea: 'The decision: “we finally decided that, there in Tashkent, Ekim Bey should give himself out to be an Indian fakir and I a sword-swallower and a man who could consume any quantity of poisonous substances. And we made all kinds of jokes about it”',
+        plain: 'Decided that Ekim Bey should give himself out to be an Indian fakir and the author a sword-swallower who could consume poisonous substances.',
+      },
+      {
+        theme: 10,
+        idea: 'The posters: “The next morning the first thing we did was to go to the offices of a Tashkent newspaper, to the department which accepted advertisements and also took orders for all sorts of posters. The clerk there was a very friendly Jew who had recently arrived from Russia. After chatting with him a little, we arranged for advertisements to be inserted in all three of the Tashkent newspapers, and also ordered large posters announcing that a certain Indian fakir had arrived—I do not at the moment remember what Ekim Bey called himself, but I think it was Ganez or Ganzin—and that, with his assistant Salakan, on the following evening in the hall of a certain club, he would give a demonstration of hypnotic experiments and many other supernatural phenomena. The clerk also undertook to obtain the permission of the police for putting up the posters throughout the town, and by the next day posters about unprecedented miracles were already eyesores to the inhabitants of both New and Old Tashkent”',
+        plain: 'Advertisements in all three Tashkent newspapers and large posters announcing a demonstration of hypnotic experiments in a club hall the following evening.',
+      },
+      {
+        theme: 10,
+        idea: 'The subjects: “We finally brought them into such a state of hypnosis that one could stick a large pin into their chests, sew up their mouths, and, placing them between two chairs with the head on one and the feet on another, put enormous weights on their stomachs”',
+        plain: 'Two unemployed men brought into hypnosis so far that a pin could be stuck in their chests and enormous weights placed on their stomachs.',
+      },
+      {
+        theme: 11,
+        idea: 'The conclusion: “Having lived fifteen years uninterruptedly in the West, and being constantly in contact with people of all nationalities, I have come to the conclusion that no one in Europe knows or has any idea about Asia. Most people in Europe and America have the notion that Asia is a kind of indefinite, great continent adjoining Europe, and inhabited by savage or, at best, semi-savage groups of peoples who just happened to be there and go wild”',
+        plain: 'Having lived fifteen years in the West in constant contact with people of all nationalities, he concludes that no one in Europe knows or has any idea about Asia.',
+      },
+      {
+        theme: 11,
+        idea: 'The sciences: “Furthermore, among these ‘savage groups’ certain sciences, as, for example, medicine, astrology, natural science and so on, without any wiseacring or hypothetical explanations, have long since attained a degree of perfection which European civilization may perhaps reach only after several hundred years”',
+        plain: 'Among these ‘savage groups’ medicine, astrology and natural science have long attained a perfection European civilization may reach only after several hundred years.',
       },
     ],
   },
