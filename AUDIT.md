@@ -1139,3 +1139,197 @@ The chapter ends where it was interrupted: a ship's servant hands Beelzebub a
 After chapter 39, **3,812 cards** are in the app and **14 chapters** remain
 above 1,200 book characters per card, needing about **330** more quote-verified
 cards. Worst first: 29, 23, 19, 27, 21, 44, 32, 20, 18, 22, 1, 46, 26, 17.
+
+---
+
+## Round 11 — chapter 29, "The Fruits of Former Civilizations"
+
+Chapter 29 carried 50,066 book characters on 8 cards, 6,258 apiece. It now
+carries **54 themes and 182 cards**, of which **173 carry verbatim quotations**
+that check against `beelzebub.txt`. `chk.py` reports no proper nouns outside
+the chapter, no non-verbatim quoted phrases, and no numbers the chapter does
+not contain.
+
+The old version had four themes and two of them were invented. Its cards
+asserted that the ancient civilizations "produced people who could understand
+the world and themselves" and that "the fruits of the ancient civilizations
+were real knowledge and a high level of being." Neither sentence is in the
+book, and both are the kind of flattering generalization the chapter exists to
+refute. Beelzebub does not say the Greeks produced wise men. He says they
+produced a game.
+
+### The argument, in the chapter's own order
+
+The chapter opens by naming two communities that "swept away from the surface
+of that ill-fated planet even the memory of the results obtained from the most
+saintly labors of the Essence-Loving Ashiata Shiemash." Beelzebub was busy
+elsewhere, so he "entrusted the inquiry" to a tribesman who "still carries on
+an 'undertaker's business' in a large city on the continent of Europe." The
+investigation is secondhand and he says so.
+
+Before that, Europe "had as yet no definitely organized communities." Its
+bipeds "existed there only in small groups and were almost as wild as the
+quadrupeds themselves," and "occupied themselves only with destroying the
+quadruped and reptile beings, and occasionally also one another." The
+population grew only when "emigrants from Maralpleicie ... finally arrived."
+From Tikliamish came two professions: marine occupations, and raising cattle
+and sheep. The herders were called **Latinaki**, "a word that meant
+'shepherds.'" The fishermen were called **Hellenaki**, "which meant
+'fishermen.'"
+
+Both groups grew for one reason, and it is not a flattering one: "Nature on
+the planet Earth had begun to adapt herself to the deteriorating quality of
+the vibrations she required, which should have been formed from the radiations
+of these three-brained beings, by substituting those vibrations obtained only
+from the process of their sacred 'rascooarno.'" Population grows on a deficit.
+
+The shepherds founded **Rimk**, and "it was from that group of Asiatic
+shepherds that the later famous 'Romans' originated, their name having come
+from this first common dwelling place." The fishermen's "name changed many
+times until finally they were known as 'Greeks.'"
+
+### Two pastimes, and what they cost
+
+The Greek half begins with weather. Storms forced the fishermen into shelter,
+"where they played various 'games' they had invented, to 'kill time.'" Then one
+man invented a game called **"pouring from the empty into the void,"** whose
+rule was "a question about some deliberate piece of absurdity" that "had to
+answer as plausibly as possible." The clever ones "became expert in inventing
+very long explanations," wrote them on parchment made from shark skin using
+signs borrowed from a game called mousetrap, and the whole thing "were given
+for the first time the high-sounding name of 'science.'"
+
+Beelzebub then gives the proportion that makes the chapter matter: "almost
+half of what are called the 'egoplastikoori' arising in the Reason of the
+contemporary beings of that ill-fated planet—from which, in general, what is
+called a 'world outlook' is formed in beings—are crystallized just from the
+'truths' invented by those bored fishermen and their descendants."
+
+The Roman half is the same weather and a different pastime: **cinque contra
+uno**, "five against one—a pastime which has been preserved under the same
+name among their descendants down to the present time." Of its refinement,
+Beelzebub says that "if our arch-cunning Lucifer himself were to rack his
+honorable brains, he could not invent even a tithe of the 'turns' these
+erstwhile shepherds invented."
+
+During the intervals of peace the two communities traded: the Greeks took the
+refinements and organized their "Athenian nights"; the Romans took the method
+and composed "Roman law." Then conquest, and the most uncomfortable fact in
+the chapter — the conquest was made easy by a saintly law, "Do not kill
+another even when your own life is in danger," which the invaders exploited
+"profiting by this."
+
+### The two atrophies, and the substitute for one of them
+
+"Greeks" is blamed for the decay of Reason, "Romans" for the fact that "those
+factors are never crystallized which in other three-brained beings engender
+the impulse called 'instinctive shame.'" In its place arose something "rather
+like it," called by the same name, whose data are singular: "this being-impulse
+arises in their presence only when they do something which ... is considered
+improper to be done in front of others. But if nobody sees them, then nothing
+they do ... gives rise in them to any such impulse."
+
+That distinction is the most usable sentence in the chapter. Shame that fires
+on being seen is not shame.
+
+### Five substances, and one community
+
+The Greek inheritance passed "chiefly to certain beings of a community
+existing there today under the name of 'Germany,'" who "can boldly be declared
+to be the 'direct heirs of the ancient Greek civilization.'" And they "have
+gone even further": their sciences produce "the 'resultant decomposing force,'
+counterbalancing the 'resultant creative force' of Nature."
+
+Five substances follow, each with its mechanism and its limit. **Satkaine** is
+"samookoorooazar," one of the seven neutralizing gases, which "when isolated
+are, always and everywhere, what are called 'indiscriminate destroyers of the
+already arisen.'" **Aniline** turns objects that lasted "five to ten or even
+fifteen of their centuries" into objects of which "all that remains ... after
+thirty years or so is only the memory of them" — and the collected antiquities
+became models for "cheap goods ... known everywhere on that ill-fated planet
+as 'ersatz.'" **Cocaine** reproduces the state kundabuffer produced, and "they
+became colleagues of the Great Angel Looisos only by chance." **Atropine**
+darkens the eyes because the organ of sight "has acquired the property of
+finding the faces of others beautiful and pleasing only when they have dark
+eyes," and works "until they are forty-five." **Alizarine** gives confectionery
+"an enticing appearance," which Beelzebub identifies as "the ideal of the whole
+of contemporary civilization."
+
+### England, and the mechanism at the bottom
+
+England inherited **"diapharon,"** which "contemporary beings call it
+'sport,'" and invents "chiefly what are called 'metalwares'" — padlocks beside
+machine guns, saucepans beside revolvers, hinges beside mines. The result is
+that the first being-duty, reciprocal destruction, "has gradually become ...
+the 'merest trifle,'" performed "sitting quietly in what they call their
+'smoking rooms' ... just to pass the time."
+
+The chapter then explains why sport shortens life, and this is the part with
+teeth. When partkdolgduty stopped producing results, "Great Nature, in order
+to restore the 'equilibrium of vibrations,' was compelled gradually to adapt
+the duration of their existence to the principle called 'itoklanotz.'" Length
+now depends on **seven exterior factors**, the last of which — "their being-
+efforts for the transubstantiation in themselves of all the data for obtaining
+Objective Reason" — is the only one a person controls.
+
+From those factors crystallize **bobbinkandelnosts**, "a certain 'something'
+that gives to these 'localizations' or 'brains' a definite quantity of possible
+'associations' or 'experiencings.'" Beelzebub's analogy is a mechanical watch:
+"They can associate and consequently exist just so long—no more, no less." The
+range is "from one of their minutes up to seventy or ninety of their years."
+And the difference between a watch and a person: "in watches there is only one
+spring, whereas your favorites have three."
+
+So **rascooarno takes place "by thirds."** Spend the moving center and the
+being "continues to 'think' and to 'feel,'" but "has already lost the
+possibility of intentionally directing the parts of his planetary body." The
+physicians "look upon such a death as unquestionably a disease" and name it in
+"an ancient language utterly unknown to them called 'Latin'" — hemiplegia,
+paraplegia, paralysis progressiva, tabes dorsalis, paralysis agitans.
+
+Beelzebub then matches centers to professions using his own statistics.
+Wrestling: "never once did I find a single one who had existed longer than
+forty-nine of their years." Representatives of art: they "at first fall ill
+with one or another form of what is called 'psychopathy,' and later, because of
+their psychopathy, they so to say intentionally 'learn to feel.'" Altruism
+produces the same spending. And the thinking center goes to "scientists of new
+formation" and to "those who are addicted to reading what are called 'books'
+and 'newspapers.'"
+
+The law that would prevent all of it is named: "the cosmic law called the
+'equilibration of differently sourced vibrations.'" The secret is not hidden —
+watchmakers already use a **regulator** to make a twenty-four-hour winding run
+for a month. In a being the equivalent is **iransamkeep**, "which means 'not to
+give oneself up to the associations resulting from the functioning of one brain
+alone.'" But hitting on the secret "would change nothing," because "they still
+would not make the necessary being-efforts," and the energy for active
+being-existence "is elaborated in the presence of your favorites only during
+their quite unconscious state, that is, during what they call 'sleep.'"
+
+The chapter ends with an exception and a prediction. Some beings live "up to
+five of their centuries" because they "exist more or less in conformity with
+this law"; Beelzebub met several two, three or four centuries old "chiefly in a
+small 'brotherhood' composed of beings from almost all of their 'religions'"
+in the middle of Asia. And England, whose power-possessing beings "are now
+maneuvering in every way to infatuate the ordinary beings of their community
+with this sport," will meet "the same fate ... as quite recently befell a large
+community there named 'Russia'" — the same maneuver that used "the famous
+question of 'vodka.'" His evidence is an etherogram from Mars reporting "more
+than two and a half million" unemployed and no measures taken. The verdict is
+one line: "The forebodings that then arose in me are, it seems, already being
+justified."
+
+### Verification notes
+
+Six quoted cards failed the verbatim check on the first pass and were repaired
+against the source rather than relaxed: "such games as children play there"
+(the word *games* was missing), "have in recent times so permeated" (*has* was
+a paraphrase), "it was only the 'being-mentation' of other beings that was
+spoiled," a quote split around the OCR artifact "vet another," a quote split
+around "no fault other own," and "giving pleasure" rather than "giving." Two
+OCR artifacts in this chapter are worth recording because they will recur: the
+source prints "vet" for "yet" and "other" for "her."
+
+After chapter 29, **3,986 cards** are in the app and **13 chapters** remain
+above 1,200 book characters per card, needing about **317** more quote-verified
+cards. Worst first: 23, 19, 27, 21, 44, 32, 20, 18, 22, 1, 46, 26, 17.

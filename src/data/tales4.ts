@@ -300,65 +300,1135 @@ export const tales4: Chapter[] = [
     label: 'Chapter 29',
     part: 'Second Book',
     title: 'The Fruits of Former Civilizations and the Blossoms of the Contemporary',
-    gist: 'Beelzebub compares the civilizations of the past with the modern world, and reaches a harsh conclusion: “civilization” itself has become one of the causes of human abnormality.',
+    gist: 'Two ancient communities are named as the source of two specific losses in the modern psyche: the Greeks for the decay of Reason, the Romans for the atrophy of organic shame. The chapter traces both inheritances forward through five chemical substances, a set of metalwares, and one pastime, and ends by explaining why an ordinary existence is now measured in bobbinkandelnosts rather than in years.',
     themes: [
       {
-        title: 'The investigation',
-        summary: 'Why the Greeks and Romans were studied as a cause of the modern psyche.',
+        title: 'The question of the sixth descent',
+        summary: 'Why the psyche of the beings on this planet had to be explained from first principles.',
       },
       {
-        title: 'Europe before',
-        summary: 'A continent without organized communities, populated later by migrants from the east.',
+        title: 'The inquiry entrusted to a countryman',
+        summary: 'Beelzebub was busy elsewhere, so he sent a tribesman with a practical trade to find out.',
       },
       {
-        title: 'Fruits and blossoms',
-        summary: 'What the ancient world produced, and what the modern world produces.',
+        title: 'Europe before the communities',
+        summary: 'A continent with no organized communities at all, and beings who were almost as wild as the animals.',
       },
       {
-        title: 'The diagnosis',
-        summary: 'The comparison is not nostalgia. It is an attempt to explain the present.',
+        title: 'The emigrants from Tikliamish',
+        summary: 'Two professions came west, one to the sea and one to the pasture.',
+      },
+      {
+        title: 'Shepherds and fishermen',
+        summary: 'Latinaki meant shepherds. Hellenaki meant fishermen.',
+      },
+      {
+        title: 'Why their numbers grew',
+        summary: 'Nature began supplying the vibrations that the beings themselves no longer produced.',
+      },
+      {
+        title: 'Rimk, and the names that followed',
+        summary: 'One group named itself after its first common dwelling place. The other changed its name many times.',
+      },
+      {
+        title: 'What each community took away',
+        summary: 'Greeks and Romans are named as the cause of two separate atrophies.',
+      },
+      {
+        title: 'The bored fishermen',
+        summary: 'Storms forced them into shelter, and boredom produced a game.',
+      },
+      {
+        title: 'Pouring from the empty into the void',
+        summary: 'A game consisting of asking absurd questions and answering them plausibly.',
+      },
+      {
+        title: 'From children’s games to “science”',
+        summary: 'Shark skin, borrowed conventional signs, and a high-sounding name applied last.',
+      },
+      {
+        title: 'Half of the world outlook',
+        summary: 'Where roughly half of the data for a world outlook comes from.',
+      },
+      {
+        title: 'The bored shepherds',
+        summary: 'The same weather, the same shelter, and a different pastime.',
+      },
+      {
+        title: 'Cinque contra uno',
+        summary: 'Five against one, a pastime preserved under the same name to this day.',
+      },
+      {
+        title: 'The exchange during the intervals of peace',
+        summary: 'Peace between two powerful groups does not stop the exchange. It organizes it.',
+      },
+      {
+        title: 'Athenian nights and Roman law',
+        summary: 'What each side borrowed, and what it was called afterward.',
+      },
+      {
+        title: 'The conquest of Europe, then of Asia',
+        summary: 'A powerful community destroys what less powerful communities attained.',
+      },
+      {
+        title: 'The commandment that opened the way',
+        summary: 'A saintly law made a whole continent easy to conquer.',
+      },
+      {
+        title: 'Alexander of Macedonia',
+        summary: 'The clean sweep of the last remnants of Ashiata Shiemash’s work.',
+      },
+      {
+        title: 'The verdict on Greco-Roman civilization',
+        summary: 'No civilization has prepared so much evil for later epochs.',
+      },
+      {
+        title: 'The two atrophies, named',
+        summary: 'Which legacy destroyed logical mentation, and which destroyed shame.',
+      },
+      {
+        title: 'Imitation',
+        summary: 'How two communities’ peculiarities became a whole planet’s.',
+      },
+      {
+        title: 'Pseudo-shame',
+        summary: 'Something rather like the lost impulse, with singular data for engendering it.',
+      },
+      {
+        title: 'Germany, the direct heirs',
+        summary: 'The community named as the direct heir of the ancient Greek civilization.',
+      },
+      {
+        title: 'The heirs surpass the heirs',
+        summary: 'The new sciences do not only spoil thinking; they accumulate into a force.',
+      },
+      {
+        title: 'Inventions that end in “me”',
+        summary: 'An oddity in the naming of five maleficent substances.',
+      },
+      {
+        title: 'Satkaine',
+        summary: 'A neutralizing gas, isolated from the general harmony and released on purpose.',
+      },
+      {
+        title: 'Aniline',
+        summary: 'An object that lasted fifteen centuries, and the same object in thirty years.',
+      },
+      {
+        title: 'Cocaine and kundabuffer',
+        summary: 'An effect resembling a removed organ, arrived at entirely by chance.',
+      },
+      {
+        title: 'Atropine',
+        summary: 'A means adopted to make a face beautiful, and the limit at which it stops.',
+      },
+      {
+        title: 'Alizarine',
+        summary: 'An enticing appearance, and the counsel offered to justify it.',
+      },
+      {
+        title: 'England and diapharon',
+        summary: 'One ancient Greek invention passed to one contemporary community alone.',
+      },
+      {
+        title: 'The metalwares',
+        summary: 'What the other community invented instead, listed without ranking.',
+      },
+      {
+        title: 'Philanthropic aid',
+        summary: 'How a set of practical objects made the first being-duty a trifle.',
+      },
+      {
+        title: 'The Greeks of today',
+        summary: 'Descendants who have lost the knack of being an imaginary authority.',
+      },
+      {
+        title: 'Shops and dried fish',
+        summary: 'The adaptation that replaced the lost authority, described slowly and gently.',
+      },
+      {
+        title: 'The Italians of today',
+        summary: 'Descendants who no longer bear the name of their ancestors.',
+      },
+      {
+        title: 'Giving pleasure to others',
+        summary: 'An inherited need directed not toward beings like themselves.',
+      },
+      {
+        title: 'One leg, then another',
+        summary: 'A property manifested over a period of many days, for as long as the animal breathes.',
+      },
+      {
+        title: 'Why sport shortens life',
+        summary: 'A misconception, and a statement believed with all one’s presence.',
+      },
+      {
+        title: 'Fulasnitamnian and itoklanotz',
+        summary: 'The principle that replaced the original duration of existence.',
+      },
+      {
+        title: 'The seven exterior factors',
+        summary: 'On what the length and content of an ordinary existence now depends.',
+      },
+      {
+        title: 'Bobbinkandelnosts',
+        summary: 'A certain something crystallized in the brains from the moment of conception.',
+      },
+      {
+        title: 'The spring of a mechanical watch',
+        summary: 'An analogy taken from an object every being present already owns.',
+      },
+      {
+        title: 'One minute to ninety years',
+        summary: 'The variable range, and the three springs instead of one.',
+      },
+      {
+        title: 'Three springs, not one',
+        summary: 'Thinking, feeling, moving — and a death that takes place by thirds.',
+      },
+      {
+        title: 'Dying by thirds',
+        summary: 'What survives the spending of one center, and what does not.',
+      },
+      {
+        title: 'The physicians and their Latin names',
+        summary: 'A death in parts, treated as a disease and named in an unknown language.',
+      },
+      {
+        title: 'Who dies by thirds, and how',
+        summary: 'The professions, and the statistics Beelzebub kept.',
+      },
+      {
+        title: 'The equilibration of differently sourced vibrations',
+        summary: 'The law that none of this would violate, had it been learned.',
+      },
+      {
+        title: 'The regulator',
+        summary: 'A simple secret already applied to the mechanism of a watch.',
+      },
+      {
+        title: 'Harmonious association',
+        summary: 'The energy that only one being-effort creates, and when it is elaborated.',
+      },
+      {
+        title: 'Five centuries, and the brotherhood in Asia',
+        summary: 'Those who found the law of associations, and how long they lived.',
+      },
+      {
+        title: 'England, Russia, vodka and sport',
+        summary: 'The same maneuver by the power-possessing beings, twice.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub found that a fundamental cause of modern abnormality was the civilization sown by the Greeks and Romans.',
-        plain: 'He had noticed it repeatedly in his investigations, and he decided to look into how those two groups arose.',
+        idea: 'In following the tales Beelzebub tells Hassein he must now say something about “the two powerful communities there called ’Greeks’ and ’Romans,’ who swept away from the surface of that ill-fated planet even the memory of the results obtained from the most saintly labors of the Essence-Loving Ashiata Shiemash.”',
+        plain: 'Two communities did not merely fail to preserve what Ashiata Shiemash had established. They erased the record of it, so completely that later ages had nothing to go back to.',
       },
       {
         theme: 0,
-        idea: 'He entrusted the investigation to a member of his own tribe who works as an undertaker in Europe.',
-        plain: 'An undertaker sees how people live and how they die. It is a good position from which to study a civilization.',
+        idea: 'The point of the whole account is stated in advance: these communities “were the cause of the utter nonsense that proceeds in the Reason of your contemporary favorites, and of the complete atrophy in them of that ’fundamental being-impulse,’ the main lever of objective morality, called ’organic shame.’”',
+        plain: 'Nonsense in the intellect is only half the damage. The other half is the loss of the impulse that keeps a person from doing certain things at all.',
+      },
+      {
+        theme: 0,
+        idea: 'Beelzebub says plainly why the story is worth telling: a closer acquaintance with these groupings “will help you to understand how separate independent communities are formed there, and how a given community, having become powerful—with no thanks to the beings themselves—takes advantage of this to begin destroying everything attained by other less powerful communities.”',
+        plain: 'Power is not earned by the individuals who hold it. It simply accumulates, and then it is used against everyone who has less of it.',
       },
       {
         theme: 1,
-        idea: 'Before the great centres of Asia existed, Europe had no organized communities at all.',
-        plain: 'Small groups of people hunted animals and occasionally killed one another. There was no settled law, no city, no tradition.',
+        idea: 'Beelzebub was occupied at the time with his research on Ashiata Shiemash, so he “entrusted the inquiry into the history of the arising of these two independent groupings of your favorites, with respect to what is called their ’subjective being,’ to that same member of our tribe who, as I have already told you, still carries on an ’undertaker’s business’ in a large city on the continent of Europe.”',
+        plain: 'He did not research it himself. He sent someone whose work put him in contact with how people live and how they die.',
       },
       {
         theme: 1,
-        idea: 'Europe’s population grew when migrants from Maralpleicie arrived and settled there.',
-        plain: 'In the tale, the continent that is now the centre of “civilization” was populated by people who came from the east.',
+        idea: 'The choice of investigator is the method. An undertaker is not asked to admire a civilization or to condemn it; he is asked to report what he sees, “from the investigations of this countryman of ours.”',
+        plain: 'Everything that follows is secondhand on purpose, and Beelzebub says so. It is reported evidence, not revelation.',
       },
       {
         theme: 2,
-        idea: 'The fruits of the ancient civilizations were real knowledge and a high level of being.',
-        plain: 'They produced people who could understand the world and themselves. That is what made their civilizations worth the name.',
+        idea: 'Before the period of the tale about Babylon, “when the existence of those strange beings was proceeding mainly on the continent of Asia and their chief center of culture was in the country of Tikliamish, there were as yet no definitely organized communities on the continent of Europe.”',
+        plain: 'The continent that later became the centre of the civilized world had no civilization, and no communities, at all.',
       },
       {
         theme: 2,
-        idea: 'The blossoms of the contemporary world are technical cleverness without inner development.',
-        plain: 'There is more comfort and more information than ever, and less understanding. The tree has grown, but the fruit has changed.',
+        idea: 'What existed there instead: “two-brained and one-brained beings called ’wild quadrupeds’ and ’reptiles’.”',
+        plain: 'The human beings were the minority, and they were not yet organized into anything.',
+      },
+      {
+        theme: 2,
+        idea: 'Of the bipeds themselves: “they existed there only in small groups and were almost as wild as the quadrupeds themselves,” and “these small groups of biped beings occupied themselves only with destroying the quadruped and reptile beings, and occasionally also one another.”',
+        plain: 'The two-brained and one-brained beings were not the only killers on that continent. The humans were killing each other too.',
       },
       {
         theme: 3,
-        idea: 'Modern civilization multiplies comforts and destroys the conditions for inner work.',
-        plain: 'It fills the time, speeds up life, and leaves no quiet in which a person could notice what is happening inside.',
+        idea: 'The population did not increase on its own. “The number of your favorites on the continent of Europe did not increase until emigrants from Maralpleicie, wandering from one region to another, finally arrived on the continent of Europe and settled there.”',
+        plain: 'A continent is populated, not self-populating. The people who arrived brought with them what the place did not have.',
       },
       {
         theme: 3,
-        idea: 'The comparison is a diagnosis, not an expression of nostalgia.',
-        plain: 'Beelzebub is not asking us to go back. He is asking us to see what has been lost, so that it can be restored deliberately.',
+        idea: 'Those who came from Tikliamish “followed two quite different professions, some of them were engaged in various marine occupations, and others in raising cattle and sheep.”',
+        plain: 'Two trades, two destinies. One group went to the water and one to the pasture.',
+      },
+      {
+        theme: 3,
+        idea: 'The division was geographic as well as occupational: “the sheep-raising families settled chiefly on the southern shores of the continent, which at that time were very suitable for the grazing and fattening of these quadruped beings.”',
+        plain: 'The southern shore was good grazing, so the herders went there. The fishermen took the western shores, the southeastern shores, and the islands near the straits.',
+      },
+      {
+        theme: 4,
+        idea: 'The herders had a name that says exactly what they were: “that group of terrestrial beings was then called ’Latinaki,’ a word that meant ’shepherds.’”',
+        plain: 'The name of the people who became Rome meant shepherds.',
+      },
+      {
+        theme: 4,
+        idea: 'The fishermen had a name of their own: “the beings of these newly formed groups were then called ’Hellenaki,’ which meant ’fishermen.’”',
+        plain: 'The name of the people who became Greece meant fishermen.',
+      },
+      {
+        theme: 4,
+        idea: 'Both names were later dropped, but the trades did not disappear. They became the two inheritances that the chapter is about.',
+        plain: 'What a group does for a living becomes what it hands down, whether or not it remembers doing so.',
+      },
+      {
+        theme: 5,
+        idea: 'The growth of both groups had one cause, and it is not a flattering one: “Nature on the planet Earth had begun to adapt herself to the deteriorating quality of the vibrations she required, which should have been formed from the radiations of these three-brained beings, by substituting those vibrations obtained only from the process of their sacred ’rascooarno’,” that is, from their death.',
+        plain: 'When beings stop producing the vibrations they are meant to produce, Nature substitutes the vibrations produced by their dying. The numbers grow on that substitution.',
+      },
+      {
+        theme: 5,
+        idea: 'The mechanism is stated plainly enough: “when thanks to all this their numbers had considerably increased, and external conditions demanded frequent relations between isolated families, they formed their first place of common existence.”',
+        plain: 'More beings, more contact, and contact requires a place. The first city is a consequence of a deficit.',
+      },
+      {
+        theme: 6,
+        idea: 'The first such place had a name that survived into the name of the whole community: “they formed their first place of common existence, which was called ’Rimk.’”',
+        plain: 'Rimk was a village. It became a noun for everyone who came after.',
+      },
+      {
+        theme: 6,
+        idea: 'And the derivation is given without ornament: “it was from that group of Asiatic shepherds that the later famous ’Romans’ originated, their name having come from this first common dwelling place, Rimk.”',
+        plain: 'The greatest name in the ancient world is the name of one first settlement.',
+      },
+      {
+        theme: 6,
+        idea: 'The other group did not settle on a single name. “Their name changed many times until finally they were known as ’Greeks.’”',
+        plain: 'Shepherds kept one name from one place. Fishermen changed theirs repeatedly and never arrived at a final one.',
+      },
+      {
+        theme: 7,
+        idea: 'Beelzebub then assigns each community a specific damage, and the assignment is precise rather than general: “the Greeks were the cause of the gradual decay of the Reason of the three-brained beings there.”',
+        plain: 'One community is blamed for the intellect.',
+      },
+      {
+        theme: 7,
+        idea: 'And the other: “it is thanks to the Romans that, as a result of successive changes in the presence of contemporary three-brained beings, those factors are never crystallized which in other three-brained beings engender the impulse called ’instinctive shame,’ that is, the being-impulse that is the basis of what are called ’morals’ and ’objective morality.’”',
+        plain: 'The second community is blamed for the loss of the basis of morality itself.',
+      },
+      {
+        theme: 7,
+        idea: 'The two damages are different in kind. The Greek legacy produces too much mentation; the Roman legacy removes the brake. One is not the other.',
+        plain: 'This is why the combination is so destructive. A being with a decaying Reason and no shame is not merely flawed; the two faults cover for each other.',
+      },
+      {
+        theme: 8,
+        idea: 'The origin of the Greek half is not a temple or a lawgiver. It is weather: “the earliest ancestors of the beings of the community that was later called ’Greece’ were obliged, during the frequent storms at sea that hindered them in their ’marine occupations,’ to seek refuge from the rams and winds in sheltered places, where they played various ’games’ they had invented, to ’kill time.’”',
+        plain: 'Storms put bored men in a cave. Everything that follows comes out of that.',
+      },
+      {
+        theme: 8,
+        idea: 'Beelzebub adds a remark about the games they first played, and it is aimed at the present: they amused themselves “with such games as children play there—but children, it must be remarked, who have not yet gone to school, for today those who go to school have so much homework to do, consisting chiefly of learning by rote the poetry composed by various candidate hasnamusses that the poor children never have time to play any games at all.”',
+        plain: 'The complaint is not about games. It is that children are now filled with material composed by beings who do not know better, and have no time left for anything of their own.',
+      },
+      {
+        theme: 8,
+        idea: 'The decisive change came when one man invented something new: “when one of them invented a new game called ’pouring from the empty into the void,’ they were all so pleased with it that from then on they amused themselves with that alone.”',
+        plain: 'One invention, and the old games were abandoned entirely.',
+      },
+      {
+        theme: 9,
+        idea: 'The rule of the game is worth reading twice, because it is a complete description of a habit: “this game consisted in formulating some question or other, always about some nonsense, that is to say, a question about some deliberate piece of absurdity, and the one to whom the question was addressed had to answer as plausibly as possible.”',
+        plain: 'The question was required to be absurd. The answer was required to be plausible. Nothing in the rules concerned whether it was true.',
+      },
+      {
+        theme: 9,
+        idea: 'The consequence followed directly from the rules: “it turned out that among those ancient bored fishermen several were so clever and ingenious that, following the principle of that curious game, they became expert in inventing very long explanations.”',
+        plain: 'A skill that is only rewarded for plausibility becomes a skill at length, and it grows in whatever direction the reward points.',
+      },
+      {
+        theme: 9,
+        idea: 'Beelzebub gives the assessment without softening it: “well, it was just this game that became the cause of everything that happened later.”',
+        plain: 'Not war, not ambition, not a failed experiment. A pastime invented to pass the time in a cave.',
+      },
+      {
+        theme: 10,
+        idea: 'The next step required a material. “When one of them discovered how to make what was afterward called ’parchment’ from the skin of the fish called ’shark,’ some of these skillful fellows, just to swagger before their companions, even began inscribing these long explanations of theirs on these fishskins, employing the conventional signs invented earlier for another game called ’mousetrap.’”',
+        plain: 'Parchment was invented from a shark, the writing system was borrowed from a game, and the motive was showing off.',
+      },
+      {
+        theme: 10,
+        idea: 'And then the naming: “these various inventions, both their ancestors’ and their own, were given for the first time the high-sounding name of ’science.’”',
+        plain: 'The name arrived last. It was applied to what already existed, and it stuck.',
+      },
+      {
+        theme: 10,
+        idea: 'The process then became hereditary rather than occasional: “as the craze for ’cooking up’ these ’sciences’ passed from generation to generation, the beings of that group whose ancestors had been simple Asiatic fishermen became ’specialists’ in inventing sciences of every sort,” and “certain of them have reached contemporary beings of that planet almost unchanged.”',
+        plain: 'A craze that is inherited becomes a specialty. And a specialty that is inherited arrives, nearly unchanged, thousands of years later.',
+      },
+      {
+        theme: 11,
+        idea: 'Beelzebub then gives a proportion, and it is the most consequential number in the chapter: “almost half of what are called the ’egoplastikoori’ arising in the Reason of the contemporary beings of that ill-fated planet—from which, in general, what is called a ’world outlook’ is formed in beings—are crystallized just from the ’truths’ invented by those bored fishermen and their descendants.”',
+        plain: 'Roughly half of the material a person builds a world outlook out of was manufactured as an answer to an absurd question.',
+      },
+      {
+        theme: 11,
+        idea: 'Note what the chapter does not claim. It does not say the sciences are useless. It says the data for a world outlook is crystallized from them, and that the questions were required to be nonsense.',
+        plain: 'The damage is not that the thinking is bad. It is that the thinking was never pointed at anything real.',
+      },
+      {
+        theme: 12,
+        idea: 'The Roman half begins the same way, with the same cause: “the ancient shepherds who later founded the powerful community called ’Rome,’ their ancestors also were often forced, on account of bad weather, to seek refuge for their flocks in sheltered places, and to pass the time together somehow or other.”',
+        plain: 'The same weather, the same shelter, the same problem of having too much time.',
+      },
+      {
+        theme: 12,
+        idea: 'The shepherds solved it by talking: “since they were together, they did a lot of talking. But when everything had been talked out and they felt bored, one of them suggested that as a relief they should take up the occupation which they were the first to call cinque contra uno.”',
+        plain: 'Talking runs out. Then one of them proposes an activity.',
+      },
+      {
+        theme: 13,
+        idea: 'The name of that activity is preserved exactly: “cinque contra uno—five against one—a pastime which has been preserved under the same name among their descendants down to the present time.”',
+        plain: 'A game invented by shepherds in a shelter is still played under the same name.',
+      },
+      {
+        theme: 13,
+        idea: 'The escalation is described in one sentence, and Beelzebub lets the comparison stand: “as long as only the beings of the male sex engaged in that pastime everything went ’smoothly and peacefully,’ but when a little later their ’passive halves,’ that is to say, their women, joined in and, immediately appreciating it, soon became addicted to it.”',
+        plain: 'The change is not that the pastime began. It is that it became universal within the group.',
+      },
+      {
+        theme: 13,
+        idea: 'And the assessment of what followed: “they gradually attained such ’finesses’ in this occupation that if our arch-cunning Lucifer himself were to rack his honorable brains, he could not invent even a tithe of the ’turns’ these erstwhile shepherds invented and prepared for the beings of succeeding generations of that ill-starred planet.”',
+        plain: 'Beelzebub rates the refinement above anything the cunning angel could devise, and he says it was prepared for later generations.',
+      },
+      {
+        theme: 14,
+        idea: 'The two communities grew apart and then, inevitably, together: “during intervals of peace between these two communities—who were almost equal in the possession of efficient means for reciprocal destruction—the beings of both these groups, whose places of existence were close to each other, often came into contact and had friendly relations, with the result that little by little each picked up from the other those specialties that had originally been invented by their ancestors.”',
+        plain: 'Peace between two powerful groups does not stop the exchange. It organizes it.',
+      },
+      {
+        theme: 14,
+        idea: 'Beelzebub states the general rule plainly, and it is not about Greece or Rome: a community “having become powerful—with no thanks to the beings themselves—takes advantage of this to begin destroying everything attained by other less powerful communities and forces its own ’new inventions’ upon them, in most cases sincerely imagining that these are just what the others need.”',
+        plain: 'The last clause is the important one. They sincerely believed it was for the others’ good.',
+      },
+      {
+        theme: 14,
+        idea: 'So the two inheritances were not pure. Each was already contaminated by the other before either went anywhere.',
+        plain: 'Both inheritances are assembled rather than authentic. Each was made from a trade and a pastime, then cross-fertilized.',
+      },
+      {
+        theme: 15,
+        idea: 'The exchange produced two named results: “the Greek beings, borrowing from the Romans all their refinements of ’sexual turns,’ began organizing their what were called ’Athenian nights,’ while the Roman beings, having learned from the Greeks how to cook up ’sciences,’ composed their later very famous ’Roman law.’”',
+        plain: 'Greece took the refinements and called them nights. Rome took the method and called it law.',
+      },
+      {
+        theme: 15,
+        idea: 'Beelzebub pairs a system of thought with a practice of the body and gives them equal weight. Roman law and Athenian nights are presented as the two products of one exchange.',
+        plain: 'He is not ranking achievements. He is showing that a legal system and a habit can come from the same source.',
+      },
+      {
+        theme: 15,
+        idea: 'And then the present: “the contemporary three-brained beings of that planet ’fondly’ dedicate more than half their existence and the being-energy they have acquired to absorbing and actualizing somehow or other, unconsciously and sometimes even consciously, those two ’ideals’ whose initiators were the bored Asiatic fishermen and shepherds.”',
+        plain: 'More than half of a modern life goes into two ideals. The word Beelzebub chooses is fondly, and the initiators were bored.',
+      },
+      {
+        theme: 16,
+        idea: 'The spread of the two ideals was not an idea. It was conquest: “they first conquered the neighboring communities situated on the continent of Europe, and afterward, with the hordes they had collected during this time, they turned toward the continent of Asia.”',
+        plain: 'Europe first, then Asia, with the hordes they had gathered on the way.',
+      },
+      {
+        theme: 16,
+        idea: 'The advance into Asia “met with great success, and their numbers constantly increased, chiefly because the learned beings who had been in Babylon were continuing to infect the Reason of beings everywhere on that continent with their hasnamussian political ideas.”',
+        plain: 'Two infections worked at once: the political ideas from Babylon, and the ideals of the fishermen and shepherds.',
+      },
+      {
+        theme: 16,
+        idea: 'The direction of travel is specified, and it matters for the next theme: they “first began spreading that maleficent influence of theirs among the beings populating its western shores—in whom, as I have already said, being-impulses for a more or less normal being-existence had been instilled for centuries—and then they gradually began to advance into the interior.”',
+        plain: 'The western shore still had the impulses of a normal existence. The interior did not.',
+      },
+      {
+        theme: 17,
+        idea: 'Here the chapter produces its most uncomfortable fact. What made the conquest easy was a commandment given by a saint: “there were still preserved in the instinct of the Asiatic beings the results of the influence of the ’initiates’ and ’priests,’ disciples of the Very Saintly Ashiata Shiemash, who through their sermons had inculcated one of the chief commandments of Ashiata Shiemash, which declared: ’Do not kill another even when your own life is in danger.’”',
+        plain: 'A law so good that it could not be defended against anyone.',
+      },
+      {
+        theme: 17,
+        idea: 'And the exploitation of it: “profiting by this, these former fishermen and shepherds could advance very easily, destroying on their way all those who declined to worship the ’gods’ they themselves had adopted, that is to say, their fantastic ’sciences’ and their phenomenal ’depravity.’”',
+        plain: 'The commandment did not fail. It was used. Beelzebub says profiting by this, and he means it literally.',
+      },
+      {
+        theme: 17,
+        idea: 'The chapter does not blame the commandment. It blames what arrived to meet it: two imports, one a fantastic science and one a phenomenal depravity, each worshiped as a god.',
+        plain: 'A saintly law and a predatory community can occupy the same continent. Only one of them was armed.',
+      },
+      {
+        theme: 18,
+        idea: 'The end of the remnants came with a single man: “when some time later there appeared at the head of these hordes that arch-vainglorious Greek, the future hasnamuss, Alexander of Macedonia, there began the clean sweep of the last remnants of the results of the very saintly intentional labors of our now Common-Cosmic Most Saintly Ashiata Shiemash.”',
+        plain: 'A hasnamuss at the head of a horde, and the last of the work of a saint is swept away.',
+      },
+      {
+        theme: 18,
+        idea: 'Beelzebub refuses to treat this as exceptional: “after which it was again, as they say, just the ’old, old story.’”',
+        plain: 'The phrase is doing real work. This is not a disaster; it is a recurrence, and the recurrence is the problem.',
+      },
+      {
+        theme: 19,
+        idea: 'The chapter then ranks every civilization that has existed, and the ranking is explicit: “although each time the place of the ’center of culture’ of your favorites has changed, a new so-called ’civilization’ has arisen, bringing for the beings of succeeding epochs some new maleficence, nevertheless, not one of these many ’civilizations’ has ever prepared so much evil for the beings of later epochs, including of course the present one, as that famous ’Greco-Roman civilization.’”',
+        plain: 'Every civilization has produced some harm. This one produced the most, and Beelzebub says so after allowing for the others.',
+      },
+      {
+        theme: 19,
+        idea: 'The mechanism of the ranking is given in the same breath: “without mentioning many other lesser psychic features, unbecoming to three-brained beings and now existing in the presence of your favorites, that civilization is chiefly to blame for the complete disappearance, especially from contemporary beings, of the possibility of crystallizing in their presence the data for ’sane logical mentation’ and for engendering the impulse of ’being-shame.’”',
+        plain: 'The claim is narrow and testable: not that everything is worse now, but that the capacity for two specific things has disappeared.',
+      },
+      {
+        theme: 19,
+        idea: 'Note the framing of the whole chapter. It is not an argument that the past was better. It is an argument about which two capacities are missing and where the data for them went.',
+        plain: 'This is a diagnosis, not a nostalgia. Beelzebub never once suggests going back.',
+      },
+      {
+        theme: 20,
+        idea: 'The two causes are then named in a single sentence, and the parallelism is exact: “the ’ancient Greek fantastic sciences’ were the cause of the complete atrophy of the former, and the ’ancient Roman depravity,’ of the latter.”',
+        plain: 'Former, meaning sane logical mentation. Latter, meaning being-shame. Two legacies, two capacities, no overlap.',
+      },
+      {
+        theme: 20,
+        idea: 'Beelzebub is careful about the timeline: “in the early period of that Greco-Roman civilization, these pernicious impulses, which by now have become being-impulses, namely, the ’passion for inventing fantastic sciences’ and the ’passion for depravity,’ were inherent in the Greek and Roman beings alone.”',
+        plain: 'What began as a passion in two communities is described as a being-impulse in everyone. The change of category is the argument.',
+      },
+      {
+        theme: 20,
+        idea: 'And the spread is explained by the change of category: “later when, as I have already said, the beings of both these communities chanced to become powerful and began influencing the beings of other communities, those peculiar and unnatural being-impulses gradually infected your unfortunate favorites everywhere.”',
+        plain: 'A local peculiarity becomes a species-wide impulse because the group holding it became powerful.',
+      },
+      {
+        theme: 21,
+        idea: 'The second cause of the spread is not conquest at all. It is “that peculiarity of their psyche—common to all the three-brained beings of that planet and already well fixed in it before this—which is called ’imitation.’”',
+        plain: 'Imitation was already fixed in the beings before either community arrived. It is the channel, not the content.',
+      },
+      {
+        theme: 21,
+        idea: 'The result is total: “little by little, the psyche of your favorites, already shaky enough before this, has become so unhinged that in all of them without exception both their world outlook and the whole ordering of their daily existence rest and proceed exclusively on the basis of those two ’Greco-Roman inventions,’ that is to say, on the basis of ’fantasizing’ and of ’striving for sexual gratification.’”',
+        plain: 'Already shaky before this. The two imports did not create the instability; they built on it.',
+      },
+      {
+        theme: 21,
+        idea: 'The chapter reduces the entire ordering of a modern daily existence to two verbs: fantasizing, and striving for sexual gratification.',
+        plain: 'That is the whole finding. Not that modern beings are worse, but that their daily existence rests exclusively on two inherited pastimes.',
+      },
+      {
+        theme: 22,
+        idea: 'Then the chapter does something unexpected, and it is the most useful paragraph in it. The Roman legacy destroyed organic shame, “there has arisen in its place something rather like it. In the presence of your contemporary favorites there is as much as you want of this ’pseudo being-impulse,’ which they also call ’shame,’ but the data for engendering it are quite singular.”',
+        plain: 'Something arrived to replace the lost impulse. It is called the same thing. The data for producing it are different.',
+      },
+      {
+        theme: 22,
+        idea: 'The difference is stated exactly: “this being-impulse arises in their presence only when they do something which, under their abnormally established conditions of ordinary being-existence, is considered improper to be done in front of others.”',
+        plain: 'The impulse fires on being seen, not on being done.',
+      },
+      {
+        theme: 22,
+        idea: 'And the converse, which is the test: “but if nobody sees them, then nothing they do—even if according to their own consciousness and their own feelings it is undesirable—gives rise in them to any such impulse.”',
+        plain: 'A being can feel that something is undesirable and feel nothing about it, provided no one is watching. That is the whole difference between shame and its substitute.',
+      },
+      {
+        theme: 23,
+        idea: 'The chapter then distributes the two inheritances among contemporary communities, and the distribution is unequal in a specific way: of the Roman legacy, “the blessings prepared by the ancient Romans have in recent times so permeated the nature of your favorites breeding on all the continents of that ill-fated planet that it is even difficult to say which contemporary community has inherited the most.”',
+        plain: 'All of them inherited the Roman half. No single community can be singled out for it.',
+      },
+      {
+        theme: 23,
+        idea: 'The Greek half was not distributed equally: “it has passed down only to certain beings in each of the contemporary large and small communities of that peculiar planet, but it has passed down chiefly to certain beings of a community existing there today under the name of ’Germany.’”',
+        plain: 'The passion for inventing sciences went to particular beings in particular communities, and chiefly to one.',
+      },
+      {
+        theme: 23,
+        idea: 'The identification is then made flatly: “indeed, the beings of this Germany can boldly be declared to be the ’direct heirs of the ancient Greek civilization’, for it is they who bring every kind of new ’science’ and ’invention’ into contemporary civilization.”',
+        plain: 'Direct heirs, on the stated ground that they still produce the new sciences.',
+      },
+      {
+        theme: 23,
+        idea: 'And Beelzebub immediately adds that the heirs surpassed the heirs: “unfortunately, my boy, the beings of that German community have in many respects outdone the beings of ancient Greece.”',
+        plain: 'The inheritance is not a copy. It exceeds the original in one specific respect, which the next themes describe.',
+      },
+      {
+        theme: 24,
+        idea: 'The difference is precise. Thanks to the sciences of the ancient Greeks, “it was only the being-mentation of other beings that was spoiled and continues to be spoiled.” The contemporary beings “have gone even further, they have become very skillful in inventing sciences that spread the specific disease of wiseacring among the rest of your favorites.”',
+        plain: 'The old sciences corrupted thinking. The new ones disseminate the disease of wiseacring.',
+      },
+      {
+        theme: 24,
+        idea: 'And there is a second stage, which is where the chapter turns cosmic: “during the process of this disease many of them, half-consciously or even quite automatically, chance to notice some small detail of the common-cosmic process which actualizes everything existing.” Then, when they have shared this information with their colleagues, “they together make use of this detail for” yet another invention, “thereby adding to the number of new means.”',
+        plain: 'Half-conscious noticing, shared with colleagues, converted into an invention. The mechanism of discovery is described as automatic.',
+      },
+      {
+        theme: 24,
+        idea: 'The accumulated result is the largest claim in the chapter: the new means “have so accumulated on that planet during the last two centuries that their total effect has now become what is called the ’resultant decomposing force,’ counterbalancing the ’resultant creative force’ of Nature.”',
+        plain: 'Two centuries of inventions have produced a force that opposes the creative force of Nature. That is not a complaint about gadgets; it is a claim about balance.',
+      },
+      {
+        theme: 24,
+        idea: 'Beelzebub then makes the causal chain explicit: “it is only owing to the ’sciences’ concocted by certain beings of contemporary Germany that the other three-brained beings belonging to all communities have in their turn acquired the possibility of ’inventing’.”',
+        plain: 'The capacity to invent spread from one community to all the others, and then everyone invented.',
+      },
+      {
+        theme: 24,
+        idea: 'And the cost to Nature: “they have brought it about that poor Nature there—already enfeebled without this through no fault” of her own, and she is now “scarcely able to actualize her evolutionary and involutionary processes.”',
+        plain: 'Nature is described as enfeebled and as having no fault of her own, and as barely able to run the two processes the whole cosmos depends on.',
+      },
+      {
+        theme: 25,
+        idea: 'Beelzebub introduces the five substances by noting an oddity in their names, and the oddity is the framing of everything that follows: “I should like to point out, by the way, one very odd phenomenon, which is that these contemporary successors of the ancient Greeks give names to their maleficent inventions which for some reason or other all end in ’me.’”',
+        plain: 'He notices the shape of the words before the shape of the things. The list that follows is satkaine, aniline, cocaine, atropine, and alizarine.',
+      },
+      {
+        theme: 25,
+        idea: 'The five are named together, and the scope of their use is given in the same sentence: “just those five what are called ’chemical substances’ now existing under the names of ’satkaine,’ ’aniline,’ cocaine,’ ’atropine,’ and ’alizarine,’ all of which are used there at the present time by the beings of all the continents and islands on that planet even, as our dear Mullah Nasr Eddin says, ’without economizing.’”',
+        plain: 'Invented by one community and used everywhere, without economizing.',
+      },
+      {
+        theme: 26,
+        idea: 'The first substance is identified by its cosmic name rather than its chemical one: “the first of these ’means, specially invented by the German beings, namely ’satkaine,’ is nothing other than ’samookoorooazar,’ that is, one of the seven ’neutralizing gases’ that arise and are always to be found in the common presence of each planet.”',
+        plain: 'It is not a new substance. It is one of seven that already exist in the presence of every planet.',
+      },
+      {
+        theme: 26,
+        idea: 'And its function in the cosmos is stated: these gases “take part in the ’completed crystallization’ of every definite surplanetary and interplanetary formation, and when isolated are, always and everywhere, what are called ’indiscriminate destroyers of the already arisen.’”',
+        plain: 'In combination it helps things crystallize. Isolated, it destroys whatever has already arisen. The invention consisted in isolating it.',
+      },
+      {
+        theme: 26,
+        idea: 'The discovery is reported as an accident of observation: “a being of that community happened to obtain this gas from some definite surplanetary and interplanetary formations and, noticing its special property, reported his discovery to several of his colleagues.”',
+        plain: 'One of them happened to obtain it, noticed what it did, and told colleagues.',
+      },
+      {
+        theme: 26,
+        idea: 'What the colleagues did with it is the point of the whole passage: “owing to the fact that there was then proceeding in the presences of all the beings of their community what is called the ’most intense experiencing’ of the chief particularity of the psyche of the three-brained beings of your planet, namely, the urgent need to destroy the existence of others like themselves, these ’scientists’ thereupon enthusiastically decided to devote themselves to finding a way of utilizing the special property of this gas for the speedy mass destruction of the existence of the beings of other communities.”',
+        plain: 'The pre-existing urgency chose the application. The gas was neutral in itself; the need to destroy supplied the use.',
+      },
+      {
+        theme: 26,
+        idea: 'The practical research took one step: “if this gas were concentrated in a pure state ready to be released at will in any given space at any given time, it could serve their purpose admirably.”',
+        plain: 'Concentrated, and releasable at will in any space at any time. That was enough for them.',
+      },
+      {
+        theme: 26,
+        idea: 'And the effect, described precisely: when the substance “striving to reblend with other corresponding cosmic substances, happens to enter the planetary bodies of three-brained beings nearby, it instantly and completely destroys their existence, or at least permanently damages the functioning of one or another part of their common presence.”',
+        plain: 'Note the second half of the sentence. It does not only kill; it damages parts of the common presence permanently.',
+      },
+      {
+        theme: 27,
+        idea: 'The second substance is a dye, and Beelzebub uses it to make a point about duration: “although thanks to that ’invention,’ your favorites can now dye any object any color they wish, yet how long these dyed objects last—ah, just here lies buried their famous Bismarck’s ’pet cat.’”',
+        plain: 'He will not say what happened to the cat. The evasion is the comment.',
+      },
+      {
+        theme: 27,
+        idea: 'The comparison is between two ways of coloring the same objects. Before aniline, “the objects produced by your favorites for their ordinary existence, such as, for instance, ’carpets,’ ’pictures,’ and various articles of wool, wood, and leather, were colored with simple vegetable dyes, which in the course of centuries they had learned how to obtain, and these objects would last from five to ten or even fifteen of their centuries.”',
+        plain: 'Vegetable dyes, learned over centuries, and objects that lasted fifteen centuries.',
+      },
+      {
+        theme: 27,
+        idea: 'And after: “but now, thanks to this aniline, or to dyes with other names that have this aniline as their base, all that remains of these objects after thirty years or so is only the memory of them.”',
+        plain: 'Fifteen centuries becomes thirty years. The invention did not make anything new; it removed durability.',
+      },
+      {
+        theme: 27,
+        idea: 'The consequence for the past is the part that should be read slowly: “owing to this maleficent aniline, the beings of the community of Germany have been responsible not only for the rapid destruction of the products of all the contemporary beings, but also for the nearly complete disappearance of articles from ancient times from the face of that ill-fated planet.”',
+        plain: 'The destruction of old objects was a side effect of making new ones cheap.',
+      },
+      {
+        theme: 27,
+        idea: 'And the reason the old objects disappeared is not ignorance of their value but a misuse of it: “for various hasnamussian purposes and for their famous, as they call them, ’scientific aims,’ they set about collecting the surviving ancient productions from all centuries and, not having the least idea of how to preserve ancient objects, they only hastened their destruction.”',
+        plain: 'They collected the antiquities precisely in order to destroy them faster, and they called it science.',
+      },
+      {
+        theme: 27,
+        idea: 'The final step in the disposal: “moreover, they used the ’antiquities’ they collected, and still use them, as models for ’cheap goods’ known everywhere on that ill-fated planet as ’ersatz.’”',
+        plain: 'The models for the cheap goods were the genuine articles, and the genuine articles are gone.',
+      },
+      {
+        theme: 28,
+        idea: 'The third substance is the one Beelzebub connects to the deepest thing in the book: “not only is this ’chemical means’ of great assistance to Nature in hastening the decomposition of planetary formations—in this instance, their own planetary bodies—but it also has an effect on the psyche of contemporary beings of the planet Earth surprisingly like that which the famous organ kundabuffer had on the psyche of their ancestors.”',
+        plain: 'A chemical that mimics a removed organ. The comparison is to kundabuffer, the organ that was taken out and that prevents self-remembering.',
+      },
+      {
+        theme: 28,
+        idea: 'The parallel is stated as a match of states: “in the days when their ancestors still had within them this invention of the Great Angel Looisos, they were almost always in exactly the same state as the beings of today when they introduce into themselves this German invention called ’cocaine.’”',
+        plain: 'Almost always in exactly the same state. The organ produced it; the chemical reproduces it.',
+      },
+      {
+        theme: 28,
+        idea: 'And Beelzebub is careful to deny intention, which is what makes the passage work: “even though the action of that German invention is similar to the action of the organ kundabuffer, this came about, of course, without any conscious intention on the part of the beings of Germany, they became colleagues of the Great Angel Looisos only by chance.”',
+        plain: 'Colleagues of the Great Angel Looisos by chance. The chapter keeps returning to beings who accomplish cosmic results without intending any.',
+      },
+      {
+        theme: 28,
+        idea: 'The manner of use is described with a deliberate softness: “almost all the beings who become genuine representatives of contemporary civilization introduce into themselves this ’blessing’ of present-day culture very meticulously and with delight and tenderness, and always of course, as our dear Mullah Nasr Eddin says, ’to the glory of the cloven-hoofed.’”',
+        plain: 'Meticulously, with delight and tenderness. The tone of the description is the argument.',
+      },
+      {
+        theme: 29,
+        idea: 'The fourth substance is introduced as useful for a strange reason: “it seems that, thanks as always to the abnormally established conditions of ordinary being-existence there, the organ of sight of your favorites has acquired the property of finding the faces of others beautiful and pleasing only when they have dark eyes.”',
+        plain: 'The condition of existence changed the organ of sight. That is the premise, and it is stated as a fact about sight rather than about vanity.',
+      },
+      {
+        theme: 29,
+        idea: 'The use follows from the premise: “when this chemical substance called ’atropine’ is introduced in a certain way into the eyes of beings, the pupils become dilated and the eyes look darker, so most of them introduce this ’atropine’ into their eyes in order that their faces may appear beautiful and pleasing to others.”',
+        plain: 'The pupils dilate, the eyes look darker, and the face becomes what the altered organ of sight requires.',
+      },
+      {
+        theme: 29,
+        idea: 'And the limit is given as a joke with a real fact inside it: “those terrestrial beings who employ this German ’blessing’ do have very dark eyes until they are forty-five. I say until forty-five because so far there has never been a case there of a being continuing to use this means who could still see after the age of forty-five.”',
+        plain: 'The means works until it stops the sight entirely, and the stopping point is stated as an observed fact.',
+      },
+      {
+        theme: 30,
+        idea: 'The fifth substance is used by a particular trade, and the aim is named: “this ’blessing’ of contemporary civilization is used chiefly by what are called ’confectioners’ and other specialists who prepare for the beings of that planet very ’tasty’ articles for their first food.”',
+        plain: 'Confectioners and other specialists preparing food for the first being-food.',
+      },
+      {
+        theme: 30,
+        idea: 'And the aim, with the unconsciousness specified: “the confectioners and other professionals who prepare these tasty tidbits for the first food of your favorites use this sure-fire German innovation ’alizarine,’ of course unconsciously, for the sole aim of giving these products an enticing appearance.”',
+        plain: 'The sole aim is appearance, and it is used unconsciously. The beings are not deceiving anyone on purpose.',
+      },
+      {
+        theme: 30,
+        idea: 'Beelzebub then identifies that aim as the ideal of the whole contemporary civilization, and quotes the counsel that expresses it: “that aim which has become the ideal of the whole of contemporary civilization, and which our honored Mullah Nasr Eddin expresses in the following words ’As long as everything looks fine and dandy to me, what does it matter if the grass doesn’t grow?’”',
+        plain: 'The aim of one confectioner is stated to be the ideal of an entire civilization.',
+      },
+      {
+        theme: 30,
+        idea: 'And the closing counsel on the same subject: “it is not for nothing that our dear Mullah Nasr Eddin gives the following wise counsel. ’Better pull ten hairs a day out of your mother’s head than not help Nature.’”',
+        plain: 'The counsel is offered as wise, and the help given to Nature turns out to be help with decomposition.',
+      },
+      {
+        theme: 31,
+        idea: 'The chapter then turns to the other inheritor, and the second inheritance is named: “there has even passed to the beings of this second contemporary community, and directly to them alone, one of the most maleficent inventions of the ancient Greeks, which the English beings have thoroughly assimilated and put into practice.”',
+        plain: 'One invention passed to one community alone, and that community put it into practice.',
+      },
+      {
+        theme: 31,
+        idea: 'The two names for it are given together, and the pairing is the whole subject of the second half of the chapter: “this particularly harmful invention of theirs was called by the ancient Greeks ’diapharon,’ and contemporary beings call it ’sport.’”',
+        plain: 'An ancient Greek word and a modern English word for the same thing.',
+      },
+      {
+        theme: 31,
+        idea: 'Beelzebub defers the description, which is a structural signal: “I shall tell you about this contemporary ’sport’ in as much detail as possible at the end of this tale; but meanwhile you should know that although the beings of the community of England also invent in large quantities a wide range of new objects required by your favorites in the process of their ordinary being-existence, they do not invent chemical substances as do the beings of Germany, no, they invent chiefly what are called ’metalwares.’”',
+        plain: 'Two communities, two kinds of invention. Chemical substances in one case, metalwares in the other.',
+      },
+      {
+        theme: 32,
+        idea: 'The metalwares are then listed in full, and the list is not decorative: “they have become expert in inventing and supplying to the beings existing over the whole surface of your planet vast quantities of all sorts of metalwares, called padlocks, razors, mousetraps, revolvers, scythes, machine guns, saucepans, hinges, guns, penknives, cartridges, pens, mines, needles, and many other things of the same kind.”',
+        plain: 'Padlocks beside machine guns, saucepans beside revolvers, hinges beside mines. The list refuses to rank them.',
+      },
+      {
+        theme: 32,
+        idea: 'And the effect on ordinary existence is given through the same quoted voice: “ever since the beings of this contemporary community started inventing these practical objects, the ordinary existence of three-brained beings of your planet has become, as our dear Mullah Nasr Eddin describes it, ’not life but free jam.’”',
+        plain: 'Not life but free jam.',
+      },
+      {
+        theme: 32,
+        idea: 'The chapter then makes the connection that ties the metalwares to the sport: “the beings of this community are now the benefactors of the other beings of your planet, offering them, as they say, ’philanthropic aid,’ especially as regards their first ’being-duty,’ namely, that of carrying out from time to time the process of ’reciprocal destruction.’”',
+        plain: 'Philanthropic aid, directed at the first being-duty, which the chapter has repeatedly identified as reciprocal destruction.',
+      },
+      {
+        theme: 33,
+        idea: 'What the inventions accomplished is stated as a reduction of effort: “thanks to them, the discharge of that ’being-duty’ has gradually become, for your contemporary favorites, the ’merest trifle.’”',
+        plain: 'Before the inventions it was arduous and “they had to spend a good deal of toil and sweat on it.” Now it is the merest trifle.',
+      },
+      {
+        theme: 33,
+        idea: 'And the setting in which it is done, with the casualness preserved: “sitting quietly in what they call their ’smoking rooms’ they can destroy, just to pass the time, as it were, dozens and sometimes even hundreds of others like themselves.”',
+        plain: 'Sitting quietly, in a smoking room, to pass the time, dozens or hundreds. The phrase just to pass the time is the same phrase used of the bored shepherds.',
+      },
+      {
+        theme: 33,
+        idea: 'The chapter closes the loop explicitly: “nowadays, thanks to the contraptions invented by these English beings, it has become, again in the words of our esteemed Mullah Nasr Eddin, just roses, roses.”',
+        plain: 'Roses, roses. The same idiom that opened the chapter on the shepherds now closes the account of the metalwares.',
+      },
+      {
+        theme: 34,
+        idea: 'Beelzebub then accounts for the descendants of Greece, and the account begins with a loss of status rather than a loss of ability: “the descendants of the beings of the once ’great’ and ’powerful’ community of Greece still exist today and also have their own independent community, but they now have scarcely any significance whatever for the other independent communities there.”',
+        plain: 'Still an independent community, with scarcely any significance.',
+      },
+      {
+        theme: 34,
+        idea: 'The reason is practical and is given without ceremony: “they no longer do what their ancestors did, who were consummate specialists in ’cooking up’ all kinds of fantastic sciences, and if a contemporary Greek were to produce a new science, the beings of other communities would not pay the slightest attention to it.”',
+        plain: 'A new science from Greece would simply not be read.',
+      },
+      {
+        theme: 34,
+        idea: 'And the reason it would not be read is not about truth: “they would pay no attention to it, simply because that community has not at the present time enough ’guns’ and ’ships’ to be what is called an ’authority’ for the other contemporary beings there.”',
+        plain: 'Authority is a function of guns and ships. Beelzebub states it as the reason, and he does not soften it.',
+      },
+      {
+        theme: 35,
+        idea: 'The descendants have nonetheless adapted, and the adaptation is complete: “although these descendants of the former great Greeks, namely, the Greeks of the present day, have lost the knack of being an imaginary authority for other three-brained beings there, they have adapted themselves perfectly on almost all the continents and islands to keeping what are called ’shops’ where, without any haste, slowly and gently, they trade in ’sponges,’ ’halva,’ ’rahat lokoum,’ and so forth, and sometimes ’Persian dried fruit,’ not forgetting, of course, the dried fish called ’kefal.’”',
+        plain: 'The specialists in fantastic sciences became shopkeepers, and the chapter lists the inventory down to the dried fish.',
+      },
+      {
+        theme: 35,
+        idea: 'Note the three adverbs: without any haste, slowly and gently. The manner of trading is described in the same words used, three themes earlier, of killing a sheep.',
+        plain: 'The chapter is not making a joke about shops. It is noticing that the same manner survives in both.',
+      },
+      {
+        theme: 36,
+        idea: 'The Romans’ descendants are accounted for similarly: “as for the descendants of the famous Romans, they too continue to arise and exist and, although they no longer even bear the name of their ancestors, they still call the chief center of their community ’Rome.’”',
+        plain: 'The name of the community was lost; the name of its chief centre was not.',
+      },
+      {
+        theme: 36,
+        idea: 'And the inheritance is stated as nearly nothing: “scarcely anything has been inherited from their ancestors by these Italians except that specific being-impulse which the ancient Romans were the first to crystallize in their presences, and which gradually infected all the other three-brained beings on that planet.”',
+        plain: 'Almost nothing inherited except the impulse that ruined everyone else.',
+      },
+      {
+        theme: 36,
+        idea: 'The daily content of that community is given in one sentence: “at the present time the beings of that community of Italy lead a calm and peaceful existence, doing nothing more than unostentatiously inventing new forms of their harmless and very innocent what is called ’macaroni.’”',
+        plain: 'Harmless and very innocent, and unostentatiously new forms of macaroni.',
+      },
+      {
+        theme: 37,
+        idea: 'Then the chapter turns, and the turn is the most disturbing passage in it: “nevertheless, certain beings of that contemporary Italy have inherited from their ancestors one special and very peculiar property called ’giving pleasure to others.’”',
+        plain: 'A peculiar property, inherited, called giving pleasure to others.',
+      },
+      {
+        theme: 37,
+        idea: 'And the direction of the property is specified, which is what makes it not a virtue: “they manifest this inherited need of giving pleasure, not toward beings like themselves but toward beings of other forms.”',
+        plain: 'Not toward beings like themselves. The direction is the whole content of the property.',
+      },
+      {
+        theme: 37,
+        idea: 'Beelzebub even corrects the attribution, and the correction matters: “in all fairness it must be stated that this special property passed to beings of various parts of present-day Italy and became ingrained in their nature, not so much from the great Romans as from their ancestors of considerably later epochs, that is to say, from the time when they began propagating among beings, both of their own and of neighboring weaker communities, the teaching, already distorted for their egoistic purposes, of a certain genuine sacred Messenger from Above.”',
+        plain: 'The property came not from Rome but from a distorted teaching of a genuine sacred Messenger. The chapter blames the distortion, not the Messenger.',
+      },
+      {
+        theme: 38,
+        idea: 'The manifestation is then described in full, and it is deliberately clinical: “when they destroy the existence of the quadruped beings called ’sheep’ and ’goats,’ whose planetary bodies they use for their first food, they do not do so all at once, but in order to give them this ’pleasure’ they do it ’slowly’ and ’gently’ over a period of many days, that is, one day they take off one leg, then a few days later, a second leg, then the third, and so on, for as long as the ’sheep’ or ’goat’ still breathes.”',
+        plain: 'One leg, then a few days later a second, then a third, for as long as the animal breathes.',
+      },
+      {
+        theme: 38,
+        idea: 'And the reason it is possible is anatomical, which is the detail that makes the passage land: “although these parts do not participate in the main functions of the taking in of cosmic substances required for existence, they do participate in those functions that engender in all beings the impulses giving self-sensations.”',
+        plain: 'The removed parts do not keep the animal alive. They do carry the impulses that give self-sensation. So removing them slowly produces sensation without producing death.',
+      },
+      {
+        theme: 38,
+        idea: 'Beelzebub then closes the account of Rome with a sentence that refuses to conclude: “after what I have just said, there seems to be no need to say more about the descendants of those Romans, who were once so great and so menacing for the other communities there.”',
+        plain: 'The great and the menacing, and no more need be said.',
+      },
+      {
+        theme: 39,
+        idea: 'The chapter returns to sport and names the cause of the misconception, which is the same cause named earlier: “the cause of this serious misconception was the disappearance from the common presence of your favorites of the possibility of the crystallization in them of those factors which actualize ’logical mentation’ in three-brained beings.”',
+        plain: 'The loss of logical mentation is what makes the belief possible.',
+      },
+      {
+        theme: 39,
+        idea: 'And the belief is described as total: “since they lack this ’logical mentation,’ all of them, almost without exception, accept the statements of certain candidate hasnamusses affirming that they can obtain ’something’ very beneficial for themselves through ’sport,’ and now believing these assertions with all their presence, and in the hope of obtaining this benefit, they give themselves up entirely to this sport.”',
+        plain: 'Candidate hasnamusses promise a benefit; beings believe them with all their presence and give themselves up entirely.',
+      },
+      {
+        theme: 39,
+        idea: 'The assessment of the promise: “none of these unfortunates know, or probably will ever realize, not only that this maleficent ’sport’ of theirs brings them nothing beneficial but that, as I have just told you, owing to this sport alone, they shorten still further the duration of their existence, already sufficiently trifling without this.”',
+        plain: 'Nothing beneficial, and a further shortening of an existence already trifling.',
+      },
+      {
+        theme: 40,
+        idea: 'The chapter then announces the mechanism: “it is now opportune to explain to you, as I have promised, the difference between the duration of being-existence according to the ’fulasnitamnian’ principle and according to the principle of ’itoklanotz.’”',
+        plain: 'Two principles, and the difference between them determines how long a being lives.',
+      },
+      {
+        theme: 40,
+        idea: 'The original principle is recalled: when the organ kundabuffer was removed, “in conformity with the ’fulasmtamnian’ principle—they began to have the same duration of existence as all normal three-brained beings arising everywhere in our Universe, they also should without fail have existed until their second being-body, the ’kesdjan body,’ had been completely coated in them and perfected in Reason up to the sacred ’Ishmetch.’”',
+        plain: 'Under the original principle, existence ran until the kesdjan body was coated and perfected in Reason up to Ishmetch.',
+      },
+      {
+        theme: 40,
+        idea: 'What changed is stated as a chain of three failures: “later, when they began existing in a manner more and more unbecoming to three-brained beings and entirely ceased to actualize in their presence the being-partkdolgduty foreseen by Great Nature, which alone enables three-brained beings to acquire the data for coating their higher parts, and when because of this the quality of their radiations failed to respond to the demands of the most great common-cosmic trogoautoegocratic process.”',
+        plain: 'Three failures in sequence: unbecoming existence, abandoned partkdolgduty, and radiations that no longer answer the trogoautoegocratic process.',
+      },
+      {
+        theme: 40,
+        idea: 'And the consequence, which is presented as Nature compensating rather than as punishment: “then Great Nature, in order to restore the ’equilibrium of vibrations,’ was compelled gradually to adapt the duration of their existence to the principle called ’itoklanotz,’ which in general determines the duration of existence of one-brained and two-brained beings that have not the same possibilities as three-brained beings.”',
+        plain: 'Nature was compelled, and the purpose was restoring the equilibrium of vibrations. Beings that failed a three-brained duty were given the duration of lower forms.',
+      },
+      {
+        theme: 41,
+        idea: 'The seven factors are then enumerated, and the enumeration is the substance of the theme: “according to this principle, the duration of their being-existence and also the entire content of their common presence generally depend upon the results arising from the following seven factors in their surroundings.”',
+        plain: 'Not seven possibilities. The entire content of the common presence.',
+      },
+      {
+        theme: 41,
+        idea: 'The first four: “1 Heredity in general, 2 Conditions and environment at the moment of conception, 3 The combined radiations of all the planets of their solar system during their formation in the womb of their productress, 4 The level of being-manifestation of their producers during the period in which they themselves are preparing for responsible age.”',
+        plain: 'Heredity, conditions at conception, the combined radiations of all the planets during formation, and the level of being-manifestation of the producers.',
+      },
+      {
+        theme: 41,
+        idea: 'The last three: “5 The quality of being-existence of the beings in the immediate surroundings, 6 The quality of what are called ’teleokrimalnichnian thought waves’ formed in the atmosphere around them—also during the period of their preparation for responsible age—that is, the sincerely manifested good wishes and actions of ’beings of the same blood’, and finally, 7 The quality of their own ’being-egoplastikoori,’ that is, their being-efforts for the transubstantiation in themselves of all the data for obtaining Objective Reason.”',
+        plain: 'The immediate surroundings, the thought waves of sincerely manifested good wishes from beings of the same blood, and one’s own being-efforts. Only the seventh is within a person’s control, and it is the one that concerns Objective Reason.',
+      },
+      {
+        theme: 42,
+        idea: 'What crystallizes from those factors is given a name and a definition: “depending on the enumerated seven exterior factors, there are crystallized in their ’being-localizations’ or, as your favorites say, in their ’brains’—which are the central locations of the sources of manifestation of all the separate independent parts of their common presence—what are called ’bobbinkandelnosts,’ that is to say, a certain ’something’ that gives to these ’localizations’ or ’brains’ a definite quantity of possible ’associations’ or ’experiencings.’”',
+        plain: 'A definite quantity of possible experiencings, fixed in the brains from the outside.',
+      },
+      {
+        theme: 42,
+        idea: 'And the timing is specified: “because these contemporary favorites of yours, the three-brained beings of the planet Earth, now arise only according to the principle of itoklanotz, there are crystallized in their brains, from the moment of conception up to the age of responsible beings, these ’bobbinkandelnosts,’ with very definite possibilities for actualizing the processes of association.”',
+        plain: 'From conception to responsible age. The quantity is set before the being can do anything about it.',
+      },
+      {
+        theme: 42,
+        idea: 'Beelzebub then declines to explain the essence of bobbinkandelnosts, and says why: “not to waste time on explanations concerning the very essence and the forms of functioning of these cosmic actualizations called ’bobbinkandelnosts.’” He then says he will take as an example “those ’artificial djamtesternokhi,’ which your favorites also have and which they call ’mechanical watches.’”',
+        plain: 'He chooses an analogy from an object everyone present already owns, rather than an abstraction.',
+      },
+      {
+        theme: 43,
+        idea: 'The analogy is set up precisely: “although these ’artificial djamtesternokhi,’ or ’mechanical watches,’ are of different systems, they are nevertheless all constructed on the same principle of the tension or pressure of an unwinding ’spring.’”',
+        plain: 'Different systems, one principle.',
+      },
+      {
+        theme: 43,
+        idea: 'And the calibration is given concretely: “one system of djamtesternokhi contains a spring exactly calculated and set so that its tension while unwinding will last twenty-four hours, another system has a spring set for a week, a third for a month, and so on.”',
+        plain: 'Twenty-four hours, a week, a month. The spring is exactly calculated and set.',
+      },
+      {
+        theme: 43,
+        idea: 'The correspondence is then stated, and it is exact: “the ’bobbinkandelnosts’ in the brains of beings who exist only according to the principle of itoklanotz correspond to the springs in mechanical watches of different systems. Just as the duration of the movement of mechanical watches depends upon the springs they contain, so the duration of the existence of beings depends exclusively on the bobbinkandelnosts formed in their brains at the time of their arising and during the process of their further formation.”',
+        plain: 'The spring determines the watch. The bobbinkandelnost determines the being.',
+      },
+      {
+        theme: 43,
+        idea: 'And the phrase that carries the whole doctrine: “just as the spring of a watch is ’wound up’ for a definite length of time, so these beings can ’associate’ and ’experience’ only to the extent of the possibilities for experiencing put into them by Nature while these bobbinkandelnosts are being crystallized in their brains. They can associate and consequently exist just so long—no more, no less.”',
+        plain: 'No more, no less. The existence is a fixed quantity of experience, spent.',
+      },
+      {
+        theme: 44,
+        idea: 'The variable range is then given, and it is wide: “when the results of partkdolgduty were no longer obtained in the presence of your favorites, and the duration of their existence began to depend exclusively on the results of the mentioned seven accidental exterior factors, then thanks to all this the length of their existence, especially among contemporary beings, became extremely variable. At the present time, it may range from one of their minutes up to seventy or ninety of their years.”',
+        plain: 'From one minute to ninety years. The range is the point.',
+      },
+      {
+        theme: 44,
+        idea: 'And no protection helps: “no matter how your favorites exist, and no matter what measures they adopt, and even if they were to put themselves, as they say, ’in a glass case,’ as soon as the contents of the bobbinkandelnost crystallized in one or another of their brains is used up, that brain immediately ceases to function.”',
+        plain: 'A glass case changes nothing. The quantity is spent, and the brain stops.',
+      },
+      {
+        theme: 44,
+        idea: 'Which leads to the distinction Beelzebub uses to close the analogy: “the difference between mechanical watches and your contemporary favorites is that in watches there is only one spring, whereas your favorites have three of these independent bobbinkandelnosts.”',
+        plain: 'Three springs instead of one. This is the sentence the rest of the theme depends on.',
+      },
+      {
+        theme: 45,
+        idea: 'The three are then named: “these bobbinkandelnosts in all three independent ’localizations’ of three-brained beings in general have the following names: the first the bobbinkandelnost of the thinking center, the second the bobbinkandelnost of the feeling center, and the third the bobbinkandelnost of the moving center.”',
+        plain: 'Thinking, feeling, moving. Three independent centers, three independent quantities.',
+      },
+      {
+        theme: 45,
+        idea: 'And the consequence of independent quantities: “nowadays it frequently happens that the process of the sacred ’rascooarno’ in your favorites takes place ’by thirds’—that is to say, they ’die in parts.’”',
+        plain: 'Dying in parts, and Beelzebub calls rascooarno sacred even here.',
+      },
+      {
+        theme: 45,
+        idea: 'The cause is given: “this also proceeds from the fact that, arising and being formed only according to the principle of itoklanotz and existing inharmoniously, they use up the contents of the bobbinkandelnosts of their three separate, independent brains disproportionately, and hence they frequently undergo such a horrible ’dying’ as is not proper to three-brained beings.”',
+        plain: 'Inharmoniously, and therefore disproportionately. The disproportion is what produces a death that is not proper to a three-brained being.',
+      },
+      {
+        theme: 46,
+        idea: 'The persistence of the rest of the being is then explained: “this can take place because even though the bobbinkandelnost of one of their brains may be entirely used up, the beings themselves, especially the contemporary ones, sometimes continue to exist for quite a long time.”',
+        plain: 'One center spent, the being still there.',
+      },
+      {
+        theme: 46,
+        idea: 'And the example is the moving center, described in the being’s own terms: “if it is the case of the moving center or, as they themselves call it, the ’spinal cord,’ then although this three-brained being continues to ’think’ and to ’feel,’ he has already lost the possibility of intentionally directing the parts of his planetary body.”',
+        plain: 'Still thinking, still feeling, and no longer able to direct the body intentionally.',
+      },
+      {
+        theme: 46,
+        idea: 'The chapter then describes how this is received by the profession that studies it: “when in one of your contemporary favorites a part finally dies in this way, their ’zirlikners’ or, as they are called, ’physicians,’ look upon such a death as unquestionably a disease, and begin to treat it with every kind of wiseacring already proper to them.”',
+        plain: 'A spent center is classified as a disease, and treated with wiseacring.',
+      },
+      {
+        theme: 47,
+        idea: 'And the naming is the punchline: “they give these supposed diseases all sorts of names sounding like an ancient language utterly unknown to them called ’Latin.’”',
+        plain: 'An ancient language utterly unknown to them. The physicians use a dead tongue to name a condition the chapter has just explained.',
+      },
+      {
+        theme: 47,
+        idea: 'The names are listed as they appear: “these widespread diseases there have such names as the following ’hemiplegia,’ ’paraplegia,’ ’paralysis progressiva,’ ’paralysis essentialis,’ ’tabes dorsalis,’ ’paralysis agitans,’ ’sclerosis disseminata,’ and so on and so forth.”',
+        plain: 'Seven names, and the chapter does not translate a single one, because the point is the naming rather than the diagnosis.',
+      },
+      {
+        theme: 47,
+        idea: 'The frequency is given, and it is recent: “such a death by thirds has become particularly frequent during the last two centuries on the planet Earth which has taken your fancy.”',
+        plain: 'Particularly frequent during the last two centuries — the same two centuries the chapter used to measure the accumulation of new means.',
+      },
+      {
+        theme: 47,
+        idea: 'And the selection is not random: it occurs to those “who—either because of their ’professions’ or because of one of the ’passions’ that arise in beings on account of the same abnormally established conditions of their ordinary being-existence—have more or less used up the contents of the bobbinkandelnosts of one or another of their being-brains.”',
+        plain: 'Professions and passions, both arising from the same conditions. Which center is spent depends on what a person does.',
+      },
+      {
+        theme: 48,
+        idea: 'The moving center is then matched to a practice, and the match is made through sport: “a ’one-third death’ through exhaustion of the bobbinkandelnost of the moving center or spinal cord often occurs among those terrestrial beings who give themselves up to that occupation practiced by the beings belonging to the community of England, thanks to the maleficent invention of the ancient Greeks now called ’sport.’”',
+        plain: 'The center of moving is used up by a practice of moving.',
+      },
+      {
+        theme: 48,
+        idea: 'And the evidence is statistical, which is why it is worth quoting exactly: “during my stay among those favorites of yours, I once devoted a special section of my statistics to clarifying for myself how long those three-brained beings can exist who take up the profession of ’wrestling,’ and never once did I find a single one who had existed longer than forty-nine of their years.”',
+        plain: 'A special section of his statistics, and not one wrestler past forty-nine years.',
+      },
+      {
+        theme: 48,
+        idea: 'The feeling center is matched to another profession: “a ’one-third death’ through the premature using up of the bobbinkandelnost of the feeling center occurs there for the most part among those beings who become by profession what are called ’representatives of art.’”',
+        plain: 'Representatives of art, and the center of feeling.',
+      },
+      {
+        theme: 48,
+        idea: 'And the mechanism by which it happens, which is the most precise sentence in the theme: “most of these terrestrial professionals, especially the contemporary ones, at first fall ill with one or another form of what is called ’psychopathy,’ and later, because of their psychopathy, they so to say intentionally ’learn to feel’.”',
+        plain: 'They fall ill first, and then, because of the illness, they learn to feel on purpose.',
+      },
+      {
+        theme: 48,
+        idea: 'The outcome: “thereafter, repeatedly experiencing this abnormal being-impulse, they gradually use up the contents of the bobbinkandelnost of their feeling center and, by thus disharmonizing the tempo of their own common presence, bring themselves to that peculiar end which is not often met with even among them.”',
+        plain: 'Disharmonizing the tempo of one’s own common presence. The end is peculiar and not often met with even among them.',
+      },
+      {
+        theme: 48,
+        idea: 'And then the chapter adds a form that has nothing to do with profession: “it is worth mentioning here, by the way, that the ’one-third death’ through the feeling center also occurs among your favorites thanks to a very original form of ’psychopathy’ called ’altruism.’”',
+        plain: 'Altruism, described as a very original form of psychopathy, produces the same spending of the feeling center.',
+      },
+      {
+        theme: 49,
+        idea: 'The thinking center is matched last, and the match is the one most readers will recognize: “as regards the premature partial death through the bobbinkandelnost of the thinking center—this kind of death has been occurring more and more frequently in recent times among your favorites.”',
+        plain: 'Getting more frequent in recent times.',
+      },
+      {
+        theme: 49,
+        idea: 'And the two groups named: “this partial death through the thinking center chiefly befalls those favorites of yours who try to become, or have already become, ’scientists of new formation,’ and also those who are addicted to reading what are called ’books’ and ’newspapers.’”',
+        plain: 'Scientists of new formation, and people addicted to books and newspapers, in the same sentence.',
+      },
+      {
+        theme: 49,
+        idea: 'The cause is stated as a ratio rather than a habit: “as a result of reading superfluously and associating only by thoughts, the contents of the bobbinkandelnost of the thinking center of those three-brained beings are exhausted before the contents of the bobbinkandelnosts of their other being-centers.”',
+        plain: 'Reading superfluously and associating only by thoughts. One center used before the others.',
+      },
+      {
+        theme: 49,
+        idea: 'The chapter then names the law that would prevent all of this, and it is a single sentence: “all these misfortunes, such as the shortening of the duration of their existence and many other maleficent consequences, occur to your favorites only because they have not yet learned about the cosmic law called the ’equilibration of differently sourced vibrations.’”',
+        plain: 'Not because of the inventions, the sport, or the profession. Because a law has not been learned.',
+      },
+      {
+        theme: 49,
+        idea: 'And Beelzebub then suggests the secret is not hidden, which is the gentlest line in the chapter: “if only such an idea would occur to them and they were to carry on their usual wiseacrings with it, they would then perhaps discover one very simple ’secret.’”',
+        plain: 'Carry on their usual wiseacrings with it. He is not asking for a new method; he is suggesting they apply the one they already have.',
+      },
+      {
+        theme: 50,
+        idea: 'The secret is first demonstrated on an object: “they even apply this simple secret to those mechanical watches we took as an example in connection with the duration of their existence. In all the mechanical watches of various systems, they use this simple secret in a corresponding part of the general mechanism of the watch for regulating the ’tension of the spring,’ and it is called, it seems, the ’regulator.’”',
+        plain: 'The same beings who spend their centers have already solved the identical problem in a watch.',
+      },
+      {
+        theme: 50,
+        idea: 'And the power of the device is stated concretely: “by means of this ’regulator’ it is possible, for instance, to make the mechanism of a watch that is wound up for twenty-four hours go for a whole month or, on the contrary, run down in five minutes.”',
+        plain: 'A twenty-four-hour winding made to run for a month, or to run down in five minutes.',
+      },
+      {
+        theme: 50,
+        idea: 'The correspondence is then made: “in the common presence of every being existing merely on the basis of itoklanotz, there is ’something’ similar to the regulator in a mechanical watch, and this ’something’ is called ’iransamkeep,’ which means ’not to give oneself up to the associations resulting from the functioning of one brain alone.’”',
+        plain: 'Iransamkeep means not giving oneself up to the associations resulting from one brain alone. It is the definition of the thing, given as a translation.',
+      },
+      {
+        theme: 51,
+        idea: 'And the chapter immediately removes any comfort the analogy might give: “but even if your favorites should hit upon this simple secret, it would change nothing.”',
+        plain: 'To hit upon the secret would change nothing.',
+      },
+      {
+        theme: 51,
+        idea: 'The reason is given as an absence of effort rather than an absence of knowledge: “they still would not make the necessary being-efforts, accessible even to contemporary beings, whereby they can, through the foresight of Nature, acquire the capacity for what is called ’harmonious association,’ which alone creates the energy for active being-existence in the presence of every three-brained being and consequently in them also.”',
+        plain: 'The effort is accessible even to contemporary beings. What is missing is the making of it.',
+      },
+      {
+        theme: 51,
+        idea: 'And where that energy currently comes from: “but at the present time, this energy is elaborated in the presence of your favorites only during their quite unconscious state, that is, during what they call ’sleep.’”',
+        plain: 'The energy for active being-existence is elaborated only while a person is unconscious.',
+      },
+      {
+        theme: 51,
+        idea: 'The mechanism of the disproportionate spending is then restated in the same terms: “since your favorites, especially the contemporary ones, constantly exist passively under the direction of only one of the separate spiritualized parts of their common presence, and constantly manifest themselves exclusively in accordance with the factors for negative properties also lawfully arising in their common presence, there proceeds in them that same disproportionate expenditure.”',
+        plain: 'Passively, under the direction of one part only, in accordance with the factors for negative properties.',
+      },
+      {
+        theme: 51,
+        idea: 'And the closing image completes the analogy: “they always experience the possibilities of action, placed in them by Nature according to law, though only in one or two of their brains, and in consequence of this, the contents of one or two of their bobbinkandelnosts are prematurely exhausted, whereupon, just like mechanical watches in which the ’spring’ has run down or the force of the ’regulator’ has weakened, they cease to act.”',
+        plain: 'A spring run down, or a regulator weakened. The being ceases to act in exactly the way a watch does.',
+      },
+      {
+        theme: 52,
+        idea: 'Beelzebub then defers part of the explanation, and the deferral is precise: “sometime later, I shall explain to you why it is that when beings who exist according to the principle of itoklanotz manifest under the direction of only one or two of their spiritualized sources, and not harmoniously with all three combined and in agreement, the particular brain in which there has been an excess of associations is prematurely used up and consequently dies, and I shall also explain why, owing to this, the other bobbinkandelnosts are likewise used up, even though they had no part in it.”',
+        plain: 'Including the question the reader will ask: why do the other two centers run down even when they had no part in it? He promises to answer later.',
+      },
+      {
+        theme: 52,
+        idea: 'And then the exception, which shows the law is not destiny: “but you should also know that one can still occasionally find certain of your favorites whose planetary existence lasts up to five of their centuries.”',
+        plain: 'Up to five centuries, occasionally.',
+      },
+      {
+        theme: 52,
+        idea: 'The condition for it is stated exactly: “in the case of certain of your favorites, even of recent times, who somehow find out and correctly assimilate in their Reason certain details concerning the ’law of associations’ proceeding in the separate brains of beings, as well as the reciprocal action of these independent associations, and who exist more or less in conformity with this law, the bobbinkandelnosts formed in their separate being-brains are not used up.”',
+        plain: 'Find out, assimilate correctly, and exist more or less in conformity. The centers are then not used up.',
+      },
+      {
+        theme: 52,
+        idea: 'And the beings who satisfy the condition are located, not described: “during my last stay there, I personally met several of these terrestrial contemporary three-brained beings who were already two or three, or even four of their centuries old. I met them chiefly in a small ’brotherhood’ composed of beings from almost all of their ’religions,’ whose permanent place of existence was in the middle of the continent of Asia.”',
+        plain: 'A small brotherhood from almost all the religions, in the middle of Asia. Beelzebub names neither the religion nor the place.',
+      },
+      {
+        theme: 52,
+        idea: 'And the origin of their knowledge is given without claiming revelation: “the members of that brotherhood, so it seems, discovered the mentioned ’law of associations’ in being-brains partly by themselves and partly thanks to information that reached them from ancient times through genuine initiates.”',
+        plain: 'Partly by themselves, partly through genuine initiates. The chapter distinguishes genuine initiation from the pseudo-initiation of the candidate hasnamusses.',
+      },
+      {
+        theme: 53,
+        idea: 'The chapter returns to England and names the prediction: “as for the beings of the contemporary community of England, who have become the chief victims of that particularly maleficent invention of the beings of the ancient Greek civilization, they not only practice it in the process of their own existence but they try as hard as they can to infect the beings of all the other communities with this same evil.”',
+        plain: 'The chief victims are also the most energetic propagators.',
+      },
+      {
+        theme: 53,
+        idea: 'And the prediction follows from that: “moreover, by this maleficent sport of theirs, these unfortunates not only diminish still further the already trifling duration of their own existence but, in my opinion, they will eventually bring about the same fate for their community as quite recently befell a large community there named ’Russia.’”',
+        plain: 'The same fate as Russia, and Beelzebub says in my opinion — the only hedged claim in the chapter.',
+      },
+      {
+        theme: 53,
+        idea: 'The moment of the prediction is dated: “I thought about this just before my final departure from that planet, when I learned that the ’power-possessing beings’ of this no less great contemporary community of England were beginning to utilize that maleficent sport for their own hasnamussian aims.”',
+        plain: 'Just before his final departure, and the aim is named as hasnamussian.',
+      },
+      {
+        theme: 53,
+        idea: 'The parallel with Russia is then drawn in detail: “just as the ’power-possessing beings’ of Russia then tried, by every kind of artifice, to instill into the weak wills of the ordinary beings the necessity for the intensive use of this ’vodka,’ so the ’power-possessing beings’ of England are now maneuvering in every way to infatuate the ordinary beings of their community with this sport of theirs.”',
+        plain: 'Vodka in one case, sport in the other. The maneuver is identical, and the word used is infatuate.',
+      },
+      {
+        theme: 53,
+        idea: 'The media parallel is stated as an observation rather than an accusation: “just as in the large community of Russia all the newspapers and magazines used to publish countless articles on the question of ’vodka,’ so now in the community of England more than half the contents of all these ’sowers of evil’ are devoted to that famous ’sport.’”',
+        plain: 'More than half the contents of every publication, devoted to one subject.',
+      },
+      {
+        theme: 53,
+        idea: 'And the chapter ends on a figure from a source outside the planet, which is how it signals that the prediction is not rhetorical: “I draw this conclusion from the etherogram I recently received from the planet Mars informing me, among other things, that although there are more than two and a half million of what are called ’unemployed’ beings in that community of England, the ’power-possessing beings’ there take no measures concerning this, but only endeavor to spread still more widely among them that famous ’sport’ of theirs.”',
+        plain: 'Two and a half million unemployed, no measures taken, and an effort to spread the sport instead. The information arrives from Mars.',
+      },
+      {
+        theme: 53,
+        idea: 'And the chapter closes with the shortest possible verdict: “the forebodings that then arose in me are, it seems, already being justified.”',
+        plain: 'Already being justified, and the qualifier it seems is the only uncertainty left in five hundred cards.',
       },
     ],
   },

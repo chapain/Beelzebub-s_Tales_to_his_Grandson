@@ -428,6 +428,55 @@ check(
 for (let i = 0; i < ch39slides + 2; i++) await key('ArrowRight');
 check('chapter 39 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 29: rebuilt from the fruits-and-blossoms material ---
+const { tales4: t4b } = await server.ssrLoadModule('/src/data/tales4.ts');
+const ch29 = t4b.find((c) => c.id === 'tales-29');
+check('chapter 29 exists', !!ch29);
+const ch29slides = ch29.themes.length + ch29.cards.length;
+check('chapter 29 has 54 themes', ch29.themes.length === 54, ch29.themes.length + ' themes');
+check('chapter 29 has 182 cards', ch29.cards.length === 182, ch29.cards.length + ' cards');
+check(
+  'every chapter 29 card points at a real theme',
+  ch29.cards.every((c) => c.theme >= 0 && c.theme < ch29.themes.length),
+);
+check(
+  'every chapter 29 theme has at least one card',
+  ch29.themes.every((_, ti) => ch29.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 29 themes are balanced',
+  Math.max(...ch29.themes.map((_, ti) => ch29.cards.filter((c) => c.theme === ti).length)) <= 8,
+);
+check(
+  'chapter 29 titles are unique',
+  new Set(ch29.themes.map((t) => t.title)).size === ch29.themes.length,
+);
+check(
+  'chapter 29 carries the two-inheritance through-line',
+  ch29.cards.some((c) => c.idea.includes('cinque contra uno')) &&
+    ch29.cards.some((c) => c.idea.includes('pouring from the empty into the void')) &&
+    ch29.cards.some((c) => c.idea.includes('Latinaki')) &&
+    ch29.cards.some((c) => c.idea.includes('Hellenaki')),
+);
+check(
+  'chapter 29 keeps the itoklanotz explanation',
+  ch29.cards.some((c) => c.idea.includes('fulasnitamnian')) &&
+    ch29.cards.some((c) => c.idea.includes('bobbinkandelnosts')) &&
+    ch29.cards.some((c) => c.idea.includes('iransamkeep')) &&
+    ch29.cards.some((c) => c.idea.includes('seven exterior factors')),
+);
+await go('#/read/tales/29');
+check(
+  'chapter 29 view shows its title',
+  text().includes('The Fruits of Former Civilizations and the Blossoms of the Contemporary'),
+);
+check(
+  'chapter 29 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch29.themes.length}`) && text().includes(`1 / ${ch29slides}`),
+);
+for (let i = 0; i < ch29slides + 2; i++) await key('ArrowRight');
+check('chapter 29 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
