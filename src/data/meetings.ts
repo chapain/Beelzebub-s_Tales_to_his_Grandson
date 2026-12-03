@@ -2233,71 +2233,733 @@ export const meetings: Chapter[] = [
     gist: 'A Russian prince lost his wife in childbirth and turned to spiritualism to reach her. He never found a way to speak with the dead, but he found peace in a remote monastery. The chapter also contains the practical teaching of the “stopinder” and the “definite centre”.',
     themes: [
       {
-        title: 'The prince',
-        summary: 'An aristocrat whose life was broken by the death of his wife.',
+        title: 'Remarkable and out of the usual run',
+        summary: 'A Russian prince, forty years the author’s elder comrade, and the tragedy that sent him to the occult sciences.',
       },
       {
-        title: 'The search',
-        summary: 'Spiritualism, occultism and long travels through Africa and Asia.',
+        title: 'The meeting at the pyramids',
+        summary: 'Two men meeting by chance at the Pyramid of Cheops, one a professional guide, the other a professor of archaeology.',
       },
       {
-        title: 'The meeting',
-        summary: 'The author and the prince met in Egypt and became close friends.',
+        title: 'The map of pre-sand Egypt',
+        summary: 'A map made secretly at an Armenian priest’s house, and the prince who had once tried to buy it.',
       },
       {
-        title: 'The technique',
-        summary: 'The stopinder, and finding the definite centre.',
+        title: 'Constantinople',
+        summary: 'An unexpected meeting that changed all his plans, and a young woman whose trip to Ceylon had also been abandoned.',
       },
       {
-        title: 'The end',
-        summary: 'Peace in a monastery, and the lesson that the journey matters more than the destination.',
+        title: 'Vitvitskaia, the story',
+        summary: 'The prince’s account of a young woman he met on the ship bound for Ceylon.',
+      },
+      {
+        title: 'The family',
+        summary: 'Polish gentry, an estate, a superintendent father, and four children brought up by an old aunt.',
+      },
+      {
+        title: 'The fall',
+        summary: 'A commercial traveller, an old senator, and then a doctor’s wife who taught her a manoeuvre on the Nevski.',
+      },
+      {
+        title: 'The brother again',
+        summary: 'A ray of light in a cheerless life: an apparently rich brother, and a situation as governess.',
+      },
+      {
+        title: 'The rescue',
+        summary: 'The prince resolves to rescue her, and the author takes a very sceptical attitude to the project.',
+      },
+      {
+        title: 'Rome, the shoe-shine armchair',
+        summary: 'Meeting again in Rome while shining shoes for money, with a hidden phonograph in an armchair.',
+      },
+      {
+        title: 'The music',
+        summary: 'A year studying the theory of music, and the conviction that nothing in the books says what music is.',
+      },
+      {
+        title: 'The World of Vibrations',
+        summary: 'A book by an engineer that gave her thoughts a definite direction, and the experiments that followed.',
+      },
+      {
+        title: 'The Essenes',
+        summary: 'The author’s reply to her story, and the last days of her life.',
+      },
+      {
+        title: 'New Bukhara, and Philos',
+        summary: 'A room rented from a fat Jewess who sold kvass, and a large Kurd sheep-dog who became famous among small boys.',
+      },
+      {
+        title: 'The artichokes',
+        summary: 'Sixty kopeks, a seventy-mile walk on foot, and a dog who kept bringing Jerusalem artichokes to the room.',
+      },
+      {
+        title: 'The American canary',
+        summary: 'Clipped sparrows sold to the Sarts as American canaries, at two roubles each.',
+      },
+      {
+        title: 'The dead sparrows',
+        summary: 'The day he stopped taking the dog to catch sparrows, the dog began bringing him dead ones every morning.',
+      },
+      {
+        title: 'The cinematographer',
+        summary: 'A Pole with an acetylene container who was allowed to enter the room but not to leave it.',
+      },
+      {
+        title: 'The Easter table',
+        summary: 'An improvised feast on an empty case covered with a sheet, and a promise never to drink again.',
+      },
+      {
+        title: 'The family in Samara',
+        summary: 'A merchant father with big flour mills, an impoverished noble mother, and two sons divided between them.',
+      },
+      {
+        title: 'The outcast',
+        summary: 'A bare-back rider, a captain of the mounted police, and everything stolen from him while drunk.',
+      },
+      {
+        title: 'The counterfeiting',
+        summary: 'A Pole in the Samarkand hospital prison, a phial of blue liquid, and the green three-rouble notes.',
+      },
+      {
+        title: 'The cure',
+        summary: 'Daily hypnotic sessions, until the aversion to vodka made him unable even to look at it.',
+      },
+      {
+        title: 'The Old Man, and Sarmoung',
+        summary: 'Bogga-Eddin returns with news of a member of a brotherhood whose chief monastery is in the heart of Asia.',
+      },
+      {
+        title: 'The oath',
+        summary: 'A solemn oath never to tell where the monastery was, and a friend vouched for on the strength of his honour.',
+      },
+      {
+        title: 'The blindfold journey',
+        summary: 'Twelve days with bashliks over their eyes, and only two permitted glimpses of the way.',
+      },
+      {
+        title: 'The swinging bridge',
+        summary: 'The first glimpse: a bridge over a gorge, crossed in single file, rocking like a spring mattress.',
+      },
+      {
+        title: 'The monuments',
+        summary: 'The second glimpse: stone blocks and poles on mountain passes, marking a roadless region.',
+      },
+      {
+        title: 'The monastery',
+        summary: 'A fortress with a high unbroken wall, cells around a court, and an old woman who simply wanted to give milk.',
+      },
+      {
+        title: 'The note',
+        summary: 'A folded sheet without an envelope, and handwriting known so well that everything went black before his eyes.',
+      },
+      {
+        title: 'The prince’s illness',
+        summary: 'A toe-nail cut too short, a splinter, blood-poisoning, and a week of fever.',
+      },
+      {
+        title: 'The apathy',
+        summary: 'A year and a half of disillusionment after Ceylon, and oriental idleness in Kabul.',
+      },
+      {
+        title: 'Gogo',
+        summary: 'An old Tamil who used a nickname from sixty years before, and asked whether forty-five years of labour had ever made the desire of his mind the desire of his heart.',
+      },
+      {
+        title: 'The condition',
+        summary: 'To die consciously to the life led until now: break away at once from all automatically established practices.',
+      },
+      {
+        title: 'The three years',
+        summary: 'A summons from the sheikh: three years to live, to be spent in the Olman monastery.',
+      },
+      {
+        title: 'The apparatus',
+        summary: 'Ebony columns inlaid with ivory and mother-of-pearl, used to teach the postures of the sacred dances.',
+      },
+      {
+        title: 'The Gobi',
+        summary: 'Buried cities under the sands, and a route planned to pass through the region where a great city lay.',
+      },
+      {
+        title: 'The difficulty',
+        summary: 'Water and provisions in quantities no man could carry, and pack-animals out of the question.',
+      },
+      {
+        title: 'The month',
+        summary: 'One month to concentrate all thought on finding a way out, each free to go wherever he wished.',
+      },
+      {
+        title: 'Karpenko’s report',
+        summary: 'The mining engineer’s reasoning from the two suppositions about the origin of the sands.',
+      },
+      {
+        title: 'The animals',
+        summary: 'Seven camels of peculiar sand, and a mixture of sand, ground mutton and salt that sheep and goats began to eat.',
+      },
+      {
+        title: 'The bladders',
+        summary: 'Two khourdjeens to each animal, and the proposal to buy several hundred sheep and goats.',
+      },
+      {
+        title: 'Sari-Ogli’s ladder',
+        summary: 'A sixty-foot folding step-ladder, and the discovery that sand stops at twenty-five feet.',
+      },
+      {
+        title: 'The stilts',
+        summary: 'Iron soles devised for walking on the sands, and two more storms survived in any desired direction.',
+      },
+      {
+        title: 'Yelov’s twenty-one sheep',
+        summary: 'Twenty-foot stilts carried by sheep, and a couch left empty in the centre of the harness.',
+      },
+      {
+        title: 'The cortege',
+        summary: 'Passing Professor Skridlov off as a daring Russian merchant, and moving off amid the bleating of sheep.',
+      },
+      {
+        title: 'The camels',
+        summary: 'A herd of camels on the horizon at dawn, and a dead shot who ran after them alone.',
+      },
+      {
+        title: 'The death',
+        summary: 'Four hours, a search with guns, and a man lying several hundred paces away with his neck bitten half through.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Prince Yuri Lubovedsky lost his young wife in childbirth and was shattered by it.',
-        plain: 'He had everything a man could want, and none of it helped. The grief became the central fact of his life.',
+        idea: 'The prince: “REMARKABLE AND OUT OF THE USUAL RUN of men was the Russian Prince Yuri Lubovedsky. He was much older than I and for almost forty years was my elder comrade and closest friend”',
+        plain: 'Remarkable and out of the usual run of men was the Russian Prince Yuri Lubovedsky, much older than the author and for almost forty years his elder comrade and closest friend.',
+      },
+      {
+        theme: 0,
+        idea: 'The cause: “The remote, indirect cause which led to our meeting on life’s path, and to the close bonds of many years’ friendship, was the event by which his family life had been suddenly and tragically cut short. In his youth, when the prince was an officer of the guards, he had fallen violently in love with a beautiful young girl similar in character to himself, and had married her. They lived in Moscow, in the prince’s house on the Sadovaia Boulevard. The princess died in giving birth to her first child and the prince, seeking an outlet for his grief, first became interested in spiritualism, hoping to enter into communication with the soul of his dead beloved wife; and then, without realizing it himself, he became more and more drawn to the study of occult sciences”',
+        plain: 'The remote, indirect cause of the friendship was the event that suddenly cut short his family life: his wife died in giving birth to their first child.',
+      },
+      {
+        theme: 0,
+        idea: 'The change: “He so buried himself in these studies that he entirely changed his former mode of living. He received no one, went nowhere and, withdrawing to his library, applied himself uninterruptedly to the questions relating to occultism which preoccupied him”',
+        plain: 'So burying himself in the studies that he entirely changed his former mode of living: received no one, went nowhere, and withdrew to his library.',
+      },
+      {
+        theme: 0,
+        idea: 'The old man: “One day when he was particularly absorbed in these studies, his seclusion was broken by the visit of an unknown old man. To the astonishment of all his household, the prince immediately received the old man and, shutting himself up with him in the library, conversed with him a long time. Very soon after this visit the prince left Moscow, and spent almost all the rest of his life in Africa, India, Afghanistan and Persia. He rarely returned to Russia and then only by necessity and for a short time. The prince was a very rich man, but he spent all his wealth on ‘searches’ and on organizing special expeditions to the places where he thought he might find an answer to his questions. He lived for a long time in certain monasteries and met many persons with interests similar to his own”',
+        plain: 'His seclusion broken by the visit of an unknown old man, he left Moscow soon after and spent almost all the rest of his life in Africa, India, Afghanistan and Persia.',
       },
       {
         theme: 1,
-        idea: 'He turned to spiritualism, hoping to communicate with her.',
-        plain: 'He attended séances and studied occult literature. He wanted evidence, not comfort.',
+        idea: 'The first meeting: “Our first meeting took place in Egypt, at the pyramids, not long after my journey with Pogossian. I had just returned from Jerusalem, where I had earned my living by showing tourists, chiefly Russians, the sights of the city and giving them the customary explanations; in a word, I had been a professional guide”',
+        plain: 'The first meeting took place in Egypt at the pyramids, not long after the journey with Pogossian and a return from Jerusalem, where he had earned a living as a professional guide.',
       },
       {
         theme: 1,
-        idea: 'His search took him across Africa and Asia, and eventually to Egypt.',
-        plain: 'He was looking for someone who could tell him the truth about death, and he was willing to go anywhere to find them.',
+        idea: 'Why a guide: “Since I was already well versed in this kind of work, and my pockets were not overflowing at that time either, I became a guide in order to earn the money I needed to carry out what I had planned”',
+        plain: 'Already well versed in this kind of work and with pockets not overflowing, he became a guide in order to earn the money he needed to carry out what he had planned.',
+      },
+      {
+        theme: 1,
+        idea: 'The exchange: “As we were walking from the Sphinx towards the Pyramid of Cheops, my employer was hailed by a gentleman with slightly greying hair, who called him a ‘grave-digger’ and, obviously delighted at the meeting, inquired about his health”',
+        plain: 'Walking from the Sphinx towards the Pyramid of Cheops, the professor was hailed by a gentleman with slightly greying hair who called him a ‘grave-digger’ and inquired about his health.',
+      },
+      {
+        theme: 1,
+        idea: 'The professor: “What would you?’ answered the professor. ‘This is at least something real and tangible, and not as ephemeral as that to which you have devoted your life, a life which you as a man of health and wealth could have used to the full. You are looking for truth invented once upon a time by some crazy idler; but if what I do contributes nothing to the satisfaction of curiosity, at least, if one wishes, it contributes to the pocket”',
+        plain: 'The professor’s reply: this is at least something real and tangible, whereas the prince was looking for truth invented once upon a time by some crazy idler.',
       },
       {
         theme: 2,
-        idea: 'The author met him in Egypt, and they became close friends.',
-        plain: 'They shared the same questions, although the prince approached them through the occult and the author through a more practical search.',
+        idea: 'The map: “Several days after the professor’s meeting with the prince, I was sitting at the foot of one of the pyramids deep in thought, with the open map in my hands”',
+        plain: 'Sitting deep in thought at the foot of a pyramid with the open map in his hands, he was surprised by someone standing over him — the same man who had accosted the professor.',
+      },
+      {
+        theme: 2,
+        idea: 'The guess: “From his appearance and the interest he manifested in the map, I at once guessed that he must be that same prince described by the Armenian priest at whose house I had secretly made a copy of it”',
+        plain: 'From the man’s appearance and interest in the map he guessed at once that he must be the same prince described by the Armenian priest, at whose house he had secretly copied it.',
+      },
+      {
+        theme: 2,
+        idea: 'The bond: “From then on, owing to our common interests, a real bond was established between us; we met often, and our correspondence continued uninterruptedly for almost thirty-five years. During this period we travelled together many times, in India, Tibet and various parts of Central Asia. We met the last time but one in Constantinople”',
+        plain: 'Owing to their common interests a real bond was established; they met often, corresponded for almost thirty-five years, and travelled together in India, Tibet and Central Asia.',
       },
       {
         theme: 3,
-        idea: 'The author taught him the “stopinder”: a way of interrupting an automatic train of thought.',
-        plain: 'A stop is a small shock, given at the right moment, that breaks the chain of association and lets something new begin.',
+        idea: 'The plans: “I was returning from Mecca in the company of some Bukharian dervishes whose acquaintance I had made there, and of several Sart pilgrims who were going home. I wished to go to Tiflis via Constantinople, then to Alexandropol to see my family, and afterwards to go on with the dervishes to Bukhara. But all these plans were changed owing to my unexpected meeting with the prince”',
+        plain: 'Returning from Mecca with Bukharian dervishes and Sart pilgrims, planning Tiflis, Alexandropol and Bukhara, all his plans were changed by the unexpected meeting.',
       },
       {
         theme: 3,
-        idea: 'He also taught him to find his “definite centre”, the place where his attention naturally collects.',
-        plain: 'Everyone has such a place in the body. Finding it gives a person a practical handle for self-observation and for working with attention.',
+        idea: 'The surprise: “According to his last letters, the prince should by then have been in Ceylon, but to my astonishment he turned out to be still in Constantinople and even at home. As I have already said, we frequently wrote, but it was two years since we had seen each other, and this meeting was therefore a happy surprise for both of us”',
+        plain: 'According to his last letters the prince should have been in Ceylon, but turned out to be still at home in Constantinople, which made the meeting a happy surprise for both.',
       },
       {
         theme: 4,
-        idea: 'The prince never found a way to speak with the dead.',
-        plain: 'The search for proof failed. What he found instead was a change in himself.',
+        idea: 'The attache: “A week ago I was leaving for Ceylon on a ship of the Volunteer Fleet. I was already on board. Among those who were seeing me off was an attache of the Russian Embassy, who in the course of conversation drew my attention to a certain passenger, a venerable-looking old man. ‘ “You see that old man,” he said. “Can anyone possibly believe that he is an important agent of the white slave traffic? Nevertheless it is so”',
+        plain: 'A week before, leaving for Ceylon on a ship of the Volunteer Fleet, an attaché of the Russian Embassy drew his attention to a venerable old man and said he was an important agent of the white slave traffic.',
       },
       {
         theme: 4,
-        idea: 'He found peace in a remote monastery, and spent his last years there, with the author beside him.',
-        plain: 'The answer to his grief was not information about the afterlife. It was a different way of living.',
+        idea: 'The sugar: “A pretty girl passed and patted Jack. Then she brought him some sugar, but Jack never takes anything from anyone without my permission, so he cocked his head at me as if to ask “May I?” I nodded and said in Russian: “Yes, you may”',
+        plain: 'A pretty girl patted the fox-terrier and brought him sugar, but Jack never takes anything from anyone without permission, so he cocked his head at his master as if to ask may I.',
       },
       {
         theme: 4,
-        idea: 'The lesson is that the journey is more important than the destination.',
-        plain: 'What the prince was really looking for was not his wife, but himself. The search was the work.',
+        idea: 'The suspicion: “During our conversation the old man whom the attache had pointed out to me came on deck and called the young woman. When they had gone off together, I suddenly recalled what had been said about this old man, and his acquaintance with this girl seemed to me suspicious”',
+        plain: 'When the old man came on deck and called the young woman away, he suddenly recalled what had been said, and the acquaintance seemed suspicious.',
+      },
+      {
+        theme: 4,
+        idea: 'The telegrams: “Our boat had to stop at several ports, and at the first stop in the Dardanelles I sent two telegrams, one to the consul at Alexandria, asking whether he needed a governess, and the other to the consul at Salonika, where the boat was to stop next. I also confided my suspicions to the captain. In short, when we arrived at Salonika, what I had suspected was confirmed, and it became clear that this girl was being carried off under false pretences”',
+        plain: 'Telegrams sent to the consuls at Alexandria and Salonika confirmed the suspicion, and it became clear that the girl was being carried off under false pretences.',
+      },
+      {
+        theme: 5,
+        idea: 'The childhood: “Her history is rather unusual. She is Polish, born in the Volyne province, and as a child lived not far from Rovno, on the estate of a certain count for whom her father was superintendent. There were two brothers and two sisters in the family. The mother died when they were all quite young and they were brought up by an old aunt. When this girl, Vitvitskaia, was fourteen and her sister sixteen, their father died”',
+        plain: 'Polish, born in the Volyne province, living as a child near Rovno on the estate of a certain count for whom her father was superintendent, with two brothers and two sisters.',
+      },
+      {
+        theme: 5,
+        idea: 'The brother: “At that time one brother was studying somewhere in Italy, preparing for the Catholic priesthood. The other had turned out to be a great scoundrel. He had run away from college the year before, and was in hiding, so it was rumoured, somewhere in Odessa”',
+        plain: 'One brother studying in Italy for the Catholic priesthood; the other a great scoundrel who had run away from college and was in hiding, so it was rumoured, somewhere in Odessa.',
+      },
+      {
+        theme: 5,
+        idea: 'Odessa: “The situation of the sisters became difficult. On the advice of a distant relative, they sold their belongings and moved to Odessa, where they entered a vocational school to learn to be dressmakers”',
+        plain: 'The situation of the sisters becoming difficult, they sold their belongings and moved to Odessa, where they entered a vocational school to learn to be dressmakers.',
+      },
+      {
+        theme: 6,
+        idea: 'The traveller: “Vitvitskaia was very beautiful and, in contrast to her elder sister, frivolous. She had a great many admirers, among them a commercial traveller who seduced her and took her off to St. Petersburg. As she had quarrelled with her sister, she took with her her share of their heritage. In St. Petersburg the commercial traveller robbed and deserted her, and she found herself penniless in a strange city”',
+        plain: 'Very beautiful and in contrast to her elder sister frivolous, she had a great many admirers, among them a commercial traveller who seduced her and then robbed and deserted her.',
+      },
+      {
+        theme: 6,
+        idea: 'The doctor: “She then got into the “respectable” family of a certain doctor, who trained her to extend his practice by a very original method. ‘The doctor’s wife had met her in the garden in front of the Alexandra theatre, had sat down beside her, and had persuaded her to come and live with them. She then taught her the following manoeuvre: ‘She was to walk along the Nevski and when accosted by a man she was not to put him off, but allow him to accompany her home, give him diplomatic encouragement and leave him at the door. He would of course ask the porter about her and would be told that she was the companion of a certain doctor’s wife. As a result of this procedure the doctor would acquire new patients, who invented some kind of ailment merely to get into his apartment in the hope of a pleasant meeting”',
+        plain: 'She got into the ‘respectable’ family of a certain doctor, who trained her to extend his practice: walk along the Nevski, allow a man home, leave him at the door, and let the porter say she was a companion of the doctor’s wife.',
+      },
+      {
+        theme: 7,
+        idea: 'The meeting: “One day, when she was walking on the Nevski for the purpose of picking up patients, she quite unexpectedly met her younger brother, whom she had not seen for several years. He was very well dressed and gave the impression of being rich. This meeting with her brother brought a ray of light into her cheerless life. It appeared that he had some kind of business in Odessa and abroad. When he learned that she was not particularly well off, he proposed that she should come to Odessa, where he had many connections and could arrange something good for her”',
+        plain: 'Meeting her younger brother quite unexpectedly, whom she had not seen for several years, brought a ray of light into her cheerless life.',
+      },
+      {
+        theme: 8,
+        idea: 'The resolution: “I found the girl appealing, and I resolved to rescue her from the danger menacing her, to take her back to Russia and not to start off again for Ceylon until I had arranged something for her”',
+        plain: 'Finding the girl appealing, he resolved to rescue her from the danger, to take her back to Russia, and not to start off again for Ceylon until he had arranged something for her.',
+      },
+      {
+        theme: 8,
+        idea: 'The scepticism: “Knowing the prince’s idealism and kindness, I took a very sceptical attitude toward his project and considered that in this case his efforts would be in vain”',
+        plain: 'Knowing the prince’s idealism and kindness, he took a very sceptical attitude toward the project and considered that in this case his efforts would be in vain.',
+      },
+      {
+        theme: 8,
+        idea: 'What falls: “I even thought then: ‘What falls from the wagon is lost!’ Without having even set eyes on Vitvitskaia, there arose in me, for some reason or other, something like hatred for her; but I could not refuse the prince, and with a reluctant heart consented to accompany this, as I then thought, worthless woman. I first saw her several days later when we boarded the boat. She was above middle height, very beautiful, with a good figure and brown hair. She had kind, honest eyes, which sometimes became diabolically cunning. It seems to me that the Thais of history must have been of the same type. At the first sight of her, she aroused in me a dual feeling towards her”',
+        plain: 'Even before setting eyes on her something like hatred arose, and at first sight she aroused a dual feeling — now of hate, now of pity.',
+      },
+      {
+        theme: 8,
+        idea: 'The change: “Little by little, under the influence of the prince’s sister and the prince himself, she grew interested in their ideas, which soon became an integral part of her essence. She began to work on herself in earnest, and anyone who met her, even if only once, could feel the result of that work”',
+        plain: 'Little by little she grew interested in their ideas, which became an integral part of her essence; she began to work on herself in earnest.',
+      },
+      {
+        theme: 9,
+        idea: 'The armchair: “Once I was in Rome, as always pursuing my aim, and since my money was fast running out, I followed the advice of two young Aisors whose acquaintance I had made there, and with their help began to shine shoes on the street. It could not be said that my business went very well at first, and so, to increase my income, I decided to run it on new and original lines. For this purpose I ordered a special armchair under which, hidden from onlookers, I placed an Edison phonograph. To this I attached a rubber tube with ear-pieces on the end, in such a way that whoever sat in the armchair could put them to his ears, and I would then unnoticeably set the machine in motion. In this way my clients could listen to the ‘Marseillaise’ or an operatic air while I shined their shoes”',
+        plain: 'Money fast running out, he shone shoes on the street and ordered a special armchair under which he hid an Edison phonograph, with ear-pieces on a rubber tube.',
+      },
+      {
+        theme: 9,
+        idea: 'The success: “In addition to this, I fastened to the right arm of the chair a little tray of my own make, on which I put a glass, a decanter of water, vermouth, and some illustrated magazines. Thanks to this, my business became more than successful, and lire, not centesimi, began to pour in. Rich young tourists paid particularly well. Curious gapers would stand round me all day long, most of them waiting for their turn to sit in the armchair so that, while I shined their shoes, they could enjoy something never before seen or heard of, and incidentally show themselves off to the others”',
+        plain: 'Fastening a little tray to the arm of the chair with a glass, decanter, vermouth and illustrated magazines, the business became more than successful and lire began to pour in.',
+      },
+      {
+        theme: 9,
+        idea: 'The recognition: “One day I happened to hear her voice as she said in Russian to the elderly woman with her, ‘I bet it is he’, and I became so intrigued that, managing somehow to get free of my clients, I went straight up to her and asked her in Russian: ‘Tell me please, who are you? It seems to me that I have seen you somewhere.’ ‘I am the person,’ she replied, ‘whom you once so hated”',
+        plain: 'Hearing her voice say in Russian ‘I bet it is he’, he went straight up to her, and she answered that he had once hated her so much that the flies in the sphere of his hate perished.',
+      },
+      {
+        theme: 10,
+        idea: 'The theory: “Later, when that good old lady, the sister of Prince Luboved-sky, took me under her wing, she persuaded me to learn to play the piano. “Every well-educated, intelligent woman,” she said, “should know how to play this instrument.” In order to please the dear old lady, I gave myself up wholly to learning to play the piano, and in six months I did indeed play so well that I was invited to take part in a charity concert”',
+        plain: 'Persuaded to learn the piano because every well-educated intelligent woman should, she gave herself up wholly to it and in six months played well enough for a charity concert.',
+      },
+      {
+        theme: 10,
+        idea: 'The sin: “One day, after I had been playing, the prince’s sister came over to me and very seriously and solemnly told me that, since God had given me such a talent, it would be a great sin to neglect it and not let it develop to the full. She added that, as I had begun to work on music, I should be really educated in this field, and not just play like any Mary Smith, and she therefore thought that I should first of all study the theory of music and, if necessary, even take an examination”',
+        plain: 'The prince’s sister told her seriously that since God had given her such a talent it would be a great sin to neglect it, and that she should study the theory of music.',
+      },
+      {
+        theme: 10,
+        idea: 'The books: “My books, however, were of no help to me, for nothing whatsoever was said in them either about what music is, or on what its laws are based. They merely repeated in different ways information about the history of music, such as: that our octave has seven notes, but the ancient Chinese octave had only five; that the harp of the ancient Egyptians was called tebuni and the flute mem; that the melodies of the ancient Greeks were constructed on the basis of different modes such as the Ionian, the Phrygian, the Dorian and various others; that in the ninth century polyphony appeared in music, having at first so cacophonic an effect that there was even a case of premature delivery of a pregnant woman, who suddenly heard in church the roar of the organ playing this music; that in the eleventh century a certain monk, Guido d’Arezzo, invented solfege, and so on and so forth. Above all, these books gave details about famous musicians, and how they had become famous; they even recorded what kind of neckties and spectacles were worn by such and such composers. But as to what music is, and what effect it has on the psyche of people”',
+        plain: 'The books repeated the history of music, gave details about famous musicians and what kind of neckties they wore, but said nothing about what music is or what effect it has on the psyche.',
+      },
+      {
+        theme: 10,
+        idea: 'The conviction: “I spent a whole year studying this so-called theory of music. I read almost all my books and finally became definitely convinced that this literature would give me nothing; but my interest in music continued to increase. I therefore gave up all my reading and buried myself in my own thoughts”',
+        plain: 'A whole year spent studying the theory, reading almost all the books, and becoming definitely convinced that the literature would give nothing; then giving up reading and burying himself in his own thoughts.',
+      },
+      {
+        theme: 11,
+        idea: 'The book: “One day, out of boredom, I happened to take from the prince’s library a book entitled The World of Vibrations, which gave my thoughts about music a definite direction. The author of this book was not a musician at all, and from the contents it was obvious that he was not even interested in music. He was an engineer and mathematician. In one place in his book he mentioned music merely as an example for his explanation of vibrations. He wrote that the sounds of music are made up of certain vibrations which doubtless act upon the vibrations which are also in a man, and this is why a man likes or dislikes this or that music. I at once understood this, and I fully agreed with the engineer’s hypotheses”',
+        plain: 'Out of boredom taking from the library a book entitled The World of Vibrations by an engineer and mathematician, which mentioned music only as an example for explaining vibrations.',
+      },
+      {
+        theme: 11,
+        idea: 'The experiments: “The prince’s sister even bought several cats and dogs and other animals specially for this purpose. We also began inviting some of our servants, served them tea and for hours on end played the piano for them. At first our experiments produced no result; but once, when we had as guests five of our servants and ten peasants from the village formerly owned by the prince, half of them fell asleep while I was playing”',
+        plain: 'The prince’s sister bought cats and dogs and other animals for the purpose, servants were invited and served tea, and half of a group of fifteen fell asleep while a waltz was played.',
+      },
+      {
+        theme: 11,
+        idea: 'The naivety: “In later years, whenever I remembered my first experiments with music, I could not help laughing at our naïveté in giving such significance to the guests’ falling asleep from our music. It never entered our heads that these people fell asleep from pleasure, simply because they had gradually come to feel at home with us, and because it was very agreeable after a long day’s work to eat a good supper, drink the glass of vodka offered them by the kind old lady, and sit in soft armchairs”',
+        plain: 'Laughing at their own naïveté in giving such significance to guests falling asleep, who in fact slept from pleasure after a good supper and a glass of vodka.',
+      },
+      {
+        theme: 12,
+        idea: 'The reply: “In my turn I told her how a year earlier I had happened to come across a phenomenon, also connected with music, which had greatly astonished me. I told her how thanks to a letter of introduction from a certain great man, Father Evlissi, who had been my teacher in childhood, I had been among the Essenes, most of whom are Jews, and that by means of very ancient Hebraic music and songs they had made plants grow in half an hour, and I described in detail how they had done this”',
+        plain: 'The author’s reply: among the Essenes, thanks to very ancient Hebraic music and songs, he had made plants grow in half an hour.',
+      },
+      {
+        theme: 13,
+        idea: 'The room: “On my arrival in New Bukhara I had taken a small room in the house of a fat Jewess who sold Russian kvass. I lived in this room with my devoted friend, a large Kurd sheep-dog, Philos, who for nine years accompanied me on all my wanderings. This Philos, by the way, quickly became famous in any town or village where I happened to stay for a while, particularly among small boys, thanks to his talent for bringing me hot water for my tea from the chaikhanas and taverns to which I sent him with a kettle”',
+        plain: 'Taking a small room in the house of a fat Jewess who sold kvass, he lived there with a large Kurd sheep-dog named Philos, who brought hot water for tea from the chaikhanas.',
+      },
+      {
+        theme: 14,
+        idea: 'The sixty kopeks: “My financial resources were almost at an end and, after paying for my room in the caravanserai and settling my other debts in P, the very most I would have left would be sixty kopeks. It was impossible in that town to earn money in any way, because it was not the working season, and it was none too easy in such a remote place, far from European civilization, to sell any artistic or mechanical trifles. In Samarkand, on the other hand, there were many Russians and other Europeans; besides, foreseeing the possibility of my going to Samarkand, I had already given instructions to have money sent to me there from Tiflis. Not having the wherewithal to pay for the trip, I decided to do this distance, about seventy miles, on foot, and one fine day I set out with my friend Philos. Before leaving I bought myself five kopeks’ worth of bread”',
+        plain: 'With resources almost at an end, deciding to do the seventy miles to Samarkand on foot, he bought five kopeks’ worth of bread for himself and a sheep’s head for Philos.',
+      },
+      {
+        theme: 14,
+        idea: 'The artichokes: “At a certain place on both sides of the road were bostani, that is, vegetable gardens. In many parts of Turkestan it is the custom to fence off one garden from another and from the road, by planting hedges of Jerusalem artichokes, which grow very high and thick and serve the purpose of wooden or wire fences. Walking along, I came to just this kind of fence. As I was very hungry, I decided to dig up several artichokes. Looking round to see whether anyone could see me, I hastily dug up four big artichokes and, as I continued on my way, ate them with great pleasure. I also gave a piece to Philos to try, but after sniffing at it he refused to eat it”',
+        plain: 'Very hungry, he dug up four big Jerusalem artichokes from a hedge by the road and ate them, but gave a piece to Philos, who refused after sniffing at it.',
+      },
+      {
+        theme: 15,
+        idea: 'The thought: “Buried in my thoughts, I looked at the trees where sparrows flitted from branch to branch enjoying the stillness of the afternoon. Suddenly the thought entered my head: ‘Why not try to make money with the sparrows? The inhabitants of this place, the Sarts, are very fond of canaries and other kinds of song birds; is a sparrow any worse than a canary”',
+        plain: 'The thought that entered his head sitting on a bench in the town gardens: the Sarts are very fond of canaries and song birds, so is a sparrow any worse than a canary?',
+      },
+      {
+        theme: 15,
+        idea: 'The selling: “From the shop I went to the town gardens to rest on a bench in the shade of the trees. My Philos sat down beside me. Buried in my thoughts, I looked at the trees where sparrows flitted from branch to branch enjoying the stillness of the afternoon. Suddenly the thought entered my head: ‘Why not try to make money with the sparrows? The inhabitants of this place, the Sarts, are very fond of canaries and other kinds of song birds; is a sparrow any worse than a canary?’ On the street which ran alongside the town gardens was a cabstand, where a number of drivers were resting and dozing on their boxes in the afternoon heat. I went over and plucked from the horses’ tails the hairs I needed, made snares of them and set them in various places, Philos watching me all the time with great attention. A sparrow soon fell into one of the snares. I carefully took it out and carried it home. At the house I asked the landlady for scissors, clipped my sparrow to the shape of a canary, and then coloured it fantastically with the aniline dyes. I took this sparrow to Old Samarkand, where I immediately sold it, claiming that it was a special ‘American canary’. I charged two roubles for it”',
+        plain: 'Clipping a sparrow to the shape of a canary and colouring it fantastically with aniline dyes, he sold it in Old Samarkand as a special ‘American canary’ for two roubles.',
+      },
+      {
+        theme: 16,
+        idea: 'The disappearance: “The day after I stopped taking Philos with me, he disappeared from the house early in the morning and only returned in the evening, tired and covered with dirt, and solemnly placed on my bed a sparrow”',
+        plain: 'The day after he stopped taking the dog along, it disappeared early each morning and returned in the evening, tired and covered with dirt, to place a dead sparrow on his bed.',
+      },
+      {
+        theme: 17,
+        idea: 'The guard: “Usually, when I left home and did not take him with me, he lay outside my door and awaited my return. In my absence anyone who wished could enter my room, but he would not allow anyone to leave it. If anyone did wish to leave my room while I was away, this huge dog would begin growling and baring his teeth, which was quite enough to make any stranger’s heart sink into his boots”',
+        plain: 'In his absence anyone could enter the room, but the dog would not allow anyone to leave it, beginning to growl and bare his teeth until any stranger’s heart sank into his boots.',
+      },
+      {
+        theme: 17,
+        idea: 'The Pole: “The day before this incident a certain Pole, who was what was then called a travelling cinematographer, came to me, on the advice of local inhabitants who knew me as the only specialist in this work, with an order to repair one of his two containers for acetylene gas, by means of which these strolling artists projected their cinematographic pictures. I had promised this Pole to call soon in my spare time and repair his container. But it turned out that the very day after our conversation, the Polish cinematographer noticed that the gas was beginning to escape from the other container also, and, fearing that his entire next show would break down, he decided not to wait for me to come, but to bring me the container himself. When he learned that I was not at home but that my room was open, he decided not to carry back the heavy container but to leave it in my room. That morning I had gone to Old Bukhara, where I intended to visit a certain mosque, and since it is considered a great desecration, particularly among the followers of the Mohammedan religion, for dogs to enter temples or their adjacent courts, I was obliged to leave Philos at home, and as usual he was lying outside the door waiting for my return. And so, as was his custom, Philos allowed the travelling cinematographer to enter the room, but to leave it—not on your life! And after several vain attempts to leave, this poor Pole had to resign himself to sitting on the floor of my room, without food or drink, fretting all the time, until I returned late in the evening”',
+        plain: 'A travelling cinematographer who left an acetylene gas container in the room was allowed to enter but not to leave, and had to sit on the floor without food or drink until the author returned.',
+      },
+      {
+        theme: 18,
+        idea: 'The fight: “One night, the evening of Holy Thursday, having finished my work, I had gone to play billiards, when suddenly during the game I heard noise and shouting in the next room. Throwing down my cue, I ran in and saw four men beating up another one. Although I did not know these people at all or what the trouble was about, I ran to the rescue of the one who was being attacked. In my youth I used to be enthusiastic about Japanese ju-jutsu and Hivintzian fiz-les-loo and was always glad of an opportunity to apply my knowledge of these methods. So now also, just for the sport of it, I joined hotly in the fight, with the result that the two of us, the stranger and I, gave our opponents a good licking and soon forced them to retire”',
+        plain: 'Hearing noise and shouting in the next room during a billiards game, he threw down his cue, ran in, and joined hotly in the fight with his knowledge of Japanese ju-jutsu.',
+      },
+      {
+        theme: 18,
+        idea: 'The stranger: “My new acquaintance—and this was Soloviev—turned out to be still a young man, but it was clear that he had already taken to drink. He had come out of the fight rather damaged; his face was all bruised and one eye badly blackened. The next morning his eye was swollen almost shut, and I persuaded him not to leave but to stay with me until it was better”',
+        plain: 'His new acquaintance, Soloviev, still a young man but clearly already taken to drink, came out of the fight with his face bruised and one eye badly blackened.',
+      },
+      {
+        theme: 18,
+        idea: 'The feast: “I quietly, so as not to disturb him, brought in from the court outside a large empty case, covered it with a clean sheet and placed on it all the things I had bought for the feast, and only then woke Soloviev. He was very surprised at everything he saw, and gladly consented to participate in this solemn repast. He got up and we sat down together at the ‘table”',
+        plain: 'As there was no table, he brought in from the court a large empty case, covered it with a clean sheet, and placed on it the things bought for the feast; Soloviev sat on his books and he on an upturned pail.',
+      },
+      {
+        theme: 18,
+        idea: 'The refusal: “First of all I poured out a glass of vodka for each of us, but to my astonishment he thanked me and refused to drink. I drank alone, and Soloviev began to eat. Philos, who was present at this celebration, received a double portion, two sheep’s heads. We sat in silence and ate. It was not a happy Easter either for me or for Soloviev. Picturing to myself the familiar scene of the family feast, I began to think of my family far away. Soloviev also was thinking about something, and we sat a rather long time without speaking. All of a sudden, as if to himself, Soloviev exclaimed: ‘Help me, 0 Lord, in memory of this night, to be able never again to drink this poison which has brought me to such a life!’ He fell silent, and then with a disconsolate gesture murmured, ‘Ah... me!’ and began telling me about his life”',
+        plain: 'A glass of vodka poured for each, but Soloviev thanked him and refused to drink; he drank alone while Soloviev began to eat.',
+      },
+      {
+        theme: 18,
+        idea: 'The vow: “All of a sudden, as if to himself, Soloviev exclaimed: ‘Help me, 0 Lord, in memory of this night, to be able never again to drink this poison which has brought me to such a life!’ He fell silent, and then with a disconsolate gesture murmured, ‘Ah... me”',
+        plain: 'Soloviev exclaimed, help me, O Lord, in memory of this night, to be able never again to drink this poison which has brought me to such a life.',
+      },
+      {
+        theme: 19,
+        idea: 'The parents: “It seemed that Soloviev had once been a post-office employee, but had become so quite by chance. He came from a merchant family of Samara, where his father owned big flour mills. His mother came of an impoverished noble family. She had been educated at a finishing school for the aristocracy, and her upbringing of her children consisted exclusively in teaching them good manners and how to behave; this was all they had been stuffed with”',
+        plain: 'Once a post-office employee, coming from a merchant family of Samara where his father owned big flour mills, and a mother of an impoverished noble family educated only in good manners.',
+      },
+      {
+        theme: 19,
+        idea: 'The division: “The parents had even, as it were, divided up the children. The elder son was the mother’s favourite, the younger the father’s, and on this account there were frequent scenes. The father never addressed his elder son without a sneer, so that a kind of hostility gradually grew up between them”',
+        plain: 'The parents divided the children between them — the elder the mother’s favourite, the younger the father’s — and the father never addressed the elder son without a sneer.',
+      },
+      {
+        theme: 20,
+        idea: 'Verka: “Soloviev was in the fifth—or next to the highest—class of the school when a travelling circus stopped in Samara and he lost his head completely over a bare-back rider named Verka. When the circus moved to Tsaritsyn, Soloviev followed her there, having got hold of money in some fraudulent way from his mother. At this time he had already begun to drink. In Tsaritsyn he learned that his Verka had taken up with a captain of the mounted police and, out of bitterness, he took to drinking heavily”',
+        plain: 'Losing his head completely over a bare-back rider named Verka, he followed her to Tsaritsyn, learned she had taken up with a captain of the mounted police, and out of bitterness took to drinking heavily.',
+      },
+      {
+        theme: 20,
+        idea: 'The outcast: “Having gradually sold his personal belongings and clothing, he was finally compelled to exchange even the clothes he was wearing for mere rags, and thus became an outcast in the full sense of the word. Hunger forced him to work in a fishery, and, passing from one job to another, he finally came, in the company of other outcasts, to the town of Baku. Here fate smiled on him a little; someone gave him clothes and he succeeded in becoming a telephone operator in the district of Balakhna”',
+        plain: 'Compelled to exchange even the clothes he was wearing for rags, he became an outcast in the full sense, worked in a fishery, and finally became a telephone operator in the district of Balakhna.',
+      },
+      {
+        theme: 21,
+        idea: 'The prisoner: “In the main building of the hospital, in which Soloviev was placed, there was also a ward for prisoners. Walking along the corridor, and occasionally talking with the prisoners through a little window, he made the acquaintance of one of them, a Pole, who had been accused of counterfeiting”',
+        plain: 'Making the acquaintance, through a little window in the corridor, of a Pole in the ward for prisoners who had been accused of counterfeiting.',
+      },
+      {
+        theme: 21,
+        idea: 'The process: “As thanks for delivering the letter, he stealthily handed him a phial of blue liquid, explaining that this liquid could be used to counterfeit the green three-rouble notes—but not any other kind—and that this was done in the following way: Special paper, moistened with this liquid, was applied to both sides of the note and then everything was pressed together in a book. The negatives obtained in this way from both sides of the note gave three or four good copies. In Central Asia, where people were not well acquainted with Russian money, these notes were very easy to pass”',
+        plain: 'The phial of blue liquid for counterfeiting the green three-rouble notes: special paper moistened with it applied to both sides of the note and pressed in a book gave three or four good copies.',
+      },
+      {
+        theme: 22,
+        idea: 'The suggestion: “At that time I already knew a great deal about hypnotism and, after bringing a man into a certain state, could influence him by suggestion to forget any undesirable habit. I therefore proposed to Soloviev that I should help him, if he really wished to get rid of this pernicious habit of drinking vodka, and explained to him how I would do it. He agreed, and the next day and each day thereafter I brought him into the hypnotic state and made the necessary suggestions”',
+        plain: 'Knowing a great deal about hypnotism and being able to influence a man by suggestion to forget any undesirable habit, he proposed to help Soloviev and brought him into the hypnotic state each day.',
+      },
+      {
+        theme: 23,
+        idea: 'Bogga-Eddin: “By this time Soloviev, having given up his railway work, had moved over to stay with me. He began to help me make the flowers, and sometimes took them to the market to sell. When he had thus become my assistant and we had grown accustomed to living together like two good brothers, my friend, the dervish Bogga-Eddin, of whom I had had no news for two or three months, finally returned to Old Bukhara. Learning that I was in New Bukhara, he came to see me the next day. When I asked him why he had been away so long, Bogga-Eddin answered as follows: ‘I was away all this time because in one of the towns of Upper Bukhara I chanced to meet an extremely interesting man, and in order to see him more often and converse with him as much as possible about questions which profoundly disturbed me, I arranged to serve as his guide for a journey through Upper Bukhara and along the banks of the Amu Darya, and it is with him that I have come here now”',
+        plain: 'Soloviev gave up his railway work and moved in to help make the flowers, and Bogga-Eddin returned after two or three months with no news, having served as guide to an extremely interesting man.',
+      },
+      {
+        theme: 23,
+        idea: 'Sarmoung: “This old man,’ continued Bogga-Eddin, ‘is a member of a brotherhood, known among the dervishes by the name of Sarmoung, of which the chief monastery is somewhere in the heart of Asia”',
+        plain: 'The old man is a member of a brotherhood known among the dervishes by the name of Sarmoung, of which the chief monastery is somewhere in the heart of Asia.',
+      },
+      {
+        theme: 23,
+        idea: 'The kaphir: “To this question he answered that he would be glad to see you, a man who—though by origin a kaphir—has succeeded, thanks to his impartial attitude towards all people, in acquiring a soul similar to ours”',
+        plain: 'Glad to see him, a man who, though by origin a kaphir, had succeeded, thanks to his impartial attitude towards all people, in acquiring a soul similar to theirs.',
+      },
+      {
+        theme: 24,
+        idea: 'The invitation: “I had several very long conversations with this old man. In the last one he advised me to go to his monastery and stay there for a time. ‘Perhaps,’ he explained, ‘you will succeed in talking with someone or other there about the questions which interest you, and maybe in this way you will make clear to yourself what it is you seek.’ He added that if I wished to go there, he would be willing to help me, and would find the necessary guides, on condition that I would take a solemn oath never to tell anyone where the monastery was situated”',
+        plain: 'Advised in the last conversation to go to his monastery and stay there for a time, on condition of a solemn oath never to tell anyone where it was situated.',
+      },
+      {
+        theme: 24,
+        idea: 'Soloviev too: “My only regret was to part from Soloviev, to whom I had become greatly attached; so, just on the chance, I asked the old man whether I could take a good friend of mine with me on this journey. After thinking a little, he replied: ‘I think you may, if, of course, you can vouch for his honour and for his keeping the oath, which will be required of him also.’ I could fully vouch for Soloviev, as during our friendship he had already proved his ability to keep his word”',
+        plain: 'The only regret was parting from Soloviev, and he was permitted to come if his honour and his keeping of the oath could be vouched for, which had already been proved.',
+      },
+      {
+        theme: 25,
+        idea: 'The guides: “On the appointed date, Soloviev and I arrived at the ancient ruins of the fortress of Yeni-Hissar, and that same day met the four Kara- Kirghiz who had been sent for us. After the customary ceremony, we all ate together, and when it began to grow dark we repeated the oath they required of us, and after they had pulled bashliks1 over our eyes, we mounted our horses and rode off”',
+        plain: 'Arriving at the ruins of Yeni-Hissar on the appointed date, they met four Kara-Kirghiz sent for them, repeated the oath after dark, and rode off with bashliks pulled over their eyes.',
+      },
+      {
+        theme: 25,
+        idea: 'The oath: “Throughout the whole of our journey, we strictly and conscientiously kept our oath not to look and not to try to find out where we were going and through what places we were passing. When we halted for the night, and occasionally by day when we ate in some secluded place, our bashliks were removed. But while on the way we were only twice permitted to uncover our eyes”',
+        plain: 'Strictly and conscientiously keeping the oath not to look or to try to find out where they were going, they were only twice permitted to uncover their eyes.',
+      },
+      {
+        theme: 26,
+        idea: 'The bridge: “The first time was on the eighth day, when we were about to cross a swinging bridge which one could neither cross on horseback nor walk over two abreast, but only in single file, and this it was impossible to do with eyes covered. From the character of the surroundings then revealed to us we deduced that we were either in the valley of the Pyandzh River or of the Zeravshan, as there was a broad stream flowing 1 A bashlik is a hood which may be put on in such a way as to cover the face completely. beneath us, and the bridge itself with the mountains surrounding it was very similar to the bridges in the gorges of these two rivers”',
+        plain: 'On the eighth day, crossing a swinging bridge which could only be crossed in single file, they deduced from the surroundings that they were in the valley of the Pyandzh or of the Zeravshan.',
+      },
+      {
+        theme: 27,
+        idea: 'The monuments: “The second time our eyes were uncovered was when we were about to pass a caravan. Evidently not wishing the peculiar cowls over our eyes to attract attention or excite suspicion, our guides considered it advisable that we remove them for this encounter. We did so just as we were going by a monument typical of Turkestan, standing right at the top of a mountain pass. In Turkestan there are many of these monuments, which are very cleverly placed; without them, we travellers would have no possibility of orienting ourselves in this chaotic, roadless region. They are usually erected on some elevated spot so that, if one knows the general plan of their placement, they can be seen a long way off, sometimes even from a score of miles. They are nothing more than single high blocks of stone or simply long poles driven into the ground”',
+        plain: 'The second time their eyes were uncovered, passing a caravan at the top of a mountain pass; Turkestan has many such monuments, single high blocks of stone or long poles driven into the ground.',
+      },
+      {
+        theme: 28,
+        idea: 'The arrival: “We rode on asses up the stream, and after we had ridden half an hour through the gorge, a small valley opened up in front of us surrounded by high mountains. On our right, and in front of us, but a little to the left, we could see snow-capped peaks. While crossing the valley, after a bend in the road, we saw some buildings in the distance on the slope to our left. As we came nearer we were able to make out something like a fortress such as one finds on a smaller scale on the banks of the Amu Darya or the Pyandzh. The buildings were encircled by a high unbroken wall. Finally we rode in at the first gate, where we were met by an old woman to whom our guides said something; they then immediately rode out again through the same gate. We were left alone with the old woman and, without haste, she led us to one of a number of small rooms, like cells, which were built round a small court, and, pointing to two beds that stood there, went away”',
+        plain: 'Riding up the stream and then through a small valley surrounded by high mountains, they rode into a first gate where the guides rode out again, leaving them with an old woman who led them to small rooms like cells.',
+      },
+      {
+        theme: 28,
+        idea: 'The milk: “He too had fallen sound asleep in the evening, but had waked late at night and, fearing to disturb someone, had at first lain quietly in bed memorizing Tibetan words. At sunrise he went out to look around but, as he was about to go out through the gate, an old woman had called to him and beckoned him to a small house in the corner of the court. He followed her, thinking that it was doubtless forbidden to go out, but when he entered her house it turned out that the good woman had simply wanted to give him some fresh, warm milk to drink, after which she even helped him herself”',
+        plain: 'An old woman called Soloviev to a small house in the corner of the court, not to scold him but simply to give him some fresh, warm milk to drink, and then helped him open the gate.',
+      },
+      {
+        theme: 29,
+        idea: 'The note: “On the morning of the third day, I was sitting in a shady spot by the waterfall and Soloviev, out of boredom, was wiseacring, in some way known only to himself, to determine by means of little sticks the altitude of the snow-capped peaks which rose before us, when suddenly we saw the boy who had brought us our first meal come running towards us. He gave Soloviev a note —a folded sheet of paper without an envelope. Soloviev took the note and seeing the name ‘Aga Georgi’ written on it in Sart, he handed it to me in perplexity”',
+        plain: 'On the morning of the third day a boy came running with a folded sheet of paper without an envelope, on which the name ‘Aga Georgi’ was written in Sart.',
+      },
+      {
+        theme: 29,
+        idea: 'The contents: “The note was written in Russian, and its contents were as follows: ‘My dear child: I thought that I would have a stroke when I learned that you were here! I am distressed that I cannot rush at once to embrace you, and that I must wait till you yourself come to me. I am in bed; all these days I have not been out and have spoken to no one, and only just this moment have I learned that you are here. Ah, how glad I am that I shall soon see you! I am doubly glad of it, glad that you got here yourself, without my help or the help of our mutual friends (in which case I should have known), for it proves to me that during this time you have not been asleep. Come to me soon, and we will talk about every­ thing! I also hear that you are with a comrade. Though I do not know him, I shall be happy to greet him as your friend”',
+        plain: 'The note in Russian: I thought that I would have a stroke when I learned that you were here, and I am doubly glad that you got here without my help, for it proves you have not been asleep.',
+      },
+      {
+        theme: 30,
+        idea: 'The illness: “Before this,’ he said, ‘I had been feeling very well. Two weeks ago, after bathing, I was cutting my toe-nails, and without noticing it I probably cut one too short, as afterwards, walking barefoot as usual, I must have got a splinter in this toe and it began to hurt. At first I paid no attention to it, thinking it would pass; but it became worse and finally began to fester. A week ago fever set in which continued to rise, and I was compelled to take to my bed. I even became delirious. The brethren tell me that I had blood-poisoning, but now the danger is over and I feel well. But enough about me. It is nothing. ... I shall soon recover. But tell me quickly, how did you get here”',
+        plain: 'Two weeks earlier, cutting his toe-nails after bathing, he must have got a splinter in the toe; a week later fever set in, he became delirious, and the brethren told him he had blood-poisoning.',
+      },
+      {
+        theme: 31,
+        idea: 'The apathy: “When we last met in Constantinople, there had already begun in me a kind of inner lassitude, something like apathy. On the way to Ceylon and for the next year and a half, this apathy gradually took the form of what one might call a dreary disillusionment, and consequently there grew in me a sort of inner emptiness and all interests connected with life faded”',
+        plain: 'A kind of inner lassitude began in him in Constantinople, and over the next year and a half took the form of a dreary disillusionment, an inner emptiness in which all interests connected with life faded.',
+      },
+      {
+        theme: 31,
+        idea: 'Kabul: “After this expedition I happened to go to Kabul again, where I gave myself up entirely to oriental idleness, living without any aims or interests whatsoever, automatically meeting old acquaintances and new. I often went to the house of my old friend, the Aga Khan. In the company of a host so rich in adventures as he, one could somehow pass one’s time in the boring life of Kabul. ‘One day I saw there among his guests, sitting in the place of honour, an old Tamil in a costume not at all suitable for the house of the Aga Khan. After greeting me, the Khan, seeing my perplexity, hurriedly whispered to me that this venerable old man was a great friend of his, a queer fellow to whom he was under great obligations, even for having once saved his life. The old man lived somewhere in the north, but occasionally came to Kabul either to see relatives or on some other business, and whenever he was there he came to see him, which always made the Aga Khan inexpressibly glad”',
+        plain: 'Giving himself up entirely to oriental idleness in Kabul, living without any aims or interests whatsoever, he often went to the house of his old friend the Aga Khan.',
+      },
+      {
+        theme: 32,
+        idea: 'The old Tamil: “One day I saw there among his guests, sitting in the place of honour, an old Tamil in a costume not at all suitable for the house of the Aga Khan. After greeting me, the Khan, seeing my perplexity, hurriedly whispered to me that this venerable old man was a great friend of his, a queer fellow to whom he was under great obligations, even for having once saved his life. The old man lived somewhere in the north, but occasionally came to Kabul either to see relatives or on some other business, and whenever he was there he came to see him, which always made the Aga Khan inexpressibly glad, as he had never in his life met a better man. He advised me to talk with him and added that, if I did, I should speak loudly as he was hard of hearing”',
+        plain: 'Seeing among the Aga Khan’s guests an old Tamil in a costume not at all suitable for the house, he was hurriedly told he was a queer fellow to whom the Khan was under great obligations.',
+      },
+      {
+        theme: 32,
+        idea: 'The chaikhana: “He had been speaking of the Tadzhiks, but after the first cup of tea he suddenly broke off the conversation, saying: “But these are trifles we are speaking about; this is not the point,” and, after looking at me steadily, he glanced aside and became silent. ‘The way he had so unexpectedly cut short the conversation, how he had ended it and that piercing look, all seemed to me strange and I said to myself, “Poor fellow, doubtless his thinking faculty has already begun to weaken with age and his mind has begun to wander,” and I became painfully sorry for this dear old man. ‘The feeling of pity began little by little to pass to myself. I reflected that my mind also would soon begin to wander and that the day was not far off when I too would not be able to direct my thoughts, and so on. I was so lost in these heavy but fleeting thoughts that I even forgot the old man. Suddenly I again heard his voice. The words he spoke instantly dispelled my gloomy thoughts, and shook me out of my state”',
+        plain: 'After the first cup of tea on the chaikhana terrace he broke off the conversation, saying these are trifles, this is not the point, and his pity changed to astonishment at what followed.',
+      },
+      {
+        theme: 32,
+        idea: 'Gogo: “Eh, Gogo, Gogo! Forty-five years you have worked, suffered and laboured incessantly, and not once did you decide for yourself or know how to work so that, if only for a few months, the desire of your mind should become the desire of your heart. If you had been able to attain this, you would not now in your old age be in such solitude as you are”',
+        plain: 'Forty-five years of working, suffering and labelling, and not once deciding for himself or knowing how to work so that, if only for a few months, the desire of his mind should become the desire of his heart.',
+      },
+      {
+        theme: 33,
+        idea: 'The advice: “perhaps it is not yet too late. If you feel with all your being that you really are empty, then I advise you to try once more. If you quite clearly feel and recognize without any doubt that everything for which you have striven until now has been a mirage, and if you agree to one condition, I will try to help you. And this condition is that you consciously die to the life you have led until now, that is to say, break away at once from all the automatically established practices”',
+        plain: 'If he quite clearly feels that everything for which he has striven has been a mirage, and agrees to one condition: to consciously die to the life he has led until now and go where he should be indicated.',
+      },
+      {
+        theme: 34,
+        idea: 'The sentence: “He said that that morning he had been called to the sheikh, with whom were several of the older brethren. ‘The sheikh told me,” continued the prince, ‘that I have only three years to live, and he advises me to spend this time in the Olman monastery, which is on the northern slopes of the Himalayas, in order to make a better use of these three years for what I have dreamed about all my life. The sheikh said that if I should consent to go he would give me the appropriate guiding instructions and would arrange everything so that my stay there would be productive”',
+        plain: 'Called to the sheikh with several older brethren, the prince was told he had only three years to live, and advised to spend this time in the Olman monastery on the northern slopes of the Himalayas.',
+      },
+      {
+        theme: 34,
+        idea: 'The farewell: “Perhaps it was not difficult for the prince to speak of this so calmly, but for me it was very hard to realize the loss—this time for ever—of this man, dearest to me of all men. We spent almost the whole of those last three days together and talked of everything and anything. But all the time my heart was heavy, especially whenever the prince smiled. Seeing his smile, my heart was torn, because for me his smile was the sign of his goodness, love and patience. Finally, the three days were over and, on a morning sorrowful for me, I myself helped to load the caravan which was to take away this good prince from me for ever. He asked me not to accompany him. The caravan began to move, and as it passed behind the mountain, the prince turned, looked at me, and three times blessed me”',
+        plain: 'Spending almost the whole of the last three days together, he helped to load the caravan, and as it passed behind the mountain the prince turned, looked at him, and three times blessed him.',
+      },
+      {
+        theme: 35,
+        idea: 'The Women’s Court: “When Prince Lubovedsky had become our second guide, one day on his own initiative he obtained permission to take us to a fourth court, at one side, called the Women’s Court, to the class of pupils directed by the priestess-dancers who”',
+        plain: 'Obtaining permission on his own initiative to take them to a fourth court called the Women’s Court, to the class of pupils directed by the priestess-dancers.',
+      },
+      {
+        theme: 35,
+        idea: 'The appearance: “The external appearance of these peculiar apparatuses gave the impression, even at the first glance, that they were of very ancient workmanship. They were made of ebony inlaid with ivory and mother­ of-pearl. When they were not in use and stood grouped together, they reminded one of ‘Vesanelnian’ trees, with branches all alike. On close examination, we saw that each apparatus consisted of a smooth column, higher than a man, which was fixed on a tripod. From this column, in seven places, there projected specially designed branches, which in their turn were divided into seven parts of different dimensions”',
+        plain: 'Made of ebony inlaid with ivory and mother-of-pearl, each apparatus consisted of a smooth column higher than a man fixed on a tripod, with seven specially designed branches.',
+      },
+      {
+        theme: 35,
+        idea: 'The balls: “Each part or segment of a branch was connected to the adjacent segment by means of two hollow ivory balls, one inside the other. The outer ball did not wholly cover the inner, so that one end of any segment of a branch could be fastened to the inner ball, and the end of the adjacent segment to the outer ball. In this way, these junctures were of the same type as the shoulder-joint of a man and allowed the seven segments of each branch to be moved in any desired direction”',
+        plain: 'Each segment connected to the next by means of two hollow ivory balls, one inside the other, of the same type as the shoulder-joint of a man, allowing movement in any desired direction.',
+      },
+      {
+        theme: 35,
+        idea: 'The postures: “When all the balls are placed as designated, the form and extent of the given posture are fully defined, and the young pupils stand for hours before the apparatuses, regulated in this way, and learn to sense and remember this posture”',
+        plain: 'When all the balls are placed as designated, the form and extent of the given posture are fully defined, and the pupils stand for hours before the apparatuses to learn to sense and remember it.',
+      },
+      {
+        theme: 35,
+        idea: 'The alphabet: “Everyone in the monastery knows the alphabet of these postures and when, in the evening in the main hall of the temple, the priestesses perform the dances indicated for the ritual of that day, the brethren may read in these dances one or another truth which men have placed there thousands of years before. These dances correspond precisely to our books”',
+        plain: 'Everyone in the monastery knows the alphabet of these postures, and the brethren may read in the dances one or another truth placed there thousands of years before.',
+      },
+      {
+        theme: 36,
+        idea: 'The burial: “What we chiefly heard in these conversations was that, under the sands of the present-day desert, villages and even entire cities lay buried, and that these sands also covered many treasures and other riches of the ancient peoples who had inhabited this once flourishing region. It was said that information about the location of these riches was known to certain men living in the neighbouring villages and was handed down from father to son under vows of secrecy. The violation of these vows, as many had already learned, entailed a punishment whose severity depended upon the importance of the secret betrayed”',
+        plain: 'What they chiefly heard was that under the sands of the present-day desert lay villages and even entire cities, with many treasures, and that knowledge of the location was handed down under vows of secrecy.',
+      },
+      {
+        theme: 36,
+        idea: 'The plan: “After long discussions among ourselves we decided to plan our crossing of the Gobi Desert so as to pass through that region where, according to the many indications just mentioned, the city buried beneath the sands should be. There we intended to carry out some exploratory excavations under the direction of old Professor Skridlov, who was a great specialist in this field”',
+        plain: 'Deciding to plan the crossing so as to pass through the region where the buried city should be, and to carry out exploratory excavations under the direction of old Professor Skridlov.',
+      },
+      {
+        theme: 37,
+        idea: 'The difficulty: “When this feeling subsided, we set ourselves to work out the details of our plan, and then all the extreme difficulties of our project became apparent, and to such an extent that the question actually arose whether it were possible to carry it out at all”',
+        plain: 'When the feeling of elation subsided and they worked out the details, all the extreme difficulties became apparent and it actually arose whether the plan were possible to carry out at all.',
+      },
+      {
+        theme: 37,
+        idea: 'The water: “The greatest difficulty lay in providing ourselves with sufficient water and provisions, as even by the most modest calculations the quantity would have to be so great that to carry such a burden ourselves was in no way feasible. At the same time, it was out of the question to use pack-animals for this purpose, as we could not count on a single blade of grass or drop of water on the way”',
+        plain: 'The greatest difficulty was providing sufficient water and provisions, and it was out of the question to use pack-animals, as they could not count on a single blade of grass or drop of water on the way.',
+      },
+      {
+        theme: 38,
+        idea: 'The month: “In spite of all this we did not give up our plan, but, having pondered over the question, we decided by common agreement that we should not undertake anything for the time being but that for one month each of us should concentrate all his thought on finding some way out of this hopeless situation; and each was to be provided with the means of doing whatever he pleased and going wherever he wished”',
+        plain: 'Deciding by common agreement not to undertake anything for the time being, but that for one month each should concentrate all his thought on finding some way out of this hopeless situation.',
+      },
+      {
+        theme: 39,
+        idea: 'The suppositions: “Concerning their origin there exist two suppositions: either they are the sands of a former sea-bed, or they drifted down, blown by winds from the rocky heights in the Tian-Shan, Hindu Kush and Himalayan ranges, and from mountains which once lay to the north of this desert but which no longer exist, having been worn away by winds for centuries”',
+        plain: 'Two suppositions about the origin of the sands: either they are the sands of a former sea-bed, or they drifted down blown by winds from rocky heights in the Tian-Shan, Hindu Kush and Himalayan ranges.',
+      },
+      {
+        theme: 39,
+        idea: 'The layers: “I further reflected that according to the law of gravity all substances or elements always group themselves according to their weight; therefore, here in the desert, the organic substances deposited, being much lighter than sand of rocky origin, must also have gradually grouped themselves in special layers or zones”',
+        plain: 'According to the law of gravity all substances group themselves according to their weight, so the organic substances, being lighter than sand of rocky origin, must have grouped themselves in special layers.',
+      },
+      {
+        theme: 40,
+        idea: 'The experiments: “Having loaded all the seven camels I had at my disposal with this peculiar sand, I returned here, and with Professor Skridlov’s permission purchased a number of different animals and set to work experimenting on them. ‘I bought two camels, two yaks, two horses, two mules, two asses, ten sheep, ten goats, ten dogs and ten Keriskis cats, and keeping them hungry, that is to say, giving them a very limited quantity of food, only just enough to sustain life, I began little by little introducing into their food this sand which I had prepared in various ways”',
+        plain: 'Loading seven camels with the peculiar sand and buying two camels, two yaks, two horses, two mules, two asses, ten sheep, ten goats, ten dogs and ten Keriskis cats, he began introducing the sand into their food.',
+      },
+      {
+        theme: 40,
+        idea: 'The mixture: “In two days I completely convinced myself that the sheep and goats had already begun to prefer this mixture to all other kinds of food. It was composed of seven and a half parts of sand, two parts of ground mutton and one-half part of ordinary salt”',
+        plain: 'In two days he was convinced the sheep and goats preferred the mixture to all other food: seven and a half parts of sand, two parts of ground mutton and one-half part of ordinary salt.',
+      },
+      {
+        theme: 41,
+        idea: 'The proposal: “I can therefore propose to you today the following: ‘To overcome the chief difficulty of our trip across the desert, we must buy several hundred sheep and goats, and gradually, as the need arises, kill them and use their meat both for food for ourselves and for preparing the aforesaid mixture as food for the remaining animals. We need not fear any lack of the required sand, as all the data in my possession convince me that in certain places it can always be found”',
+        plain: 'The proposal: buy several hundred sheep and goats, and as the need arises kill them and use their meat both for food for themselves and for preparing the mixture.',
+      },
+      {
+        theme: 42,
+        idea: 'The ladder: “For this purpose, I ordered here in the village a specially high, folding step-ladder, and with two camels and a driver set off into the desert. After one day’s journey I was preparing to camp for the night, when a wind suddenly rose, and within an hour the storm had become so violent that it was impossible to remain stationary and even to breathe owing to the sand in the air. ‘With great difficulty we began to set up the ladder I had brought, and somehow, even making use of the camels, we steadied it as best we could and I climbed up. Can you imagine my astonishment when, at a height of no more than twenty-five feet, I found not a grain of sand in the air”',
+        plain: 'Ordering a specially high folding step-ladder and setting off with two camels and a driver, he found that at a height of no more than twenty-five feet there was not a grain of sand in the air.',
+      },
+      {
+        theme: 42,
+        idea: 'Above: “There above was a beautiful starry and moonlit sky, silence and a stillness such as is rarely found even at home in Eastern Persia. Below, there still reigned something unimaginable; I had the impression of standing on some high cliff on a sea-coast overlooking the most terrible storm and upheaval”',
+        plain: 'Above, a beautiful starry and moonlit sky, silence and stillness such as is rarely found even at home in Eastern Persia; below, the impression of standing on a high cliff overlooking the most terrible storm.',
+      },
+      {
+        theme: 43,
+        idea: 'The stilts: “The next day I ordered several pairs of stilts of different sizes, getting them in different places to avoid suspicion, and, taking with me one camel loaded with provisions and a few necessities, I again set out into the desert, where I began practising walking on stilts—first on low ones, and then gradually on higher and higher ones”',
+        plain: 'Ordering several pairs of stilts of different sizes in different places to avoid suspicion, he again set out into the desert to practise walking on them, first low and then higher.',
+      },
+      {
+        theme: 43,
+        idea: 'The storms: “During the time I spent in the desert to practise walking on stilts, I went through two more storms. One of them, to be sure, was mild, but, even so, it would have been unthinkable to move and orient oneself in it by ordinary means; but with the aid of my stilts I walked around over the sands during both of these storms, in any desired direction, as though I were in my own room”',
+        plain: 'Going through two more storms while practising, with the aid of his stilts he walked around over the sands in any desired direction as though he were in his own room.',
+      },
+      {
+        theme: 44,
+        idea: 'Yelov: “The third to report was Yelov, the philologist, who, with the peculiar, expressive manner of speech characteristic of him, addressed us as follows”',
+        plain: 'The third to report, Yelov the philologist, with his peculiar, expressive manner of speech, passed on everything he had thought out during the past month.',
+      },
+      {
+        theme: 44,
+        idea: 'The couch: “Between stilts twenty feet long placed parallel, we can easily put seven rows of sheep, three in a row, that is, twenty-one sheep in all, and for this number of sheep, the weight of one man is a trifle. We need only harness the sheep to the stilts in such a way as to leave an empty place in the centre about five and a half feet long and three feet wide, which can be used to fix up a very comfortable couch. Then each of us, instead of toiling and sweating under the weight of his own stilts, can loll about like Moukhtar Pasha in his harem or ride like a rich parasite in his private carriage through the allées of the Bois de Boulogne”',
+        plain: 'Between stilts twenty feet long placed parallel, seven rows of sheep, three in a row, twenty-one in all, with an empty place in the centre for a very comfortable couch.',
+      },
+      {
+        theme: 45,
+        idea: 'The merchant: “Accordingly, we planned to pass off Professor Skridlov as a daring Russian merchant, who had come to this region on some wild commercial venture. He had come, supposedly, to buy up sheep to send to Russia, sheep being very dear there, whereas here they could be bought much more cheaply; and he intended at the same time to export strong, long, thin poles to the factories in Russia, where they would be made into frames for stretching calico. In Russia, such hard wood is unobtainable and the frames made of the wood there soon wear out, owing to the constant movement in the machines, so that poles of this quality would bring a high price”',
+        plain: 'Planning to pass off Professor Skridlov as a daring Russian merchant who had come to buy up sheep to send to Russia and to export long thin poles for calico frames.',
+      },
+      {
+        theme: 45,
+        idea: 'The cortege: “One fine morning twelve days later, our extraordinary cortege moved off into the wastes of the sands, amid the bleating of sheep and goats, the barking of dogs, and the whinnies and brays of the horses and asses”',
+        plain: 'Twelve days later the extraordinary cortege moved off into the wastes of the sands, amid bleating of sheep and goats, barking of dogs, and the whinnies and brays of horses and asses.',
+      },
+      {
+        theme: 46,
+        idea: 'The herd: “We had been travelling mostly at night, making use of the abilities of our comrade, the experienced astronomer Dashtamirov, to orient ourselves by the stars. One day we made a halt at dawn to eat and also to feed our sheep. It was still very early. The sun had only just begun to grow hot. We were just sitting down to our freshly prepared mutton and rice, when on the horizon there suddenly appeared a herd of camels. We at once guessed that they must be wild ones. Soloviev, a passionate hunter and a dead shot, immediately seized his rifle and ran in the direction where the silhouettes of the camels could be seen; and we, laughing at Soloviev’s passion for hunting, settled down to the hot food, excellently prepared in these unprecedented conditions”',
+        plain: 'Travelling mostly at night by the stars with the astronomer Dashtamirov, they were sitting down to freshly prepared mutton and rice when a herd of wild camels appeared on the horizon.',
+      },
+      {
+        theme: 47,
+        idea: 'The search: “An hour and a half had passed since Soloviev had gone after the camels. We were already preparing to continue our journey, and there was still no sign of him. We waited a further half-hour. Well knowing the punctiliousness of Soloviev, who never kept anyone waiting, and fearing some mishap, all but two of us took our guns and set off to search for him”',
+        plain: 'An hour and a half, then a further half-hour with no sign of him, and then all but two took their guns and set off to search, knowing his punctiliousness and fearing some mishap.',
+      },
+      {
+        theme: 47,
+        idea: 'The death: “Four hours had passed since Soloviev had gone. Suddenly one of us noticed a man lying several hundred paces away, and when we came up we recognized Soloviev, who was already dead. His neck had been bitten half through”',
+        plain: 'Four hours after he had gone, they noticed a man lying several hundred paces away and recognized Soloviev, already dead, his neck bitten half through.',
+      },
+      {
+        theme: 47,
+        idea: 'The burial: “The same day, headed by Skridlov, who performed the duty of priest, we buried Soloviev with great solemnity in the heart of the desert, and immediately left that for us accursed place. Although we had already done much towards the discovery of the legendary city which we had expected to find on our journey, we nevertheless changed all our plans and decided to leave the desert as soon as possible. So we struck out more to the west and in four days arrived at the Keriyan oasis, where normal country begins”',
+        plain: 'Buried with great solemnity in the heart of the desert, headed by Skridlov who performed the duty of priest, they changed all their plans and decided to leave the desert as soon as possible.',
       },
     ],
   },
