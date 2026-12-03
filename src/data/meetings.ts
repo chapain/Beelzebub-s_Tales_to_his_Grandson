@@ -1177,57 +1177,404 @@ export const meetings: Chapter[] = [
     gist: 'A man of the world who also had a deep inner life: the captain first planned to become a priest, then became a businessman and an engineer, and went with the author to Egypt in search of the Sphinx.',
     themes: [
       {
-        title: 'The captain',
-        summary: 'A model of a practical man with an inner life.',
+        title: 'Mr. X',
+        summary: 'An Armenian born in Turkey who now owns several ocean steamers, and commands one of them himself.',
       },
       {
-        title: 'The change of direction',
-        summary: 'From the priesthood to business, the railway and the engine room.',
+        title: 'The search before Echmiadzin',
+        summary: 'Books, men of science, monasteries, Scriptures and the Lives of the Saints — and no answer anywhere.',
       },
       {
-        title: 'The expedition to Egypt',
-        summary: 'The search for what the Sphinx knew.',
+        title: 'The paralytic of Amena-Pretz',
+        summary: 'A man of thirty, six years paralysed, who crawled up a quarter of a mile on his healthy side and was cured.',
       },
       {
-        title: 'The lesson',
-        summary: 'Practical ability and inner development are not enemies.',
+        title: 'The rain at Kars',
+        summary: 'A service for rain during a drought, and a downpour before the procession could reach the town.',
+      },
+      {
+        title: 'Mariam Ana and the rose-hips',
+        summary: 'A woman dying of galloping consumption, a dream instructing her to boil rose-hips in milk, and a doctor explaining it away.',
+      },
+      {
+        title: 'The contradiction',
+        summary: 'Facts seen with his own eyes on one side, and the exact sciences on the other, both equally convincing.',
+      },
+      {
+        title: 'Echmiadzin, and Pogossian',
+        summary: 'The centre of Armenian culture, a room shared for the first time, and a strong tie formed over heart-to-heart talks.',
+      },
+      {
+        title: 'Tiflis, the stoker and the locksmith',
+        summary: 'A graduation, a bride found by the family, a job as a stoker, and a friend who insisted on taking one too.',
+      },
+      {
+        title: 'Ani, and the parchments',
+        summary: 'A hut among the ruins of the ancient Armenian capital, and a monastic cell with a pile of parchments in a niche.',
+      },
+      {
+        title: 'The Sarmoung Brotherhood',
+        summary: 'A word found in a monk’s letter, and the only clue the parchments yielded after all that research.',
+      },
+      {
+        title: 'The Aisors',
+        summary: 'Descended from the Assyrians, about three million of them, scattered over Transcaucasia, Persia and Asia Minor.',
+      },
+      {
+        title: 'The disguise',
+        summary: 'Two months across country, and a decision taken after long deliberation about what to pass for.',
+      },
+      {
+        title: 'The phalanga bite',
+        summary: 'A big yellow snake darting from under his friend while they ate, and a wound cut away with a knife.',
+      },
+      {
+        title: 'The priest’s parchment',
+        summary: 'An heirloom map offered two hundred pounds, then five hundred, and then two hundred more merely to be copied.',
+      },
+      {
+        title: 'The map of pre-sand Egypt',
+        summary: 'What the priest unrolled from the chest, and the decision taken that evening at any cost to have a copy.',
+      },
+      {
+        title: 'Smyrna, and the warship',
+        summary: 'A free fight in a Greek restaurant, and the sailors who repaid it by getting them onto an English warship.',
+      },
+      {
+        title: 'Work with common sense',
+        summary: 'The feature apparent from his earliest years: always occupied, and never resting, because conscious work is never wasted.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Captain Pogossian was a man of the world who also had a deep inner life.',
-        plain: 'The author presents him as a rare combination: competent in business and also genuinely interested in the questions that matter.',
+        idea: 'Who he is now: “SARKIS POGOSSIAN, or as he is now called, Mr. X, is at the present time the owner of several ocean steamers, one of which, cruising among his favourite places, between the Sunda and Solomon Islands, he commands himself”',
+        plain: 'Owner of several ocean steamers, one of which, cruising among his favourite places between the Sunda and Solomon Islands, he commands himself.',
       },
       {
         theme: 0,
-        idea: 'The chapter calls him “Mr. X”, because the author preferred not to use his real name in the book.',
-        plain: 'The discretion is deliberate. The author protects the privacy of the people he writes about, even while describing them in detail.',
+        idea: 'The first meeting: “I met Pogossian and became friends with him when he was still a young man, finishing his studies at the Theological Seminary of Echmiadzin and preparing for the priesthood. Before I met him I had already heard about him through his parents, who lived in Kars not far from our house and often came to see my father”',
+        plain: 'Met as a young man finishing at the Theological Seminary of Echmiadzin and preparing for the priesthood, and heard about through his parents before that.',
+      },
+      {
+        theme: 0,
+        idea: 'The parents: “Pogossian’s parents were natives of Turkey, from the town of Erzerum and had moved to Kars soon after it was taken by the Russians. His father was by profession a poiadji1 and his mother an embroideress in gold, specializing in breast-pieces and belts for djuppays2 Living very simply themselves, they spent all they had to give their son a good education”',
+        plain: 'Natives of Erzerum who moved to Kars after it was taken, the father a dyer with arms blue to the elbows, the mother an embroideress in gold, living simply and spending all on the son’s education.',
       },
       {
         theme: 1,
-        idea: 'He first intended to become a priest, but found that his heart was not in it.',
-        plain: 'He was honest enough to admit that the vocation was not his. That honesty was itself a sign of real development.',
+        idea: 'The sequence: “I must say here, as I mentioned in the previous chapter, that having become extremely interested in supernatural phenomena, I had plunged into books and also applied to men of science for explanations of these phenomena. But failing to find answers that satisfied me either in books or from the people I turned to, I began to seek them in religion”',
+        plain: 'Plunged into books and applied to men of science, failing to find answers there, he began to seek them in religion.',
       },
       {
         theme: 1,
-        idea: 'On the author’s advice he went into business, and later worked on the railway.',
-        plain: 'The author saw that the captain’s talents belonged in the world, not in the monastery. Good advice sometimes means sending a person away from the obvious path.',
-      },
-      {
-        theme: 1,
-        idea: 'He became fascinated by the engine room of a steamship and mastered its machinery.',
-        plain: 'He loved to understand how things work. This kind of practical attention is a form of the same discipline that the work teaches.',
+        idea: 'The three months: “I visited various monasteries and went to see men about whose piety I had heard, read the Holy Scriptures and the Lives of the Saints, and was even for three months an acolyte of the famous Father Yevlampios in the monastery of Sanaine; and I also made pilgrimages to most of the holy places of the many different faiths in Transcaucasia”',
+        plain: 'Visited monasteries, read the Holy Scriptures and the Lives of the Saints, was an acolyte of Father Yevlampios for three months, and made pilgrimages to most of the holy places of many faiths.',
       },
       {
         theme: 2,
-        idea: 'He accompanied the author on an expedition to Egypt, to investigate the Sphinx.',
-        plain: 'The expedition was part of the search for the sources of knowledge. The Sphinx was treated as a possible message from a much older time.',
+        idea: 'The invalid: “For example, once when I went with a company of pilgrims from Alexandropol for a religious festival to a place on Mount Djadjur, known among the Armenians by the name of Amena-Pretz, I witnessed the following incident: A sick man, a paralytic, from the small village of Paldevan was being taken there on a cart, and on the road we fell into conversation with the relatives who were accompanying the invalid and talked with them as we went along. This paralytic, who was barely thirty years old, had been ill for the past six years, but before that he had been in perfect health and had even done military service. He had fallen ill after his return home from service, just before his wedding, and had lost all use of the left side of his body”',
+        plain: 'A paralytic of barely thirty from Paldevan, ill six years, having lost all use of the left side after his return from military service, just before his wedding.',
+      },
+      {
+        theme: 2,
+        idea: 'The attempts: “In spite of various treatments by doctors and healers, nothing helped. He had even been specially taken for treatment to Mineralne Vodi in the Caucasus, and now his relatives were bringing him here, to Amena-Pretz, hoping against hope that the saint would help him and alleviate his sufferings”',
+        plain: 'Nothing helped from doctors and healers, he had been taken to Mineralne Vodi, and his relatives were now bringing him to Amena-Pretz hoping against hope.',
+      },
+      {
+        theme: 2,
+        idea: 'The crawl: “When the paralytic was lifted from the cart to be carried to the top, he suddenly resisted, wishing to try to crawl up by himself as best he could. He was put on the ground “and he started dragging himself along on his healthy side. He did this with such difficulty that it was pitiable to watch him; but he still refused all help. Resting often on the way, he finally, after three hours, reached the top”',
+        plain: 'He suddenly resisted being carried, wishing to crawl up himself, dragged himself on his healthy side for three hours, and refused all help.',
+      },
+      {
+        theme: 2,
+        idea: 'The cure: “And it was just as he came to himself that a miracle occurred. His paralysis was gone. At first the man was stupefied; but when he realized that he could move all his limbs, he sprang up and almost began to dance; then, all of a sudden recollecting himself, with a loud cry he flung himself prone and began to pray. All the people there, with the priest at their head, immediately fell on their knees and began to pray also”',
+        plain: 'The paralysis was gone; at first stupefied, he sprang up and almost danced, then flung himself prone and began to pray, and everyone fell on their knees.',
       },
       {
         theme: 3,
-        idea: 'The lesson is that practical ability and inner development are not enemies.',
-        plain: 'The captain is the living proof. He did not have to choose between being effective in the world and being a serious person.',
+        idea: 'The drought: “That year there was terrible heat and drought in the whole province of Kars; almost all the crops had been scorched; a famine threatened, and the people were becoming agitated. That same summer there arrived in Russia from the patriarchate of Antioch an archimandrite with a miraculous icon—I do not remember whether of St. Nicholas the Miracle-worker or of the Virgin—to collect money for the relief of the Greeks who suffered in the Cretan War. He travelled with this icon chiefly to places in Russia with a Greek population, and he also came to Kars. I do not know whether politics or religion was at the bottom of it all, but the Russian authorities in Kars, as elsewhere, took part in organizing an impressive welcome and in according him all kinds of honours”',
+        plain: 'Terrible heat and drought, crops scorched, famine threatening, and an archimandrite arriving from the patriarchate of Antioch with a miraculous icon.',
+      },
+      {
+        theme: 3,
+        idea: 'The procession: “The day after the archimandrite arrived in Kars, the rumour spread that a special service for rain would be held before this icon, by all the clergy, at a place outside the town. And indeed, just after twelve o’clock on that same day, processions set out from all the churches, with banners and icons, to join in the ceremony at the appointed place. In this ceremony there took part the clergy of the old Greek church, of the recently rebuilt Greek cathedral, the military cathedral, the church of the Kuban regiment, and also of the Armenian church. It was a day of particularly intense heat. In the presence of almost the entire population, the clergy, with the archimandrite at their head, held a solemn service, after which the whole procession marched back towards the town. And then something occurred to which the explanations of contemporary people are absolutely inapplicable. Suddenly the sky became covered with clouds, and before the people had time to reach the town there was such a downpour that everyone was drenched to the skin”',
+        plain: 'Rumour of a service for rain, processions from all the churches, and then the sky covered with clouds and such a downpour before the people could reach the town.',
+      },
+      {
+        theme: 3,
+        idea: 'The word coincidence: “In explanation of this phenomenon, as of others similar to it, one might of course use the stereotyped word ‘coincidence’, which is such a favourite word among our so-called thinking people; but it cannot be denied that this coincidence was almost too remarkable”',
+        plain: 'One might of course use the stereotyped word ‘coincidence’, such a favourite word among so-called thinking people, but this coincidence was almost too remarkable.',
+      },
+      {
+        theme: 4,
+        idea: 'The sick woman: “Next door to us was my aunt’s house. One of the lodgings in her house had been let to a Tartar who worked for the local district government either as a clerk or a secretary. He lived with his old mother and his little sister and had recently married a handsome girl, a Tartar from the neighbouring village of Karadagh. Everything went well at first. Forty days after her marriage the young wife, according to the Tartar custom, went to visit her parents. But there, either she caught cold or something else happened to her, for when she returned she did not feel well, had to go to bed, and gradually became very ill. They gave her the best of care, but in spite of being treated by several doctors, among whom, I remember, were the town doctor, Resnik, and the former army doctor Keeltchevsky, the condition of the sick woman went from bad to worse”',
+        plain: 'A Tartar clerk’s young wife, ill after visiting her parents, treated by several doctors including the town doctor and a former army doctor, and going from bad to worse.',
+      },
+      {
+        theme: 4,
+        idea: 'The diagnosis: “She is very sick,’ he replied. ‘It is a case of galloping consumption and doubtless it will soon be “all over” with her”',
+        plain: 'A doctor’s assistant, unbelievably tall, reporting galloping consumption and that it would soon be all over with her.',
+      },
+      {
+        theme: 4,
+        idea: 'The dream: “In tears she told us how Mariam Ana—as the Tartars call the Virgin—had appeared that night to the sick woman in a dream and bade her gather rosehips, boil them in milk, and drink; and in order to calm her the old woman wished to do this”',
+        plain: 'The mother-in-law in tears, reporting that the Virgin had appeared in a dream and bade her gather rose-hips, boil them in milk and drink.',
+      },
+      {
+        theme: 4,
+        idea: 'The recovery: “My mother of course gave her permission and even went to help her. When I had seen the assistant off I also went to help. What was my astonishment when, the next morning on my way to the market, I met the invalid with the old woman coming out of the Armenian church of Sev-Jiam, where there is a miraculous icon of the Virgin; and a week later I saw her washing the windows other house. Dr. Resnik, by the way, explained that her recovery, which seemed a miracle, was a matter of chance”',
+        plain: 'The next morning the invalid was met coming out of the Armenian church, and a week later she was washing windows; Dr. Resnik explained the recovery as a matter of chance.',
+      },
+      {
+        theme: 5,
+        idea: 'The reconciliation: “These indubitable facts, which I had seen with my own eyes, as well as many others I had heard about during my searchings— all of them pointing to the presence of something supernatural— could not in any way be reconciled with what common sense told me or with what was clearly proved by my already extensive knowledge of the exact sciences, which excluded the very idea of supernatural phenomena”',
+        plain: 'Facts pointing to the supernatural could not be reconciled with common sense or with his extensive knowledge of the exact sciences, which excluded the very idea.',
+      },
+      {
+        theme: 5,
+        idea: 'The peace: “This contradiction in my consciousness gave me no peace, and was all the more irreconcilable because the facts and proofs on both sides were equally convincing”',
+        plain: 'The contradiction gave him no peace, and was the more irreconcilable because the facts and proofs on both sides were equally convincing.',
+      },
+      {
+        theme: 6,
+        idea: 'What Echmiadzin is: “Echmiadzin, or, as it is also called, Vagarshapat, is for the Armenians what Mecca is for the Moslems and Jerusalem for the Christians. Here is the residence of the Catholicos of all Armenians, and here also is the centre of Armenian culture. Every year in the autumn big religious festivals are held, to which come many pilgrims not only from all parts of Armenia but from all over the world”',
+        plain: 'For the Armenians what Mecca is for the Moslems and Jerusalem for the Christians: the residence of the Catholicos and the centre of Armenian culture.',
+      },
+      {
+        theme: 6,
+        idea: 'The lodging: “I then went into the town to look for a lodging, but it was impossible to find one, since all the inns (hotels did not exist then) were full and more than full; and so I decided to do as many others did—simply establish myself outside the town under a cart or wagon. But as it was still early, I decided first of all to do my errand, that is, find Pogossian and give him the parcel”',
+        plain: 'All the inns more than full, so he decided to settle outside under a cart, but first went to find Pogossian and give him the parcel of linen.',
+      },
+      {
+        theme: 6,
+        idea: 'The description: “He was about the same age as I, dark, of medium height, and had a small moustache. His eyes were very sad, but at times they burned with an inner fire. The right eye was slightly crossed. At that time he seemed to be very frail and shy. He began asking me about his parents, and having learned in the course of the conversation that I had not succeeded in finding lodgings, he ran off and, returning almost immediately, proposed that I should share his room”',
+        plain: 'Dark, of medium height, a small moustache, eyes very sad but at times burning with an inner fire, the right eye slightly crossed, frail and shy.',
+      },
+      {
+        theme: 6,
+        idea: 'The Kanzaran: “We went to places where ordinary pilgrims do not have access and even to the Kanzaran, where the treasures of Echmiadzin are kept and where one is very rarely admitted”',
+        plain: 'Places ordinary pilgrims cannot reach, and even the Kanzaran where the treasures of Echmiadzin are kept and where one is very rarely admitted.',
+      },
+      {
+        theme: 6,
+        idea: 'The tie: “During our talks we discovered that the questions which were agitating me also interested him; both of us had much material to share on these questions, and little by little our talks became more intimate and heart-to-heart, and a strong tie was gradually formed between us”',
+        plain: 'The questions that agitated one also interested the other, and little by little the talks became heart-to-heart and a strong tie was formed.',
+      },
+      {
+        theme: 6,
+        idea: 'The distress: “Pogossian was nearing the end of his studies at the Theological Seminary and in two years was to be ordained a priest, but his inner state did not correspond to this at all. Religious as he was, he was none the less extremely critical of his environment and strongly averse to living among priests whose mode of life seemed to him to run entirely counter to his own ideals. When we had become friends, he told me a great deal about the hidden side of the life of the clergy there; and the thought that on becoming a priest he would have to live in this environment made him suffer inwardly and feel deeply distressed”',
+        plain: 'Religious yet extremely critical of his environment, and averse to living among priests whose mode of life ran counter to his own ideals.',
+      },
+      {
+        theme: 7,
+        idea: 'The indecision: “One fine day, two years later, Pogossian arrived in Tiflis and came to stay with me. He had graduated from the seminary and had been in Kars for a short time with his parents. Now he had only to marry in order to obtain a parish. His family had even found a bride for him, but he was in a state of complete indecision and did not know what to do”',
+        plain: 'Graduated, in Kars with his parents, and now only needing to marry to obtain a parish — but in a state of complete indecision.',
+      },
+      {
+        theme: 7,
+        idea: 'The Moushtaid: “He would spend days on end reading all kinds of books that I had, and in the evenings, on my return home from work as a stoker at the Tiflis railway station we would go together to the Moushtaid and, walking along the deserted paths, we would talk and talk”',
+        plain: 'Days on end reading, and evenings in the Moushtaid walking along the deserted paths and talking, while the author worked as a stoker at the railway station.',
+      },
+      {
+        theme: 7,
+        idea: 'The job: “Once, while walking in the Moushtaid, I jokingly proposed that he should come to work with me at the railway station, and I was greatly astonished when the next day he insisted that I should help him get a place there. I did not try to dissuade him, but sent him with a note to my good friend the engineer Yaroslev, who at once gave him a letter of introduction to the station-master, who took him on as assistant locksmith”',
+        plain: 'A joking proposal to come and work at the station, and the next day he insisted on being helped to get a place; taken on as assistant locksmith.',
+      },
+      {
+        theme: 8,
+        idea: 'The conclusion: “By this time Pogossian and I had come to the definite conclusion that there really was ‘a certain something’ which people formerly knew, but that now this knowledge was quite forgotten. We had lost all hope of finding any guiding clue to this knowledge in contemporary exact science, in contemporary books or from people in general, and so we directed all our attention to ancient literature”',
+        plain: 'The definite conclusion that there really was ‘a certain something’ people formerly knew and had now quite forgotten, and that it was not to be found in contemporary science or books.',
+      },
+      {
+        theme: 8,
+        idea: 'The ruins: “Having chanced to come across a whole collections of ancient Armenian books, Pogossian and I became intensely interested in them and decided to go to Alexandropol to look for a quiet place where we could give ourselves up entirely to study. Arriving in Alexandropol, we chose as such a place the isolated ruins of the ancient Armenian capital, Ani, which is thirty miles from Alexandropol, and having built a hut among the ruins we settled there, getting our food from the neighbouring villages and from shepherds”',
+        plain: 'The isolated ruins of Ani, thirty miles from Alexandropol, a hut built among them, and food from the neighbouring villages and shepherds.',
+      },
+      {
+        theme: 8,
+        idea: 'The history: “Ani became the capital of the Bagratid kings of Armenia in the year 962. It was taken by the Byzantine Emperor in 1046, and at that time was already called the ‘City of a Thousand Churches’. Later it was conquered by the Seljuk Turks; between 1125 and 1209 it was taken five times by the Georgians; in 1239 it was taken by the Mongols, and in 1313 it was completely destroyed by earthquake. Among the ruins there are, by the way, the remains of the Patriarchs’ Church, finished in the year 1010, the remains of two churches also of the eleventh century, and of a church which was completed about 1215”',
+        plain: 'Capital in 962, taken by the Byzantine Emperor in 1046 and already called the City of a Thousand Churches, then Seljuk Turks, Georgians five times, Mongols, and destroyed by earthquake in 1313.',
+      },
+      {
+        theme: 8,
+        idea: 'The encyclopedia: “At this point in my writings I cannot pass by in silence a fact which, in my opinion, may be of interest to certain readers, namely, that these historical data which I have just cited concerning the ancient Armenian capital Ani are the first, and I hope the last, that I have taken from information officially recognized on earth; that is to say, it is the first instance since the beginning of my writing activities in which I have had recourse to an encyclopedia”',
+        plain: 'These historical data are the first, and he hopes the last, taken from information officially recognized on earth — the first recourse to an encyclopedia.',
+      },
+      {
+        theme: 8,
+        idea: 'The legend: “Once the wife of a certain shepherd complained to her husband about the shocking misbehaviour in the churches. She said that there was no place for quiet prayer and, wherever one went, the churches were as crowded and noisy as beehives. And the shepherd, heeding her just indignation, began building a church especially for his wife. In former times the word ‘shepherd’ did not have the same meaning as it has now. Formerly a shepherd himself was the owner of the flocks he grazed; and shepherds were considered among the richest people of the country; some of them even possessed several flocks and herds. When he had finished building the church, this shepherd called it the ‘Church of the Shepherd’s Pious Wife’, and from then on the city of Ani was called the City of a Thousand and One Churches”',
+        plain: 'A shepherd’s wife complaining that the churches were as crowded and noisy as beehives, and the shepherd building one especially for her.',
+      },
+      {
+        theme: 8,
+        idea: 'The cell: “Once, Pogossian and I, while digging in one of these underground passages, noticed a place where the consistency of the ground had changed, and on digging further we discovered a new passage, which turned out to be a narrow one, blocked at the end with fallen stones. We cleared the stones away and before us appeared a small room with arches crumbling with age. Everything indicated that it had been a monastic cell. There was nothing left in this cell but broken pottery and pieces of rotten wood, doubtless the remains of furniture; but in a kind of niche in the comer lay a pile of parchments”',
+        plain: 'A change in the consistency of the ground, a new narrow passage blocked with fallen stones, and a monastic cell with broken pottery and a pile of parchments in a niche.',
+      },
+      {
+        theme: 8,
+        idea: 'The language: “They were written in a language which appeared to be Armenian but was unknown to us. I knew Armenian well, to say nothing of Pogossian; nevertheless we could not understand any of this writing, as it was a very ancient Armenian, very different from that of today”',
+        plain: 'Written in a very ancient Armenian, so different from today’s that neither of them, both knowing Armenian well, could understand any of it.',
+      },
+      {
+        theme: 9,
+        idea: 'The letter: “We were especially interested in one letter in which the writer referred to information he had received concerning certain mysteries. This parchment, however, was one of those which had been most damaged by time, and there were a number of words that we could only guess at; but we nevertheless succeeded in reconstructing the letter. What interested us most was not the beginning but the end of this letter. It began with a long greeting, and went on about the ordinary small happenings in the life of a certain monastery where, as could be inferred, this Father Arem had formerly lived. Towards the end one passage particularly attracted our attention. It said: ‘Our worthy Father Telvant has at last succeeded in learning the truth about the Sarmoung Brotherhood. Their ernos1 actually did exist near the town of Siranoush, and fifty years ago, soon after the migration of peoples, they also migrated and settled in the valley of Izrumin, three days journey from Nivssi”',
+        plain: 'One letter referring to information received about certain mysteries, and most damaged by time, with a number of words they could only guess at.',
+      },
+      {
+        theme: 9,
+        idea: 'The passage: “Our worthy Father Telvant has at last succeeded in learning the truth about the Sarmoung Brotherhood. Their ernos1 actually did exist near the town of Siranoush, and fifty years ago, soon after the migration of peoples, they also migrated and settled in the valley of Izrumin, three days journey from Nivssi”',
+        plain: 'Father Telvant had succeeded in learning the truth about the Sarmoung Brotherhood, whose ernos had existed near Siranoush and later settled in the valley of Izrumin.',
+      },
+      {
+        theme: 9,
+        idea: 'What Sarmoung was: “What struck us most was the word Sarmoung, which we had come across several times in the book called Merkhavat. This word is the name of a famous esoteric school which, according to tradition, was founded in Babylon as far back as 2500 B.C., and which was known to have existed somewhere in Mesopotamia up to the sixth or seventh century AD.; but about its further existence one could not obtain anywhere the least information”',
+        plain: 'A famous esoteric school founded in Babylon as far back as 2500 B.C., known to have existed in Mesopotamia up to the sixth or seventh century, and afterwards untraceable.',
+      },
+      {
+        theme: 9,
+        idea: 'The excitement: “Many times had Pogossian and I talked of this school and dreamed of finding out something authentic about it, and now suddenly we found it mentioned in this parchment”',
+        plain: 'They had often talked of this school and dreamed of finding something authentic about it, and now suddenly found it mentioned in a parchment.',
+      },
+      {
+        theme: 9,
+        idea: 'What they established: “After several days of laborious research, we were able to establish only the following: About the sixth or seventh century the descendants of the Assyrians, the Aisors, were driven by the Byzantines out of Mesopotamia into Persia, and probably it was in this period that these letters were written. And when we were able to verify that the present city of Mosul, the former capital of the country of Nievi, had once been called Nivssi, the city mentioned in the parchment, and that at the present time the population round about this city consisted 1 An ernos was a kind of corporation. chiefly of Aisors, we concluded that in all probability the letter referred precisely to these Aisors. If such a school had really existed and had moved somewhere during that period, then it could only have been an Aisorian school, and if it should still exist, then it must be among the Aisors and, taking into consideration the indicated three days’ journey from Mosul, it must now be situated somewhere between Urmia and Kurdistan”',
+        plain: 'The Aisors driven out of Mesopotamia by the Byzantines about the sixth or seventh century, Mosul formerly called Nivssi, and the school therefore somewhere between Urmia and Kurdistan.',
+      },
+      {
+        theme: 10,
+        idea: 'The dispersal: “The Aisors, who, as I have said, are descended from the Assyrians, are now scattered all over the earth. There are many of them in Transcaucasia, north-western Persia and eastern Turkey, and one finds groups of them throughout the whole of Asia Minor. It is estimated that in all there are about three million of them”',
+        plain: 'Scattered all over the earth, many in Transcaucasia, north-western Persia and eastern Turkey, and estimated at about three million in all.',
+      },
+      {
+        theme: 10,
+        idea: 'The faiths: “Most of them are Nestorians, that is, they do not acknowledge the divinity of Christ. The minority consists of Jacobites, Maronites, Catholics, Gregorians and others; among them are also Yezidis, or devil-worshippers, though not in great number. Missionaries of various religions have recently manifested great zeal in converting the Aisors to their different faiths, and one must give the Aisors their due in that they have no less zealously ‘converted themselves”',
+        plain: 'Mostly Nestorians, with Jacobites, Maronites, Catholics and Gregorians among them, and Yezidis though not in great number — and no less zealously converted themselves than were converted.',
+      },
+      {
+        theme: 10,
+        idea: 'The structure: “In spite of all the differences of faith, almost the entire race is under the authority of the patriarchate of the East Indies. The Aisors live mostly in little villages ruled by priests; several villages, or a certain district, constitute a clan which is ruled over by a prince or, as they call him, a melik. All the meliks are subordinate to the patriarch, whose office is hereditary, passing from uncle to nephew, and is said to derive originally from Simon, the Brother of the Lord”',
+        plain: 'Villages ruled by priests, districts ruled by a melik, all subordinate to a hereditary patriarchate said to derive from Simon, the Brother of the Lord.',
+      },
+      {
+        theme: 10,
+        idea: 'The war: “It must be said that the Aisors suffered very much in the last war,1 having been a pawn in the hands of Russia and England, with the result that half of them perished from the vengeance of 1 The First World War. the Kurds and the Persians; and if the rest survived, it was only thanks to the American consul, Dr. Y, and his wife. The Aisors, particularly those in America—and there are many of them there —ought, in my opinion, if Dr. Y is still living, to organize and permanently maintain at his door an Aisorian guard of honour, and, if he is dead, without fail to erect a monument to him at his birthplace”',
+        plain: 'A pawn in the hands of Russia and England, half of them perishing from the vengeance of the Kurds and Persians, and the rest surviving thanks to the American consul.',
+      },
+      {
+        theme: 11,
+        idea: 'The greatest difficulty: “As it turned out, we had been most naive in assuming that after crossing the river Arax we would have left the greatest difficulties and troubles behind us; as a matter of fact, it was only there that they began. The greatest difficulty was that after crossing this frontier river and going over Mount Egri Dagh, we could no longer pass for Aisors, as we had until the encounter with the dogs, because we now found ourselves in places populated by genuine Aisors”',
+        plain: 'Crossing the frontier river and going over Mount Egri Dagh they could no longer pass for Aisors, because they now found themselves among genuine Aisors.',
+      },
+      {
+        theme: 11,
+        idea: 'The options: “To travel as Armenians, in regions where at that time they were being persecuted by all the other races, was quite out of the question. It was also dangerous to go as Turks or Persians. It would have been preferable to pass ourselves off as Russians or Jews, but neither Pogossian’s appearance nor mine would permit this. At that time great care had to be taken if one wished to conceal one’s real nationality, because to be found out in any disguise would have been very dangerous”',
+        plain: 'Armenians out of the question, Turks or Persians dangerous, and Russians or Jews impossible on appearance; to be found out in any disguise was very dangerous.',
+      },
+      {
+        theme: 11,
+        idea: 'The flayed Englishmen: “The natives were not then over-particular in their choice of means for getting rid of undesirable foreigners. For instance, it was rumoured from authentic sources that several Englishmen had recently been flayed alive by Aisors, for having attempted to make copies of certain inscriptions”',
+        plain: 'It was rumoured from authentic sources that several Englishmen had recently been flayed alive by Aisors for attempting to copy certain inscriptions.',
+      },
+      {
+        theme: 12,
+        idea: 'The bite: “One day we were sitting by the roadside eating our bread and the tarekh1 we had brought with us. Suddenly Pogossian jumped up with a shout and I saw darting away from under him a big yellow phalanga. I at once understood the cause of his cry and, springing up, killed the phalanga and rushed to Pogossian. He had been bitten in the leg”',
+        plain: 'Pogossian jumped up with a shout and a big yellow phalanga darted away from under him; he had been bitten in the leg.',
+      },
+      {
+        theme: 12,
+        idea: 'The knife: “I knew that the bite of this insect—a kind of tarantula—is often fatal, and so I instantly tore away the clothes to suck the wound. But seeing he had been bitten in the fleshy part of the leg and knowing that sucking the wound would be dangerous if there were the slightest scratch in one’s mouth, I took the lesser risk for both of us, seized my knife, and quickly cut away a piece of my comrade’s calf—but in my haste I cut away too much”',
+        plain: 'Knowing the bite is often fatal, he tore away the clothes to suck the wound, then took the lesser risk and cut away a piece of the calf — but in his haste cut away too much.',
+      },
+      {
+        theme: 12,
+        idea: 'The forty-eight hours: “The next day, with the help of an old Kurd who happened to be passing and who turned out to be quite friendly, I hired in a little village near by a kind of cart harnessed to two oxen, which was used for carting manure, and putting Pogossian in it, set out in the direction of N. It took us almost forty-eight hours to cover this short distance, stopping every four hours to feed the oxen”',
+        plain: 'A manure cart harnessed to two oxen, and almost forty-eight hours to cover the thirty miles, stopping every four hours to feed the oxen.',
+      },
+      {
+        theme: 13,
+        idea: 'The object: “Once, in the course of conversation, he told me, by the way, about a certain object he possessed and the story connected with it. It was an ancient parchment with some kind of map on it. It had been in his family a long time, and had been passed down to him by inheritance from his great-grandfather”',
+        plain: 'An ancient parchment with some kind of map on it, in the family a long time and passed down by inheritance from his great-grandfather.',
+      },
+      {
+        theme: 13,
+        idea: 'The stranger: “The year before last,’ said the priest, ‘a man who was quite unknown to me came and asked me to show him the map. How he could have known that I had it I have no idea. It all seemed to me suspicious, and not knowing who he was, I did not at first wish to show it to him and even denied that I had it”',
+        plain: 'A man quite unknown coming to ask to see the map, and the priest denying that he had it until the man persisted.',
+      },
+      {
+        theme: 13,
+        idea: 'The offers: “He had hardly looked at the parchment when he asked me whether I would sell it to him and immediately offered me two hundred Turkish pounds for it. Although the sum was large, I did not wish to sell it, not being in need of the money and not wishing to part with something I was accustomed to having and which I cherished as a remembrance. ‘This stranger, it appeared, was staying with our bey. The next day the bey’s servant came to me, on behalf of their newly-arrived guest, with an offer to buy the parchment for five hundred pounds. ‘I must say that from the moment the stranger had left my house many things had seemed to me suspicious: first of all, this man had apparently come a long way specially for this parchment; then, the incomprehensible means by which he had learned that it was in my possession; and finally, the intense interest he showed while looking at it. ‘All this taken together proved to me that this thing must be very valuable. So when he offered such a sum as five hundred pounds, although inwardly tempted by the offer, I feared to let the thing go too cheaply and, deciding to be cautious, again refused”',
+        plain: 'Two hundred Turkish pounds offered and refused, then five hundred through the bey’s servant, and the priest refusing again out of caution.',
+      },
+      {
+        theme: 13,
+        idea: 'The copy: “During the conversation the prince suddenly asked me how much I would take to let him make a copy of my parchment. I hesitated, not knowing what to answer, as, speaking frankly, I was afraid that I had lost a good customer. He then offered me two hundred pounds to let him make a copy, and this time I felt ashamed to bargain as, in my opinion, he was giving me this sum for nothing. ‘Just think, for permission merely to make a copy of the parchment I was receiving as much as two hundred pounds! Without thinking longer about it, I agreed to the prince’s offer, telling myself that, after all, the parchment would remain with me”',
+        plain: 'Two hundred pounds merely for permission to make a copy, and the priest agreeing without thinking longer, telling himself the parchment would remain with him.',
+      },
+      {
+        theme: 14,
+        idea: 'The recognition: “When he unrolled it I could not at first make out what it was, but when I looked at it more closely . . . My God! What I experienced at that moment! I shall never forget it. I was seized with violent trembling, which was all the more violent because I was inwardly trying to restrain myself and not show my excitement. What I saw—was it not precisely what I had spent long months of sleepless nights thinking about”',
+        plain: 'Violent trembling, all the more violent because he was inwardly trying to restrain himself and not show his excitement.',
+      },
+      {
+        theme: 14,
+        idea: 'The decision: “The priest rolled up the parchment and put it back in the chest. I was no Russian prince to pay two hundred pounds for making a copy, yet this map was perhaps no less necessary to me than to him. I therefore decided, then and there, that at any cost I must have a copy, and at once began to think how it could be obtained”',
+        plain: 'No Russian prince to pay two hundred pounds for a copy, yet the map perhaps no less necessary, so the decision was taken that at any cost a copy must be had.',
+      },
+      {
+        theme: 14,
+        idea: 'The key: “I arranged that he would let me know when the priest went out on his business and the next day, on hearing from him that the priest had left the house, I went stealthily into his room to fit a key to his heirloom chest. The first time I was not able to note all the details of the key, and it was not until the third attempt, after numerous filings”',
+        plain: 'Waiting for a sign that the priest had left, then going stealthily into the room to fit a key to the heirloom chest — not until the third attempt, after numerous filings.',
+      },
+      {
+        theme: 14,
+        idea: 'The tracing: “One evening, two days before our departure, while the priest was absent, I got into his room again and took the parchment from the chest. I took it to our room and throughout the night Pogossian and I traced all the details of the map, after having covered it with oiled paper”',
+        plain: 'Taking the parchment from the chest at night and tracing all the details of the map with oiled paper over it, then putting it back the next day.',
+      },
+      {
+        theme: 15,
+        idea: 'The restaurant: “That evening we went to a small Greek restaurant for a little diversion after the period of difficulty and strain we had just been through. We were leisurely drinking the famous douziko and helping ourselves to this and that, as is the local custom, from the numerous small saucers piled with all kinds of hors-d’oeuvres, from dried mackerel to salted chick peas. Besides ourselves, there were several groups of people in the restaurant, most of them sailors from the foreign ships anchored in the harbour. They were rather rowdy and it was evident that they had already visited more than one tavern and had got themselves, as is said, ‘pretty well soaked”',
+        plain: 'A little diversion after the strain, drinking douziko and helping themselves from the saucers of hors-d’oeuvres, among sailors from the foreign ships.',
+      },
+      {
+        theme: 15,
+        idea: 'The fight: “I do not know how the gunpowder was ignited, but all at once a rather large group of sailors sprang up in a body and, with threatening gestures and shouts, threw themselves upon some other sailors sitting not far from us. The latter also sprang up and in the twinkling of an eye a free fight was in full swing. Pogossian and I, also somewhat excited by the fumes of the douziko, rushed to help the smaller group of sailors. We had no idea what it was all about—or even who was getting the best and who the worst of it. When the other people in the restaurant and the military patrol, which happened to be passing, had separated us, scarcely a single one of those in the fight had come out unscathed: one had a broken nose, another was spitting blood, and so on, while I stood in the middle of them decorated with an enormous black left eye, and Pogossian, cursing all the time in Armenian, groaned and gasped, complaining of an unbearable pain under the fifth rib”',
+        plain: 'A group of sailors springing up in a body, a free fight in full swing, and the two of them rushing to help the smaller group — one with an enormous black left eye, the other groaning under the fifth rib.',
+      },
+      {
+        theme: 15,
+        idea: 'The sailors’ visit: “Just at the door of this office a sailor ran up to us and, jabbering something or other in broken Turkish, began warmly and excitedly shaking hands with both of us. At first we did not understand anything, but it soon became clear that he was an English sailor, one of the group in whose defence we had fought the previous evening. Gesturing to us to wait, he hurried off and a few minutes later returned accompanied by three comrades, one of whom, as we afterwards learned, was an officer. All of them thanked us warmly for what we had done the day before and insisted that we go to a Greek restaurant near by to have a glass of douziko with them”',
+        plain: 'An English sailor from the group they had defended, running up to shake hands, and returning with three comrades including an officer to thank them.',
+      },
+      {
+        theme: 15,
+        idea: 'The ship: “those two comrades of theirs who had suddenly left had gone to put in a word for us in the proper quarter, so that we might go on their ship, which was sailing the next day for Piraeus, from there to Sicily, and from Sicily to Alexandria, where it would stop for about two weeks before sailing to Bombay”',
+        plain: 'Two had gone to put in a word so that they might go on their ship, sailing for Piraeus, then Sicily, then Alexandria, and stopping there about two weeks before Bombay.',
+      },
+      {
+        theme: 16,
+        idea: 'Always occupied: “Pogossian was always occupied; he was always working at something. He never sat, as is said, with folded arms, and one never saw him lying down, like his comrades, reading diverting books which give nothing real”',
+        plain: 'Always occupied and working at something, never sitting with folded arms, and never seen lying down like his comrades reading books which give nothing real.',
+      },
+      {
+        theme: 16,
+        idea: 'The answer: “Yes, indeed,’ he replied, Tor the present no one will pay me for these foolish antics of mine—as you and all those pickled in the same barrel of brine think they are—but in the future either you yourself or your children will pay me for them”',
+        plain: 'No one will pay him for these foolish antics now, but in the future either the author himself or his children will pay for them.',
+      },
+      {
+        theme: 16,
+        idea: 'The distinction: “Please bear in mind,’ he added, ‘that when I use the word “I”, you must understand it not as the whole of me, but only as my mind. I love work and have set myself the task of being able, through persistence, to accustom my whole nature to love it and not my reason alone”',
+        plain: 'When he used the word ‘I’ it must be understood not as the whole of him but only as his mind, and the task was to accustom his whole nature to love work.',
+      },
+      {
+        theme: 16,
+        idea: 'The conviction: “Further, I am really convinced that in the world no conscious work is ever wasted. Sooner or later someone must pay for it. Consequently, if I now work in this way, I achieve two of my aims. First, I shall perhaps teach my nature not to be lazy, and secondly, I will provide for my old age. As you know, I cannot expect that when my parents die they will leave me an ample inheritance to suffice for the time when I will no longer have the strength to earn a living. I also work because the only real satisfaction in life is to work not from compulsion but consciously; that is what distinguishes man from a Karabakh ass”',
+        plain: 'No conscious work is ever wasted and sooner or later someone must pay for it, and the only real satisfaction is to work consciously rather than from compulsion.',
+      },
+      {
+        theme: 16,
+        idea: 'The justification: “This reasoning of his has been fully justified by facts. Although he spent his whole youth—the time most valuable to a man for securing his old age—in, as it were, useless wanderings and never concerned himself with making money for his later life, and although he did not go into a serious business until the year 1908, he is now one of the richest men on earth”',
+        plain: 'Though he spent his whole youth in useless wanderings and did not go into serious business until 1908, he is now one of the richest men on earth.',
       },
     ],
   },
