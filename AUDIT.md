@@ -1918,3 +1918,71 @@ misplaced proper nouns, no non-verbatim quoted phrases and no numbers foreign to
 chapter; `npm test` ALL PASS and `npm run build` succeeds.
 
 Deck: **5,918 cards / 48 chapters**.
+
+## Round 16 — chapters 17, 26, 22 and 18
+
+Four more chapters rebuilt from the source in full, each to the standard set by
+chapters 32 and 3: quotes authored inline, card by card, and every quotation
+checked against `google_drive/text/beelzebub.txt`.
+
+**Chapter 17** — *The arch-absurd: our sun neither lights nor heats.*
+9 themes / 152 cards, **135 quoted** (0 BAD). The conviction that light and heat
+arrive ready-made from the sun; the absence of *fantasizing* about it; the surface
+of the sun more covered with ice than the North Pole; the trogoautoegocratic
+process and its two first-order laws; *ethernokrilno* and crystallizations; the
+Omnipresent Okidanokh and its prime arising from Theomertmalogos; Objective
+Science's formulation of Triamazikamno; the two particularities of Okidanokh,
+*djartklom* and the sacred *Aieioiuoa*; the release of totally unblended
+ethernokrilno; emanation against radiation and Choon Kil Tess; the commandment
+against perceptions that soil the purity of the brains; the great terror of the
+three-brained system; the head, the spinal column, and the third brain scattered
+into nerve nodes and the solar plexus; the Holy Denying as the only force kept;
+and the experiments Beelzebub witnessed on Saturn.
+
+**Chapter 26** — *The legomonism, "The Terror of the Situation".*
+10 themes / 141 cards, **135 quoted** (0 BAD). The prayer that opens the record;
+impartiality prepared for from the seventeenth year; the doubt that crept in among
+the beings of Babylon; kundabuffer as a second nature; the three periods of forty
+days on Mount Vezniama; the certainty that it was too late; how the residual
+properties of the organ mixed with the genuine impulses of Faith, Hope and Love;
+the ten who cannot describe Love; the three modern reasons for loving; the disease
+called *tomorrow*; feebleness, infirmity and ineffectual yearnings; the marble
+tablet of the Olbogmek Brotherhood with its nine-line inscription; and the second
+ascent, where Conscience is found still alive in the subconscious.
+
+**Chapter 22** — *Beelzebub for the first time in Tibet.*
+10 themes / 155 cards, **152 quoted** (0 BAD). The self-organised caravan and its
+semiconscious workers; the inverted sleep of wild beings and three-brained beings;
+the nightly packs and the comparison with a mob on the stock exchange or at an
+election of representatives; Sincratortsa and its later name; the law that a sect
+is only a doctrine without guns and ships; the Self-Tamers and their invented
+form of suffering; the schism when the wives found out; the sentry-box cells with
+their opening near the bottom; the growth of the Tibetan peaks from decade to
+decade and the blastegoklornian sphere that hooks on to other atmospheres;
+Ahoon's report of Saint Lama's petition; and the canals of Mars.
+
+**Chapter 18** — *The arch-preposterous.*
+10 themes / 228 cards, **224 quoted** (0 BAD) — the largest chapter of the First
+Book. How Beelzebub met Gornahoor Harharkh on Saturn; the *hrakhartzakha* and the
+workshop; the collection of the three parts of Okidanokh, their artificial
+reblending and dissociation; two parts made to strive without the third and the
+light that appears only when the law is broken; *Heterato-getar* and the
+proportion of manifestation; the diving suits, the *harinkhrarkh* and the
+magnetic-current connectors; the pumping out of "all that represents a world";
+Beelzebub's three centers and his one criminal anxiety; the confession and its
+withdrawal; *symmetrical interpenetration* and *Troemedekhfe*; the fragment of red
+copper, its density of 444 against gold's 1,439; and the promise of Peshtvogner.
+
+Two tooling notes from this round. First, `/tmp/applyell.py` now reconstructs the
+verbatim source span for any quotation that had been abbreviated with an ellipsis,
+cleaning the hyphenation and line-wrap artifacts of the source PDF; it took
+chapter 18 from 27 non-verbatim phrases to 0. Second, `/tmp/align.py` depends on
+the legacy `themesNN` modules from the chapter-20 pipeline and cannot be used on
+the inline-authoring chapters; `pcheck.py`, `chk.py` and `tsc` are the checks that
+matter now.
+
+Verification for all four: `pcheck.py` 0 BAD, `tsc --noEmit` clean, `chk.py`
+reports no misplaced proper nouns, no non-verbatim quoted phrases and no numbers
+foreign to the chapter; `npm test` ALL PASS.
+
+Deck: **6,694 cards / 48 chapters**.
