@@ -2426,3 +2426,41 @@ they are left as they are.
 3. **Bundle size** — the production JS is 4.0 MB (1.1 MB gzipped) because all
    three series are inlined into one chunk. Code-splitting per series would fix
    it; nothing is broken by it.
+
+### Round 21 addendum — the two open items, decided
+
+`da15c93`
+
+**The third series.** Kept, and labelled. `BookMeta` gained an optional
+`provenance` string, set only on `life`, and rendered twice: under the book in
+the library and under the chapter title on every chapter page. The wording says
+plainly that no text of the third series exists to quote from and that these
+slides are chapter guides and summaries. Hiding the series would have thrown
+away eight chapters of usable guides; leaving it unlabeled would have passed
+off 53 summaries as quotations in an app whose other two series are verbatim.
+
+**The bundle.** Split, but not made lazy. `vite.config.ts` gains a
+`manualChunks` rule putting each series in its own chunk:
+
+```
+dist/assets/index-BtqOcprH.js             307.00 kB │ gzip:  95.90 kB
+dist/assets/data-tales-DRwS4XbX.js      3,159.12 kB │ gzip: 877.19 kB
+dist/assets/data-meetings-Y7kdVodw.js     536.66 kB │ gzip: 170.81 kB
+dist/assets/data-life-CQ-ig7xh.js          17.42 kB │ gzip:   5.64 kB
+```
+
+The bundle was investigated before touching it: the 4 MB is the corpus itself
+(`Beelzebub` occurs 3,675 times in it), with no fonts inlined as base64 and no
+test dependency leaking in. So there was no accidental bloat to remove.
+
+Lazy loading was then rejected on purpose. `Library.tsx` searches across every
+chapter and totals every slide (`CHAPTERS.filter`, `CHAPTERS.reduce`,
+`CHAPTERS.length`), so the library genuinely needs all three series resident;
+making the data async would mean redesigning a working search for no first-load
+gain, since the service worker precaches all 25 files anyway. Splitting the
+chunks captures the benefit that *is* real here: after 21 rounds of editing
+*Beelzebub*, the app chunk hash no longer changes when only data does.
+
+Verified: `tsc` clean, build clean, all four chunks import as valid ES modules
+in node with their chapter counts intact (48 / 11 / 8), `index.html` references
+all four, and every asset serves 200 from `dist/`.
