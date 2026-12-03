@@ -177,6 +177,32 @@ check(
 for (let i = 0; i < ch43slides + 2; i++) await key('ArrowRight');
 check('chapter 43 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 48: rebuilt from "From the author" + Lecture I ---
+const ch48 = tales5.find((c) => c.id === 'tales-48');
+check('chapter 48 exists', !!ch48);
+const ch48slides = ch48.themes.length + ch48.cards.length;
+check('chapter 48 has 26 themes', ch48.themes.length === 26, ch48.themes.length + ' themes');
+check('chapter 48 has 203 cards', ch48.cards.length === 203, ch48.cards.length + ' cards');
+check(
+  'every chapter 48 card points at a real theme',
+  ch48.cards.every((c) => c.theme >= 0 && c.theme < ch48.themes.length),
+);
+check(
+  'every chapter 48 theme has at least one card',
+  ch48.themes.every((_, ti) => ch48.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 48 themes are balanced',
+  Math.max(...ch48.themes.map((_, ti) => ch48.cards.filter((c) => c.theme === ti).length)) <= 16,
+);
+await go('#/read/tales/48');
+check(
+  'chapter 48 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch48.themes.length}`) && text().includes(`1 / ${ch48slides}`),
+);
+for (let i = 0; i < ch48slides + 2; i++) await key('ArrowRight');
+check('chapter 48 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
