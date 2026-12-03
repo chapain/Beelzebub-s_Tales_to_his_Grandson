@@ -8738,7 +8738,7 @@ export const tales3: Chapter[] = [
         theme: 22, idea: 'Questions beyond their comprehension, from which nothing useful can come: “The learned beings thus assembled from almost the whole of the planet in the city of Babylon often used to meet together, and of course, as is proper to ’learned’ beings on the planet Earth, they discussed among themselves questions immeasurably beyond their comprehension, from which they could never derive anything useful whatsoever, either for themselves or for the ordinary beings there.”', plain: 'Beelzebub’s definition of terrestrial learned discussion, given as a general rule and illustrated here.',
       },
       {
-        theme: 22, idea: 'And the “burning question of the day” that emerged.', plain: '“Well, it was precisely during these meetings and discussions that there arose among them, as generally happens with terrestrial learned beings, a ‘burning question of the day,’ which this time in some way or other stirred them, as they say, ‘to their very marrow.’”',
+        theme: 22, idea: 'And the “burning question of the day” that emerged. — and further: “Well, it was precisely during these meetings and discussions that there arose among them, as generally happens with terrestrial learned beings, a ‘burning question of the day,’ which this time in some way or other stirred them, as they say, ‘to their very marrow.’”', plain: 'The phrase is a joke about scholarly procedure: what a learned body produces on schedule.',
       },
       {
         theme: 22, idea: '“As generally happens with terrestrial learned beings.”', plain: 'The mechanism is general. Every community produces one, and this one happened to be about the soul.',

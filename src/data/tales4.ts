@@ -3775,7 +3775,7 @@ export const tales4: Chapter[] = [
         theme: 0, idea: 'Ahoon says Beelzebub has left out the single most: “you scarcely even mentioned one factor which, perhaps more than any other, has contributed to this during recent centuries.”', plain: 'Ahoon says Beelzebub has left out the single most important factor of recent centuries.',
       },
       {
-        theme: 0, idea: 'The factor is named exactly: “You yourself were present, as I well remember, at the arising of that factor during our stay in Babylon.”', plain: 'It is “that factor which has since become definitely maleficent for the contemporary beings there and which they themselves call ‘art.’”',
+        theme: 0, idea: 'The factor is named exactly: “You yourself were present, as I well remember, at the arising of that factor during our stay in Babylon.” — and further: “that factor which has since become definitely maleficent for the contemporary beings there and which they themselves call ‘art.’”', plain: 'The naming is the point — the maleficent factor is one they have a word for and never question.',
       },
       {
         theme: 0, idea: 'Beelzebub’s reply is generous rather than defensive: “Thank you, old man, for reminding me of this.”', plain: 'He admits the omission but adds that.',
@@ -3928,7 +3928,7 @@ export const tales4: Chapter[] = [
         theme: 8, idea: 'Note what is being encoded: not opinions, but “fragments of knowledge.”', plain: 'The word Beelzebub uses throughout is “fragments” — small, checkable pieces of real information, hidden where a future decipherer could find them.',
       },
       {
-        theme: 9, idea: 'Tuesday’s group worked in models of buildings “designed to last a very long time.”', plain: 'They planned them “not in exact accordance with the stability ensuing from the Law of Sevenfoldness, nor as the beings there were mechanically accustomed to do, but ‘otherwise.’”',
+        theme: 9, idea: 'Tuesday’s group worked in models of buildings “designed to last a very long time.” — and further: “not in exact accordance with the stability ensuing from the Law of Sevenfoldness, nor as the beings there were mechanically accustomed to do, but ‘otherwise.’”', plain: 'A group building for permanence outside the law of seven is building against everything that functions.',
       },
       {
         theme: 9, idea: 'The first architectural inexactitude is a cupola on three: “According to all the data, the cupola of a certain construction had to rest on four columns of a certain thickness and definite strength. But they placed this cupola on only three columns, and they calculated the reciprocal thrust — or, as it is also expressed, the ‘reciprocal resistance’ ensuing from the Law of Sevenfoldness for supporting the surplanetary weight — not from the columns alone, but also from other unusual combinations.”', plain: 'The first architectural inexactitude is a cupola on three columns instead of four.',
@@ -3967,7 +3967,7 @@ export const tales4: Chapter[] = [
         theme: 10, idea: 'The seven colours are listed: “The last seven blendings of the ‘center-of-gravity vibrations’ of the ‘white ray’ were called in Babylon, just as now among the contemporary beings of that planet, by the following names: Red, Orange, Yellow, Green, Blue, Indigo, Violet.”', plain: 'The seven colours are listed, and Beelzebub notes the names have not changed.',
       },
       {
-        theme: 11, idea: 'Before the painting cards can land, Beelzebub stops to explain something “most distressing for your favorites.”', plain: 'It concerns “the gradual deterioration in the quality of those ‘organs of perception’… the organ for perceiving and distinguishing what is called the ‘blending of center-of-gravity vibrations,’ which reach their planet from the spaces of the Universe.”',
+        theme: 11, idea: 'Before the painting cards can land, Beelzebub stops to explain something “most distressing for your favorites.” — and further: “the gradual deterioration in the quality of those ‘organs of perception’… the organ for perceiving and distinguishing what is called the ‘blending of center-of-gravity vibrations,’ which reach their planet from the spaces of the Universe.”', plain: 'The organ he names is the one needed to perceive the next exercise, and it has already decayed.',
       },
       {
         theme: 11, idea: 'He starts from what sight used to do: “the organ of sight was actualized in them with the same ‘sensitivity of perception’ as in the common presence of all ordinary three-brained beings of the whole of our Great Universe.”', plain: 'He starts from what sight used to do.',
@@ -4033,7 +4033,7 @@ export const tales4: Chapter[] = [
         theme: 14, idea: 'Some of the models were hybrid figures: “Among these works were also various ‘allegorical beings,’ represented with the head of a being of one form, the body of another, the limbs of a third, and so on.”', plain: 'Some of the models were hybrid figures.',
       },
       {
-        theme: 14, idea: 'The inexactitude was introduced through “the law of proportions.”', plain: '“The learned beings of this group indicated all that was necessary by the introduction of lawful inexactitudes in connection with what was then called the ‘law of proportions.’”',
+        theme: 14, idea: 'The inexactitude was introduced through “the law of proportions.” — and further: “The learned beings of this group indicated all that was necessary by the introduction of lawful inexactitudes in connection with what was then called the ‘law of proportions.’”', plain: 'Inexactitude is introduced lawfully, which is why it never looks like an error.',
       },
       {
         theme: 14, idea: 'The law itself: every part is derived from seven other parts: “In accordance with the great Law of Sevenfoldness, the dimensions of any specific part of any whole being derive from the seven dimensions of other, secondary parts, which in their turn derive from seven tertiary parts, and so on and so forth. Therefore, the dimensions of each large or small part of the whole planetary body of a being are larger or smaller in exact proportion to the dimensions of the other parts.”', plain: 'The law itself: every part is derived from seven other parts.',
@@ -4063,7 +4063,7 @@ export const tales4: Chapter[] = [
         theme: 15, idea: 'The job titles are given as a sequence of degradations: “From then on, the other beings called these imitators of the mysterists by such names as ‘players,’ ‘comedians,’ ‘actors,’ and nowadays they even call them ‘artists,’ of whom, I may say, very many have sprung up during recent times.”', plain: 'The job titles are given as a sequence of degradations.',
       },
       {
-        theme: 15, idea: 'What the mysterists used was the law of “the flow of associative movements.”', plain: 'They “indicated a variety of useful information and knowledge they had attained by means of what is called the ‘flow of associative movements’ of the participants in these mysteries.” And Beelzebub adds: “Although the terrestrial three-brained beings of that time were well acquainted with the law of the ‘flow of associative movements,’ no information whatever about these laws has reached contemporary beings.”',
+        theme: 15, idea: 'What the mysterists used was the law of “the flow of associative movements.” — and further: “indicated a variety of useful information and knowledge they had attained by means of what is called the ‘flow of associative movements’ of the participants in these mysteries.”', plain: 'A method named after its mechanism rather than after any of its results.',
       },
       {
         theme: 16, idea: 'To explain associative movements Beelzebub has to explain: “The process itself is the same in them as in us, but in us it takes place only when we are intentionally resting in order to allow the whole functioning of our common presence to be free to transform, without hindrance from our will, every variety of being-energy required for an all-round active existence, whereas in them these various being-energies can now arise only during their total inactivity, that is, during what they call their ‘sleep,’ and then of course only after a fashion.”', plain: 'To explain associative movements Beelzebub has to explain the three brains, and the explanation is about sleep.',
@@ -4285,7 +4285,7 @@ export const tales4: Chapter[] = [
         theme: 21, idea: 'The buildings reflect the importance: “These theaters have acquired the greatest importance in the ordinary process of existence of your favorites, and so they erect particularly imposing buildings for this purpose which, in most of their contemporary cities, rank among the most noteworthy constructions.”', plain: 'And the buildings reflect the importance.',
       },
       {
-        theme: 22, idea: 'Beelzebub announces an “exceedingly strange ‘illness’” and traces it to a midwife.', plain: 'It is “known there under the name of ‘dramatizacring,’ the predisposition to which arises in the presence of certain of your favorites thanks simply to the carelessness of what are called their ‘midwives.’”',
+        theme: 22, idea: 'Beelzebub announces an “exceedingly strange ‘illness’” and traces it to a midwife. — and further: “known there under the name of ‘dramatizacring,’ the predisposition to which arises in the presence of certain of your favorites thanks simply to the carelessness of what are called their ‘midwives.’”', plain: 'The cause assigned is absurd on the surface and exact underneath: carelessness at birth.',
       },
       {
         theme: 22, idea: 'The carelessness is described in detail: “The criminal carelessness on the part of the midwife in most instances consists of this: before doing her job, she calls on the way at the houses of her other clients and drinks rather more ‘wine’ than is good for her, so that while fulfilling her obligations she unconsciously mutters certain words fixed in the process of the ordinary existence of your favorites like the ‘incantations’ of what are called ‘magicians.’”', plain: 'The carelessness is described in detail, and it is not sentimental.',
@@ -7174,7 +7174,7 @@ export const tales4: Chapter[] = [
         theme: 1, idea: 'One morning the stranger makes his announcement: “My dear Doctor. In my native land the passion for alcohol has greatly increased in recent times and become widespread among people of all classes. And this passion, as you know, always leads sooner or later to those forms of mutual relationship which in general, as history shows, bring about the destruction of the age-old customs and attainments of society.”', plain: 'One morning the stranger makes his announcement, and it begins with alcohol.',
       },
       {
-        theme: 1, idea: 'So a group of “farsighted compatriots” founded a society, and chose him to lead it.', plain: '“This is why several farsighted compatriots of mine, having at last understood the gravity of the situation that had arisen in our country, met together in order perhaps to devise some means or other to prevent a catastrophe. For the realization of this task of theirs, they then and there decided to found a society under the name of the ‘People’s Temperance League,’ and chose me to be the head of this enterprise.”',
+        theme: 1, idea: 'So a group of “farsighted compatriots” founded a society, and chose him to lead it. — and further: “This is why several farsighted compatriots of mine, having at last understood the gravity of the situation that had arisen in our country, met together in order perhaps to devise some means or other to prevent a catastrophe. For the realization of this task of theirs, they then and there decided to found a society under the name of the ‘People’s Temperance League,’ and chose me to be the head of this enterprise.”', plain: 'The society is formed by men who grasp the gravity late, which is the condition of most such societies.',
       },
       {
         theme: 1, idea: 'He destroys his own case: “Now, my dear Doctor, if you were to ask my personal opinion as to the results to be expected from this League of ours, speaking frankly, even though I am at the head of it, I should be hard put to say anything good about it. As regards the general state of affairs of our League, my only hope personally is for a ‘stroke of luck.’”', plain: 'Then he destroys his own case, and the destruction is the point of the whole chapter.',
