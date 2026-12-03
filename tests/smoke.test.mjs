@@ -33,9 +33,19 @@ const root = createRoot(document.getElementById('root'));
 const text = () => document.body.textContent.replace(/\s+/g, ' ');
 const results = [];
 const check = (name, ok, extra = '') => { results.push(ok); console.log((ok ? 'PASS' : 'FAIL') + '  ' + name + (extra ? '  — ' + extra : '')); };
-const flush = async () => { await act(async () => { await new Promise((r) => setTimeout(r, 30)); }); };
+// The 30 ms this used to sleep was pure waste: the suite walks several
+// thousand slides in total, so the sleep alone cost minutes. `act` already
+// flushes effects; a zero-delay macrotask turn is enough for the promise
+// chains behind the IndexedDB progress writes.
+const flush = async () => { await act(async () => { await new Promise((r) => setTimeout(r, 0)); }); };
 const go = async (hash) => { await act(async () => { w.location.hash = hash; }); await flush(); };
 const key = async (k) => { await act(async () => { w.dispatchEvent(new w.KeyboardEvent('keydown', { key: k, bubbles: true })); }); await flush(); };
+
+// A through-line term can legitimately live in either field: earlier rounds
+// moved quotations out of plain: and into idea:, so these checks must not
+// care which field a term landed in.
+const carries = (ch, terms) =>
+  terms.every((t) => ch.cards.some((c) => c.idea.includes(t) || c.plain.includes(t)));
 
 await act(async () => { root.render(React.createElement(App)); });
 await flush();
@@ -332,9 +342,7 @@ check(
 );
 check(
   'chapter 24 carries the Babylonian through-line',
-  ch24.cards.some((c) => c.plain.includes('Tower of Babel')) &&
-    ch24.cards.some((c) => c.plain.includes('Hamolinadir')) &&
-    ch24.cards.some((c) => c.plain.includes('Lentrohamsanin')),
+  carries(ch24, ['Tower of Babel', 'Hamolinadir', 'Lentrohamsanin']),
 );
 await go('#/chapter/tales/24');
 check('chapter 24 view shows its title', text().includes('Beelzebub’s Flight to the Planet Earth for the Fifth Time'));
@@ -370,9 +378,7 @@ check(
 );
 check(
   'chapter 41 carries the dervish through-line',
-  ch41.cards.some((c) => c.plain.includes('Hadji Asvatz Troov')) &&
-    ch41.cards.some((c) => c.plain.includes('shat-chai-mernis')) &&
-    ch41.cards.some((c) => c.plain.includes('vibrometer')),
+  carries(ch41, ['Hadji Asvatz Troov', 'shat-chai-mernis', 'vibrometer']),
 );
 await go('#/chapter/tales/41');
 check('chapter 41 view shows its title', text().includes('The Bokharian Dervish Hadji-Asvatz-Troov'));
@@ -408,16 +414,16 @@ check(
 );
 check(
   'chapter 39 carries the Purgatory through-line',
-  ch39.cards.some((c) => c.plain.includes('chootboglitanical period')) &&
-    ch39.cards.some((c) => c.plain.includes('teshgekdnel')) &&
-    ch39.cards.some((c) => c.plain.includes('geneotriamazikamnian contact')) &&
-    ch39.cards.some((c) => c.plain.includes('poisoninoskirian')),
+  carries(ch39, [
+    'chootboglitanical period',
+    'teshgekdnel',
+    'geneotriamazikamnian contact',
+    'poisoninoskirian',
+  ]),
 );
 check(
   'chapter 39 keeps the three being-foods',
-  ch39.cards.some((c) => c.plain.includes('amarloos')) &&
-    ch39.cards.some((c) => c.plain.includes('amarkhoodan')) &&
-    ch39.cards.some((c) => c.plain.includes('conscious labor')),
+  carries(ch39, ['amarloos', 'amarkhoodan', 'conscious labor']),
 );
 await go('#/read/tales/39');
 check('chapter 39 view shows its title', text().includes('The Holy Planet “Purgatory”'));
@@ -721,6 +727,10 @@ const m = text().match(/(\d+) sentences ·/);
 check('splits pasted text into sentences', !!m && Number(m[1]) >= 6, m ? m[1] + ' sentences' : 'no count');
 const save = [...document.querySelectorAll('button')].find((b) => /Save and read/.test(b.textContent));
 await act(async () => { save.click(); });
+await flush();
+// The custom reader reads the chapter back from IndexedDB after the save, so
+// the assertions below need that write to have landed first.
+await new Promise((r) => setTimeout(r, 400));
 await flush();
 check('save opens the imported chapter', w.location.hash === '#/read/custom/tales/1', w.location.hash);
 check('imported reader shows the first sentence', text().includes('Mr. Smith arrived at 3 p.m.'));

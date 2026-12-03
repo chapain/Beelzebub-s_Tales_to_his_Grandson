@@ -2426,7 +2426,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 25,
-        idea: 'So the first chapter closes as it began: with a name, a formula, and a warning that the reader may return the book.',
+        idea: 'So the first chapter closes as it began: with a name, a formula, and a warning that the reader may return the book: “I think I might as well tell you about an idea that has only just arisen in my madcap brain, which is specially to request the printer to whom I shall entrust my first book to print this initial chapter of my writings in such a way that anybody can read it without cutting the pages of the book itself, whereupon, on learning that it is not written in the usual manner, that is, to help produce in the mind of the reader, very smoothly and easily, exciting images and lulling reveries, he may if he wishes, without wasting words with the bookseller, return it and get his money back, money perhaps earned by the sweat of his brow.”',
         plain: 'A name, a formula, and a warning. The chapter’s frame is complete, and everything after it follows from these three things.',
       },
     ],
@@ -2850,7 +2850,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 1,
-        idea: 'So the point of the trouble is fixed in advance, and before any advice is given.',
+        idea: 'So the point of the trouble is fixed in advance, and before any advice is given: “Faced with these alternatives, I cannot decide on my own what to do, so I am venturing to trouble Your Right Reverence for the benefit of your wise advice ." When the captain had finished speaking, Beelzebub thought a moment and then answered : "Really, I do not know how to advise you, my dear Captain . . .”',
         plain: 'The difficulty is arithmetical before it is moral. Beelzebub’s answer will turn on that order.',
       },
       {
@@ -2865,7 +2865,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 2,
-        idea: 'So if we keep to our proposed course, we must inevitably cross the space through which this comet will have passed.',
+        idea: 'So if we keep to our proposed course, we must inevitably cross the space through which this comet will have passed: “The point is that if we follow our intended course, in two ’kilprenos’* our ship will be passing through the solar system ’Vuanik .’ "But at the very place where our ship must pass, there will also pass, about one kilpreno before, the great comet belonging to that solar system and named ’Sakoor’ or, as it is sometimes called, ’the Madcap .’ "So if we keep to our proposed course, we must inevitably cross the space through which this comet will have passed.”',
         plain: 'Inevitably cross. The captain’s conclusion follows from the timetable and is not in doubt.',
       },
       {
@@ -3035,7 +3035,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 8,
-        idea: 'The word used: a growing “egoist.”',
+        idea: 'The word used: a growing egoist: “Then, when you are quite free, come back and we will pass the time of our unavoidable delay in conversation useful for us all ." When the captain had gone, Hassein suddenly sprang to his feet and began to dance and clap his hands, shouting "Oh, I’m glad, I’m glad, I’m glad about this!" Beelzebub looked with affection on these joyful manifestations of his favorite, but old Ahoon could not restrain himself and, shaking his head reproachfully muttered half to himself that the boy was a growing "egoist.”',
         plain: 'A growing egoist. Ahoon’s charge is that the boy’s joy is self-regarding.',
       },
       {
@@ -3255,7 +3255,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 12,
-        idea: 'So the two worlds differ in what their bodies are for: eyes and wings on Mars, sight and digestion on the cold planet.',
+        idea: 'So the two worlds differ in what their bodies are for: eyes and wings on Mars, sight and digestion on the cold planet: “Almost the entire strength of this huge planetary body is adapted by nature to generate energy for their eyes and their wings "As a result, the three-brained beings breeding on that planet can see freely everywhere, however great the ’kldatsakhti,’* and can move about not only on the planet but also in its atmosphere, and occasionally some of them even manage to travel beyond its limits.”',
         plain: 'Two adaptations, and neither is preferred. Beelzebub reports both without ranking them.',
       },
       {
@@ -3340,7 +3340,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 14,
-        idea: 'So the two extremes are named in one sentence, with no middle.',
+        idea: 'So the two extremes are named in one sentence, with no middle: “Sometimes the cold is so intense on this Moon that everything is frozen through and through, and it becomes impossible for beings to breathe in the open atmosphere, and then suddenly it gets so hot that you could fry an egg in a Jiffy.”',
         plain: 'Frozen through, and suddenly frying. The variability is the description.',
       },
       {
@@ -3390,7 +3390,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 15,
-        idea: 'So the ranking is by spirit, not by body or by coating.',
+        idea: 'So the ranking is by spirit, not by body or by coating: “But in ’strength of spirit’ they do not begin to compare with the beings breeding on the little planet I just mentioned The external coating of the three- brained beings of that planet Earth closely resembles our own, except that their skin is a little slimier than ours Moreover, they have no tails, and their heads are without horns But the worst thing about them is their feet, for they have no hoofs It is true that for protection against external influences they have invented what they call ’boots,’ but this invention does not do them much good .”',
         plain: 'Strength of spirit is the criterion. Beelzebub has ranked worlds by a quality, not by advancement.',
       },
       {
@@ -3936,22 +3936,22 @@ export const tales1: Chapter[] = [
         theme: 0, idea: ': “for the sake of which at one time great numbers of them went quite ‘mad’ or even perished.”', plain: '“WAIT! WAIT!” Beelzebub interrupts: what the captain has just described must surely be that ephemeral idea the beings of Earth called “perpetual motion”.',
       },
       {
-        theme: 0, idea: 'It once happened on that ill-fated planet that somebody got the “crazy notion” into his head that he could invent a “mechanism” that would run forever without requiring any material from the outside.', plain: 'That is the whole idea, stated in one clause: motion with no input. Everything after follows from taking it seriously.',
+        theme: 0, idea: 'It once happened on that ill-fated planet that somebody got the crazy notion into his head that he could invent a mechanism that would run forever without requiring any material from the outside: “It once happened on that ill-fated planet that somebody got the ’crazy notion’ into his head that he could invent a ’mechanism’ that would run forever without requiring any material from the outside .”', plain: 'That is the whole idea, stated in one clause: motion with no input. Everything after follows from taking it seriously.',
       },
       {
-        theme: 0, idea: 'This notion so took everybody’s fancy that most of the crackpots of that peculiar planet began thinking about it and trying to produce this “miracle”.', plain: 'For one reason or another they were all quite determined to invent what they imagined would be a “simple matter”.',
+        theme: 0, idea: 'This notion so took everybody’s fancy that most of the crackpots of that peculiar planet began thinking about it and trying to produce this miracle: “This notion so took everybody’s fancy that most of the crackpots of that peculiar planet began thinking about it and trying to produce this ’miracle ’ How many of them had to pay for this ephemeral idea with all the material and spiritual welfare that they had previously acquired at great cost!’ "For one reason or another, they were all quite determined to invent what they imagined would be a ’simple matter.’ "Whenever external conditions permitted, many of them gave themselves up to the search for this perpetual motion, without any inner data for such work, some relying upon their ’knowledge,’ others upon ’luck,’ but most of them driven by an already full-blown psychopathy.”', plain: 'For one reason or another they were all quite determined to invent what they imagined would be a “simple matter”.',
       },
       {
-        theme: 0, idea: 'Whenever external conditions permitted, many gave themselves up to the search, without any inner data for such work — some relying upon their “knowledge”, others upon “luck”, but most of them driven by an already full-blown psychopathy.', plain: 'Beelzebub’s diagnosis is precise: to invent perpetual motion became the “rage” there, and every crank felt obliged to be interested in this question.',
+        theme: 0, idea: 'Whenever external conditions permitted, many gave themselves up to the search, without any inner data for such work — some relying upon their knowledge, others upon luck, but most of them driven by an already full-blown psychopathy: “In short, to invent perpetual motion became the ’rage’ there, and every crank felt obliged to be interested in this question.”', plain: 'Beelzebub’s diagnosis is precise: to invent perpetual motion became the “rage” there, and every crank felt obliged to be interested in this question.',
       },
       {
         theme: 1, idea: 'He was once in a town where a large number of: “What could not be found there? What ingenious and complicated machines did I not see? In any single one of these mechanisms there were more ideas and ‘wiseacrings’ than in all the laws of world-creation and world-existence.”', plain: 'He was once in a town where a large number of “models” and all kinds of “descriptions” of proposed mechanisms for this perpetual motion had been collected.',
       },
       {
-        theme: 1, idea: 'In these innumerable models and plans, the idea of using what is called the “force of weight” predominated.', plain: 'The design was this: a complicated mechanism was meant to lift a “certain weight”, which was then supposed to fall, and by its fall to set the whole mechanism in motion — and this motion would again lift the weight, and so on without end.',
+        theme: 1, idea: 'In these innumerable models and plans, the idea of using what is called the force of weight predominated: “I noticed at the time that in these innumerable models and plans of proposed mechanisms, the idea of using what is called the ’force of weight’ predominated The idea was this a complicated mechanism was designed to lift a ’certain weight,’ which was then supposed to fall, and by its fall to set the whole mechanism in motion, and this motion would again lift the weight, and so on without end .”', plain: 'The design was this: a complicated mechanism was meant to lift a “certain weight”, which was then supposed to fall, and by its fall to set the whole mechanism in motion — and this motion would again lift the weight, and so on without end.',
       },
       {
-        theme: 2, idea: 'The result of all this was that thousands of these unfortunates were shut up in “lunatic asylums”.', plain: 'And thousands more, lost in this dream, completely neglected to fulfil even those being-duties that had somehow been established there in the course of many centuries — or else fulfilled them in the worst possible way.',
+        theme: 2, idea: 'The result of all this was that thousands of these unfortunates were shut up in lunatic asylums: “The result of all this was that thousands of these unfortunates were shut up in ’lunatic asylums,’ while thousands more, lost in this dream, completely neglected to fulfill even those being-duties that had somehow been established there in the course of many centuries, or else fulfilled them in the worst possible way.”', plain: 'And thousands more, lost in this dream, completely neglected to fulfil even those being-duties that had somehow been established there in the course of many centuries — or else fulfilled them in the worst possible way.',
       },
       {
         theme: 2, idea: 'Beelzebub asks how many of them had to pay for this ephemeral idea “with all the material and spiritual welfare that they had previously acquired at great cost”.', plain: 'The cost was not only the years spent. It was everything they already had, spent on nothing.',
@@ -3963,25 +3963,25 @@ export const tales1: Chapter[] = [
         theme: 4, idea: '“Now, my dear Captain, after your explanation, I can understand very well how the cylinder invented by the Archangel Hariton works. It is the very thing those unfortunates dreamed of.”', plain: 'This is the turn of the chapter. The machine the Earthly cranks could not build exists — and it is the ship they are standing in.',
       },
       {
-        theme: 4, idea: 'Indeed it can safely be said that, given atmosphere alone, this cylinder will work perpetually and without requiring any other outside materials.', plain: 'Not “forever” in the abstract. Given atmosphere. Which is a condition the world happens to satisfy.',
+        theme: 4, idea: 'Indeed it can safely be said that, given atmosphere alone, this cylinder will work perpetually and without requiring any other outside materials: “Indeed it can safely be said that, given atmosphere alone, this cylinder will work perpetually and without requiring any other outside materials "And since the world cannot exist without planets and hence without atmospheres, it follows that as long as the world does exist, and in consequence atmospheres, the cylinder-barrel invented by the Great Archangel Hariton will always work.”', plain: 'Not “forever” in the abstract. Given atmosphere. Which is a condition the world happens to satisfy.',
       },
       {
-        theme: 4, idea: 'And since the world cannot exist without planets and hence without atmospheres, it follows that as long as the world does exist, and in consequence atmospheres, the cylinder-barrel invented by the Great Archangel Hariton will always work.', plain: 'A perpetual motion machine, in the exact sense the Earthly inventors wanted — conditional on the world continuing to exist. Beelzebub does not claim more than that.',
+        theme: 4, idea: 'And since the world cannot exist without planets and hence without atmospheres, it follows that as long as the world does exist, and in consequence atmospheres, the cylinder-barrel invented by the Great Archangel Hariton will always work: “Indeed it can safely be said that, given atmosphere alone, this cylinder will work perpetually and without requiring any other outside materials "And since the world cannot exist without planets and hence without atmospheres, it follows that as long as the world does exist, and in consequence atmospheres, the cylinder-barrel invented by the Great Archangel Hariton will always work.”', plain: 'A perpetual motion machine, in the exact sense the Earthly inventors wanted — conditional on the world continuing to exist. Beelzebub does not claim more than that.',
       },
       {
-        theme: 5, idea: 'Then the question that matters: “Now just one question occurs to me — about the materials this cylinder-barrel is made of. Could you tell me, my dear Captain, what these materials are and how long they can last?”', plain: 'The captain’s answer opens with a concession: “Although the cylinder-barrel does not last forever, it can certainly last a very long time.”',
+        theme: 5, idea: 'Then the question that matters: “Now just one question occurs to me — about the materials this cylinder-barrel is made of. Could you tell me, my dear Captain, what these materials are and how long they can last?”', plain: 'The captain’s answer opens with a concession.',
       },
       {
-        theme: 5, idea: 'Its principal part is made of “amber” with “platinum” hoops, and the inner surfaces of the staves are composed of “anthracite”, “copper”, “ivory”, and a very strong “mastic”.', plain: 'A mastic unaffected by “paischakir”, “tainolair”, “saliakooriap”, or even by the radiations of cosmic concentrations. The book’s own footnote glosses them: paischakir means heat, tainolair means cold, saliakooriap means water.',
+        theme: 5, idea: 'Its principal part is made of amber with platinum hoops, and the inner surfaces of the staves are composed of anthracite, copper, ivory, and a very strong mastic: “Its principal part is made of ’amber’ with ’platinum’ hoops, and the inner surfaces of the staves are composed of ’anthracite,’ ’copper,’ ’ivory,’ and a very strong ’mastic’ unaffected by ’paischakir,’ ’tainolair,’ ’saliakooriap,’ or even by the radiations of cosmic concentrations .”', plain: 'A mastic unaffected by “paischakir”, “tainolair”, “saliakooriap”, or even by the radiations of cosmic concentrations. The book’s own footnote glosses them: paischakir means heat, tainolair means cold, saliakooriap means water.',
       },
       {
-        theme: 5, idea: 'But the other parts — both the exterior levers and the cogwheels — must certainly be renewed from time to time, for though they are made of the strongest “metal”, long use will wear them out.', plain: 'The working parts wear out. Only the cylinder itself is durable.',
+        theme: 5, idea: 'But the other parts — both the exterior levers and the cogwheels — must certainly be renewed from time to time, for though they are made of the strongest metal, long use will wear them out: “* "But the other parts," the captain continued, "both the exterior levers and the cogwheels, must certainly be renewed from time to time, for though they are made of the strongest ’metal,’ long use will wear them out.”', plain: 'The working parts wear out. Only the cylinder itself is durable.',
       },
       {
         theme: 5, idea: '“And as for the body of the ship, its long existence can certainly not be guaranteed.”', plain: 'He would have said more, but at that moment a sound like the vibrations of a long minor chord from a far-off orchestra of wind instruments resounded through the ship.',
       },
       {
-        theme: 5, idea: 'With an apology the captain rose, explaining that he must be needed on urgent business — since everybody knew he was with His Right Reverence, and no one would venture to trouble the ears of His Right Reverence for anything trifling.', plain: 'A small comic observation about rank, and the reason the next chapter can begin with a boy left alone with his grandfather.',
+        theme: 5, idea: 'With an apology the captain rose, explaining that he must be needed on urgent business — since everybody knew he was with His Right Reverence, and no one would venture to trouble the ears of His Right Reverence for anything trifling: “With an apology the captain rose, explaining as he did so that he must be needed on urgent business, since everybody knew he was with His Right Reverence, and no one would venture to trouble the ears of His Right Reverence for anything trifling. * "Paischakir" means "heat", "tainolair" means "cold", "saliakooriap" means "water.”', plain: 'A small comic observation about rank, and the reason the next chapter can begin with a boy left alone with his grandfather.',
       },
     ],
   },
@@ -4024,13 +4024,13 @@ export const tales1: Chapter[] = [
     ],
     cards: [
       {
-        theme: 0, idea: 'When the captain had gone, Beelzebub glanced at his grandson and, noticing his unusual state, asked with concern and a shade of anxiety: “What is the matter, my dear boy? What are you thinking about so deeply?”', plain: 'Looking up with eyes full of sorrow, Hassein answers: “I don’t know what is the matter with me, dear Grandfather, but your talk with the captain has brought me to some exceedingly melancholy thoughts. Things I never thought of before are now a-thinking in me.”',
+        theme: 0, idea: 'When the captain had gone, Beelzebub glanced at his grandson and, noticing his unusual state, asked with concern and a shade of anxiety: “What is the matter, my dear boy? What are you thinking about so deeply?”', plain: 'Looking up with eyes full of sorrow, Hassein answers.',
       },
       {
-        theme: 0, idea: '“Thanks to your talk, it has gradually become clear to my consciousness that in the Universe of our Endlessness things have not always been as I now see and understand them.”', plain: '“Formerly I should never have allowed myself to imagine, even if the thought had come to me by association, that this ship we are flying on, for instance, has not always been just as it is now.”',
+        theme: 0, idea: '“Thanks to your talk, it has gradually become clear to my consciousness that in the Universe of our Endlessness things have not always been as I now see and understand them.” — and further: “Formerly I should never have allowed myself to imagine, even if the thought had come to me by association, that this ship we are flying on, for instance, has not always been just as it is now.”', plain: 'The admission that matters: a cosmic being conceding that even the ship underfoot has a history.',
       },
       {
-        theme: 1, idea: '“Only now have I come to understand clearly that everything we have and use today, all the contemporary amenities and everything necessary for our comfort and welfare, did not always exist, nor did they make their appearance so easily.”', plain: '“It seems that in the past certain beings must have labored hard and suffered very much for all this, and endured a great deal that perhaps they could have spared themselves. They labored and suffered solely that we might have these advantages today.”',
+        theme: 1, idea: '“Only now have I come to understand clearly that everything we have and use today, all the contemporary amenities and everything necessary for our comfort and welfare, did not always exist, nor did they make their appearance so easily.” — and further: “It seems that in the past certain beings must have labored hard and suffered very much for all this, and endured a great deal that perhaps they could have spared themselves. They labored and suffered solely that we might have these advantages today.”', plain: 'The inference Hassein draws unasked — comfort has authors, and they suffered for it.',
       },
       {
         theme: 1, idea: '“And all this, consciously or unconsciously, they did for us — beings quite unknown and entirely indifferent to them.”', plain: 'This is the sharpest sentence in the chapter. The beings who suffered did not know who they were suffering for, and the ones benefiting are entirely indifferent. It happens constantly and nowhere is it acknowledged.',
@@ -4054,7 +4054,7 @@ export const tales1: Chapter[] = [
         theme: 4, idea: '“Only do not forget one thing: at your age, it is indispensable that every day when the sun rises, while watching the reflection of its splendor, you bring about a contact between your consciousness and the various unconscious parts of your common presence.”', plain: 'This is the practice, and it is given precisely because he is too young for the question. A fixed time, a fixed object, and a contact to be made.',
       },
       {
-        theme: 4, idea: '“Trying to make this state last, think and convince the unconscious parts — as if they were conscious — that if they hinder your general functioning in the process of ordinary existence, then in the period of your responsible age they will not only be unable to enjoy the good that is proper to them…”', plain: '“…but also your whole presence, of which they are a part, will not be capable of becoming a good servant of our Common Endless Creator, and will thus be unable to pay honorably for your arising and existence.”',
+        theme: 4, idea: '“Trying to make this state last, think and convince the unconscious parts — as if they were conscious — that if they hinder your general functioning in the process of ordinary existence, then in the period of your responsible age they will not only be unable to enjoy the good that is proper to them…” — and further: “…but also your whole presence, of which they are a part, will not be capable of becoming a good servant of our Common Endless Creator, and will thus be unable to pay honorably for your arising and existence.”', plain: 'The stake is not comfort but the ability to pay honourably for one’s own arising at all.',
       },
       {
         theme: 4, idea: 'Note the phrase “as if they were conscious”. The unconscious parts are addressed as though they could understand — because the point is to make them capable of it.', plain: 'And note what is at stake in the argument he is given: not virtue, but capacity. A part of you that hinders the whole cannot serve, and therefore cannot pay.',

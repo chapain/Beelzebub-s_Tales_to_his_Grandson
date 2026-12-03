@@ -275,7 +275,7 @@ export const tales4: Chapter[] = [
     cards: [
       {
         theme: 0,
-        idea: 'The journey itself takes one clause and it is the only travel in the chapter: he went straight to Djoolfapal. No stop, no return, no detour — the plan he had drawn up on Mount Vezniama is executed without interruption.',
+        idea: 'The journey itself takes one clause and it is the only travel in the chapter: he went straight to Djoolfapal. No stop, no return, no detour — the plan he had drawn up on Mount Vezniama is executed without interruption: “CHAPTER 27 The order of existence created for men by the Very Saintly Ashiata Shiemash BEELZEBUB went on to relate the following "My research and investigations also made clear to me that after the Very Saintly Ashiata Shiemash had pondered on Mount Vezniama and had drawn up in his mind a definite plan for his further most saintly activities, he did not return to the city of Babylon but went straight to the city of ’Djoolfapal,’ the capital of a country then called ’Kurlandtech’ situated in the middle of the continent of Asia .”',
         plain: 'Beelzebub does not describe the road. The chapter is about what was organized in a city, and the journey to it is a single clause inside a longer sentence.',
       },
       {
@@ -285,7 +285,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 0,
-        idea: 'Note what the sentence rules out. He had pondered on Mount Vezniama and drawn up a plan, and the plan did not include going back to Babylon. The detour is not incidental; it is the first fact of the chapter.',
+        idea: 'Note what the sentence rules out. He had pondered on Mount Vezniama and drawn up a plan, and the plan did not include going back to Babylon. The detour is not incidental; it is the first fact of the chapter: “CHAPTER 27 The order of existence created for men by the Very Saintly Ashiata Shiemash BEELZEBUB went on to relate the following "My research and investigations also made clear to me that after the Very Saintly Ashiata Shiemash had pondered on Mount Vezniama and had drawn up in his mind a definite plan for his further most saintly activities, he did not return to the city of Babylon but went straight to the city of ’Djoolfapal,’ the capital of a country then called ’Kurlandtech’ situated in the middle of the continent of Asia .”',
         plain: 'The omission is the information. A man with a definite plan who does not return to the capital has chosen somewhere else, and the chapter will spend sixty-odd themes explaining why.',
       },
       {
@@ -370,7 +370,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 7,
-        idea: 'The Heeshtvori Brotherhood is named once, at the moment of its founding, with its signification attached. Beelzebub never repeats the definition at length; he lets the members’ titles carry the rest of the chapter.',
+        idea: 'The Heeshtvori Brotherhood is named once, at the moment of its founding, with its signification attached. Beelzebub never repeats the definition at length; he lets the members’ titles carry the rest of the chapter: “Meanwhile listen attentively and try to assimilate the following when the particular psychic property of ’egoism’ had been completely formed in the common presence of these favorites of yours and had given rise—as it still continues to do—to various secondary impulses of which I have told you, and furthermore, when the impulse of sacred Conscience had entirely ceased to take part in their waking consciousness, these three-brained beings arising and existing on the planet Earth, both before and after the period of the very saintly activities of Ashiata Shiemash, have always striven to organize their welfare during the process of their ordinary existence exclusively for them themselves .”',
         plain: 'The name is stated once, completely, and then left to work. That is the pattern of the whole chapter: a definition given early and tested later by what the beings actually did.',
       },
       {
@@ -380,7 +380,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 7,
-        idea: 'Note the structure of the sentence: he will be called AND become. Beelzebub reproduces both, and the order is the point — the calling follows the acquiring rather than replacing it.',
+        idea: 'Note the structure of the sentence: he will be called AND become. Beelzebub reproduces both, and the order is the point — the calling follows the acquiring rather than replacing it: “Later, when everything had been worked out and organized with the participation of these brethren of the former Tchaftantoori Brotherhood, the Very Saintly Ashiata Shiemash sent these same brethren to various places and entrusted them, under his general guidance, with the task of spreading the idea that in the ’subconscious’ of all men there are crystallized and always present the data manifested from Above for engendering in them the divine impulse of genuine Conscience, and that only he who acquires the ’ableness’ to let the action of these data participate in the functioning of that consciousness in which he passes his everyday existence has, in an objective sense, the honest right to be called and really to be a genuine son of our Common Father Creator of all that exists .”',
         plain: 'The chapter returns to this twice, once in the idea sent out with the brethren and once in the statute for the all-rights-possessing brother.',
       },
       {
@@ -485,7 +485,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 15,
-        idea: 'Note the number in that sentence: the three separate spiritualized and associating parts of a further hundred. The hundred are not counted as units; they are counted as three-part presences.',
+        idea: 'Note the number in that sentence: the three separate spiritualized and associating parts of a further hundred. The hundred are not counted as units; they are counted as three-part presences: “This true information began to spread thanks chiefly to the ideally wise foresight of the Very Saintly Ashiata Shiemash, which obliged, as I have already told you, each one striving to become an ’all-rights-possessing brother’ of the Heeshtvori Brotherhood to attain, in addition to many definite self-earned ’merits,’ the ’ableness’ to bring the three separate spiritualized and associating parts of a further hundred three-brained beings there to sense the divine impulse of Conscience .”',
         plain: 'Beelzebub keeps the cosmology inside the statistic. The same being is described three ways in one phrase, and the phrase is about organization.',
       },
       {
@@ -495,7 +495,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 16,
-        idea: 'Note the scope of the clause without distinction of brain system. The data are for evoking divine Love in other beings around them, of any form, and the atrophy therefore damages relations with everything outside the being.',
+        idea: 'Note the scope of the clause without distinction of brain system. The data are for evoking divine Love in other beings around them, of any form, and the atrophy therefore damages relations with everything outside the being: “Already during that period, while the Very Saintly Ashiata Shiemash was enlightening the Reason of the brethren of the former Tchaftantoori Brotherhood and of the newly collected thirty-five ’novices,’ there began to spread among the ordinary beings of the city of Djoolfapal and its environs the true idea that in the common presence of men-beings all the data exist for the manifestation of the divine impulse of Conscience, but that this divine impulse does not take part in their general consciousness, and that it takes no part because certain of their manifestations, while bringing them various ’immediate satisfactions, destined to be paid for later,’ and numerous material advantages, nevertheless gradually atrophy the data put into their presence by Nature for evoking in other beings around them, without distinction of ’brain system,’ the objective impulse of divine Love .”',
         plain: 'The clause is short and it widens the harm considerably. Beelzebub places it inside the sentence rather than adding a commentary.',
       },
       {
@@ -530,12 +530,12 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 19,
-        idea: 'The chapter does not list the renewals. It says they were all of the principles of Being, that they were renewed, and what they came to be called, and then moves on to a single explanation.',
+        idea: 'The chapter does not list the renewals. It says they were all of the principles of Being, that they were renewed, and what they came to be called, and then moves on to a single explanation: “And it was these ’first-degree initiates’ whom he had set apart from the others who were the first to be called ’great initiates.’ "You should note that at that time all the principles of Being of the initiated beings there were renewed by the Very Saintly Ashiata Shiemash and later came to be called ’Ashiata’s renewals.”',
         plain: 'The omission is worth noticing. A list would have been the easy way to make the passage sound substantial; Beelzebub gives the fact and the name instead.',
       },
       {
         theme: 20,
-        idea: 'Note the hedge inside the title: the source of manifestation of genuine Conscience is sometimes called the Representative of the Creator. Beelzebub reports a usage rather than conferring an office.',
+        idea: 'Note the hedge inside the title: the source of manifestation of genuine Conscience is sometimes called the Representative of the Creator. Beelzebub reports a usage rather than conferring an office: “And concerning this he once said the following " ’The factors for the being- impulse of Objective Conscience arise in three-brained beings from the localization in their presence of particles of the "emanations of the sorrow" of our All-Loving and Long-Suffering, Endless Creator, that is why the source of manifestation of genuine Conscience in three-centered beings is sometimes called the "Representative of the Creator.”',
         plain: 'The word sometimes is his, and it keeps the title descriptive. A being appointed to an office belongs to a brotherhood; a source cannot be appointed to anything.',
       },
       {
@@ -545,7 +545,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 21,
-        idea: 'And the consequence Beelzebub draws from the two sources: the struggle is between complexes of quite opposite origin, which is why it cannot be ended by removing one side. Remove the planetary body and nothing is coated; remove the higher being-bodies and nothing is actualized.',
+        idea: 'And the consequence Beelzebub draws from the two sources: the struggle is between complexes of quite opposite origin, which is why it cannot be ended by removing one side. Remove the planetary body and nothing is coated; remove the higher being-bodies and nothing is actualized: “And we must be suffering, because this being-impulse can come to its full manifestation in us only through the constant struggle between two quite opposite ’complexes of functioning’ issuing from two sources of quite opposite origin, namely between the processes of the functioning of our planetary body and the parallel processes of the functionings arising progressively from the coating and perfecting of our higher being-bodies within this planetary body of ours, which processes in their totality actualize every kind of Reason in three-centered beings .”',
         plain: 'The chapter never proposes removing either complex. The struggle is the mechanism, and Beelzebub has already said the impulse manifests only through it.',
       },
       {
@@ -610,7 +610,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 27,
-        idea: 'The sending out is described as a sequence rather than a commission: the work in Djoolfapal had to be finally established before the great initiates were sent. Beelzebub does not say the brotherhood dispatched anyone.',
+        idea: 'The sending out is described as a sequence rather than a commission: the work in Djoolfapal had to be finally established before the great initiates were sent. Beelzebub does not say the brotherhood dispatched anyone: “Already during that period, while the Very Saintly Ashiata Shiemash was enlightening the Reason of the brethren of the former Tchaftantoori Brotherhood and of the newly collected thirty-five ’novices,’ there began to spread among the ordinary beings of the city of Djoolfapal and its environs the true idea that in the common presence of men-beings all the data exist for the manifestation of the divine impulse of Conscience, but that this divine impulse does not take part in their general consciousness, and that it takes no part because certain of their manifestations, while bringing them various ’immediate satisfactions, destined to be paid for later,’ and numerous material advantages, nevertheless gradually atrophy the data put into their presence by Nature for evoking in other beings around them, without distinction of ’brain system,’ the objective impulse of divine Love .”',
         plain: 'The distinction is between a movement that spread and an organization that deployed. Beelzebub’s wording keeps it on the side of the first.',
       },
       {
@@ -650,7 +650,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 30,
-        idea: 'Note that the question predominated rather than occupied. Beelzebub does not say the question of Conscience became the only concern; he says it came to predominate during ordinary being-existence.',
+        idea: 'Note that the question predominated rather than occupied. Beelzebub does not say the question of Conscience became the only concern; he says it came to predominate during ordinary being-existence: “Owing to all this, at that period, particularly on the continent of Asia, the question of Conscience began to predominate during the ordinary process of being-existence of your favorites, both in the ’state of waking consciousness’ and in the ’passive-instinctive state.’ "Even those three-brained beings of that time in whose presence the taste of this divine impulse had not yet been transubstantiated, and who in their very strange consciousness, proper to them alone, had only the barest indications about this being-impulse which could be present in them as well, also tried to manifest themselves in everything according to these indications .”',
         plain: 'The distinction preserves the ordinary. People still ate, worked and quarrelled; the question simply came first among them.',
       },
       {
@@ -700,12 +700,12 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 35,
-        idea: 'The chain Beelzebub draws: assigning each other to castes became the basis for the crystallization of the property, the property then gave rise to factors for other secondary impulses, and those became the inevitable attributes of every being’s psyche.',
+        idea: 'The chain Beelzebub draws: assigning each other to castes became the basis for the crystallization of the property, the property then gave rise to factors for other secondary impulses, and those became the inevitable attributes of every being’s psyche: “In my opinion, it was the second of these two chief forms of abnormally established ordinary being-existence, namely, the assigning of each other to different classes or castes, that had become, as you will surely understand for yourself later, the basis for the gradual crystallization in the common pres- ence of your favorites of a particular psychic property that in the whole of the Universe is inherent exclusively in the presence of those three-brained beings .”',
         plain: 'Basis, then crystallization, then factors, then attributes. Four stages, and each is a different kind of statement — causal, temporal, generative, and statistical.',
       },
       {
         theme: 36,
-        idea: 'Note the scope of the claim and its limit: the property is inherent exclusively in three-brained beings, but it is not unique to Earth. Beelzebub says in the whole of the Universe, which is a claim about a class of beings rather than about a planet.',
+        idea: 'Note the scope of the claim and its limit: the property is inherent exclusively in three-brained beings, but it is not unique to Earth. Beelzebub says in the whole of the Universe, which is a claim about a class of beings rather than about a planet: “But what this ’priest-state’ was, and why it existed is it not all the same to contemporary beings of the planet Earth what ’ancient savages’ did!”',
         plain: 'The distinction is between three-brained beings and other forms. Earth is where the particular history happened; the class is what the chapter is describing.',
       },
       {
@@ -725,7 +725,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 37,
-        idea: 'Note that the dual psyche is given as the cause of egoism rather than as a separate fact. The chapter does not say the beings became dual and were then egoistic; it says the duality produced the property.',
+        idea: 'Note that the dual psyche is given as the cause of egoism rather than as a separate fact. The chapter does not say the beings became dual and were then egoistic; it says the duality produced the property: “This duality of their general psyche is produced because, on the one hand, various what are called ’individual initiatives’ issue from that localization in their presence which is always predominant during their waking existence and is nothing but the result of accidentally perceived impressions coming from their abnormal environment, which taken as a whole make up their so-called ’consciousness’, and on the other hand, various other ’individual initiatives’ simultaneously issue from that normal localization existing in the presence of every kind of being which they call the ’subconscious .’ "And because these ’individual initiatives’ issue from two different localizations, each of your favorites in his daily waking existence is, as it were, divided into two independent personalities.”',
         plain: 'The causal direction matters, because the rest of the chapter treats the duality as still present and still operative in contemporary beings.',
       },
       {
@@ -1120,7 +1120,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 64,
-        idea: 'What is surviving here is not knowledge but inscription. Beelzebub separates the stages in one sentence: the inscriptions survived, the information they contain is partial, and the name built on it is a construction.',
+        idea: 'What is surviving here is not knowledge but inscription. Beelzebub separates the stages in one sentence: the inscriptions survived, the information they contain is partial, and the name built on it is a construction: “Certain inscriptions, however, which have survived from ancient times and have reached contemporary beings, contain some information that there once existed on their planet a special kind of ’state organization,’ at the head of which were beings of the highest attainments.”',
         plain: 'Object, information, name — three stages, and the chapter’s subject is how much of a fact can survive the loss of the practice that produced it.',
       },
       {
@@ -1410,7 +1410,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 2,
-        idea: 'So the pattern is set in the parents: holy places, propaganda, and a promised result.',
+        idea: 'So the pattern is set in the parents: holy places, propaganda, and a promised result: “With this in view, they visited all sorts of holy places maintained for that purpose, with the exception, of course, of their own ’holy mountain,’ and tried every kind of ’medical means’ that purported to aid the blending of heteroge- neous exioëharies And when by chance this blending actually took place, there finally arose that long-awaited result of theirs, later called Lentrohamsanin .”',
         plain: 'Holy place, propaganda, promised result. The pattern appears before the son does.',
       },
       {
@@ -1560,7 +1560,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 2,
-        idea: 'So by the middle of the chapter there is the invention, the object, and the first line of the text.',
+        idea: 'So by the middle of the chapter there is the invention, the object, and the first line of the text: “During the first four days, while that horrible process was at its height in Kronbookhon, and the attention of the other beings of the whole country of Nievia was concentrated on it, everything was still relatively quiet in the other cities, except for occasional skirmishes here and there But at the end of the fourth day, those who were for the ’invention’ of Lentrohamsanin, that is, for the ’learned beings,’ were victorious in Kronbookhon, and from then on the same process began in all the large and small cities of Nievia.”',
         plain: 'The invention, the object, and the first line. Everything after this is consequence.',
       },
       {
@@ -1680,7 +1680,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 3,
-        idea: 'So the reader has now read, in the beings’ own words, the document that destroyed Ashiata Shiemash’s work.',
+        idea: 'So the reader has now read, in the beings’ own words, the document that destroyed Ashiata Shiemash’s work: “And so, my boy, on the largest continent of your planet, the processes of reciprocal destruction again began to take place among these strange three- brained beings, and at the same time there were gradually changed and finally destroyed those various beneficent forms of ordinary existence which had been established thanks to the ideally foreseeing Reason of our now Most Saintly Ashiata Shiemash.”',
         plain: 'The document in full. Beelzebub has quoted it rather than characterising it, and the choice is deliberate.',
       },
       {
@@ -1735,7 +1735,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 4,
-        idea: 'So a text about freedom from dependence is received as a revelation by men claiming independence.',
+        idea: 'So a text about freedom from dependence is received as a revelation by men claiming independence: “He brought with him an exact copy on papyrus of his great-grandfather’s famous kashireitleer, the original of which he had received by inheritance And at the very height of the ’frenzy’ unleashed by the ’question of the soul,’ during one of the last big general meetings of the learned beings, he read aloud the text of that maleficent ’invention’ of his great-grandfather, whereupon it occurred, as had become proper to the strange Reason of these ’sorry scientists,’ that from one question that interested them they at once passed to quite another, namely, from the question of the ’soul’ to the question of what is called ’politics .’ "Then, all over the city of Babylon meetings and discussions again began on the subject of various kinds of ’state organizations,’ those already existing and those which in their opinion ought to be formed.”',
         plain: 'Freedom proclaimed, and independence claimed by the proclaimers. The irony is structural, not incidental.',
       },
       {
@@ -1905,7 +1905,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 6,
-        idea: 'Note the sequence: the invention, the banquet, the war, the compulsion, and then the republic.',
+        idea: 'Note the sequence: the invention, the banquet, the war, the compulsion, and then the republic: “This widespread and horrible process continued until a ’horde’ of learned beings appeared who, ’feeling firm ground beneath their feet,’ compelled all the surviving beings to accept Lentrohamsanin’s ideas, and immediately destroyed everything From then on, all the three-brained beings of Nievia became followers of the ’invention’ of Lentrohamsanin, and soon afterward there was established in that community a special form of government called a ’republic .’ "Still later, the community of Nievia, having by then become great and powerful, began, as usually happens there, making war on neighboring communities for the purpose of imposing upon them its new form of ’state organization.”',
         plain: 'Invention, feast, war, compulsion, republic. The order is the chapter’s argument about how ideas take hold.',
       },
       {
@@ -1960,7 +1960,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 6,
-        idea: 'So the destruction reached beliefs and institutions, and stopped at habit.',
+        idea: 'So the destruction reached beliefs and institutions, and stopped at habit: “But when the three-brained beings of the neighboring continent, now called ’Europe,’ began taking part in these Asiatic wars and when ’hordes,’ led by the arch-vainglorious Greek called Alexander of Macedonia, overran almost the whole continent of Asia, they made, as is said, a ’clean sweep’ from the surface of that ill-fated planet of everything that had been established and preserved, so clean a sweep that not a trace was left even of the memory that there once existed on their planet such ’bliss,’ intentionally created for their existence by that Reason whose possessor is now one of our seven Most Saintly Omnicosmic Individuals, without whose participation even our Uni- Being Common Father does not allow Himself to actualize anything .”',
         plain: 'What was believed and instituted is destroyed; what was habitual is preserved. The distinction explains what is left.',
       },
       {
@@ -2015,7 +2015,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 7,
-        idea: 'So the question of the soul was not answered; it was displaced by a question the document already answered.',
+        idea: 'So the question of the soul was not answered; it was displaced by a question the document already answered: “He brought with him an exact copy on papyrus of his great-grandfather’s famous kashireitleer, the original of which he had received by inheritance And at the very height of the ’frenzy’ unleashed by the ’question of the soul,’ during one of the last big general meetings of the learned beings, he read aloud the text of that maleficent ’invention’ of his great-grandfather, whereupon it occurred, as had become proper to the strange Reason of these ’sorry scientists,’ that from one question that interested them they at once passed to quite another, namely, from the question of the ’soul’ to the question of what is called ’politics .’ "Then, all over the city of Babylon meetings and discussions again began on the subject of various kinds of ’state organizations,’ those already existing and those which in their opinion ought to be formed.”',
         plain: 'It was displaced, not answered. The document supplied a ready position, and the position was taken.',
       },
       {
@@ -2040,7 +2040,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 7,
-        idea: 'So three parties nearly produced a second civil war, and a foreign king prevented it.',
+        idea: 'So three parties nearly produced a second civil war, and a foreign king prevented it: “For several months they discussed and argued, and they ended up by splitting into ’parties’, that is to say, all the learned beings then in the city of Babylon split into three independent sections, under the following names "The first the section of the ’Legomonists’, "The second the section of the ’Neomothists’, "The third the section of the ’Paleomothists ’ "Each of these sections soon had its adherents among the ordinary beings of Babylon, and once again things would certainly have ended in civil war if the Persian king, getting wind of all this, had not immediately cracked them on their learned noddles.”',
         plain: 'A second civil war prevented by a king. The learned beings could not settle it among themselves.',
       },
       {
@@ -2130,7 +2130,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 8,
-        idea: 'So the chapter’s historical part ends with total loss, and the loss includes the knowledge that there was anything to lose.',
+        idea: 'So the chapter’s historical part ends with total loss, and the loss includes the knowledge that there was anything to lose: “CHAPTER 28 The chief culprit in the destruction of all the Very Saintly Labors of Ashiata Shiemash "You REMEMBER , my boy, I have already told you that the ’learned beings’ then assembled in the city of Babylon from almost the whole surface of the Earth were not primarily to blame for the arising of the factors that caused the final destruction of the surviving beneficent results of the conscious labors of the Very Saintly Ashiata Shiemash for later generations of your favorites, but as had long before become proper to most of the terrestrial ’learned beings of new formation,’ they were merely, like ’contagious bacilli,’ the unconscious dissemmators of every kind of already existing evil among their own and subsequent generations.”',
         plain: 'Total loss, including the memory of loss. That is why the next section must define the culprit precisely.',
       },
       {
@@ -2240,7 +2240,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 9,
-        idea: 'So Lentrohamsanin’s influence on the learned beings of Nievia is the mechanism in operation.',
+        idea: 'So Lentrohamsanin’s influence on the learned beings of Nievia is the mechanism in operation: “It was then that I learned that this Lentrohamsanin arose or, as is said there, was ’born’ on the continent of Asia in the city of ’Kronbookhon,’ the capital of ’Nievia.’ "His conception resulted from the blending of two heterogeneous ’exioëharies’ formed in two already elderly three-brained ’keschapmartnian’ beings.”',
         plain: 'The mechanism in operation. The tale was given to make this sentence intelligible.',
       },
       {
@@ -2310,7 +2310,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 10,
-        idea: 'So the four kinds differ only in coating and in the survival of a possibility.',
+        idea: 'So the four kinds differ only in coating and in the survival of a possibility: “The fourth kind of hasnamuss individual is like the third, but with this difference, that the hasnamuss of the third kind has the possibility of at some time becoming so to say ’cleansed’ from this ’something,’ whereas for the fourth kind this possibility is lost forever "That is why the fourth kind of hasnamuss is called an ’Eternal Hasnamuss Individual .’ "For these four kinds of hasnamuss individuals who have this ’something’ in their presence, the ’retributive consequences’ I have mentioned do not entail the same suffering, but correspond to the nature of each as well as to the ’ob- jective responsibilities’ flowing from the original foresight and hope of our Common Father for these cosmic actualizations.”',
         plain: 'Coating, and the survival of a possibility. Two variables produce four fates.',
       },
       {
@@ -2360,7 +2360,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 11,
-        idea: 'So the first kind’s punishment is a drawn-out dying, and it is caused by what he did while alive.',
+        idea: 'So the first kind’s punishment is a drawn-out dying, and it is caused by what he did while alive: “For the hasnamuss of the first kind, who acquires this ’something’ while consisting only of a planetary body, the decomposition of his planetary body does not proceed according to the general rule, that is to say, all the various sensed impulses in his organism do not stop functioning simultaneously at the approach of the sacred rascooarno, that is, death .”',
         plain: 'A drawn-out dying, caused by the impulses sensed in life. The retribution is internal to the act.',
       },
       {
@@ -2475,7 +2475,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 12,
-        idea: 'So of every coated and perfected being in the Universe, 313 are here, and two of those are ours.',
+        idea: 'So of every coated and perfected being in the Universe, 313 are here, and two of those are ours: “These three small planets exist under the names of: Remorse of Conscience Repentance Self-Reproach "Here it is interesting to note that from all the highest being-bodies that have been coated and perfected in every kind of exterior form of three-brained being of the whole Universe, only 313 have, so far, reached the planet Retribution, two of whom had their arising on your planet, and one of these is the highest being-body of precisely this Lentrohamsanin .”',
         plain: '313 in the Universe, two of them ours. Beelzebub lets the proportion stand without commentary.',
       },
       {
@@ -2895,7 +2895,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 11,
-        idea: 'Note what the chapter does not claim. It does not say the sciences are useless. It says the data for a world outlook is crystallized from them, and that the questions were required to be nonsense.',
+        idea: 'Note what the chapter does not claim. It does not say the sciences are useless. It says the data for a world outlook is crystallized from them, and that the questions were required to be nonsense: “Hence it is that almost half of what are called the ’egoplastikoori’ arising in the Reason of the contemporary beings of that ill-fated planet—from which, in general, what is called a ’world outlook’ is formed in beings—are crystallized just from the ’truths’ invented by those bored fishermen and their descendants .”',
         plain: 'The damage is not that the thinking is bad. It is that the thinking was never pointed at anything real.',
       },
       {
@@ -2935,7 +2935,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 14,
-        idea: 'So the two inheritances were not pure. Each was already contaminated by the other before either went anywhere.',
+        idea: 'So the two inheritances were not pure. Each was already contaminated by the other before either went anywhere: “As long as only the beings of the male sex engaged in that pastime everything went ’smoothly and peacefully,’ but when a little later their ’passive halves,’ that is to say, their women, joined in and, immediately appreciating it, soon became addicted to it, they gradually attained such ’finesses’ in this occupation that if our arch-cunning Lucifer himself were to rack his honorable brains, he could not invent even a tithe of the ’turns’ these erstwhile shepherds invented and prepared for the beings of succeeding generations of that ill-starred planet .”',
         plain: 'Both inheritances are assembled rather than authentic. Each was made from a trade and a pastime, then cross-fertilized.',
       },
       {
@@ -2945,7 +2945,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 15,
-        idea: 'Beelzebub pairs a system of thought with a practice of the body and gives them equal weight. Roman law and Athenian nights are presented as the two products of one exchange.',
+        idea: 'Beelzebub pairs a system of thought with a practice of the body and gives them equal weight. Roman law and Athenian nights are presented as the two products of one exchange: “Well then, my boy, later on it seems, when both these groupings of your favorites had acquired many of the aforementioned ’effective means’ for the successful destruction of the existence of beings like themselves, and had be- come past masters at persuading or coercing the beings of other countries to exchange their own inner convictions for the ideals invented by their ancestors, they first conquered the neighboring communities situated on the continent of Europe, and afterward, with the hordes they had collected during this time, they turned toward the continent of Asia .”',
         plain: 'He is not ranking achievements. He is showing that a legal system and a habit can come from the same source.',
       },
       {
@@ -3035,7 +3035,7 @@ export const tales4: Chapter[] = [
       },
       {
         theme: 21,
-        idea: 'The chapter reduces the entire ordering of a modern daily existence to two verbs: fantasizing, and striving for sexual gratification.',
+        idea: 'The chapter reduces the entire ordering of a modern daily existence to two verbs: fantasizing, and striving for sexual gratification: “This took place, on the one hand, as a result of the persistent influence of these two communities, and on the other, because of that peculiarity of their psyche—common to all the three-brained beings of that planet and already well fixed in it before this—which is called ’imitation.’ "And thus, little by little, the psyche of your favorites, already shaky enough before this, has become so unhinged that in all of them without exception both their world outlook and the whole ordering of their daily existence rest and proceed exclusively on the basis of those two ’Greco- Roman inventions,’ that is to say, on the basis of ’fantasizing’ and of ’striving for sexual gratification.”',
         plain: 'That is the whole finding. Not that modern beings are worse, but that their daily existence rests exclusively on two inherited pastimes.',
       },
       {
@@ -3256,7 +3256,7 @@ export const tales4: Chapter[] = [
       {
         theme: 33,
         idea: 'What the inventions accomplished is stated as a reduction of effort: “thanks to them, the discharge of that ’being-duty’ has gradually become, for your contemporary favorites, the ’merest trifle.’”',
-        plain: 'Before the inventions it was arduous and “they had to spend a good deal of toil and sweat on it.” Now it is the merest trifle.',
+        plain: 'Before the inventions it was arduous and.',
       },
       {
         theme: 33,
@@ -3769,31 +3769,31 @@ export const tales4: Chapter[] = [
         theme: 0, idea: 'The chapter does not open with Beelzebub. It opens with Ahoon, who is listening “as attentively as his grandson Hassein.”', plain: 'Ahoon has been on the planet Earth; he saw everything Beelzebub is describing. Beelzebub tells him that sitting open-mouthed is not enough.',
       },
       {
-        theme: 0, idea: 'Ahoon’s own answer is modest, and funny: “After your subtly psychological tales about all these muddle-heads, what can I add with my stories?”', plain: 'Then he borrows Beelzebub’s style wholesale, down to “entire expressions,” and admits that their “foolish capers nearly always evoked the being-impulse of amazement in one or another of my spiritualized parts.”',
+        theme: 0, idea: 'Ahoon’s own answer is modest, and funny: “After your subtly psychological tales about all these muddle-heads, what can I add with my stories?”', plain: 'Then he borrows Beelzebub’s style wholesale, down to “entire expressions,” and admits that their.',
       },
       {
         theme: 0, idea: 'Ahoon says Beelzebub has left out the single most: “you scarcely even mentioned one factor which, perhaps more than any other, has contributed to this during recent centuries.”', plain: 'Ahoon says Beelzebub has left out the single most important factor of recent centuries.',
       },
       {
-        theme: 0, idea: 'The factor is named exactly: “You yourself were present, as I well remember, at the arising of that factor during our stay in Babylon.”', plain: 'It is “that factor which has since become definitely maleficent for the contemporary beings there and which they themselves call ‘art.’”',
+        theme: 0, idea: 'The factor is named exactly: “You yourself were present, as I well remember, at the arising of that factor during our stay in Babylon.” — and further: “that factor which has since become definitely maleficent for the contemporary beings there and which they themselves call ‘art.’”', plain: 'The naming is the point — the maleficent factor is one they have a word for and never question.',
       },
       {
-        theme: 0, idea: 'Beelzebub’s reply is generous rather than defensive: “Thank you, old man, for reminding me of this.”', plain: 'He admits the omission but adds that “in all probability, in the course of my later tales… I would have remembered in due time what you have just reminded me about.” Then he decides to tell it now.',
+        theme: 0, idea: 'Beelzebub’s reply is generous rather than defensive: “Thank you, old man, for reminding me of this.”', plain: 'He admits the omission but adds that.',
       },
       {
-        theme: 0, idea: 'The stakes are stated in one sentence: art is “one of those automatically acting data.”', plain: 'The full sentence is worth reading slowly — “the totality of which gradually and almost imperceptibly, yet very surely, converts these unhappy favorites of yours — beings who have in their presence all the possibilities for becoming particles of a part of divinity — merely into what is called ‘live meat.’”',
+        theme: 0, idea: 'The stakes are stated in one sentence: art is “one of those automatically acting data.”', plain: 'The full sentence is worth reading slowly.',
       },
       {
         theme: 0, idea: 'The chapter has two halves: “The first fact explains how and why I came to be a witness of those events… and the second is related to the earlier circumstances which, in their turn, were the origin of these events.”', plain: 'So the chapter has two halves, and Beelzebub says so before starting.',
       },
       {
-        theme: 1, idea: 'The first fact begins with a language lesson.', plain: 'After the Babylonian scholars split into groups absorbed in “polities,” Beelzebub resolved to leave and study the beings of Hellas. He decided to learn their language “without delay,” and began visiting the parts of the city where the beings useful to him would be.',
+        theme: 1, idea: 'The first fact begins with a language lesson: “Concerning the first of these facts, I must tell you that after the events which occurred among those learned terrestrial three-brained beings who had come to Babylon from almost the whole planet—that is to say, after they had split into several independent groups and had become absorbed, as I have already told you, in the question of ’polities’—I resolved to leave Babylon and continue my observations among the beings of the powerful community called ’Hellas ’ I therefore decided to learn their ’language’ without delay, and from then on I began to visit those places in the city of Babylon frequented by those beings who would be most useful to me in this study .”', plain: 'After the Babylonian scholars split into groups absorbed in “polities,” Beelzebub resolved to leave and study the beings of Hellas. He decided to learn their language “without delay,” and began visiting the parts of the city where the beings useful to him would be.',
       },
       {
         theme: 1, idea: 'He found the school by accident: “all reports and scientific discussions would be conducted only in the local and Hellenic languages.”', plain: 'He found the school by accident, on a signboard.',
       },
       {
-        theme: 1, idea: 'He joined under a false name, “passing myself off as a foreign learned being.”', plain: 'It was easy, because he already knew one of the members, who “took me for a learned being like himself.” He went regularly “chiefly to talk with those learned members who were familiar with the Hellenic language I needed to practice.”',
+        theme: 1, idea: 'He joined under a false name, “passing myself off as a foreign learned being.”', plain: 'It was easy, because he already knew one of the members, who.',
       },
       {
         theme: 1, idea: 'The second fact is about a small group that kept apart: “drawn by that famous question of the ‘soul.’”', plain: 'The second fact is about a small group that kept apart from everyone.',
@@ -3928,7 +3928,7 @@ export const tales4: Chapter[] = [
         theme: 8, idea: 'Note what is being encoded: not opinions, but “fragments of knowledge.”', plain: 'The word Beelzebub uses throughout is “fragments” — small, checkable pieces of real information, hidden where a future decipherer could find them.',
       },
       {
-        theme: 9, idea: 'Tuesday’s group worked in models of buildings “designed to last a very long time.”', plain: 'They planned them “not in exact accordance with the stability ensuing from the Law of Sevenfoldness, nor as the beings there were mechanically accustomed to do, but ‘otherwise.’”',
+        theme: 9, idea: 'Tuesday’s group worked in models of buildings “designed to last a very long time.” — and further: “not in exact accordance with the stability ensuing from the Law of Sevenfoldness, nor as the beings there were mechanically accustomed to do, but ‘otherwise.’”', plain: 'A group building for permanence outside the law of seven is building against everything that functions.',
       },
       {
         theme: 9, idea: 'The first architectural inexactitude is a cupola on three: “According to all the data, the cupola of a certain construction had to rest on four columns of a certain thickness and definite strength. But they placed this cupola on only three columns, and they calculated the reciprocal thrust — or, as it is also expressed, the ‘reciprocal resistance’ ensuing from the Law of Sevenfoldness for supporting the surplanetary weight — not from the columns alone, but also from other unusual combinations.”', plain: 'The first architectural inexactitude is a cupola on three columns instead of four.',
@@ -3952,7 +3952,7 @@ export const tales4: Chapter[] = [
         theme: 9, idea: 'The message is the reordered sequence itself: “And it was just in these deviations from the lawful sequence of sensations that they inserted what they wished to transmit.”', plain: 'The message is the reordered sequence itself.',
       },
       {
-        theme: 10, idea: 'Wednesday’s subject sounds domestic: “the study of the combinations of different colors.”', plain: 'The objects brought were not pictures on walls but things people use: “all sorts of objects for domestic use made of very durable colored materials, such as ‘carpets,’ ‘fabrics,’ and ‘chinkrooaries,’ that is, drawings in various colors on skins specially tanned to last many centuries.”',
+        theme: 10, idea: 'Wednesday’s subject sounds domestic: “the study of the combinations of different colors.”', plain: 'The objects brought were not pictures on walls but things people use.',
       },
       {
         theme: 10, idea: 'The subjects drawn were the planet itself: “On these objects were drawn, or embroidered in many-colored threads, various scenes of nature on that planet and different forms of beings breeding there.”', plain: 'The subjects drawn were the planet itself.',
@@ -3967,7 +3967,7 @@ export const tales4: Chapter[] = [
         theme: 10, idea: 'The seven colours are listed: “The last seven blendings of the ‘center-of-gravity vibrations’ of the ‘white ray’ were called in Babylon, just as now among the contemporary beings of that planet, by the following names: Red, Orange, Yellow, Green, Blue, Indigo, Violet.”', plain: 'The seven colours are listed, and Beelzebub notes the names have not changed.',
       },
       {
-        theme: 11, idea: 'Before the painting cards can land, Beelzebub stops to explain something “most distressing for your favorites.”', plain: 'It concerns “the gradual deterioration in the quality of those ‘organs of perception’… the organ for perceiving and distinguishing what is called the ‘blending of center-of-gravity vibrations,’ which reach their planet from the spaces of the Universe.”',
+        theme: 11, idea: 'Before the painting cards can land, Beelzebub stops to explain something “most distressing for your favorites.” — and further: “the gradual deterioration in the quality of those ‘organs of perception’… the organ for perceiving and distinguishing what is called the ‘blending of center-of-gravity vibrations,’ which reach their planet from the spaces of the Universe.”', plain: 'The organ he names is the one needed to perceive the next exercise, and it has already decayed.',
       },
       {
         theme: 11, idea: 'He starts from what sight used to do: “the organ of sight was actualized in them with the same ‘sensitivity of perception’ as in the common presence of all ordinary three-brained beings of the whole of our Great Universe.”', plain: 'He starts from what sight used to do.',
@@ -4033,7 +4033,7 @@ export const tales4: Chapter[] = [
         theme: 14, idea: 'Some of the models were hybrid figures: “Among these works were also various ‘allegorical beings,’ represented with the head of a being of one form, the body of another, the limbs of a third, and so on.”', plain: 'Some of the models were hybrid figures.',
       },
       {
-        theme: 14, idea: 'The inexactitude was introduced through “the law of proportions.”', plain: '“The learned beings of this group indicated all that was necessary by the introduction of lawful inexactitudes in connection with what was then called the ‘law of proportions.’”',
+        theme: 14, idea: 'The inexactitude was introduced through “the law of proportions.” — and further: “The learned beings of this group indicated all that was necessary by the introduction of lawful inexactitudes in connection with what was then called the ‘law of proportions.’”', plain: 'Inexactitude is introduced lawfully, which is why it never looks like an error.',
       },
       {
         theme: 14, idea: 'The law itself: every part is derived from seven other parts: “In accordance with the great Law of Sevenfoldness, the dimensions of any specific part of any whole being derive from the seven dimensions of other, secondary parts, which in their turn derive from seven tertiary parts, and so on and so forth. Therefore, the dimensions of each large or small part of the whole planetary body of a being are larger or smaller in exact proportion to the dimensions of the other parts.”', plain: 'The law itself: every part is derived from seven other parts.',
@@ -4063,7 +4063,7 @@ export const tales4: Chapter[] = [
         theme: 15, idea: 'The job titles are given as a sequence of degradations: “From then on, the other beings called these imitators of the mysterists by such names as ‘players,’ ‘comedians,’ ‘actors,’ and nowadays they even call them ‘artists,’ of whom, I may say, very many have sprung up during recent times.”', plain: 'The job titles are given as a sequence of degradations.',
       },
       {
-        theme: 15, idea: 'What the mysterists used was the law of “the flow of associative movements.”', plain: 'They “indicated a variety of useful information and knowledge they had attained by means of what is called the ‘flow of associative movements’ of the participants in these mysteries.” And Beelzebub adds: “Although the terrestrial three-brained beings of that time were well acquainted with the law of the ‘flow of associative movements,’ no information whatever about these laws has reached contemporary beings.”',
+        theme: 15, idea: 'What the mysterists used was the law of “the flow of associative movements.” — and further: “indicated a variety of useful information and knowledge they had attained by means of what is called the ‘flow of associative movements’ of the participants in these mysteries.”', plain: 'A method named after its mechanism rather than after any of its results.',
       },
       {
         theme: 16, idea: 'To explain associative movements Beelzebub has to explain: “The process itself is the same in them as in us, but in us it takes place only when we are intentionally resting in order to allow the whole functioning of our common presence to be free to transform, without hindrance from our will, every variety of being-energy required for an all-round active existence, whereas in them these various being-energies can now arise only during their total inactivity, that is, during what they call their ‘sleep,’ and then of course only after a fashion.”', plain: 'To explain associative movements Beelzebub has to explain the three brains, and the explanation is about sleep.',
@@ -4198,13 +4198,13 @@ export const tales4: Chapter[] = [
         theme: 19, idea: 'Beelzebub allows that the imitation is at least faithful: “The three-brained beings of contemporary civilization quite frequently assemble in considerable numbers in these theaters of theirs to observe and presumably to study the various prepared manifestations of their ‘artists,’… just as in Babylon the other learned members of the club… studied the demonstrations of the learned beings of the group of the mysterists.”', plain: 'Beelzebub allows that the imitation is at least faithful in one respect.',
       },
       {
-        theme: 20, idea: 'Beelzebub announces a detour: “Here, I think, it will do no harm to comment upon the misunderstanding connected with the word ‘artist.’”', plain: 'The word did not arrive empty. It arrived “just as a distant echo of a word formerly used,” and the original word is worth knowing.',
+        theme: 20, idea: 'Beelzebub announces a detour: “Here, I think, it will do no harm to comment upon the misunderstanding connected with the word ‘artist.’”', plain: 'The word did not arrive empty. It arrived.',
       },
       {
         theme: 20, idea: 'The members of the club were called: “This word was formed from distinct roots of words then in use, which in contemporary times would signify ‘right’ and ‘essence.’ If someone was called that, it meant that he ‘rightly sensed the essence.’”', plain: 'The members of the club were called “Orpheist,” and they adopted the name themselves.',
       },
       {
-        theme: 20, idea: 'That is a definition of the artist the book would accept, and it has nothing to do with talent.', plain: 'An Orpheist was someone who got things right — who perceived correctly. The modern word describes an occupation instead.',
+        theme: 20, idea: 'That is a definition of the artist the book would accept, and it has nothing to do with talent: “You must know that at that time the learned members of the club of the Adherents of Legomonism were given a name by the other learned beings, who were well disposed toward them, a name which they adopted for themselves, and which your contemporary favorites would write as ’Orpheist.’ "This word was formed from distinct roots of words then in use, which in contemporary times would signify ’right’ and ’essence.’ If someone was called that, it meant that he ’rightly sensed the essence .”', plain: 'An Orpheist was someone who got things right — who perceived correctly. The modern word describes an occupation instead.',
       },
       {
         theme: 20, idea: 'The replacement came about two centuries ago: “When certain beings with hasnamussian tendencies began wiseacring about that empty word ‘art,’ and when various ‘schools of art’ arose and everybody considered himself a follower of one or another of those schools, then, since they did not understand the genuine meaning of the word ‘art,’ and chiefly because one of these schools was named after a certain Orpheus, a figure invented by the ancient Greeks, they decided to coin a new word defining their ‘vocation’ more exactly.”', plain: 'The replacement came about two centuries ago, and the cause is petty.',
@@ -4285,7 +4285,7 @@ export const tales4: Chapter[] = [
         theme: 21, idea: 'The buildings reflect the importance: “These theaters have acquired the greatest importance in the ordinary process of existence of your favorites, and so they erect particularly imposing buildings for this purpose which, in most of their contemporary cities, rank among the most noteworthy constructions.”', plain: 'And the buildings reflect the importance.',
       },
       {
-        theme: 22, idea: 'Beelzebub announces an “exceedingly strange ‘illness’” and traces it to a midwife.', plain: 'It is “known there under the name of ‘dramatizacring,’ the predisposition to which arises in the presence of certain of your favorites thanks simply to the carelessness of what are called their ‘midwives.’”',
+        theme: 22, idea: 'Beelzebub announces an “exceedingly strange ‘illness’” and traces it to a midwife. — and further: “known there under the name of ‘dramatizacring,’ the predisposition to which arises in the presence of certain of your favorites thanks simply to the carelessness of what are called their ‘midwives.’”', plain: 'The cause assigned is absurd on the surface and exact underneath: carelessness at birth.',
       },
       {
         theme: 22, idea: 'The carelessness is described in detail: “The criminal carelessness on the part of the midwife in most instances consists of this: before doing her job, she calls on the way at the houses of her other clients and drinks rather more ‘wine’ than is good for her, so that while fulfilling her obligations she unconsciously mutters certain words fixed in the process of the ordinary existence of your favorites like the ‘incantations’ of what are called ‘magicians.’”', plain: 'The carelessness is described in detail, and it is not sentimental.',
@@ -4483,7 +4483,7 @@ export const tales4: Chapter[] = [
         theme: 26, idea: 'The four are located: “One comes from among the beings called ‘Redskins’ dwelling on the continent of ‘America’, another, from among those inhabiting what are called the ‘Philippine Islands’, the third, from among the beings of the continent of Asia, in the region known as the ‘source of the Pianje River’, and the fourth and last, from among those who are called ‘Eskimos.’”', plain: 'The four are located, and the locations are the point.',
       },
       {
-        theme: 26, idea: 'None of the four is in a cultural centre. That is the whole argument.', plain: 'The key survives at the margins — America, the Philippine Islands, the source of the Pianje River, among the Eskimos — while the institutions that built the original scheme have forgotten the law it was written in.',
+        theme: 26, idea: 'None of the four is in a cultural centre. That is the whole argument: “Of these four initiated beings still living today, one comes from among the beings called ’Redskins’ dwelling on the continent of ’America’, another, from among those inhabiting what are called the ’Philippine Islands’, the third, from among the beings of the continent of Asia, in the region known as the ’source of the Pianje River’, and the fourth and last, from among those who are called ’Eskimos.’ "Now listen carefully to why I used the expression ’almost’ when I said that three of their centuries after the Babylonian period every kind of conscious and automatic reproduction of the ’being-afalkalnas and soldjinokhas’ had almost entirely ceased to exist.”', plain: 'The key survives at the margins — America, the Philippine Islands, the source of the Pianje River, among the Eskimos — while the institutions that built the original scheme have forgotten the law it was written in.',
       },
       {
         theme: 26, idea: 'Beelzebub then explains why he said: “Two of the branches of knowledge connected with the conscious productions of the beings of the Babylonian period chanced upon favorable conditions and certain of their elements passed from generation to generation, partly consciously through the beings transmitting them, and partly automatically. One of these two branches recently ceased to exist, but the other has even reached certain beings of contemporary times almost unchanged.”', plain: 'Beelzebub then explains why he said “almost” rather than “entirely.”',
@@ -4689,7 +4689,7 @@ export const tales4: Chapter[] = [
         theme: 6, idea: 'The disciplines he had to use: “For these experiments of mine I was even obliged to have recourse to those branches of general knowledge which we call ‘saonoltooriko,’ ‘gasometronoltooriko,’ and ‘sakookinoltooriko,’ somewhat resembling what is found among your favorites under the names of ‘medicine,’ ‘physiology,’ and ‘hypnotism.’”', plain: 'The disciplines he had to use, and their real names.',
       },
       {
-        theme: 6, idea: 'The word “obliged” is worth keeping.', plain: 'He did not choose these branches for their own sake. The subject matter forced him into them.',
+        theme: 6, idea: 'The word obliged is worth keeping: “Besides, you would never find anyone who for the sake of three kopeck’s worth of Dover’s powder would kick up a fuss.”', plain: 'He did not choose these branches for their own sake. The subject matter forced him into them.',
       },
       {
         theme: 7, idea: 'The central finding of the whole sojourn: “Soon after the beginning of my sixth sojourn I became categorically convinced, as a result of my experimental investigations, that most of the causes of the strangeness of their psyche lie, not in that usual consciousness in which they have automatized themselves to exist during what they call their ‘waking state,’ but in the consciousness which, thanks to their abnormal ordinary being-existence, was gradually driven back within their common presence and which, although it should have been their real consciousness, remains in them in its primitive state and is called by them the ‘subconscious.’”', plain: 'The central finding of the whole sojourn.',
@@ -4719,7 +4719,7 @@ export const tales4: Chapter[] = [
         theme: 9, idea: 'Then the absurdity: “Maybe, my boy, you do not yet know about that phenomenal absurdity found only on this ill-fated planet, which consists in this: for ‘verbal intercourse,’ again thanks to the abnormal external conditions of their ordinary existence, there are as many different ‘languages’ or ‘dialects’ having nothing in common with each other as there are distinct independent groups into which they have gradually become divided, whereas on all other planets of our Great Universe where three-brained beings breed, there is everywhere one common form of what is called ‘sound-manifesting mutual intercourse.’”', plain: 'And then the absurdity, stated as a comparison with the rest of the Universe.',
       },
       {
-        theme: 9, idea: 'The proportion is the argument.', plain: 'One language per planet elsewhere; one language per independent group here. The number of languages is a measure of the number of divisions, and nothing more.',
+        theme: 9, idea: 'The proportion is the argument: “Maybe, my boy, you do not yet know about that phenomenal absurdity found only on this ill-fated planet, which consists in this for ’verbal intercourse,’ again thanks to the abnormal external conditions of their ordinary existence, there are as many different ’languages’ or ’dialects’ having nothing in common with each other as there are distinct independent groups into which they have gradually become divided, whereas on all other planets of our Great Universe where three-brained beings breed, there is everywhere one common form of what is called ’sound-manifesting mutual intercourse.’ "Yes . . . this ’multiplicity of languages’ is another of the exclusive characteristics of these strange three-brained beings who please you.”', plain: 'One language per planet elsewhere; one language per independent group here. The number of languages is a measure of the number of divisions, and nothing more.',
       },
       {
         theme: 9, idea: 'The rate of new divisions: “Indeed, on every scrap of ‘terra firma,’ and even for each tiny independent group accidentally separated from the others on such a scrap, these strange beings have developed a quite different dialect, and still continue to do so.”', plain: 'And the rate of new divisions.',
@@ -4731,7 +4731,7 @@ export const tales4: Chapter[] = [
         theme: 10, idea: 'Beelzebub’s own credentials: “Even I, who by then knew eighteen of their ‘languages’ to perfection, found myself at times during my travels in situations where I could not even get fodder for my horses, in spite of the fact that my pockets were full of what they call ‘money,’ for which in general they will joyfully give you anything you wish.”', plain: 'Beelzebub’s own credentials, and the failure they did not prevent.',
       },
       {
-        theme: 10, idea: 'Eighteen languages, and money in the pocket, and no fodder.', plain: 'The failure is not in knowledge or in means. It is in the distance between one group and the next.',
+        theme: 10, idea: 'Eighteen languages, and money in the pocket, and no fodder: “Even I, who by then knew eighteen of their ’languages’ to perfection, found myself at times during my travels in situations where I could not even get fodder for my horses, in spite of the fact that my pockets were full of what they call ’money,’ for which in general they will joyfully give you anything you wish.”', plain: 'The failure is not in knowledge or in means. It is in the distance between one group and the next.',
       },
       {
         theme: 10, idea: 'The illustration, and the distance is deliberately small: “It may happen that if one of these luckless beings, existing in some town or other and knowing all the ‘languages’ used in that town, must for some reason go to a place no farther away than sixty or so of their ‘miles’—a distance corresponding approximately to one of our ‘klintranas’—then, because of the abnormality I referred to, and also of course because the data for instinctive perception were long ago atrophied in these unfortunates, this ill-fated three-brained being, so near the place of his established existence, becomes absolutely helpless and can neither ask for what he really needs nor understand a word of what is said to him.”', plain: 'The illustration, and the distance is deliberately small.',
@@ -4743,7 +4743,7 @@ export const tales4: Chapter[] = [
         theme: 10, idea: 'A second absurdity: “Not only do these numerous ‘languages’ of theirs have nothing in common, but some of them are so constructed that they do not correspond at all with the possibilities of those organs in the common presence of beings called ‘vocal cords,’ which are specially adapted by Nature for this purpose. Even I, who have a much greater possibility than these beings in this respect, was entirely unable to pronounce certain words.”', plain: 'A second absurdity, and it is about the organs themselves.',
       },
       {
-        theme: 10, idea: 'The languages are not merely different. Some are physically malformed.', plain: 'Beelzebub, with far better organs than any human, could not pronounce certain words in them. The defect is in the sound, not in the speaker.',
+        theme: 10, idea: 'The languages are not merely different. Some are physically malformed: “Not only do these numerous ’languages’ of theirs have nothing in common, but some of them are so constructed that they do not correspond at all with the possibilities of those organs in the common presence of beings called ’vocal cords,’ which are specially adapted by Nature for this purpose Even I, who have a much greater possibility than these beings in this respect, was entirely unable to pronounce certain words.”', plain: 'Beelzebub, with far better organs than any human, could not pronounce certain words in them. The defect is in the sound, not in the speaker.',
       },
       {
         theme: 11, idea: 'Then the attempt to fix it: “The beings of the planet Earth, however, have themselves realized this ‘absurdity’ of theirs, and recently while I was still there, a number of ‘representatives’ of various ‘substantial’ communities met together somewhere in order to find a way out of this difficulty. The chief purpose of these representatives of the important contemporary communities was to select one of the existing ‘languages’ and make it the common language for the whole planet.”', plain: 'And then the attempt to fix it, which is the funniest passage in the chapter.',
@@ -4770,7 +4770,7 @@ export const tales4: Chapter[] = [
         theme: 12, idea: 'Latin, and its origin, and the chapter does not soften it: “The second language they proposed for common planetary use, namely Latin, was the language spoken by the beings of that other substantial ancient community which was formed, as I have also told you, from a small group of Asiatic shepherds, whose descendants had been the cause of the gradual formation in the presence of all the beings of subsequent generations of that perverted function which ultimately became fixed and inherent in your contemporary favorites—thanks to which all impulses arising in them, in the sense of striving for evolution, are automatically paralyzed at their very root—the function they call ‘sexuality.’”', plain: 'Latin, and its origin, and the chapter does not soften it.',
       },
       {
-        theme: 12, idea: 'Two languages, two origins, and both origins are trades.', plain: 'Fishermen who invented sciences. Shepherds who caused the paralysis of every impulse toward evolution. The vocabulary of a whole planet is being chosen between the legacies of two occupations.',
+        theme: 12, idea: 'Two languages, two origins, and both origins are trades: “The first of the three languages was the language that was elaborated and served for the ’verbal intercourse’ of the beings of that ancient community which arose, as I have already told you, from a small group of Asiatic fishermen that later became a substantial community whose beings were, for a long time, specialists in the ’invention of sciences.’ "From the beings of this community, that is, the ancient Greeks, not only many different ’sciences’ but also their ’language’ reached contemporary beings.”', plain: 'Fishermen who invented sciences. Shepherds who caused the paralysis of every impulse toward evolution. The vocabulary of a whole planet is being chosen between the legacies of two occupations.',
       },
       {
         theme: 13, idea: 'The first rejection: “Latin they found poor in its number of words.”', plain: 'The first rejection.',
@@ -4803,7 +4803,7 @@ export const tales4: Chapter[] = [
         theme: 15, idea: 'The explanation, and it is not about merit: “They do not even begin to suspect that this is not because of any particular qualities in the beings of these communities, but depends exclusively on the part of the surface of their planet from which, for the purposes of the most great universal trogoautoegocratic process, and in correlation with the harmonious movement of the whole of their solar system, there are required at the given period more of those vibrations arising either from their radiations or from the process of the sacred rascooarno in them.”', plain: 'The explanation, and it is not about merit.',
       },
       {
-        theme: 15, idea: 'So the representatives rejected Greek because Greece lacked guns, and the real reason Greece lacked guns was planetary chemistry.', plain: 'The beings in the room were reasoning from a fact that was itself produced by a process they knew nothing about. That is the chapter’s subject stated in one sentence.',
+        theme: 15, idea: 'So the representatives rejected Greek because Greece lacked guns, and the real reason Greece lacked guns was planetary chemistry: “The point is that all the beings who were assembled to select a common planetary language were representatives of communities which, at that period of contemporary civilization, had become ’powerful’ or, as they also say, ’great .’ "This ancient Greek language is still spoken by the beings of a small community called ’Greece,’ but today, although they are descendants of the former, great Greeks, they do not have as many ’guns’ and ’ships’ at their disposal as those ’important’ communities whose representatives had come together to make a unanimous choice of one common language for the whole planet.”', plain: 'The beings in the room were reasoning from a fact that was itself produced by a process they knew nothing about. That is the chapter’s subject stated in one sentence.',
       },
       {
         theme: 15, idea: 'The word to hold on to is: “at times temporarily.”', plain: 'And the word to hold on to is “temporarily.”',
@@ -4815,7 +4815,7 @@ export const tales4: Chapter[] = [
         theme: 16, idea: 'The diagnosis of Esperanto: “The inventors of this Esperanto must have imagined that a language is like one of their contemporary ‘sciences,’ which can be cooked up at home in one’s study. Indeed, it never entered their heads that a practical language can take form only in the course of many centuries and even then only during the process of more or less normal being-existence.”', plain: 'The diagnosis of Esperanto, and it is about how languages are made.',
       },
       {
-        theme: 16, idea: 'A language is a product of centuries of normal existence, not of an afternoon.', plain: 'The inventors treated it as a technical problem. It is a historical one.',
+        theme: 16, idea: 'A language is a product of centuries of normal existence, not of an afternoon: “The inventors of this Esperanto must have imagined that a language is like one of their contemporary ’sciences,’ which can be cooked up at home in one’s study, indeed, it never entered their heads that a practical language can take form only in the course of many centuries and even then only during the process of more or less normal being-existence.”', plain: 'The inventors treated it as a technical problem. It is a historical one.',
       },
       {
         theme: 16, idea: 'The dismissal, which is delivered as a joke at another’s: “This new invention called ‘Esperanto’ might, however, be suitable for the ‘hens’ of our highly esteemed Mullah Nasr Eddin to keep him supplied with amusing anecdotes.”', plain: 'And the dismissal, which is delivered as a joke at another’s expense.',
@@ -4827,10 +4827,10 @@ export const tales4: Chapter[] = [
         theme: 17, idea: 'The verdict on the whole undertaking: “In short, this promising undertaking of theirs, to establish one common planetary language, changed nothing in their utter absurdity and everything is still just as it was before, that is to say, this comparatively small planet, with its paltry, ‘half-dead terra firma,’ remains, as our dear teacher Mullah Nasr Eddin also says, ‘a thousand-tongued hydra.’”', plain: 'The verdict on the whole undertaking.',
       },
       {
-        theme: 17, idea: 'The image is exact.', plain: 'A hydra with a thousand tongues: every head speaks, and no head understands any other. The meeting did not reduce the number. It only confirmed it.',
+        theme: 17, idea: 'The image is exact: “In short, this promising undertaking of theirs, to establish one common planetary language, changed nothing in their utter absurdity and everything is still just as it was before, that is to say, this comparatively small planet, with its paltry, ’half-dead terra firma,’ remains, as our dear teacher Mullah Nasr Eddin also says, ’a thousand-tongued hydra.”', plain: 'A hydra with a thousand tongues: every head speaks, and no head understands any other. The meeting did not reduce the number. It only confirmed it.',
       },
       {
-        theme: 17, idea: 'And “changed nothing” is the formula the chapter keeps returning to.', plain: 'A sensible intention, competent representatives, three serious candidates — and no change. The same sentence structure will be used for medicine, for analysis, and for the word “doctor.”',
+        theme: 17, idea: 'And changed nothing is the formula the chapter keeps returning to: “But as usual, nothing came of this really sensible intention of theirs, owing of course to their inevitable dissensions, which always cause their promising beginnings to fall through.”', plain: 'A sensible intention, competent representatives, three serious candidates — and no change. The same sentence structure will be used for medicine, for analysis, and for the word “doctor.”',
       },
       {
         theme: 18, idea: 'The chapter now returns to the research: “Well, my boy, at the very beginning of my last stay among them, when I began my investigations in regard to the fundamental aim I had set myself this time … and when I had to make clear certain hidden details of this psyche of theirs, there unexpectedly arose for me a very serious difficulty. It turned out that it was possible to bring to light these hidden properties which are in their subconscious only with their own voluntary help, that is, with the help of that consciousness which, with the flow of time, has become proper to them during their waking state.”', plain: 'The chapter now returns to the research, and to an obstacle.',
@@ -4848,7 +4848,7 @@ export const tales4: Chapter[] = [
         theme: 18, idea: 'Two distinct atrophies: “Here it must be said that my subsequent special research revealed that the atrophy of the data which should be in them for the possibility of being sincere with themselves has one cause, whereas the atrophy of the possibility of being sincere with others has another.”', plain: 'Two distinct atrophies, and the chapter separates them.',
       },
       {
-        theme: 18, idea: 'The separation is the method, and it is what makes the rest possible.', plain: 'Instead of a single answer — “they are insincere” — he finds two causes operating on two different relations. Each gets its own section.',
+        theme: 18, idea: 'The separation is the method, and it is what makes the rest possible: “For this reason, my boy, I decided this time, while existing among these favorites of yours, to choose that profession which makes it possible, now and then, automatically to establish relations in which they can be sincere up to a certain degree, and I did this in order to have the opportunity of asking questions indispensable to my research, and thus of collecting material for my elucidations .”', plain: 'Instead of a single answer — “they are insincere” — he finds two causes operating on two different relations. Each gets its own section.',
       },
       {
         theme: 19, idea: 'The first cause: a disturbance of coordination: “The cause of the atrophy of the data for being sincere with themselves lies in the disturbance of the coordination of their common psyche.”', plain: 'The first cause: a disturbance of coordination.',
@@ -4893,7 +4893,7 @@ export const tales4: Chapter[] = [
         theme: 22, idea: 'What all of them together consume: “constantly corrodes in their presence what is called the ‘awareness of one’s own individuality,’ which ought to be present in them also.”', plain: 'And what all of them together consume.',
       },
       {
-        theme: 22, idea: 'The verb is “corrodes,” and the object is individuality.', plain: 'Not destroyed at a stroke but eaten away continuously, by two opposite impulses at once. A person who is haughty to one person and servile to another has no position at all.',
+        theme: 22, idea: 'The verb is corrodes, and the object is individuality: “Well, my boy, once while I was watching this process of theirs from the planet Mars through my big teskooano, I suddenly noticed something absolutely new, which served as the initial cause impelling me to undertake my sixth descent, that is, I saw that without moving from their places they did something with a certain object out of which came a tiny puff of smoke, whereupon a being from the opposite side immediately fell down either totally destroyed or with one or another part of his planetary body mutilated or de- stroyed forever.”', plain: 'Not destroyed at a stroke but eaten away continuously, by two opposite impulses at once. A person who is haughty to one person and servile to another has no position at all.',
       },
       {
         theme: 22, idea: 'The final result: “And so these properties, becoming inherent in their common presence, gradually caused your favorites to lose the habit of being sincere with others like themselves and finally to cease automatically to be capable of it, even with those belonging to their own caste.”', plain: 'And the final result.',
@@ -4920,7 +4920,7 @@ export const tales4: Chapter[] = [
         theme: 24, idea: 'The reason for refusing it: “However, although this profession might have yielded more material for my investigations, I decided not to choose it for myself, for the sole reason that this profession, to which those called ‘confessors’ most often devote themselves, constantly constrains one to play a role outwardly and never allows one to consider one’s real inner impulses.”', plain: 'The reason for refusing it.',
       },
       {
-        theme: 24, idea: 'The objection is to the practitioner, not to the patients.', plain: 'The confessors’ hearers might have been more sincere than the physicians’ patients. But the confessor himself is always acting, and a person in a role cannot examine his own impulses.',
+        theme: 24, idea: 'The objection is to the practitioner, not to the patients: “However, although this profession might have yielded more material for my investigations, I decided not to choose it for myself, for the sole reason that this profession, to which those called ’confessors’ most often devote themselves, constantly constrains one to play a role outwardly and never allows one to consider one’s real inner impulses.”', plain: 'The confessors’ hearers might have been more sincere than the physicians’ patients. But the confessor himself is always acting, and a person in a role cannot examine his own impulses.',
       },
       {
         theme: 24, idea: 'The trade-off is stated exactly.', plain: 'More material, versus a disqualified observer. He took the worse material and the better instrument.',
@@ -4941,7 +4941,7 @@ export const tales4: Chapter[] = [
         theme: 26, idea: 'What actually happens now: “And nowadays, when the functioning of the planetary body of one of your favorites becomes impaired in this or that respect, and he can no longer fulfill his being-obligations, these contemporary ‘physicians’ are indeed called in to help, and, no question about it, these physicians do sometimes come, but how they help and how their essence is manifested in the discharge of their obligations, precisely here, as our highly esteemed Mullah Nasr Eddin says, ‘the dead camel of the merchant Vermassan Zeroonan Alaram is buried.’”', plain: 'What actually happens now, and the saying attached to it.',
       },
       {
-        theme: 26, idea: 'The saying means that nobody looks at what is actually going on.', plain: 'The physician comes. He is received. What happens next is invisible to everyone, because everyone is attending to something else.',
+        theme: 26, idea: 'The saying means that nobody looks at what is actually going on: “It even happens occasionally that early in the morning those good pharmacists prepare a whole barrel of some liquid or other, and a large box of some powder, and the rest of the day they fill every prescription that comes in by drawing liquid from the common barrel or by taking powder from the common box .”', plain: 'The physician comes. He is received. What happens next is invisible to everyone, because everyone is attending to something else.',
       },
       {
         theme: 26, idea: 'The description of how such professionals are made: “You should know first of all that these contemporary professionals are for the most part those who during the period of their preparation to be responsible beings succeed in ‘stuffing’ themselves with quantities of miscellaneous information concerning the means for getting rid of every possible kind of what are called ‘illnesses,’ means which, on that planet, old women in their dotage have always prescribed and used for this purpose.”', plain: 'And the description of how such professionals are made.',
@@ -4953,7 +4953,7 @@ export const tales4: Chapter[] = [
         theme: 27, idea: 'The peculiar property that comes with the title: “This peculiar psychic property is acquired by those terrestrial professionals as soon as they receive the title of ‘qualified physician,’ and it functions in them as long as their wish persists”', plain: 'And the peculiar property that comes with the title.',
       },
       {
-        theme: 27, idea: 'The property lasts only as long as the wish does.', plain: 'It is conditional on his willingness to help, which means it disappears in exactly the cases where help is most needed.',
+        theme: 27, idea: 'The property lasts only as long as the wish does: “This peculiar psychic property is acquired by those terrestrial professionals as soon as they receive the title of qualified physician,’ and it functions in them as long as their wish persists to help of her beings who need their aid .”', plain: 'It is conditional on his willingness to help, which means it disappears in exactly the cases where help is most needed.',
       },
       {
         theme: 27, idea: 'The first smell: “In other words, if the house to which he is called smells of what are known as ‘English pounds,’ not only does his inner ‘being-wish’ to help the sufferer increase to the point of what is called ‘ne plus ultra,’ but his planetary body at once assumes the form and outer manifestations of a ‘dzedzatshoon,’ that is, a ‘beaten dog.’”', plain: 'The first smell.',
@@ -4968,7 +4968,7 @@ export const tales4: Chapter[] = [
         theme: 27, idea: 'The expression on the way out: “His whole exterior, even the muscles of his face, invariably express something like the following: ‘Look out, you scum, or I’ll crush you like cockroaches. Don’t you see who’s coming? Not just anybody, but a genuine representative of science who has assimilated all the knowledge offered today by the highest seats of learning!’”', plain: 'And the expression on the way out.',
       },
       {
-        theme: 27, idea: 'The two smells produce eagerness and contempt, and neither produces examination.', plain: 'In the first case the physician is a beaten dog; in the second he is an offended dignitary. What he does not become in either case is someone who looks at the patient.',
+        theme: 27, idea: 'The two smells produce eagerness and contempt, and neither produces examination: “The point is that, in the common presence of such a professional, both the intensity of the desire to help others and the very quality of the help always depend exclusively on the ’prevailing smell’ in the house to which he is called "In other words, if the house to which he is called smells of what are known as ’English pounds,’ not only does his inner ’being-wish’ to help the sufferer increase to the point of what is called ’ne plus ultra,’ but his planetary body at once assumes the form and outer manifestations of a ’dzedzatshoon,’ that is, a ’beaten dog.’ "From this smell there appears on the faces of most contemporary physicians what is called a ’boot-licking’ expression, and their bobtail becomes pressed tight, almost glued between their legs.”', plain: 'In the first case the physician is a beaten dog; in the second he is an offended dignitary. What he does not become in either case is someone who looks at the patient.',
       },
       {
         theme: 28, idea: 'Beelzebub then warns Hassein directly: “It will be most opportune to tell you now a little about those ‘medicines’ I mentioned, which exist there in great quantity under every kind of name and which, on the advice of these contemporary physicians, the ordinary beings introduce into themselves, ostensibly to cure their various illnesses. And this is something I must really tell you about, for who knows: some day you too may have to exist on that peculiar planet among those queer folk, and you would not know how to deal with these innumerable medications, nor what importance to give them.”', plain: 'Beelzebub then warns Hassein directly, because the knowledge may be useful to him.',
@@ -4986,13 +4986,13 @@ export const tales4: Chapter[] = [
         theme: 28, idea: 'The two things that determine the effort: “The intensity of his effort, however, depends first of all on the ‘social status’ of the patient, and second, on the number of eyes fixed on him by the beings surrounding the sick being.”', plain: 'And the two things that determine the effort.',
       },
       {
-        theme: 28, idea: 'Not the severity of the illness. Status, and an audience.', plain: 'The being-effort required to remember names is proportional to how important the patient is and how many people are watching. The sickbed is a stage.',
+        theme: 28, idea: 'Not the severity of the illness. Status, and an audience: “And later, when he has become a responsible being practicing this profession with the official title of ’physician,’ and is called to the bedside of a sick person, his entire help consists in making a being-effort of a certain intensity just to remember the names of some of these medicines and then to write them on a scrap of paper called a ’prescription,’ in order to indicate the mixture to be introduced into the planetary body of what is called ’his patient ’ The intensity of his effort, however, depends first of all on the ’social status’ of the patient, and second, on the number of eyes fixed on him by the beings surrounding the sick being .”', plain: 'The being-effort required to remember names is proportional to how important the patient is and how many people are watching. The sickbed is a stage.',
       },
       {
         theme: 28, idea: 'The last step of the process: “Well then, this prescription he has written is taken by the near relatives of the sick being to one of their contemporary ‘pharmacies,’ as they are called, where the ‘pharmacist’ prepares the required ‘mixture.’”', plain: 'And the last step of the process.',
       },
       {
-        theme: 28, idea: 'Note who carries it.', plain: 'The relatives, not the physician. The chain of responsibility stops at the scrap of paper.',
+        theme: 28, idea: 'Note who carries it: “And later, when he has become a responsible being practicing this profession with the official title of ’physician,’ and is called to the bedside of a sick person, his entire help consists in making a being-effort of a certain intensity just to remember the names of some of these medicines and then to write them on a scrap of paper called a ’prescription,’ in order to indicate the mixture to be introduced into the planetary body of what is called ’his patient ’ The intensity of his effort, however, depends first of all on the ’social status’ of the patient, and second, on the number of eyes fixed on him by the beings surrounding the sick being .”', plain: 'The relatives, not the physician. The chain of responsibility stops at the scrap of paper.',
       },
       {
         theme: 29, idea: 'The pharmacist of Moscow: “Well, in one of the two chief cities of this large community, namely, the city called ‘Moscow,’ I happened to establish friendly relations with one of these professional pharmacists. This pharmacist, according to the notions on that planet, was already an elderly being, he was very kind by nature and even, so to say, obliging.”', plain: 'The pharmacist of Moscow, introduced with real affection.',
@@ -5028,7 +5028,7 @@ export const tales4: Chapter[] = [
         theme: 31, idea: 'The substitute, and its composition: “‘And so, instead of Dr Dover’s prescription, we pharmacists have invented another formula making use of substances that are easily obtainable and affordable for everybody. That is why we prepare this powder with soda, burnt sugar, and a small quantity of quinine…. In the whole composition of these powders, there is only about two percent of quinine.’”', plain: 'The substitute, and its composition.',
       },
       {
-        theme: 31, idea: 'Two percent of the active ingredient, and the rest is burnt sugar and soda.', plain: 'The powder is therefore mostly a filler that resembles a medicine. Beelzebub records the proportion exactly and lets it stand.',
+        theme: 31, idea: 'Two percent of the active ingredient, and the rest is burnt sugar and soda: “That is why we prepare this powder with soda, burnt sugar, and a small quantity of quinine, all these substances are cheap well, it is true, quinine is a bit expensive but after all, you see, not much of it is needed In the whole composition of these powders, there is only about two percent of quinine .”', plain: 'The powder is therefore mostly a filler that resembles a medicine. Beelzebub records the proportion exactly and lets it stand.',
       },
       {
         theme: 31, idea: 'Beelzebub interrupts: “‘You don’t mean it! …Is it possible that no one has ever discovered that instead of Dover’s powder you are giving them this “concoction”', plain: 'Beelzebub interrupts, and his question is the reader’s.',
@@ -5046,13 +5046,13 @@ export const tales4: Chapter[] = [
         theme: 32, idea: 'The qualification, which is that the posts exist: “‘Each town, of course, has its own “analytical chemists,”', plain: 'And the qualification, which is that the posts exist.',
       },
       {
-        theme: 32, idea: 'The institutions are present. The function is absent. That is the chapter’s recurring shape.', plain: 'A pharmacy, a prescription, a laboratory, an analytical chemist, a guide, a form. Every element of the system exists, and none of it does what it is for.',
+        theme: 32, idea: 'The institutions are present. The function is absent. That is the chapter’s recurring shape: “CHAPTER 31 The sixth and last sojourn of Beelzebub on the planet Earth WHEN , AFTER two "ornakras" or, as they say on the planet Earth, after two "months," the cosmic intersystem ship Karnak left the atmosphere of the planet Revozvradendr and began to fall back in the direction of the solar system Pandetznokh toward the planet Karatas, Hassein sat down in his usual place and turned to Beelzebub with the following words: "Dear and beloved Grandfather . . . be kind as always and tell me something more about the three-centered beings breeding on the planet Earth.”', plain: 'A pharmacy, a prescription, a laboratory, an analytical chemist, a guide, a form. Every element of the system exists, and none of it does what it is for.',
       },
       {
         theme: 32, idea: 'The portrait of the young analyst: “‘Take for instance some “mama’s darling,”', plain: 'The portrait of the young analyst, and the pharmacist’s tone is contemptuous and accurate.',
       },
       {
-        theme: 32, idea: 'The explanation of the pimples is the narrator’s, not the pharmacist’s, and it is about a mother’s reserve.', plain: 'Beelzebub inserts it as a parenthetical, in his own voice, and it is the same kind of causal explanation he gives for everything else on the planet: a social condition producing a physical result.',
+        theme: 32, idea: 'The explanation of the pimples is the narrator’s, not the pharmacist’s, and it is about a mother’s reserve: “But with the flow of time, the responsible beings there who devoted them- selves to that profession, namely, to the fulfillment of this high being-duty voluntarily taken upon themselves, gradually degenerated like everything else on that strange planet, and became extremely peculiar.”', plain: 'Beelzebub inserts it as a parenthetical, in his own voice, and it is the same kind of causal explanation he gives for everything else on the planet: a social condition producing a physical result.',
       },
       {
         theme: 33, idea: 'The analyst’s education: “‘This young man … studies at some university to become a specialist in analytical chemistry, and there he is required to study textbooks fabricated for the most part by “learned beings”', plain: 'The analyst’s education.',
@@ -5061,7 +5061,7 @@ export const tales4: Chapter[] = [
         theme: 33, idea: 'The generalization about those textbooks: “‘And really, my boy, these contemporary pure-blooded successors of the ancient Greeks have also developed the habit, especially during recent times, of cooking up all kinds of “scientific books”', plain: 'And the generalization about those textbooks, which is aimed at a whole national tradition.',
       },
       {
-        theme: 33, idea: 'The successors of the ancient Greeks, “cooking up” books.', plain: 'The same community whose language was a candidate for the planet’s common tongue, and whose science is now described as fabrication. The two passages are meant to be read together.',
+        theme: 33, idea: 'The successors of the ancient Greeks, cooking up books: “The point is that all the beings who were assembled to select a common planetary language were representatives of communities which, at that period of contemporary civilization, had become ’powerful’ or, as they also say, ’great .’ "This ancient Greek language is still spoken by the beings of a small community called ’Greece,’ but today, although they are descendants of the former, great Greeks, they do not have as many ’guns’ and ’ships’ at their disposal as those ’important’ communities whose representatives had come together to make a unanimous choice of one common language for the whole planet.”', plain: 'The same community whose language was a candidate for the planet’s common tongue, and whose science is now described as fabrication. The two passages are meant to be read together.',
       },
       {
         theme: 33, idea: 'What the books contain: “‘In these German books from which he gathered his knowledge of the “nature of substances”', plain: 'What the books contain, and it is enough to pass an examination.',
@@ -5097,7 +5097,7 @@ export const tales4: Chapter[] = [
         theme: 34, idea: 'The disposal of the evidence: “‘Was that the only Dover’s powder in the world? The packet he analyzed no longer exists, for naturally in making the analysis he had to destroy it. Besides, you would never find anyone who for the sake of three kopeck’s worth of Dover’s powder would kick up a fuss.’”', plain: 'And the disposal of the evidence.',
       },
       {
-        theme: 34, idea: 'The sample is destroyed in the course of the analysis, and the value of the sample is less than the cost of complaining.', plain: 'Both facts are given as mundane. Together they describe a system in which verification is impossible by construction.',
+        theme: 34, idea: 'The sample is destroyed in the course of the analysis, and the value of the sample is less than the cost of complaining: “They do not even begin to suspect that this is not because of any particular qualities in the beings of these communities, but depends exclusively on the part of the surface of their planet from which, for the purposes of the most great universal trogoautoegocratic process, and in correlation with the harmonious movement of the whole of their solar system, there are required at the given period more of those vibrations arising either from their radiations or from the process of the sacred rascooarno in them .”', plain: 'Both facts are given as mundane. Together they describe a system in which verification is impossible by construction.',
       },
       {
         theme: 35, idea: 'The pharmacist’s own theory of why it all works: “‘In any case, esteemed Doctor, for thirty years now I have been making these powders according to our “prescriptions”', plain: 'And the pharmacist’s own theory of why it all works.',
@@ -5124,7 +5124,7 @@ export const tales4: Chapter[] = [
         theme: 35, idea: 'The scene ends with the interruption: “‘By bad luck both of my assistants are absent today, one of them because his esteemed better half is about to bring into God’s world one more mouth to feed, and the other because he must go to court for the trial of a chauffeur accused of kidnapping his daughter.’”', plain: 'The scene ends with the interruption, and the two absent assistants explain the trade.',
       },
       {
-        theme: 35, idea: 'One assistant is absent for a birth, the other for a kidnapping trial.', plain: 'Beelzebub places them side by side without comment. The pharmacy is staffed by beings occupied with the beginning and the destruction of other people’s families.',
+        theme: 35, idea: 'One assistant is absent for a birth, the other for a kidnapping trial: “By bad luck both of my assistants are absent today, one of them because his esteemed better half is about to bring into God’s world one more mouth to feed, and the other because he must go to court for the trial of a chauffeur accused of kidnapping his daughter.”', plain: 'Beelzebub places them side by side without comment. The pharmacy is staffed by beings occupied with the beginning and the destruction of other people’s families.',
       },
       {
         theme: 36, idea: 'Beelzebub’s summary of what he learned: “‘Well, enough of that. If you really should have to exist among these favorites of yours, at least you will know from this last story of mine that although the physicians there write dozens of wiseacring names on their prescriptions, their remedies are almost always prepared in these official establishments called “pharmacies”', plain: 'Beelzebub’s summary of what he learned, addressed to Hassein.',
@@ -5133,13 +5133,13 @@ export const tales4: Chapter[] = [
         theme: 36, idea: 'The practice that follows from it: “‘It even happens occasionally that early in the morning those good pharmacists prepare a whole barrel of some liquid or other, and a large box of some powder, and the rest of the day they fill every prescription that comes in by drawing liquid from the common barrel or by taking powder from the common box.’”', plain: 'And the practice that follows from it.',
       },
       {
-        theme: 36, idea: 'One barrel serves every prescription all day.', plain: 'The individual prescription has no individual content. It is a label on an extraction from a common stock.',
+        theme: 36, idea: 'One barrel serves every prescription all day: “It even happens occasionally that early in the morning those good pharmacists prepare a whole barrel of some liquid or other, and a large box of some powder, and the rest of the day they fill every prescription that comes in by drawing liquid from the common barrel or by taking powder from the common box .”', plain: 'The individual prescription has no individual content. It is a label on an extraction from a common stock.',
       },
       {
         theme: 36, idea: 'The adjustment made to disguise that: “‘In order that the mixtures prepared beforehand should not always look exactly alike, these worthy professionals add something to vary the colors and to change their taste and smell.’”', plain: 'And the adjustment made to disguise that.',
       },
       {
-        theme: 36, idea: 'The variation is cosmetic, and it exists to prevent recognition.', plain: 'Taste and smell are altered so that the same mixture does not look like the same mixture. The appearance of variety is manufactured.',
+        theme: 36, idea: 'The variation is cosmetic, and it exists to prevent recognition: “In order that the mixtures prepared beforehand should not always look exactly alike, these worthy professionals add something to vary the colors and to change their taste and smell.”', plain: 'Taste and smell are altered so that the same mixture does not look like the same mixture. The appearance of variety is manufactured.',
       },
       {
         theme: 36, idea: 'Then the warning, which is the only practical advice in: “‘In spite of all I have said, however, I advise you very strongly to be extremely careful with one sort of remedy they have, because it does sometimes happen that these kind pharmacists put something poisonous for the planetary body into these mixtures—of course by mistake.’”', plain: 'And then the warning, which is the only practical advice in the section.',
@@ -5178,7 +5178,7 @@ export const tales4: Chapter[] = [
         theme: 38, idea: 'The effect, stated as a mechanism: “‘It must even be emphasized that, thanks to this invention, yet one more was added to the many factors that taken as a whole constantly lead them into error and render their “being-mentation,”', plain: 'And the effect, stated as a mechanism.',
       },
       {
-        theme: 38, idea: 'A word makes the mind softer.', plain: 'Not a metaphor in this book. Beelzebub lists “doctor” among the factors that lead beings into error, alongside the division into castes and the multiplicity of languages.',
+        theme: 38, idea: 'A word makes the mind softer: “It must even be emphasized that, thanks to this invention, yet one more was added to the many factors that taken as a whole constantly lead them into error and render their ’being-mentation,’ already weakened without this, year by year more ’gelatinous.’ "On account of their new word ’doctor,’ even our Ahoon, in spite of having an incomparably more normal presence than theirs, and a being-Reason of much higher quality, once had a very disagreeable and even idiotic misadventure on that planet.”', plain: 'Not a metaphor in this book. Beelzebub lists “doctor” among the factors that lead beings into error, alongside the division into castes and the multiplicity of languages.',
       },
       {
         theme: 38, idea: 'The preview of the story to come: “‘On account of their new word “doctor,”', plain: 'And the preview of the story to come.',
@@ -5226,7 +5226,7 @@ export const tales4: Chapter[] = [
         theme: 41, idea: 'The first address, which is the most confident of the three: “‘Suddenly I remembered that not far from our hotel there lived a being whom everybody called “doctor,”', plain: 'And the first address, which is the most confident of the three.',
       },
       {
-        theme: 41, idea: 'Engraved on a metal plate, and the confidence is therefore total.', plain: 'The plate is the evidence. Ahoon does not hesitate, and the reader should not either — which is what makes what follows work.',
+        theme: 41, idea: 'Engraved on a metal plate, and the confidence is therefore total: “But once there I thought ’And now where shall I go?’ "Suddenly I remembered that not far from our hotel there lived a being whom everybody called ’doctor,’ and this title of ’doctor’ was even engraved in front of his name on a metal plate on the door of his house, so it was to this house that I ran.”', plain: 'The plate is the evidence. Ahoon does not hesitate, and the reader should not either — which is what makes what follows work.',
       },
       {
         theme: 42, idea: 'The wait: “‘But it turned out that he was at dinner, and his servant asked me to wait a few minutes in the drawing-room, explaining that the doctor and his guests would finish dinner immediately and would soon be coming out. So I sat down in the drawing-room to wait, but I cannot say that I sat very quietly. I was sitting “on live coals,”', plain: 'The wait.',
@@ -5244,7 +5244,7 @@ export const tales4: Chapter[] = [
         theme: 42, idea: 'Ahoon’s reaction, which is the strongest statement in the: “‘At that moment I experienced such a state that it was as if I were hearing for the second time the sentence of exile passed by our Endlessness upon His Right Reverence and those nearest him, and in consequence upon me.’”', plain: 'And Ahoon’s reaction, which is the strongest statement in the chapter.',
       },
       {
-        theme: 42, idea: 'The comparison is to his own exile, and it is exact.', plain: 'A being exiled from the whole universe meets a city in which the word for healer is shared with the word for a scholar of philosophy. Both are titles. Neither indicates a function.',
+        theme: 42, idea: 'The comparison is to his own exile, and it is exact: “And only when he had recovered a little from his hysterical laughter could he tell me that to his great regret he was not a ’doctor of medicine’ but only a ’doctor of philosophy .’ "At that moment I experienced such a state that it was as if I were hearing for the second time the sentence of exile passed by our Endlessness upon His Right Reverence and those nearest him, and in consequence upon me.”', plain: 'A being exiled from the whole universe meets a city in which the word for healer is shared with the word for a scholar of philosophy. Both are titles. Neither indicates a function.',
       },
       {
         theme: 43, idea: 'The second attempt: “‘Well, dear Hassein! I left the drawing room of that doctor and was once more out in the street, in the same predicament as before. Just then a “taxi”', plain: 'The second attempt, by taxi.',
@@ -5271,7 +5271,7 @@ export const tales4: Chapter[] = [
         theme: 44, idea: 'The outcome, which is the saddest fact in the chapter: “‘Fortunately we found him at home and he was good enough to agree to come with me immediately. But before we got there my poor neighbor had already brought forth her “first-born,”', plain: 'And the outcome, which is the saddest fact in the chapter.',
       },
       {
-        theme: 44, idea: 'The child is born before the physician arrives, and the mother is asleep alone.', plain: 'Every minute of the journey was spent pursuing men whose titles said “doctor.” The help was available and was reached too late, and the reason it was late is a word.',
+        theme: 44, idea: 'The child is born before the physician arrives, and the mother is asleep alone: “This headwaiter turned out to be very obliging He not only explained to me what had to be done, but even accom- panied me to the house of a certain physician, this time called a ’doctor of obstetrics.’ "Fortunately we found him at home and he was good enough to agree to come with me immediately But before we got there my poor neighbor had already brought forth her ’first-born.’,’ a boy, and having somehow swaddled the baby without anyone’s help, was sound asleep after the terrible suffering she had endured in solitude .”', plain: 'Every minute of the journey was spent pursuing men whose titles said “doctor.” The help was available and was reached too late, and the reason it was late is a word.',
       },
       {
         theme: 45, idea: 'The verdict, delivered by Ahoon in Beelzebub’s voice: “‘And so, from that day on, I have with my whole being detested the sound of the word “doctor,”', plain: 'And the verdict, delivered by Ahoon in Beelzebub’s voice.',
@@ -6966,7 +6966,7 @@ export const tales4: Chapter[] = [
     ],
     cards: [
       {
-        theme: 0, idea: 'Beelzebub carried out his experiments on the human psyche chiefly by means of what contemporary beings there call the “hypnotic state”.', plain: 'At first he had recourse to the same means used by the beings of the Tikliamishian civilization for this purpose: he acted upon them with his own “hanbledzoin”.',
+        theme: 0, idea: 'Beelzebub carried out his experiments on the human psyche chiefly by means of what contemporary beings there call the hypnotic state: “To bring them into this state, I had recourse at first to the same means used by the beings of the Tikliamishian civilization for this purpose, that is to say, I acted upon them with my own ’hanbledzoin.”', plain: 'At first he had recourse to the same means used by the beings of the Tikliamishian civilization for this purpose: he acted upon them with his own “hanbledzoin”.',
       },
       {
         theme: 0, idea: 'As the being-impulse called: “without the expenditure of my own ‘hanbledzoin’”', plain: 'But as the being-impulse called “love of kind” frequently arose in his common presence, he had to produce the state in a great many beings not only for his personal aims but for their benefit — and that proved very harmful for his being-existence.',
@@ -6981,64 +6981,64 @@ export const tales4: Chapter[] = [
         theme: 1, idea: 'And that concentration can only be obtained from an intense expectation, or from “faith”, or from the emotion of “fear of something about to happen”, or finally from the passions already inherent in their presence — “hate”, “love”, “sensuality”, “curiosity”.', plain: 'So in beings called “hysterical”, who have lost for a time if not forever the ability to concentrate their “thought” and “feeling”, it is impossible to bring about the change by this means, and hence impossible to induce the hypnotic state in them.',
       },
       {
-        theme: 1, idea: 'With his own invention — a specific action upon the blood vessels themselves — he could bring into the state not only anyone you please of the three-brained beings, but even many one-brained and two-brained beings breeding there.', plain: 'He names them: various “quadrupeds”, “fish”, “birds”, and so on. The method does not depend on anything the subject has to contribute.',
+        theme: 1, idea: 'With his own invention — a specific action upon the blood vessels themselves — he could bring into the state not only anyone you please of the three-brained beings, but even many one-brained and two-brained beings breeding there: “But with my invention, that is, a specific action upon the ’blood vessels’ themselves, it was possible to bring into this state not only anyone you please of these terrestrial three-brained beings, but even many one-brained and two- brained beings breeding there, as for instance various ’quadrupeds,’ ’fish,’ ’birds,’ and so on.”', plain: 'He names them: various “quadrupeds”, “fish”, “birds”, and so on. The method does not depend on anything the subject has to contribute.',
       },
       {
-        theme: 2, idea: 'The ordinary beings of all castes began to love and respect him, regarding him almost as one sent from Above, and manifested toward him their most sincere, almost genuine being-impulse of “oskolnikoo” — as they say, “appreciation” and “gratitude”.', plain: 'Nor was it only those he saved and their closest relatives. Almost everyone who was in contact with him, or merely heard of him, showed it — with one exception.',
+        theme: 2, idea: 'The ordinary beings of all castes began to love and respect him, regarding him almost as one sent from Above, and manifested toward him their most sincere, almost genuine being-impulse of oskolnikoo — as they say, appreciation and gratitude: “But to remain in Turkestan and organize my existence in such a way as to give my planetary body the required rest was not possible, because in almost all the beings breeding on that part of the surface of your planet, both in Chinese and in Russian Turkestan, there had already been crystallized, either through personal perceptions or from the descriptions of others, data for recognizing my appearance And by now each of the ordinary beings of this country wished to speak with me, either about himself or someone close to him, regarding one of those pernicious ’vices’ and the means of deliverance from it—means in which I had happened to become such an unparalleled specialist .”', plain: 'Nor was it only those he saved and their closest relatives. Almost everyone who was in contact with him, or merely heard of him, showed it — with one exception.',
       },
       {
-        theme: 2, idea: 'The exception was the physicians. They hated him intensely and strained every nerve to impair the good feelings ordinary beings had for him, simply because he soon became their serious rival.', plain: 'Within a few days of his therapeutic activities beginning, hundreds of patients attended his daily consultations with hundreds more knocking at the door, while his rivals had to sit for days on end in their famous “consulting rooms”, anxiously awaiting any odd patient who might stray in “like a lost sheep”.',
+        theme: 2, idea: 'The exception was the physicians. They hated him intensely and strained every nerve to impair the good feelings ordinary beings had for him, simply because he soon became their serious rival: “These latter, on the contrary, hated me intensely and strained every nerve to impair the good feelings which ordinary beings had for me, and they hated me simply because I soon became their serious rival.”', plain: 'Within a few days of his therapeutic activities beginning, hundreds of patients attended his daily consultations with hundreds more knocking at the door, while his rivals had to sit for days on end in their famous “consulting rooms”, anxiously awaiting any odd patient who might stray in “like a lost sheep”.',
       },
       {
-        theme: 2, idea: 'They waited for those “lost sheep” because some of them could be transformed into what are called “milch cows”, from which they milked, as was already customary there, something they call “dough”.', plain: 'In fairness to them, Beelzebub adds: without this “dough” it has become quite impossible to exist there in recent times, particularly for those contemporary beings who become famous physicians.',
+        theme: 2, idea: 'They waited for those lost sheep because some of them could be transformed into what are called milch cows, from which they milked, as was already customary there, something they call dough: “And they waited with such impatience for these ’lost sheep’ because some of them could be transformed into what are called ’milch cows’ from which they milked, as was already customary there, that something they call ’dough ’ "In all fairness to them, however, it must be said that without this ’dough’ it has become quite impossible to exist there in recent times, particularly for those contemporary three-brained beings who become famous physicians.”', plain: 'In fairness to them, Beelzebub adds: without this “dough” it has become quite impossible to exist there in recent times, particularly for those contemporary beings who become famous physicians.',
       },
       {
-        theme: 3, idea: 'He began his activities as a physician-hypnotist in the center of the continent of Asia, in various towns of “Turkestan” — first in what was later called “Chinese Turkestan”.', plain: 'That name distinguished it from the part which, after its conquest by the beings belonging to the large community of Russia, was named “Russian Turkestan”.',
+        theme: 3, idea: 'He began his activities as a physician-hypnotist in the center of the continent of Asia, in various towns of Turkestan — first in what was later called Chinese Turkestan: “And so, my boy, as I have already told you, I began my activities as a physician-hypnotist in the center of the continent of Asia, in various towns of ’Turkestan.’ "I stayed first in towns of the part of Turkestan which was later called ’Chinese Turkestan’ to distinguish it from that part which, after its conquest by the beings belonging to the large community of Russia, was named ’Russian Turkestan.’ "In the towns of Chinese Turkestan there was a great need for physicians of my specialty, because at that period there had developed more intensely than usual among the three-brained beings breeding on that part of the surface of your planet two most pernicious ’organic habits,’ which had become proper to them to acquire in their presence .”', plain: 'That name distinguished it from the part which, after its conquest by the beings belonging to the large community of Russia, was named “Russian Turkestan”.',
       },
       {
-        theme: 3, idea: 'In Chinese Turkestan two most pernicious “organic habits” had developed more intensely than usual: the “smoking of opium” and the “chewing of anasha”, as it is otherwise called, “hashish”.', plain: 'Opium is obtained from the poppy plant; hashish is extracted from a surplanetary formation called “chakla”, or “hemp”. There was great need there of physicians of his specialty.',
+        theme: 3, idea: 'In Chinese Turkestan two most pernicious organic habits had developed more intensely than usual: the smoking of opium and the chewing of anasha, as it is otherwise called, hashish: “One of these pernicious organic habits was the ’smoking of opium’ and the other was the ’chewing of anasha’ or, as it is otherwise called, ’hashish.’ "As you already know, they obtain this ’opium’ from the poppy plant, and ’hashish’ is extracted from a surplanetary formation called ’chakla’ or ’hemp.’ "And so, at this period of my activities, I existed at first mainly in various towns of Chinese Turkestan, but later on, circumstances so fell out that I preferred to stay in the towns of Russian Turkestan.”', plain: 'Opium is obtained from the poppy plant; hashish is extracted from a surplanetary formation called “chakla”, or “hemp”. There was great need there of physicians of his specialty.',
       },
       {
-        theme: 3, idea: 'In Russian Turkestan the opium was almost nonexistent and the anasha even rarer — but the use of what is called Russian “vodka” was in full flower.', plain: 'This harmful product is obtained chiefly from the surplanetary formation called the “potato”.',
+        theme: 3, idea: 'In Russian Turkestan the opium was almost nonexistent and the anasha even rarer — but the use of what is called Russian vodka was in full flower: “Among the beings of Russian Turkestan, the first of these pernicious habits or, as they sometimes say, ’vices’— namely, the smoking of opium— was almost nonexistent, and the chewing of anasha was even rarer, but on the other hand, the use of what is called Russian ’vodka’ was in full flower.”', plain: 'This harmful product is obtained chiefly from the surplanetary formation called the “potato”.',
       },
       {
-        theme: 3, idea: 'From vodka, just as from opium and anasha, not only does the psyche of these ill-fated beings become utterly farcical, but certain important parts of their planetary body little by little degenerate completely.', plain: 'It was just at the beginning of these activities, in order to further his investigations of their psyche, that he began keeping those “statistics” which later so greatly interested certain Very Saintly Cosmic Individuals of the highest gradations of Reason.',
+        theme: 3, idea: 'From vodka, just as from opium and anasha, not only does the psyche of these ill-fated beings become utterly farcical, but certain important parts of their planetary body little by little degenerate completely: “From the use of ’vodka,’ just as from ’opium’ and ’anasha,’ not only does the psyche of these ill-fated three-brained beings become utterly farcical but, in addition, certain important parts of their planetary body little by little degenerate completely.”', plain: 'It was just at the beginning of these activities, in order to further his investigations of their psyche, that he began keeping those “statistics” which later so greatly interested certain Very Saintly Cosmic Individuals of the highest gradations of Reason.',
       },
       {
-        theme: 3, idea: 'He worked so hard, especially toward the end of his stay, that certain functions of his planetary body began to get out of order, and he started to consider giving up his activities for a while and doing nothing but rest.', plain: 'He could of course have gone home to the planet Mars. But his own individual “being-dimtzoneero” — his being-duty toward the “essence-word” he had given himself — intervened.',
+        theme: 3, idea: 'He worked so hard, especially toward the end of his stay, that certain functions of his planetary body began to get out of order, and he started to consider giving up his activities for a while and doing nothing but rest: “I could of course have gone home to the planet Mars for this purpose, but there arose before me my own individual ’being-dimtzoneero,’ that is, my being-duty toward the ’essence-word’ I had given myself.”', plain: 'He could of course have gone home to the planet Mars. But his own individual “being-dimtzoneero” — his being-duty toward the “essence-word” he had given himself — intervened.',
       },
       {
-        theme: 3, idea: 'The “essence-word” he had given himself at the beginning of his sixth descent was to exist among your favorites until he had finally made clear to his Reason all the causes of the gradual formation of that exceptionally strange being-psyche.', plain: 'As he had not yet fulfilled it, a return to Mars was premature. Nor could he stay in Turkestan: data for recognizing my appearance had crystallized in almost all the beings there, and each of them wished to speak with him about himself or someone close to him.',
+        theme: 3, idea: 'The essence-word he had given himself at the beginning of his sixth descent was to exist among your favorites until he had finally made clear to his Reason all the causes of the gradual formation of that exceptionally strange being-psyche: “And the ’essence-word’ I had given myself at the beginning of my sixth descent was to exist among your favorites until I had finally made clear to my Reason all the causes of the gradual formation in their common presence of that exceptionally strange being-psyche .”', plain: 'As he had not yet fulfilled it, a return to Mars was premature. Nor could he stay in Turkestan: data for recognizing my appearance had crystallized in almost all the beings there, and each of them wished to speak with him about himself or someone close to him.',
       },
       {
         theme: 3, idea: 'So he left Turkestan — “concerning which there were fixed and will always be preserved in my common presence data for pleasant memories” — and went to Egypt.', plain: 'The towns of Turkestan with their “chaikhanas” and their delicious fragrant teas were replaced by the cities of their “famous” Europe with their “cafés” serving a “black liquid”, made of nobody knows what. He chose Egypt because it was at that period an ideal place for resting, and settled in the city called “Cairo”.',
       },
       {
-        theme: 4, idea: 'Then, mid-tale, Beelzebub stops: “it has gradually dawned on me, and my whole being has finally become aware, that I committed an unpardonable error in the course of my tales.”', plain: 'The error was this: he had told Hassein that not one of the achievements of the beings of past generations had ever reached the beings of subsequent generations. “Well, I am now aware that I made a mistake about this.”',
+        theme: 4, idea: 'Then, mid-tale, Beelzebub stops: “it has gradually dawned on me, and my whole being has finally become aware, that I committed an unpardonable error in the course of my tales.”', plain: 'The error was this: he had told Hassein that not one of the achievements of the beings of past generations had ever reached the beings of subsequent generations.',
       },
       {
         theme: 4, idea: 'He explains why he missed it: “gradually became coated into a definite awareness”', plain: 'He explains why he missed it. The emanations of joy that arose in him at the moment of his pardon by the Omnipotent All-Just Creator Endlessness, and of His gracious permission to return to the bosom of his first arising, prevented him from absorbing the impression with enough intensity.',
       },
       {
-        theme: 5, idea: 'The event begins with the beings of Atlantis, who founded the learned society under the name of “Akhldann”.', plain: 'Certain members of this society, who already had some idea of the sacred Omnipresent Okidanokh, discovered by persistent labors how to obtain from their own atmosphere and also from certain surplanetary formations each of its holy parts separately, and how these sacred “force-bearing” substances, kept in concentrated form, could be useful for their scientific experiments.',
+        theme: 5, idea: 'The event begins with the beings of Atlantis, who founded the learned society under the name of Akhldann: “Before telling you about this event which can only be described as deeply tragic, and to give you a clearer representation of it, I must speak again about the three-brained beings of the continent of Atlantis who had founded the learned society under the name of ’Akhldann .’ "Certain members of this society who already had some idea of the sacred Omnipresent Okidanokh discovered, by persistent labors, how to obtain from their own atmosphere and also from certain surplanetary formations each of its holy parts separately, and how these sacred, cosmic ’force-bearing’ substances, when kept in a concentrated form, could be useful to them for their scientific experiments .”', plain: 'Certain members of this society, who already had some idea of the sacred Omnipresent Okidanokh, discovered by persistent labors how to obtain from their own atmosphere and also from certain surplanetary formations each of its holy parts separately, and how these sacred “force-bearing” substances, kept in concentrated form, could be useful for their scientific experiments.',
       },
       {
         theme: 5, idea: 'They also discovered that by means of the separately localized third part of the Omnipresent Okidanokh — the sacred “neutralizing force”, or “force of reconciling” — they could bring any planetary “organic” formation into such a state that its presence would conserve forever all the active elements contained in it at that moment.', plain: 'In other words, they could suspend and even completely stop what is called its inevitable “decay”.',
       },
       {
-        theme: 5, idea: 'The knowledge passed by inheritance to certain beings of Egypt — the initiated beings who were the direct descendants of the learned members of the Akhldanns.', plain: 'Many centuries after the loss of Atlantis, beings of this Egypt succeeded, starting from that knowledge, in preserving the planetary bodies of certain of them forever in a nondecaying and nondecomposing state after the sacred “rascooarno” — as they say there, after their “death”.',
+        theme: 5, idea: 'The knowledge passed by inheritance to certain beings of Egypt — the initiated beings who were the direct descendants of the learned members of the Akhldanns: “The knowledge of the power to accomplish this passed by inheritance to certain beings of Egypt, namely, those initiated beings who were the direct descendants of the learned members of the Akhldanns .”', plain: 'Many centuries after the loss of Atlantis, beings of this Egypt succeeded, starting from that knowledge, in preserving the planetary bodies of certain of them forever in a nondecaying and nondecomposing state after the sacred “rascooarno” — as they say there, after their “death”.',
       },
       {
-        theme: 5, idea: 'By the time of his sixth visit to that planet, all the beings and everything that had been in this Egypt during his former visit had entirely ceased to exist, and not even the slightest notion of any of this knowledge remained.', plain: 'But the planetary bodies to which they had applied the means were still intact and exist there even up to the present. Contemporary beings call these surviving planetary bodies “mummies”.',
+        theme: 5, idea: 'By the time of his sixth visit to that planet, all the beings and everything that had been in this Egypt during his former visit had entirely ceased to exist, and not even the slightest notion of any of this knowledge remained: “To be sure, by the time of my sixth visit to that planet, all the beings and everything that had been in this Egypt during my former visit had entirely ceased to exist and not even the slightest notion of any of this knowledge remained But the planetary bodies to which they had applied the afore- mentioned means were still intact and exist there even up to the present.”', plain: 'But the planetary bodies to which they had applied the means were still intact and exist there even up to the present. Contemporary beings call these surviving planetary bodies “mummies”.',
       },
       {
-        theme: 5, idea: 'The transformation was accomplished very simply: they kept the body destined to this purpose for about half a month in what they call “castor oil”, and later introduced into it the sacred “substance-force”, dissolved in a corresponding way.', plain: 'This is the whole procedure. The half month is not a detail — as the next part of the chapter shows.',
+        theme: 5, idea: 'The transformation was accomplished very simply: they kept the body destined to this purpose for about half a month in what they call castor oil, and later introduced into it the sacred substance-force, dissolved in a corresponding way: “And contemporary beings call these surviving planetary bodies ’mummies.’ "The transformation of planetary bodies into ’mummies’ was accomplished by the beings of Egypt very simply They kept the body destined to this purpose for about half a month in what they call ’castor oil,’ and later they introduced into it the sacred ’substance-force,’ dissolved in a corresponding way.”', plain: 'This is the whole procedure. The half month is not a detail — as the next part of the chapter shows.',
       },
       {
-        theme: 6, idea: 'Just when a process of reciprocal destruction began between the beings of Egypt and those of a neighboring community, the existence of one of their “pharaohs” came to an end.', plain: 'The beings whose business it was to preserve forever the bodies of meritorious beings were unable, owing to the approach of their enemies, to keep this pharaoh’s planetary body in castor oil as long as was necessary — that is, for half a month. Nevertheless they put the body into castor oil, placed it in a hermetically sealed chamber, and having dissolved the sacred “substance-force” in a certain way, introduced it into the chamber also.',
+        theme: 6, idea: 'Just when a process of reciprocal destruction began between the beings of Egypt and those of a neighboring community, the existence of one of their pharaohs came to an end: “And contemporary beings call these surviving planetary bodies ’mummies.’ "The transformation of planetary bodies into ’mummies’ was accomplished by the beings of Egypt very simply They kept the body destined to this purpose for about half a month in what they call ’castor oil,’ and later they introduced into it the sacred ’substance-force,’ dissolved in a corresponding way.”', plain: 'The beings whose business it was to preserve forever the bodies of meritorious beings were unable, owing to the approach of their enemies, to keep this pharaoh’s planetary body in castor oil as long as was necessary — that is, for half a month. Nevertheless they put the body into castor oil, placed it in a hermetically sealed chamber, and having dissolved the sacred “substance-force” in a certain way, introduced it into the chamber also.',
       },
       {
-        theme: 6, idea: 'The sacred “force”, effectively accomplishing what they had expected, was preserved in the hermetically sealed chamber and, as always takes place from the action of what are called “catalysts”, remained in its integral state until quite recently.', plain: 'It would have remained in its pristine state for untold centuries among beings who long ago ceased to have any “reverence” in their essence.',
+        theme: 6, idea: 'The sacred force, effectively accomplishing what they had expected, was preserved in the hermetically sealed chamber and, as always takes place from the action of what are called catalysts, remained in its integral state until quite recently: “It transpired that this sacred ’force,’ effectively accomplishing what they had expected, was preserved in this hermetically sealed chamber and, as always takes place from the action of what are called ’catalysts,’ remained in its integral state until quite recently.”', plain: 'It would have remained in its pristine state for untold centuries among beings who long ago ceased to have any “reverence” in their essence.',
       },
       {
         theme: 6, idea: 'But in the presences of these contemporary “unconscious desecrators” a criminal passion arose, evoking in them a need to despoil even the sanctuaries of beings of past generations. They dug down into this chamber, which ought to have been for them a profoundly revered sanctuary.', plain: 'Thus they committed that sacrilege — the result of which caused Beelzebub to become aware with the whole of his being of his mistake. This is the proof that something did reach even contemporary favorites from the achievements of the beings of the remote past.',
@@ -7050,16 +7050,16 @@ export const tales4: Chapter[] = [
         theme: 6, idea: 'Because of the outrage of breaking into the chamber: “Perhaps some time later, in its proper place, I shall explain this to you also.”', plain: 'Because of the outrage of breaking into the chamber, the sacred “substance-force” of the Holy Reconciling, existing separately in that place, did not have sufficient time to blend with the space. It entered into the presences of these beings and manifested the property inherent in it according to law.',
       },
       {
-        theme: 7, idea: 'His program of external existence in Egypt included, among other things, taking a walk every morning in the direction of what are known as the “Pyramids” and the “Sphinx”.', plain: 'These were the sole, pitiful remnants that chanced to survive from those majestic works of art — erected by the descendants of the most great Akhldanns and by the great ancestors of the beings of this Egypt — the building of which he had witnessed with his own eyes during his fourth sojourn on the planet.',
+        theme: 7, idea: 'His program of external existence in Egypt included, among other things, taking a walk every morning in the direction of what are known as the Pyramids and the Sphinx: “The Pyramids and Sphinx were the sole, pitiful remnants that chanced to survive from those majestic works of art— erected by the descendants of the most great Akhldanns and by the great ancestors of the beings of this Egypt— the building of which I had witnessed with my own eyes during my fourth sojourn on your planet.”', plain: 'These were the sole, pitiful remnants that chanced to survive from those majestic works of art — erected by the descendants of the most great Akhldanns and by the great ancestors of the beings of this Egypt — the building of which he had witnessed with his own eyes during his fourth sojourn on the planet.',
       },
       {
         theme: 7, idea: 'By the time of his sixth descent: “alnepoossian earthquake”', plain: 'By the time of his sixth descent, scarcely anything remained of all the numerous interesting constructions of the past he had once inspected, among them that original observatory for the study of cosmic concentrations which had greatly interested him.',
       },
       {
-        theme: 7, idea: 'During that tremor an island then called “Siapoora”, situated to the north of a still existing island named “Cyprus”, gradually sank into the planet over a period of five terrestrial years.', plain: 'While this lasted, extraordinary “low” and “high tides” were produced in the great spaces of the surrounding “saliakooriap”, as a result of which vast quantities of sand from beneath it rose to the surface of this terra firma and became mixed with the sand blown there by the winds.',
+        theme: 7, idea: 'During that tremor an island then called Siapoora, situated to the north of a still existing island named Cyprus, gradually sank into the planet over a period of five terrestrial years: “These sands were a consequence partly of the great winds I have already mentioned, and partly of a planetary tremor which was later called by the beings of Egypt the ’alnepoossian earthquake .’ "During this planetary tremor, an island then called ’Siapoora,’ situated to the north of a still existing island named ’Cyprus,’ gradually, over a period of five terrestrial years, sank into the planet in a very peculiar way And while this process lasted, extraordinary ’low’ and ’high tides,’ as they are called, were produced in the great spaces of the surrounding ’saliakooriap,’ as a result of which vast quantities of sand from beneath the saliakooriap rose to the surface of this terra firma, and became mixed with the sand blown there by the winds .”', plain: 'While this lasted, extraordinary “low” and “high tides” were produced in the great spaces of the surrounding “saliakooriap”, as a result of which vast quantities of sand from beneath it rose to the surface of this terra firma and became mixed with the sand blown there by the winds.',
       },
       {
-        theme: 7, idea: 'He failed to have a thorough rest in Egypt, since circumstances soon obliged him to leave.', plain: 'And strictly speaking, Beelzebub says, the circumstances that led to his departure were the very reason the towns of dear Turkestan with their pleasant “chaikhanas” were replaced by the cities of their famous contemporary center of culture — the continent of Europe with its no less famous “café-restaurants”, in which, instead of fragrant teas, they serve you a black liquid consisting of nobody knows what.',
+        theme: 7, idea: 'He failed to have a thorough rest in Egypt, since circumstances soon obliged him to leave: “And, strictly speaking, the circumstances that led to my departure were the reason why the towns of dear Turkestan with their pleasant ’chaikhanas’ were replaced, as I already told you, by the cities of their famous contemporary center of culture, the continent of Europe with its no less famous ’café-restaurants,’ in which, instead of fragrant teas, they serve you a black liquid consisting of nobody knows what.”', plain: 'And strictly speaking, Beelzebub says, the circumstances that led to his departure were the very reason the towns of dear Turkestan with their pleasant “chaikhanas” were replaced by the cities of their famous contemporary center of culture — the continent of Europe with its no less famous “café-restaurants”, in which, instead of fragrant teas, they serve you a black liquid consisting of nobody knows what.',
       },
     ],
   },
@@ -7174,7 +7174,7 @@ export const tales4: Chapter[] = [
         theme: 1, idea: 'One morning the stranger makes his announcement: “My dear Doctor. In my native land the passion for alcohol has greatly increased in recent times and become widespread among people of all classes. And this passion, as you know, always leads sooner or later to those forms of mutual relationship which in general, as history shows, bring about the destruction of the age-old customs and attainments of society.”', plain: 'One morning the stranger makes his announcement, and it begins with alcohol.',
       },
       {
-        theme: 1, idea: 'So a group of “farsighted compatriots” founded a society, and chose him to lead it.', plain: '“This is why several farsighted compatriots of mine, having at last understood the gravity of the situation that had arisen in our country, met together in order perhaps to devise some means or other to prevent a catastrophe. For the realization of this task of theirs, they then and there decided to found a society under the name of the ‘People’s Temperance League,’ and chose me to be the head of this enterprise.”',
+        theme: 1, idea: 'So a group of “farsighted compatriots” founded a society, and chose him to lead it. — and further: “This is why several farsighted compatriots of mine, having at last understood the gravity of the situation that had arisen in our country, met together in order perhaps to devise some means or other to prevent a catastrophe. For the realization of this task of theirs, they then and there decided to found a society under the name of the ‘People’s Temperance League,’ and chose me to be the head of this enterprise.”', plain: 'The society is formed by men who grasp the gravity late, which is the condition of most such societies.',
       },
       {
         theme: 1, idea: 'He destroys his own case: “Now, my dear Doctor, if you were to ask my personal opinion as to the results to be expected from this League of ours, speaking frankly, even though I am at the head of it, I should be hard put to say anything good about it. As regards the general state of affairs of our League, my only hope personally is for a ‘stroke of luck.’”', plain: 'Then he destroys his own case, and the destruction is the point of the whole chapter.',
@@ -7600,7 +7600,7 @@ export const tales4: Chapter[] = [
         theme: 17, idea: 'The model they copied had itself abandoned the practice: “These unfortunates do not know, of course, that just a few decades ago, thanks as always to the abnormally established conditions of ordinary being-existence, these same French, particularly the ‘intelligentsia,’ as they are called, not only never went to the ‘hammam,’ but did not even wash themselves in the morning in order not to spoil their fashionable artificial appearance, which was so difficult to rearrange.”', plain: 'And the model they copied had itself abandoned the practice not long before.',
       },
       {
-        theme: 17, idea: 'So the whole exchange amounts to copying a worse habit from someone who also copied it.', plain: 'The Russians gave up a custom invented to solve a physiological problem, because a neighbouring community had given up the same custom for reasons of appearance — and the Russians had no way of knowing either half of that.',
+        theme: 17, idea: 'So the whole exchange amounts to copying a worse habit from someone who also copied it: “To give you a clearer picture and an all-round understanding of how customs and habits, useful for their ordinary existence, which have been automatically acquired by them in the course of centuries, either disappear without a trace or change for the worse on account of this property of their strange psyche, we will take as an example those terrestrial three-brained beings whom all other beings of your planet call ’Russians’ and who make up the majority of that community named ’Russia.”', plain: 'The Russians gave up a custom invented to solve a physiological problem, because a neighbouring community had given up the same custom for reasons of appearance — and the Russians had no way of knowing either half of that.',
       },
       {
         theme: 17, idea: 'Beelzebub lists what replaced the lost customs: “were formed, which they still have at the present time, such as the practice of ‘kissing a lady’s hand,’ of ‘being polite only to young ladies,’ of ‘looking at a woman in the company other husband only with the left eye,’ and so on and so forth.”', plain: 'Beelzebub lists what replaced the lost customs, and the list is sly.',
@@ -7854,16 +7854,16 @@ export const tales4: Chapter[] = [
         theme: 0, idea: 'Beelzebub begins: from St Petersburg he went first to what are called the “Scandinavian countries”, and afterward settled in the chief centre of the beings of the contemporary community called “Germany”.', plain: 'Then he patted the curly head of his grandson.',
       },
       {
-        theme: 0, idea: 'With a kind but somewhat mischievous smile, he says he will depart from his usual custom of initiating Hassein into the details of his views.', plain: 'Instead he will set him a “problem”, which Hassein is to solve through active mentation.',
+        theme: 0, idea: 'With a kind but somewhat mischievous smile, he says he will depart from his usual custom of initiating Hassein into the details of his views: “Having said this, Beelzebub patted the curly head of his grandson, and then with a kind but somewhat mischievous smile he continued: "This time, my boy, as I wish you to have a certain understanding of the peculiar psyche of the three-brained beings of this contemporary European group also, I shall depart from my usual custom of initiating you into various details of my views, but instead will set you a ’problem ’ In trying to solve it you will make thoroughly clear to yourself the specific character of the psyche of the beings of that European community, and have ideal practice for your active mentation.”', plain: 'Instead he will set him a “problem”, which Hassein is to solve through active mentation.',
       },
       {
         theme: 0, idea: 'He tells him plainly what the exercise is for: “ideal practice for your active mentation”', plain: 'He tells him plainly what the exercise is for.',
       },
       {
-        theme: 1, idea: 'The problem: deduce the reason why these beings, in whatever part of what they call their “Fatherland”, invariably observe a certain innocent custom.', plain: 'Whenever they gather for some “solemnity”, or are simply “on a spree”, they sing one and the same song — composed by themselves, and in the highest degree original.',
+        theme: 1, idea: 'The problem: deduce the reason why these beings, in whatever part of what they call their Fatherland, invariably observe a certain innocent custom: “This original problem I have devised is that, through active mentation, you are to deduce those logical data, the totality of which should reveal to you the very essence of the reason why these particular beings, in whatever part of what they call their ’Fatherland’ they happen to be, invariably observe the innocent custom, whenever they gather for some ’solemnity’ or other, or are simply ’on a spree,’ of singing one and the same song, composed by themselves and in the highest degree original, consisting of the following words: Blödsinn, Blödsinn, Du mein Vergnügen, Stumpfsinn, Stumpfsinn, Du meime Lust "Well, my boy, if you can make anything out of this riddle, there will be fulfilled in your common presence the wise saying of our dear teacher Mullah Nasr Eddin, expressed in the following words ’The greatest happiness is to obtain the pleasurable along with the profitable.”', plain: 'Whenever they gather for some “solemnity”, or are simply “on a spree”, they sing one and the same song — composed by themselves, and in the highest degree original.',
       },
       {
-        theme: 1, idea: 'The song consists of the words: Blödsinn, Blödsinn, Du mein Vergnügen, Stumpfsinn, Stumpfsinn, Du mein Lust.', plain: 'Beelzebub gives no translation, and does not say what it means. The reader is left to do the work.',
+        theme: 1, idea: 'The song consists of the words: Blödsinn, Blödsinn, Du mein Vergnügen, Stumpfsinn, Stumpfsinn, Du mein Lust: “This original problem I have devised is that, through active mentation, you are to deduce those logical data, the totality of which should reveal to you the very essence of the reason why these particular beings, in whatever part of what they call their ’Fatherland’ they happen to be, invariably observe the innocent custom, whenever they gather for some ’solemnity’ or other, or are simply ’on a spree,’ of singing one and the same song, composed by themselves and in the highest degree original, consisting of the following words: Blödsinn, Blödsinn, Du mein Vergnügen, Stumpfsinn, Stumpfsinn, Du meime Lust "Well, my boy, if you can make anything out of this riddle, there will be fulfilled in your common presence the wise saying of our dear teacher Mullah Nasr Eddin, expressed in the following words ’The greatest happiness is to obtain the pleasurable along with the profitable.”', plain: 'Beelzebub gives no translation, and does not say what it means. The reader is left to do the work.',
       },
       {
         theme: 1, idea: 'He quotes Mullah Nasr Eddin: “The greatest happiness is to obtain the pleasurable along with the profitable.”', plain: 'Profitable, because it is ideal practice for active mentation; pleasurable, because it satisfies the desire to understand the specificity of their psyche.',
@@ -7878,13 +7878,13 @@ export const tales4: Chapter[] = [
         theme: 2, idea: 'By that rule, during any “exchange of opinions” they always place the particle of negation after an affirmation.', plain: 'Instead of saying “I do not want this”, they say “I want this nicht”.',
       },
       {
-        theme: 2, idea: 'Beelzebub connects this to the ancient Greeks.', plain: 'The beings of this contemporary group are their direct successors as inventors of every possible kind of “science” — and, just as with the ancient Greeks, of every sort of maleficent means for “weakening” logical being-mentation, already sufficiently weakened without this.',
+        theme: 2, idea: 'Beelzebub connects this to the ancient Greeks: “Since the beings of this contemporary group, as I have already told you, are the direct successors of the ancient Greeks as inventors of every possible kind of ’science,’ and since your deductions from the problem I have set you might be diametrically opposite to ’logical confrontation,’ I find it necessary to help you a little by giving you two more facts .”', plain: 'The beings of this contemporary group are their direct successors as inventors of every possible kind of “science” — and, just as with the ancient Greeks, of every sort of maleficent means for “weakening” logical being-mentation, already sufficiently weakened without this.',
       },
       {
         theme: 3, idea: 'Thanks to the rule, the listener is first obliged to consider each proposition as if it were liable to happen.', plain: 'That arouses in him a certain “being-diardookino” — or, as they would say, a certain “experiencing”.',
       },
       {
-        theme: 3, idea: 'Only later does the speaker, conforming to the rule, finally pronounce their famous “nicht”.', plain: 'By then the listener has already committed. Beelzebub says each such episode produces something in their common presence which slowly but surely gives rise to the specific character of their common psyche.',
+        theme: 3, idea: 'Only later does the speaker, conforming to the rule, finally pronounce their famous nicht: “Having said this, Beelzebub patted the curly head of his grandson, and then with a kind but somewhat mischievous smile he continued: "This time, my boy, as I wish you to have a certain understanding of the peculiar psyche of the three-brained beings of this contemporary European group also, I shall depart from my usual custom of initiating you into various details of my views, but instead will set you a ’problem ’ In trying to solve it you will make thoroughly clear to yourself the specific character of the psyche of the beings of that European community, and have ideal practice for your active mentation.”', plain: 'By then the listener has already committed. Beelzebub says each such episode produces something in their common presence which slowly but surely gives rise to the specific character of their common psyche.',
       },
       {
         theme: 3, idea: 'The chapter ends without an answer: “should help you to elucidate the original problem I have set you”', plain: 'The chapter ends without an answer.',
