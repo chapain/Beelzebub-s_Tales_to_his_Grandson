@@ -2426,7 +2426,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 25,
-        idea: 'So the first chapter closes as it began: with a name, a formula, and a warning that the reader may return the book.',
+        idea: 'So the first chapter closes as it began: with a name, a formula, and a warning that the reader may return the book: “I think I might as well tell you about an idea that has only just arisen in my madcap brain, which is specially to request the printer to whom I shall entrust my first book to print this initial chapter of my writings in such a way that anybody can read it without cutting the pages of the book itself, whereupon, on learning that it is not written in the usual manner, that is, to help produce in the mind of the reader, very smoothly and easily, exciting images and lulling reveries, he may if he wishes, without wasting words with the bookseller, return it and get his money back, money perhaps earned by the sweat of his brow.”',
         plain: 'A name, a formula, and a warning. The chapter’s frame is complete, and everything after it follows from these three things.',
       },
     ],
@@ -3035,7 +3035,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 8,
-        idea: 'The word used: a growing “egoist.”',
+        idea: 'The word used: a growing egoist: “Then, when you are quite free, come back and we will pass the time of our unavoidable delay in conversation useful for us all ." When the captain had gone, Hassein suddenly sprang to his feet and began to dance and clap his hands, shouting "Oh, I’m glad, I’m glad, I’m glad about this!" Beelzebub looked with affection on these joyful manifestations of his favorite, but old Ahoon could not restrain himself and, shaking his head reproachfully muttered half to himself that the boy was a growing "egoist.”',
         plain: 'A growing egoist. Ahoon’s charge is that the boy’s joy is self-regarding.',
       },
       {
@@ -3340,7 +3340,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 14,
-        idea: 'So the two extremes are named in one sentence, with no middle.',
+        idea: 'So the two extremes are named in one sentence, with no middle: “Sometimes the cold is so intense on this Moon that everything is frozen through and through, and it becomes impossible for beings to breathe in the open atmosphere, and then suddenly it gets so hot that you could fry an egg in a Jiffy.”',
         plain: 'Frozen through, and suddenly frying. The variability is the description.',
       },
       {
@@ -3390,7 +3390,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 15,
-        idea: 'So the ranking is by spirit, not by body or by coating.',
+        idea: 'So the ranking is by spirit, not by body or by coating: “But in ’strength of spirit’ they do not begin to compare with the beings breeding on the little planet I just mentioned The external coating of the three- brained beings of that planet Earth closely resembles our own, except that their skin is a little slimier than ours Moreover, they have no tails, and their heads are without horns But the worst thing about them is their feet, for they have no hoofs It is true that for protection against external influences they have invented what they call ’boots,’ but this invention does not do them much good .”',
         plain: 'Strength of spirit is the criterion. Beelzebub has ranked worlds by a quality, not by advancement.',
       },
       {

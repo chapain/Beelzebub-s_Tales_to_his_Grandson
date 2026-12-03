@@ -66,7 +66,7 @@ export const tales2: Chapter[] = [
       },
       {
         theme: 1,
-        idea: 'And the laugh: “Aha!” laughed Beelzebub.',
+        idea: 'And the laugh: Aha! laughed Beelzebub: “Don’t you remember, Grandfather, a little while ago, when you spoke about the three-centered beings breeding on the various planets of that solar system where you existed for so long, you mentioned that on one planet—I forget what you called it—there exist three-centered beings who are on the whole like us, but whose skin is a little slimier than ours?" "Aha!" laughed Beelzebub.”',
         plain: 'Beelzebub laughs before answering, and the laugh belongs to a grandfather rather than to a teacher.',
       },
       {
