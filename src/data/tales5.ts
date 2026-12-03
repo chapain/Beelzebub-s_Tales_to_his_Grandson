@@ -560,56 +560,336 @@ export const tales5: Chapter[] = [
     n: 45,
     label: 'Chapter 45',
     part: 'Third Book',
-    title: 'In the Opinion of Beelzebub, Man’s Extraction of Electricity from Nature and Its Destruction During Its Use, Is One of the Chief Causes of the Shortening of the Life of Man',
-    gist: 'Beelzebub makes a surprising claim: the way human beings extract and destroy electricity is one of the chief causes of the shortening of human life.',
+    title: 'In the Opinion of Beelzebub, Man’s Extraction of Electricity from Nature, and Its Destruction During Its Use, Is One of the Chief Causes of the Shortening of Human Life',
+    gist:
+      'The chapter that answers the question the Martian king asked. Beelzebub has just been pardoned and is leaving Earth forever. On Mars an old friend — the planet’s king, whom he once knew as a young physician — sends for him and asks a favour: when you meet beings of the highest Reason, ask them why the beings of Mars are becoming increasingly will-less and less able to think actively. He promises to ask. The answer comes from an unexpected quarter, on the planet Saturn, from the son of his friend Gornahoor Harharkh — a young being who has destroyed his father’s life’s work and calls it an irredeemable sin. What the son has proved about Okidanokh is the answer, and the word the beings of Earth use for one result of it is “electricity”.',
     themes: [
       {
-        title: 'The claim',
-        summary: 'Electricity is not a free gift. Its extraction and destruction have consequences.',
+        title: 'The terror is not confined to Earth',
+        summary:
+          'It would be only half a calamity if the abnormal existence of the beings of Earth harmed them alone. The whole terror is that it is already harming beings on another planet of the same solar system.',
       },
       {
-        title: 'Why',
-        summary: 'The equilibrium of the solar system is disturbed, and the higher bodies are affected.',
+        title: 'The king of Mars',
+        summary:
+          'A toof-nef-tef about twelve thousand years old, whom Beelzebub once knew as a plef-perf-noof, and who sends for him with a note.',
       },
       {
-        title: 'The effect on people',
-        summary: 'Weakened active mentation, weakened will, more mechanicalness.',
+        title: 'The request',
+        summary:
+          '“Will-lessness” increases with each ftofoo, and the potency of active mentation decreases proportionately. He cannot find the cause. Ask someone who can.',
       },
       {
-        title: 'The principle',
-        summary: 'What is taken has to be returned or transformed.',
+        title: 'The sacred Ishmetch',
+        summary:
+          'The state in which death comes only by a being’s own wish — and what it depends on.',
+      },
+      {
+        title: 'Saturn: perches and baptism',
+        summary:
+          'Beings who rest in one posture and put up bars at a certain height, embellished with knick-knacks, exactly as your favorites do with furniture.',
+      },
+      {
+        title: 'Gornahoor Raoorkh',
+        summary:
+          'The son of Gornahoor Harharkh, who has smelled out the very essence of Okidanokh, destroyed his father’s inventions including the famous nonradiating lamp, and calls his father’s life’s work an irredeemable sin.',
+      },
+      {
+        title: 'What Okidanokh is',
+        summary:
+          'Five conclusions from the son’s experiments, the last of which is the one that matters.',
+      },
+      {
+        title: 'Electricity',
+        summary:
+          'The word the beings of Earth use at present for the result of the blending and reciprocal destruction of two parts of this substance.',
+      },
+      {
+        title: 'The answer arrives',
+        summary:
+          'The king’s question resolves itself, and Beelzebub quotes Mullah Nasr Eddin about galoshes and about divine Reason.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub says that the extraction of electricity from nature and its destruction during use is one of the chief causes of the shortening of human life.',
-        plain: 'The claim sounds strange at first, and it is meant to. He is pointing to a law that people have not noticed.',
+        idea:
+          'After listening to the contents of the leitoochanbros and putting it on the “sonorous”, rather like a set of shelves, next to him, Beelzebub sighed deeply and went on.',
+        plain:
+          '“It would be only half a calamity for our common Megalocosmos if the abnormal conditions of ordinary existence of the three-brained beings of this planet Earth had only had bad consequences for them alone.”',
       },
       {
         theme: 0,
-        idea: 'Electricity is not a thing that can be used and thrown away without consequence.',
-        plain: 'In the tale it is a cosmic substance with its own place in the general order. Using it up is not the same as using it.',
+        idea:
+          '“But now the whole terror lies in this, that their abnormal existence is already having a repercussion and a harmful influence on the normal existence of the three-brained beings breeding on other planets — belonging, it is true, to the same solar system.”',
+        plain:
+          'And also on the possibilities of perfecting the higher being-parts coated in the common presence of these beings. He happened to learn of this distressing fact of a common-cosmic character just before he left that solar system Ors forever.',
+      },
+      {
+        theme: 0,
+        idea:
+          'He was greatly helped in this by none other than the “result”, or as your favorites would say the “son”, of his essence-friend Gornahoor Harharkh: the young, conscious individual **Gornahoor Raoorkh**.',
+        plain:
+          'Who, like his producer, had taken as the aim of his existence the detailed study of the properties of the omnipresent cosmic substance Okidanokh, and who had gradually become worthy to be considered one of the common-cosmic, learned three-brained beings of the highest degree.',
+      },
+      {
+        theme: 0,
+        idea:
+          'As soon as he heard of his full pardon he decided to return at the first opportunity to the place of his arising — but it was necessary first to ascend to the planet Mars to make thorough preparations for such a long journey.',
+        plain:
+          'Several days later he left the planet Earth forever, and returned to Mars, as always, on the ship Occasion. Soon after arriving there they received a command from Above: all the beings of his tribe who wished to return should go by the ship Occasion to the planet Saturn, where the large intersystem ship **Omnipresent** would land and take them to their destination.',
       },
       {
         theme: 1,
-        idea: 'The generation of electricity disturbs the equilibrium of the solar system.',
-        plain: 'The effect is not confined to the Earth. It is felt by beings on other planets as well.',
+        idea:
+          'He had to stay on Mars a certain time to settle his personal affairs and give various orders concerning the beings of his tribe — and it was just at this time that he was told that the **“toof-nef-tef”** very much wished to see him.',
+        plain:
+          '“Toof-nef-tef is the name given on the planet Mars to the chief of all the three-brained beings breeding there, that is, he corresponds to the being who, on your planet, is called ‘king.’”',
       },
       {
         theme: 1,
-        idea: 'The effect is felt by the higher being-bodies of human beings.',
-        plain: 'The finer bodies are more sensitive to the disturbance than the physical body is. This is one reason they become harder to form.',
+        idea:
+          'He had known this toof-nef-tef in his youth, when he was only a **“plef-perf-noof”**.',
+        plain:
+          'A plef-perf-noof is almost the same as a **zirlikner** on his own planet and a **physician** on the planet Earth. And on almost all the planets of the Great Universe a being becomes a chief over other beings by his merit — “and most often by the merit he has acquired as a plef-perf-noof, or physician — that is, a physician of the spirit as well as of the body.”',
       },
       {
-        theme: 2,
-        idea: 'It weakens the capacity for active mentation and self-perfection.',
-        plain: 'People become more will-less and more mechanical. Thinking becomes a matter of repeating what has been heard.',
+        theme: 1,
+        idea:
+          'His first meeting with the Martian toof-nef-tef took place soon after they arrived in this solar system and settled on Mars. He was then a plef-perf-noof on just that part of the surface of the planet where Beelzebub had established his place of residence.',
+        plain:
+          'Later, while existing on various parts of that planet in that capacity, he became worthy to be head of all the beings breeding on Mars — and when he was nearing the state of the **sacred Ishmetch** he desired to return to that part of his planet where he had spent his youth.',
+      },
+      {
+        theme: 1,
+        idea:
+          'This Martian toof-nef-tef was, according to the notions of your favorites, an extremely old being: by the time-calculation of the planet Mars he was about **twelve thousand years old**, and only a little less by the time-calculation of the Earth.',
+        plain:
+          'On Mars the duration of existence of beings is in general almost the same as that of the three-centered beings of all the other planets of the Megalocosmos — excepting those beings formed directly from the first tetartocosmoses, the duration of whose existence may be three times longer.',
       },
       {
         theme: 3,
-        idea: 'The chapter is not a call to abandon technology but to stop destroying what is taken.',
-        plain: 'The broader principle is simple: every use of a cosmic substance has to be returned or transformed. To take and destroy is to break a law.',
+        idea:
+          'The three-brained beings of Mars, like those on all the planets where the process of existence is normal, have the full possibility of reaching the state of the **sacred Ishmetch**.',
+        plain:
+          'That is the state in which the existence of a being, as regards the most great cosmic **Iraniranumange**, becomes dependent only on substances that arise directly from the manifestations of the Most Holy Prime Source Itself — whereas for other beings their existence always depends on cosmic substances arising from the results of all corresponding center-of-gravity concentrations of the common-cosmic fundamental **Ansanbaluiazar**.',
+      },
+      {
+        theme: 3,
+        idea:
+          'And when they reach this state and the Reason of their highest part is perfected up to the required gradation of the **Sacred Scale of Objective Reason**, the process of the sacred rascooarno takes place in them only by their own wish.',
+        plain:
+          'And furthermore, their highest being-body is taken directly to the **Holy Planet Purgatory**. Death, in that state, is a decision rather than an event.',
+      },
+      {
+        theme: 1,
+        idea:
+          'The request was transmitted by Ahoon by means of what is called there a **“kelleh-e-ofoo”** or, as they say on the planet Earth, a “note”.',
+        plain:
+          '“Your Right Reverence, I have heard that you have become worthy to receive from our Common Father Creator full pardon for the transgressions of your youth, and that you are now leaving my native land forever. For this reason, I, an old being, very much wish to see you and bless you personally for the last time.”',
+      },
+      {
+        theme: 1,
+        idea:
+          'The postscript: “I would come myself to your house but, as you know, the size of my planetary body does not permit this, and hence I must beg you not to refuse to come to my ‘fal-feh-foof.’”',
+        plain:
+          'In Martian speech, fal-feh-foof means a “dwelling”.',
+      },
+      {
+        theme: 1,
+        idea:
+          'The three-brained beings of the planet Mars knew their genuine nature from the very beginning, and also the true reason why they were compelled to dwell on their planet.',
+        plain:
+          '“In this they were unlike the three-brained beings of the Earth, who never knew anything and never even suspected who we were and why we existed there.” That contrast is stated in one sentence and never softened.',
+      },
+      {
+        theme: 2,
+        idea:
+          'The king’s request, in Beelzebub’s rendering: “Thanks to the most gracious pardon granted to you from Above, you have regained the right freely to fulfill your justly merited wishes … you will undoubtedly meet various Individuals, corresponding to your Being, who have already reached the highest gradations of Reason.”',
+        plain:
+          '“And so, I take the liberty of addressing myself to you, as an old friend, with the request that on meeting these Individuals you should remember me, an old being, and not forget to ask their opinion about a fact that in recent years has almost constantly aroused disturbing associations in all my spiritualized parts.”',
+      },
+      {
+        theme: 2,
+        idea:
+          '“The point is that during the last few ‘ftofoos’ I established very definitely that, among the beings of our planet, the ‘noorfooftafaf’ increases with each ‘ftofoo,’ and along with this, I observed in them a proportional decrease in the intensity of their potency of active mentation.”',
+        plain:
+          'The expression “noorfooftafaf” signifies on the planet Mars something like what on the Earth is called **“will-lessness.”**',
+      },
+      {
+        theme: 2,
+        idea:
+          'When he first discovered this deplorable fact he began to ponder intensively to seek its cause, in order to give corresponding indications to those beings who have entrusted themselves to him in their struggle to uproot it.',
+        plain:
+          '“But in spite of meditating very often and long on this question that constantly agitates me, until now I have not been able to elucidate for myself, even approximately, where the trouble lies and what measures must be taken to destroy this evil.”',
+      },
+      {
+        theme: 2,
+        idea:
+          'Beelzebub there and then promised his old friend to inquire about all this at his first meeting with a corresponding Individual, and to communicate the reply to him without fail.',
+        plain:
+          'Several Martian days after this interview they left that hospitable planet forever and ascended to the planet Saturn.',
+      },
+      {
+        theme: 4,
+        idea:
+          'No sooner had they arrived on Saturn than the chief of their tribe came to communicate an etherogram he had just received: the big intersystem ship Omnipresent would not land until early in the next **“khreh-khree-khra.”**',
+        plain:
+          'On the planet Saturn that means a period of time determined by a certain position occupied by this planet in relation, on the one hand, to the sun of its system, and on the other, to another planet of this system called **“Neptune.”** In one Saturnian year there are seven of these definitely established periods, and each of them has its own name.',
+      },
+      {
+        theme: 4,
+        idea:
+          'Almost half a “fooss” remained — about a month and a half by the time-calculation of your favorites — so they organised their being-existence in the meantime in a more or less suitable manner.',
+        plain:
+          'Some remained on the ship Occasion itself, others found accommodation in the dwellings placed at their disposal by the amiable beings of the planet Saturn. And Beelzebub, with Ahoon, went to **“Rirkh”**, the large populated center of three-brained beings where his friend Gornahoor Harharkh existed.',
+      },
+      {
+        theme: 4,
+        idea:
+          'On the evening of their arrival he asked Harharkh how the existence of his heir was proceeding — his “external kesdjanian result”, or as your favorites would say, his “godson”, Gornahoor Raoorkh.',
+        plain:
+          'Harharkh thanked him and said that Raoorkh’s existence was proceeding quite well, and that he had already become his heir in all respects, having even made the aim of his responsible existence, as he himself had done, the detailed study of the omnipresent substance Okidanokh.',
+      },
+      {
+        theme: 4,
+        idea:
+          'After pausing a little, Harharkh added that as regards the knowledge his heir had attained of Okidanokh, the boy had already, as he expressed it, **“smelled out its very essence.”**',
+        plain:
+          'And thanks to the results of his heir’s scientific attainments, not only had all the factors for every conviction previously crystallized in Harharkh’s own being through long years of persevering labours now been **totally decrystallized**, but he had even destroyed all his inventions for investigating Okidanokh.',
+      },
+      {
+        theme: 4,
+        idea:
+          'Among the inventions he destroyed was his famous **“nonradiating lamp.”** And with a deep sigh the father concluded:',
+        plain:
+          '“I am now in full agreement with the opinion of the ‘result of my all’ that it was the greatest misfortune for me to have been occupied so long with this, in the objective sense, absolutely ‘irredeemable sin.’” A man retracting his life’s work at his son’s hands, in four sentences.',
+      },
+      {
+        theme: 4,
+        idea:
+          'The conversation turned to the three-brained beings on Earth. Harharkh had always been kept informed of Beelzebub’s observations, and Beelzebub even sent him, as well as Hassein’s uncle Tooilan, copies of certain of his notes.',
+        plain:
+          'So Harharkh asked: “Please tell me, my friend, is it possible that the duration of existence of these unfortunates still continues to diminish?” And just at that moment his “result”, Gornahoor Raoorkh himself, entered the room.',
+      },
+      {
+        theme: 4,
+        idea:
+          'Although the newcomer had exactly the same exterior as his producer, he was very virile and full of youthful fire. When he had taken his place on his **perch**, he welcomed Beelzebub in an angelically musical voice.',
+        plain:
+          'Because of their outer coating, the three-brained beings of this planet gradually acquired the habit of resting in only one posture: after stooping in a special way they let the whole weight of their planetary body rest on their lower extremities, and for this it became necessary for them to be at a certain height. Hence the practice of putting up, at a certain height in their rooms, special bars which they call **“perches.”**',
+      },
+      {
+        theme: 4,
+        idea:
+          'These “perches” are usually embellished with various knick-knacks or carved with all kinds of designs.',
+        plain:
+          '“Just as is done by your favorites, who manifest the same weakness in regard to what they call their ‘furniture.’” And Raoorkh told Beelzebub that although he was only his “kesdjanian father”, Beelzebub had fulfilled the divine obligations toward him taken upon himself during his **“khri-khra-khri”** — the sacred ceremony on Saturn similar to what is called “baptism” on Earth.',
+      },
+      {
+        theme: 5,
+        idea:
+          'Beelzebub asked his godson why he had taken such a serious interest in Okidanokh. Raoorkh replied that early in his existence, while still preparing to be a responsible being, he devoted most of his time to practising in order to acquire the potency to “deliberate actively for a long time”.',
+        plain:
+          'And it happened by itself that during the intervals for necessary rest he used to occupy himself with the various experimental apparatuses of his producer. It was at that period that he noticed more than once that **on certain days the force and level of his active mentation were perceptibly lower**.',
+      },
+      {
+        theme: 5,
+        idea:
+          'That discovery aroused in him a subjective interest and engendered the urgent impulse to acquire a thorough cognizance of the cause.',
+        plain:
+          'After one “khree” he became completely convinced that this undesirable state occurred in him **each time the large “life-chakhan,” or “dynamo,” was in operation.** That is the observation the whole chapter turns on.',
+      },
+      {
+        theme: 5,
+        idea:
+          'His experiments brought him an incalculable number of proofs that Okidanokh is a part of the common presence of the atmosphere of our planet, and evidently of other planets as well.',
+        plain:
+          'And that it takes part in the arising of all planetary and surplanetary formations — “including of course the ‘khraprkhalikhrokhnian’ part of every being” — and in the maintenance of their existence.',
+      },
+      {
+        theme: 5,
+        idea:
+          'Although our solar system, like all the others, has its own “Ansanbaluiazar”, and each planet with its atmosphere is the specific place of concentration of one or another class of cosmic substances of that common-system Ansanbaluiazar —',
+        plain:
+          'the cosmic substance Okidanokh is nonetheless an indispensable and even predominant part of the presence of each planet.',
+      },
+      {
+        theme: 5,
+        idea:
+          'Thanks to the common universal equilibrium, this substance is concentrated in every system in a strictly corresponding proportion, and is also distributed in strictly determined proportions among the atmospheres of all the planets of the given system.',
+        plain:
+          'Consequently, whenever this universal substance is used up in any part of atmospheric space, either by accident or design, it must without fail be replenished to restore the equilibrium of its proportions — and this takes place by the flowing in of the substance from other places.',
+      },
+      {
+        theme: 5,
+        idea:
+          'This balancing transposition of Okidanokh must be effected not only from one place to another in the atmosphere of each planet, but also from the atmosphere of one planet to that of another.',
+        plain:
+          'If in one, for some reason, more than its established norm is used up. That is the mechanism the chapter’s title is about: what Earth takes out of the system has to come from somewhere else in it.',
+      },
+      {
+        theme: 5,
+        idea:
+          'Finally he proved that Okidanokh, present in our atmosphere and constantly being replenished, is necessary for the common presence of our planet and is the most important factor for every kind of arising and maintenance of existence.',
+        plain:
+          'And that the essence of every “relatively independent” intra-planetary and surplanetary formation, as well as the essence of beings of every brain-system and external coating, depends on this substance — “and I even proved that the possibility for three-brained beings to perfect themselves and ultimately to blend with the Prime Cause of everything existing depends exclusively on this substance.”',
+      },
+      {
+        theme: 5,
+        idea:
+          'The conclusion, in his own words: “the destruction of the omnipresent cosmic substance Okidanokh in the presence of our planet and of its atmosphere is almost equivalent to the conscious destruction of all the labors and results of the Most Sacred First Cause of everything that exists.”',
+        plain:
+          'With these words, captivated by his theme, the young and high-spirited Gornahoor Raoorkh finished his discourse.',
+      },
+      {
+        theme: 6,
+        idea:
+          'In the middle of Raoorkh’s explanations a suspicion arose in Beelzebub, and all sorts of pictures gradually appeared in his memory.',
+        plain:
+          'Impressions perceived during his personal sojourns among your favorites, and in the period of his close observations from the planet Mars, showing how at different periods they repeatedly obtained this substance or its separate parts from the nature of their planet and used them for their various **“naively egoistic aims.”**',
+      },
+      {
+        theme: 6,
+        idea:
+          '“They have named the totality and the separate parts of this substance, sacred for them also, differently at different periods, and at the present time they name the result of the blending and reciprocal destruction of two parts of this omnipresent substance ‘electricity.’”',
+        plain:
+          'That is the sentence the chapter’s title is announcing. Electricity, in this book, is not a discovery. It is a name — the current name for a result of the blending and reciprocal destruction of two parts of Okidanokh.',
+      },
+      {
+        theme: 6,
+        idea:
+          'Although several times in earlier epochs they had already discovered, of course thanks always to an accidental chain of circumstances, various means of extracting from the nature of their planet the separate parts of this substance,',
+        plain:
+          '**“yet never have they destroyed so much of it as in recent times.”** The extraction is old. The destruction is new. That is the whole claim of the chapter.',
+      },
+      {
+        theme: 7,
+        idea:
+          'So, thanks to the explanations of his “external kesdjanian result”, Beelzebub became absolutely convinced of the maleficent action, already begun, of the results of the abnormal ordinary being-existence of the beings who have taken your fancy.',
+        plain:
+          'And the question disturbing his old friend resolved itself — namely, **why during recent times it had become more and more difficult for the three-brained beings of the planet Mars to perfect themselves.**',
+      },
+      {
+        theme: 7,
+        idea:
+          'As for the manner in which this question was resolved, Beelzebub says it happened just as described in a rarely quoted saying of their esteemed Mullah Nasr Eddin:',
+        plain:
+          '**“You never know who will help you to get out of a galosh.”** His old friend had in mind Individuals with quite other data and possibilities than those of his friends on Saturn, who were simply ordinary three-brained beings.',
+      },
+      {
+        theme: 7,
+        idea:
+          'He probably did not suspect that as regards such questions, these ordinary three-brained beings, who acquire information about all sorts of real cosmic facts thanks only to their “being-partkdolgduty”, are in most cases more competent than any of the angels or cherubim with their ready-made Being.',
+        plain:
+          'Who, though perfected in Reason to high gradations, may nonetheless, as regards practical confrontation, appear to be merely such individuals as Mullah Nasr Eddin describes: **“Never will he understand the sufferings of another, who has not experienced them himself, though he have divine Reason and the nature of a genuine devil!”**',
+      },
+      {
+        theme: 7,
+        idea:
+          'At this point, diffused all along the intersystem ship Karnak, there were artificially produced vibrations which had the property of penetrating into the common presence of all the passengers and acting on what are called the “wandering nerves” of the stomach.',
+        plain:
+          'This was an announcement to the passengers that it was time to assemble in the common what is called **“djameechoonatra”** — a sort of “monastic refectory” in which the second being-food was collectively taken. The heaviest argument in the book is interrupted by lunch.',
       },
     ],
   },
