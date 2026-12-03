@@ -804,7 +804,7 @@ export const tales2: Chapter[] = [
         idea:
           'One day several beings of his tribe who were also dwelling on the planet Mars came to his house with a request.',
         plain:
-          'One of their young kinsmen had emigrated to the planet Earth some **350 Martian years** earlier, and recently had been the cause of an incident with very disagreeable consequences for all of them.',
+          'One of their young kinsmen had emigrated to the planet Earth some 350 Martian years earlier, and recently had been the cause of an incident with very disagreeable consequences for all of them.',
       },
       {
         theme: 0,
@@ -823,7 +823,7 @@ export const tales2: Chapter[] = [
       {
         theme: 1,
         idea:
-          'The very next day, taking with me everything that might be necessary, I flew there on the ship **Occasion**.',
+          'The very next day, taking with me everything that might be necessary, I flew there on the ship Occasion.',
         plain:
           'The Occasion was the ship on which all the beings of his tribe had been transported to that solar system, and it had been left for their use in interplanetary communication.',
       },
@@ -838,21 +838,21 @@ export const tales2: Chapter[] = [
         idea:
           'On this first visit the ship landed on the shores of that very continent which later, during the second misfortune to this planet, disappeared entirely from its surface.',
         plain:
-          'This continent was called **“Atlantis,”** and was then the principal place of existence for the three-brained beings of that planet, and likewise for most of his tribe.',
+          'This continent was called “Atlantis,” and was then the principal place of existence for the three-brained beings of that planet, and likewise for most of his tribe.',
       },
       {
         theme: 2,
         idea:
-          'Having disembarked, he went straight from the ship Occasion to the city named **Samlios**, where that unfortunate young being had the place of his existence.',
+          'Having disembarked, he went straight from the ship Occasion to the city named Samlios, where that unfortunate young being had the place of his existence.',
         plain:
-          'Samlios was at that time a very big city and the capital of the largest community on the planet Earth. It was the dwelling place of the head of this large community, who was called **King Appolis**.',
+          'Samlios was at that time a very big city and the capital of the largest community on the planet Earth. It was the dwelling place of the head of this large community, who was called King Appolis.',
       },
       {
         theme: 2,
         idea:
           'Before this incident their unfortunate countryman, being on friendly terms with the king, was often at his palace.',
         plain:
-          'And one day, while visiting the king, in the course of conversation he made a **“wager”** that was the starting point of all that followed.',
+          'And one day, while visiting the king, in the course of conversation he made a “wager” that was the starting point of all that followed.',
       },
       {
         theme: 2,
@@ -864,14 +864,14 @@ export const tales2: Chapter[] = [
       {
         theme: 2,
         idea:
-          'An important timing note: at the time of his first descent in person to this planet, the organ kundabuffer **no longer existed** in the three-brained beings who interest you.',
+          'An important timing note: at the time of his first descent in person to this planet, the organ kundabuffer no longer existed in the three-brained beings who interest you.',
         plain:
           'But in some of them various consequences of the properties of that organ, so maleficent for them, had already begun to be crystallized. The organ is gone; its effects remain.',
       },
       {
         theme: 2,
         idea:
-          'In the period to which the tale refers, there had been thoroughly crystallized in a number of beings the consequence of one property which, while the organ kundabuffer itself was still functioning, had enabled them, **without “remorse of conscience,” to neglect all their obligations.**',
+          'In the period to which the tale refers, there had been thoroughly crystallized in a number of beings the consequence of one property which, while the organ kundabuffer itself was still functioning, had enabled them, without “remorse of conscience,” to neglect all their obligations.',
         plain:
           'Whether those obligations had been taken upon themselves voluntarily or imposed by a superior. And whenever they did carry out an obligation, it was done only from apprehension and fear of threats from outside.',
       },
@@ -893,7 +893,7 @@ export const tales2: Chapter[] = [
         idea:
           'His methods were so varied, and at the same time so reasonable, that even those of his subjects in whom these consequences had already been crystallized could not help respecting him.',
         plain:
-          'Although they nicknamed him, of course behind his back, the **“Arch-Cunning.”**',
+          'Although they nicknamed him, of course behind his back, the “Arch-Cunning.”',
       },
       {
         theme: 3,
@@ -912,14 +912,14 @@ export const tales2: Chapter[] = [
       {
         theme: 3,
         idea:
-          'The outcome of their conversation was a “wager” — that is, they made an agreement, and set it down on paper, and **each one signed it with his blood.**',
+          'The outcome of their conversation was a “wager” — that is, they made an agreement, and set it down on paper, and each one signed it with his blood.',
         plain:
           'Among other things it was agreed that from then on the king would employ only the measures and means indicated by their countryman.',
       },
       {
         theme: 3,
         idea:
-          'And in the event that his subjects failed to contribute all that was required of them according to custom, **their countryman would be responsible**; he pledged himself to procure for the treasury whatever was necessary for the maintenance and further expansion of the capital and the whole community.',
+          'And in the event that his subjects failed to contribute all that was required of them according to custom, their countryman would be responsible; he pledged himself to procure for the treasury whatever was necessary for the maintenance and further expansion of the capital and the whole community.',
         plain:
           'That is the clause that ruins him. Beelzebub’s aside: “you know what the voluntary undertaking of an obligation means to one of our tribe, especially when signed with his blood.”',
       },
@@ -933,7 +933,7 @@ export const tales2: Chapter[] = [
       {
         theme: 4,
         idea:
-          'The subjects of that community — chiefly, of course, those in whom the consequences of the properties of the organ kundabuffer had already been crystallized — not only stopped paying into the treasury what was required, but even began **pilfering what had already been put in.**',
+          'The subjects of that community — chiefly, of course, those in whom the consequences of the properties of the organ kundabuffer had already been crystallized — not only stopped paying into the treasury what was required, but even began pilfering what had already been put in.',
         plain:
           'So the countryman, having undertaken to furnish whatever was needed, soon had to begin making up to the treasury all that was lacking.',
       },
@@ -969,7 +969,7 @@ export const tales2: Chapter[] = [
         idea:
           'After the king had left, they decided to choose from among themselves several elderly experienced beings who, that very night, would weigh all the data and draw up a plan of action.',
         plain:
-          'The rest then left, with the understanding that they would reassemble the next evening at the same place — **but to this second meeting the king was not invited.**',
+          'The rest then left, with the understanding that they would reassemble the next evening at the same place — but to this second meeting the king was not invited.',
       },
       {
         theme: 4,
@@ -1018,7 +1018,7 @@ export const tales2: Chapter[] = [
         idea:
           'Almost from the first days, the restoration of the old order, as had been foreseen, began to have its effect upon the general psyche of the beings in whom the consequences of the properties of the maleficent organ kundabuffer had been thoroughly crystallized.',
         plain:
-          'Discontent steadily increased until, not long after, that impulse arose among them which has become proper to the presence of the three-brained beings of that planet, and which from time to time inevitably moves them to start the process they now call **“revolution.”**',
+          'Discontent steadily increased until, not long after, that impulse arose among them which has become proper to the presence of the three-brained beings of that planet, and which from time to time inevitably moves them to start the process they now call “revolution.”',
       },
       {
         theme: 5,
@@ -1037,7 +1037,7 @@ export const tales2: Chapter[] = [
       {
         theme: 6,
         idea:
-          'While the process of their revolution was running its course, King Appolis retired to one of his summer palaces outside the city of Samlios. **Nobody laid a finger on him.**',
+          'While the process of their revolution was running its course, King Appolis retired to one of his summer palaces outside the city of Samlios. Nobody laid a finger on him.',
         plain:
           'Because their beings had prepared their propaganda so that the whole blame should be placed not upon the king but upon those around him — the members of his government. The plan worked exactly as designed.',
       },
@@ -1135,7 +1135,7 @@ export const tales2: Chapter[] = [
         idea:
           'In calculating Time the three-brained beings of that planet take the “year” as the basic unit, just as we do.',
         plain:
-          'They define its duration as the time it takes for their planet to make a certain movement in relation to another cosmic concentration — the period during which their planet, in the process of “falling” and “catching up,” describes what is called a **“krentonalnian revolution”** around its sun.',
+          'They define its duration as the time it takes for their planet to make a certain movement in relation to another cosmic concentration — the period during which their planet, in the process of “falling” and “catching up,” describes what is called a “krentonalnian revolution” around its sun.',
       },
       {
         theme: 0,
@@ -1168,7 +1168,7 @@ export const tales2: Chapter[] = [
       {
         theme: 1,
         idea:
-          'Genuine Objective Science defines the phenomenon thus: **“Time in itself does not exist, there is only the totality of the results issuing from all the cosmic phenomena present in a given place.”**',
+          'Genuine Objective Science defines the phenomenon thus: “Time in itself does not exist, there is only the totality of the results issuing from all the cosmic phenomena present in a given place.”',
         plain:
           'Time in itself no being can understand by Reason or perceive by any outer or inner being-function. It cannot even be sensed by any gradation of the instinct present in every more or less independent cosmic concentration.',
       },
@@ -1184,12 +1184,12 @@ export const tales2: Chapter[] = [
         idea:
           'Time alone has no objective significance, since it is not the result of the fractioning of any definite cosmic phenomenon.',
         plain:
-          'Issuing from nothing, but always blending with everything while remaining self-sufficiently independent, **“Time alone in the whole of the Universe can be named and extolled as the ‘Ideally Unique Subjective Phenomenon.’”**',
+          'Issuing from nothing, but always blending with everything while remaining self-sufficiently independent, “Time alone in the whole of the Universe can be named and extolled as the ‘Ideally Unique Subjective Phenomenon.’”',
       },
       {
         theme: 1,
         idea:
-          'Thus, my boy, Time — or, as it is sometimes called, the **“Heropass”** — is unique in having no source on which its origin depends.',
+          'Thus, my boy, Time — or, as it is sometimes called, the “Heropass” — is unique in having no source on which its origin depends.',
         plain:
           '“And it alone, like ‘divine Love,’ always flows independently and blends proportionately with all the phenomena present in all the arisings in any given place in our Great Universe.”',
       },
@@ -1198,14 +1198,14 @@ export const tales2: Chapter[] = [
         idea:
           'Since Time has no source of its arising, Objective Science uses for its examination of Time the same “standard unit” used to determine the density and quality of all cosmic substances.',
         plain:
-          'And this standard unit has always been the moment of what is called **“sacred egokoolnatsnarnian sensation”**, which appears in the Holy Cosmic Individuals dwelling on the Most Holy Sun Absolute whenever the vision of our Uni-Being Endlessness is directed into space and directly touches their presence.',
+          'And this standard unit has always been the moment of what is called “sacred egokoolnatsnarnian sensation”, which appears in the Holy Cosmic Individuals dwelling on the Most Holy Sun Absolute whenever the vision of our Uni-Being Endlessness is directed into space and directly touches their presence.',
       },
       {
         theme: 1,
         idea:
           'This standard unit was established to make it possible to define and compare with precision the different degrees of subjective sensation of conscious Individuals, as well as what are called the “diverse tempos” of the various objective phenomena.',
         plain:
-          'And here is the chief particularity of the process of the flow of Time: **it is perceived in the same way and in the same sequence by the presences of all cosmic formations of different scales.**',
+          'And here is the chief particularity of the process of the flow of Time: it is perceived in the same way and in the same sequence by the presences of all cosmic formations of different scales.',
       },
       {
         theme: 2,
@@ -1259,23 +1259,23 @@ export const tales2: Chapter[] = [
       {
         theme: 4,
         idea:
-          'Objective Science has established that all normal three-brained beings, and among them of course those arising on our planet Karatas, sense the sacred “egokoolnatsnarnian” action by which they define Time **forty-nine times more slowly** than it is sensed by the Sacred Individuals dwelling on the Most Holy Sun Absolute.',
+          'Objective Science has established that all normal three-brained beings, and among them of course those arising on our planet Karatas, sense the sacred “egokoolnatsnarnian” action by which they define Time forty-nine times more slowly than it is sensed by the Sacred Individuals dwelling on the Most Holy Sun Absolute.',
         plain:
           'Consequently the process of the flow of Time is forty-nine times quicker for the three-brained beings of our Karatas than for the beings on the Sun Absolute — and this is the speed at which it also should flow for those breeding on the planet Earth.',
       },
       {
         theme: 4,
         idea:
-          'Moreover, it is calculated that during the period in which the sun Samos completes its movement of closest approach to the sun Selos — one “year” on our Karatas — the planet Earth completes **389 krentonalnian revolutions** around its sun Ors.',
+          'Moreover, it is calculated that during the period in which the sun Samos completes its movement of closest approach to the sun Selos — one “year” on our Karatas — the planet Earth completes 389 krentonalnian revolutions around its sun Ors.',
         plain:
           'It follows from this that the Karatas year, according to the conventionally objective calculation of Time, is 389 times longer than the period which your favorites consider a year.',
       },
       {
         theme: 4,
         idea:
-          'These calculations were given to him in part by the great Arch-Engineer of the Universe, His Measurability, the Archangel **Algamatant** — “may he be perfected unto the Holy Anklad!”',
+          'These calculations were given to him in part by the great Arch-Engineer of the Universe, His Measurability, the Archangel Algamatant — “may he be perfected unto the Holy Anklad!”',
         plain:
-          'He explained them when, on the occasion of the first misfortune to the planet Earth, he came to the planet Mars as one of the sacred members of the third Most High Commission. Further calculations came from the captain of the trans-space ship **Omnipresent**, with whom Beelzebub had several friendly talks on his journey home from exile.',
+          'He explained them when, on the occasion of the first misfortune to the planet Earth, he came to the planet Mars as one of the sacred members of the third Most High Commission. Further calculations came from the captain of the trans-space ship Omnipresent, with whom Beelzebub had several friendly talks on his journey home from exile.',
       },
       {
         theme: 5,
@@ -1294,7 +1294,7 @@ export const tales2: Chapter[] = [
       {
         theme: 5,
         idea:
-          'Therefore, although according to our calculation of Time he is only a boy of twelve, nevertheless, according to the calculation based upon the subjective understanding of his favorites and their being-sensations of the flow of Time, **“you have already existed not twelve but all of 4,668 years.”**',
+          'Therefore, although according to our calculation of Time he is only a boy of twelve, nevertheless, according to the calculation based upon the subjective understanding of his favorites and their being-sensations of the flow of Time, “you have already existed not twelve but all of 4,668 years.”',
         plain:
           'That is the punchline of the chapter, and it is why the chapter exists. Hassein is not a child. He is an old being who happens to be unformed.',
       },
@@ -1303,14 +1303,14 @@ export const tales2: Chapter[] = [
         idea:
           'Thanks to all this, Hassein will have material for clarifying certain factors that later were the cause of the gradual diminishing of the average normal length of their existence, until it has now become, in the objective sense, “almost nothing”.',
         plain:
-          'Strictly speaking, this gradual diminution had not one but many and varied causes. Among these, the first and principal cause was that **Nature had to adapt herself correspondingly** in order to change their presence little by little into what it is now.',
+          'Strictly speaking, this gradual diminution had not one but many and varied causes. Among these, the first and principal cause was that Nature had to adapt herself correspondingly in order to change their presence little by little into what it is now.',
       },
       {
         theme: 6,
         idea:
           'Throughout the Universe there exist two “kinds”, or two “principles”, of duration of being-existence.',
         plain:
-          'The first, called **“fulasmtamnian”**, is proper to all three-brained beings arising on any planet of our Great Universe. The fundamental meaning and aim of their existence is to serve as the vehicle for the transmutation of cosmic substances necessary for the “common-cosmic trogoautoegocratic process.”',
+          'The first, called “fulasmtamnian”, is proper to all three-brained beings arising on any planet of our Great Universe. The fundamental meaning and aim of their existence is to serve as the vehicle for the transmutation of cosmic substances necessary for the “common-cosmic trogoautoegocratic process.”',
       },
       {
         theme: 6,
@@ -1331,7 +1331,7 @@ export const tales2: Chapter[] = [
         idea:
           'But afterward they began to exist exceedingly abnormally: on the one hand they ceased to emanate the vibrations required by Nature for the maintenance of the detached fragments of their planet, while on the other, impelled by the chief peculiarity of their strange psyche, they began to destroy beings of other forms on their planet.',
         plain:
-          'Thereby gradually diminishing the number of sources required for this purpose. And in order to obtain the equilibrium of the vibrations required, both in quality and quantity, **Nature herself was compelled to adapt the presence of the three-brained beings gradually to conform to the second principle, called “itoklanotz”** — to actualize them in the same way as one-brained and two-brained beings.',
+          'Thereby gradually diminishing the number of sources required for this purpose. And in order to obtain the equilibrium of the vibrations required, both in quality and quantity, Nature herself was compelled to adapt the presence of the three-brained beings gradually to conform to the second principle, called “itoklanotz” — to actualize them in the same way as one-brained and two-brained beings.',
       },
       {
         theme: 6,
@@ -1352,7 +1352,7 @@ export const tales2: Chapter[] = [
         idea:
           'When he spoke again to his grandson it was with a deep sigh: “Ekh … my dear boy! Later, when I have told you more about the three-brained beings of that ill-fated planet Earth, you will understand it all for yourself and form your own opinion about everything.”',
         plain:
-          'Although the primary cause of the general chaos reigning on that ill-fated planet was certain “unforeseeingnesses” from Above on the part of various Sacred Individuals, nevertheless **the chief cause of all the evils that followed is to be found in the abnormal conditions of ordinary being-existence they themselves gradually established**, and continue to establish, down to the present time.',
+          'Although the primary cause of the general chaos reigning on that ill-fated planet was certain “unforeseeingnesses” from Above on the part of various Sacred Individuals, nevertheless the chief cause of all the evils that followed is to be found in the abnormal conditions of ordinary being-existence they themselves gradually established, and continue to establish, down to the present time.',
       },
       {
         theme: 7,

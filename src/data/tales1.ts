@@ -220,7 +220,7 @@ export const tales1: Chapter[] = [
       {
         theme: 0,
         idea:
-          'Through the Universe flew the trans-space communication ship **Karnak**.',
+          'Through the Universe flew the trans-space communication ship Karnak.',
         plain:
           'Having left the spaces of the “Assooparatsata”, that is, the “Milky Way”, it was flying from the planet “Karatas” to the solar system “Pandetznokh”, the sun of which is called the “Pole Star”.',
       },
@@ -311,7 +311,7 @@ export const tales1: Chapter[] = [
       {
         theme: 4,
         idea:
-          'And thus to one of the planets of this solar system, the planet called “Earth”, a Messenger was once sent from our Endlessness — a certain **Ashiata Shiemash**.',
+          'And thus to one of the planets of this solar system, the planet called “Earth”, a Messenger was once sent from our Endlessness — a certain Ashiata Shiemash.',
         plain:
           'The Messenger who is the subject of chapter 25, and whose entire work was destroyed, is introduced here in one clause.',
       },
@@ -320,7 +320,7 @@ export const tales1: Chapter[] = [
         idea:
           'And as Beelzebub had fulfilled a special task indispensable to his mission, this Messenger, upon his return to the Sun Absolute, earnestly besought His Endlessness to pardon the once young and fiery but now aged Beelzebub.',
         plain:
-          'This is the only account the book gives of how the pardon came. Beelzebub did not ask. **Ashiata Shiemash asked for him** — because Beelzebub had done something the Messenger could not have done without.',
+          'This is the only account the book gives of how the pardon came. Beelzebub did not ask. Ashiata Shiemash asked for him — because Beelzebub had done something the Messenger could not have done without.',
       },
       {
         theme: 4,
@@ -348,7 +348,7 @@ export const tales1: Chapter[] = [
         idea:
           'At the time to which our tale refers, all those aboard the big space ship Karnak were occupied either with their duties, or simply with actualizing what is called “active being-mentation”.',
         plain:
-          'Among the passengers one very handsome boy stood out; he was always near Beelzebub himself. This was **Hassein, the son of Beelzebub’s favorite son, Tooloof**.',
+          'Among the passengers one very handsome boy stood out; he was always near Beelzebub himself. This was Hassein, the son of Beelzebub’s favorite son, Tooloof.',
       },
       {
         theme: 6,
@@ -367,7 +367,7 @@ export const tales1: Chapter[] = [
       {
         theme: 6,
         idea:
-          'As this narrative begins, Beelzebub, Hassein, and **Ahoon**, the devoted old servant who always accompanied Beelzebub everywhere, were sitting on the highest “kasnik”, or upper deck, of the Karnak.',
+          'As this narrative begins, Beelzebub, Hassein, and Ahoon, the devoted old servant who always accompanied Beelzebub everywhere, were sitting on the highest “kasnik”, or upper deck, of the Karnak.',
         plain:
           'They were sitting under the “kalnokranonis”, a sort of glass bell, talking among themselves while observing the boundless space.',
       },
@@ -814,7 +814,7 @@ export const tales1: Chapter[] = [
         idea:
           'Whenever external conditions permitted, many gave themselves up to the search, without any inner data for such work — some relying upon their “knowledge”, others upon “luck”, but most of them driven by an already full-blown psychopathy.',
         plain:
-          'Beelzebub’s diagnosis is precise: to invent perpetual motion became the “rage” there, and **every crank felt obliged to be interested in this question**.',
+          'Beelzebub’s diagnosis is precise: to invent perpetual motion became the “rage” there, and every crank felt obliged to be interested in this question.',
       },
       {
         theme: 1,
@@ -884,7 +884,7 @@ export const tales1: Chapter[] = [
         idea:
           'Its principal part is made of “amber” with “platinum” hoops, and the inner surfaces of the staves are composed of “anthracite”, “copper”, “ivory”, and a very strong “mastic”.',
         plain:
-          'A mastic unaffected by “paischakir”, “tainolair”, “saliakooriap”, or even by the radiations of cosmic concentrations. The book’s own footnote glosses them: paischakir means **heat**, tainolair means **cold**, saliakooriap means **water**.',
+          'A mastic unaffected by “paischakir”, “tainolair”, “saliakooriap”, or even by the radiations of cosmic concentrations. The book’s own footnote glosses them: paischakir means heat, tainolair means cold, saliakooriap means water.',
       },
       {
         theme: 5,
