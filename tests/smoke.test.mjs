@@ -95,6 +95,36 @@ check(
 for (let i = 0; i < ch42slides + 2; i++) await key('ArrowRight');
 check('chapter 42 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 30: rebuilt from the Babylonian "art" material ---
+const { tales4 } = await server.ssrLoadModule('/src/data/tales4.ts');
+const ch30 = tales4.find((c) => c.id === 'tales-30');
+check('chapter 30 exists', !!ch30);
+const ch30slides = ch30.themes.length + ch30.cards.length;
+check('chapter 30 has 27 themes', ch30.themes.length === 27, ch30.themes.length + ' themes');
+check('chapter 30 has 259 cards', ch30.cards.length === 259, ch30.cards.length + ' cards');
+check(
+  'every chapter 30 card points at a real theme',
+  ch30.cards.every((c) => c.theme >= 0 && c.theme < ch30.themes.length),
+);
+check(
+  'every chapter 30 theme has at least one card',
+  ch30.themes.every((_, ti) => ch30.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 30 themes are balanced',
+  Math.max(...ch30.themes.map((_, ti) => ch30.cards.filter((c) => c.theme === ti).length)) <= 25,
+);
+await go('#/chapter/tales/30');
+check('chapter 30 view shows title', text().includes('Art'));
+check('chapter 30 view lists its themes', text().includes(ch30.themes[0].title) && text().includes(ch30.themes[26].title));
+await go('#/read/tales/30');
+check(
+  'chapter 30 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch30.themes.length}`) && text().includes(`1 / ${ch30slides}`),
+);
+for (let i = 0; i < ch30slides + 2; i++) await key('ArrowRight');
+check('chapter 30 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
