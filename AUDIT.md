@@ -584,6 +584,49 @@ They now read as the text reads:
   `1, 439` and `3 040, 000` with spacing artifacts, which is why the checker
   initially flagged them.
 
+### Ch. 15 — the worst case found so far
+
+The app had seven cards describing Atlantis as a civilisation that reached a
+high level and destroyed itself because *knowledge had outgrown being*, with a
+revolution *between the learned and the powerful, the learned wanting the
+authority of the priests*. **None of that is in chapter 15.** It is
+commentator content attached to the wrong chapter — the same failure mode as
+chs 8, 11, 12, 13 and 33, and the clearest instance yet, because the real
+chapter is nothing like the summary.
+
+Chapter 15 is a farce with a body count. Beelzebub's first descent happens
+because a young kinsman of his tribe, resident on Earth for 350 Martian years,
+told King Appolis to his face that his methods were unconscionable. They
+discussed it at length and signed an agreement **with their blood**, in which
+the countryman undertook to make up any shortfall in the treasury. The subjects
+— in whom the consequences of kundabuffer had just thoroughly crystallized,
+though the organ itself was by then gone — stopped paying and began pilfering
+what had already been put in. He drained himself, then his kinsmen on Earth,
+then his kinsmen on Mars.
+
+The elders then held two meetings, **the second without the king**, and
+concluded unanimously that the old order must be restored — and that to save
+King Appolis from the inevitable revolt, all responsible posts must first be
+filled by beings of their own tribe, each of whom would then take his share of
+the anticipated consequences. The plan worked exactly as designed: nobody laid
+a finger on the king, and the revolutionaries even *grieved* for him, blaming
+his disloyal subordinates. The countryman went home to Mars and later became an
+excellent governor there.
+
+Two things in the chapter are worth stating plainly because the app had never
+carried them:
+
+- The timing note: **at the time of his first descent in person the organ
+  kundabuffer no longer existed** in these beings — only thoroughly
+  crystallized consequences of its properties remained.
+- The "most astonishing and incomprehensible fact": in their subsequent
+  revolutions the overwhelming majority **always destroy those beings similar
+  to themselves who are more or less on the track of freeing themselves** from
+  those same crystallized consequences. Beelzebub offers no explanation. He
+  calls it astonishing and incomprehensible, and moves on.
+
+Rewritten to **41 cards** (was 7).
+
 ### Chapters rewritten in this round (continued)
 
 **4** (9 → 21 cards), **6** (7 → 17), **7** (8 → 13). These were the three worst
