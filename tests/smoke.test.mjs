@@ -229,6 +229,32 @@ check(
 for (let i = 0; i < ch40slides + 2; i++) await key('ArrowRight');
 check('chapter 40 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 38: rebuilt from "Religion" ---
+const ch38 = tales5.find((c) => c.id === 'tales-38');
+check('chapter 38 exists', !!ch38);
+const ch38slides = ch38.themes.length + ch38.cards.length;
+check('chapter 38 has 40 themes', ch38.themes.length === 40, ch38.themes.length + ' themes');
+check('chapter 38 has 261 cards', ch38.cards.length === 261, ch38.cards.length + ' cards');
+check(
+  'every chapter 38 card points at a real theme',
+  ch38.cards.every((c) => c.theme >= 0 && c.theme < ch38.themes.length),
+);
+check(
+  'every chapter 38 theme has at least one card',
+  ch38.themes.every((_, ti) => ch38.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 38 themes are balanced',
+  Math.max(...ch38.themes.map((_, ti) => ch38.cards.filter((c) => c.theme === ti).length)) <= 13,
+);
+await go('#/read/tales/38');
+check(
+  'chapter 38 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch38.themes.length}`) && text().includes(`1 / ${ch38slides}`),
+);
+for (let i = 0; i < ch38slides + 2; i++) await key('ArrowRight');
+check('chapter 38 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));
