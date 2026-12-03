@@ -706,3 +706,37 @@ verbatim.
 flags). The remaining 24 are flagged only for the documented causes: 1950-vs-
 1992 edition variants, PDF spacing artifacts in numerals, and ordinary English
 words at the start of a sentence in the app's own connective prose.
+
+## Round 5 — proportionate coverage (chapters 30, 34, 42, 43)
+
+The audit so far had been fixing whichever chapter was worst. The standard is
+now stated as a ratio: **no chapter may be materially less covered than
+chapter 42**, which after its rewrite runs at roughly 1,052 book characters per
+card. Measured across all 48 chapters, 23 were already at or below that
+density; the rest were rebuilt worst-first.
+
+| Chapter | Book chars | Cards before | Cards after | Themes |
+|---|---|---|---|---|
+| 30 | 91,181 | 8 | 259 | 27 |
+| 34 — Beelzebub in Russia | 110,009 | 7 | 163 | 19 |
+| 42 | 229,443 | 7 | 218 | 22 |
+| 43 — Beelzebub's opinion of war | 105,938 | 7 | 223 | 27 |
+
+Each was read in full through `google_drive/text/cmp.py <n> --text <from> <to>`
+before a single card was written, and every draft was checked with
+`/tmp/bfrag.py <n> <body.ts>` — an ellipsis-aware verifier that splits a quoted
+phrase on `…` and requires every fragment of eight or more normalized
+characters to occur in that chapter's own raw text. Chapter 34: 161 verbatim +
+19 ellipsis-joined. Chapter 43: 207 verbatim + 32 ellipsis-joined. Neither has
+a single mismatch, invented word, or borrowed proper noun.
+
+Two defects worth recording, both from the draft tooling rather than the text:
+
+- The 1950 edition prints "Bokhara" and "Shila-Plav" where the 1992 text reads
+  "Bukhara" and "Sheila-Plav". The app follows the 1992 text; no change needed.
+- The raw text contains OCR artifacts inside otherwise clean sentences — for
+  example "The word 'intelligentsia' **conies** very close to the idea". Where a
+  sentence contains an artifact, the card paraphrases around it instead of
+  quoting it.
+
+`tsc --noEmit`, `npm test`, `npm run build` green at every commit.
