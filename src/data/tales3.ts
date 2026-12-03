@@ -5475,51 +5475,824 @@ export const tales3: Chapter[] = [
     label: 'Chapter 22',
     part: 'First Book',
     title: 'Beelzebub for the First Time in Tibet',
-    gist: 'Beelzebub’s account of his first journey to Tibet: the caravan through the mountain countries, the settlement of “Self-tamers” from Pearl-land at Sincratorza, and the schism that broke out there.',
+    gist: 'Beelzebub’s first journey through Tibet: a caravan he must organise himself, nights spent behind fires against packs of wild beings, and a night at Sincratortsa among the Self-Tamers. What he saw there — the immured in their sentry-box cells — leads to a general law about sects and guns, and then to statistics about the growth of the Tibetan peaks and the earthquakes they cause. The chapter ends with the canals of Mars.',
     themes: [
       {
-        title: 'The journey',
-        summary: 'A caravan of horses, mules, asses and Chami-anian goats — and travel by day only.',
+        title: 'The caravan is organised from scratch',
+        summary: 'A route nobody uses, and the preparations it forces on a traveller.',
       },
       {
-        title: 'The Self-tamers of Sincratorza',
-        summary: 'Beings from Pearl-land who try to tame themselves without a Messenger.',
+        title: 'By day on the road, by night on watch',
+        summary: 'An inverted rhythm: the travellers move when the predators sleep.',
       },
       {
-        title: 'The schism',
-        summary: 'A revolt of the wives, and a community split in two.',
+        title: 'The camp at night, and the comparison Beelzebub makes',
+        summary: 'A simile that tells the reader what Beelzebub really thinks of the favourites.',
+      },
+      {
+        title: 'Sincratortsa, and the particularity about sects',
+        summary: 'A name with several later names, and a general law about religions.',
+      },
+      {
+        title: 'The invented form of suffering, and the schism',
+        summary: 'A pledge, a discovery by the wives, and a split.',
+      },
+      {
+        title: 'The monastery of the Orthodoxhaidooraki',
+        summary: 'The travellers ask for shelter, and are taken into the holy of holies.',
+      },
+      {
+        title: 'The cells, and the crowning act',
+        summary: 'What Beelzebub saw inside the wall, and what the sect believed it was for.',
+      },
+      {
+        title: 'The mountains that grew',
+        summary: 'A statistic Beelzebub took between two sojourns, and what it predicted.',
+      },
+      {
+        title: 'The mechanism of the quakes',
+        summary: 'How a mountain range on the ground becomes a collision in the sky.',
+      },
+      {
+        title: 'The return, and the canals of Mars',
+        summary: 'The journey ends on a river, and the chapter turns to another planet.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub made the journey with his own caravan: horses, mules, asses and Chami-anian goats.',
-        plain: 'The tale gives the journey in its particulars — the animals, the stages, the camps — the way a traveler’s diary would.',
+        idea: 'The difficulty: “AS THE ROUTE proposed for the journey through Tibet was very rarely used by the three-brained beings of those days, and we could not count on joining one of their caravans, I had to organize one of my own”',
+        plain: 'Very rarely used, and no caravan to join. Beelzebub must make his own journey possible, and he says so plainly.',
       },
       {
         theme: 0,
-        idea: 'At night the camp was visited by tigers, lions and hyenas, and the caravan had to travel by day, because Aieioiuoa proceeds in the atmosphere during Krentonalnian.',
-        plain: 'In the tale’s cosmology even the air of a country can carry noxious influences at certain hours. Beelzebub notes the facts as a traveler, and the deadpan is part of the book’s humor.',
+        idea: 'And the preparations: “and I began at once to make preparations and to lay in all the supplies we would need along the way.”',
+        plain: 'At once, and all the supplies. Beelzebub’s travel is logistical, and he reports the logistics.',
+      },
+      {
+        theme: 0,
+        idea: 'And the animals: “I procured some scores of the quadruped beings called ’horses,’ ’mules,’ ’donkeys,’ ’Chamianian goats,’ and so forth”',
+        plain: 'Horses, mules, donkeys, Chamianian goats. Beelzebub lists the ordinary and the exotic in one breath.',
+      },
+      {
+        theme: 0,
+        idea: 'And the workers: “and hired a number of your biped favorites to look after them and to carry out the semiconscious work required for this mode of travel.”',
+        plain: 'Semiconscious work. Beelzebub’s word for human labour is exact, and it is unflattering.',
+      },
+      {
+        theme: 0,
+        idea: 'And the departure: “As soon as I had got together everything necessary, I set off, accompanied by Ahoon.”',
+        plain: 'Accompanied by Ahoon. The servant is present in every chapter, and Beelzebub notes him once in four words.',
+      },
+      {
+        theme: 0,
+        idea: 'And the country: “This time we passed through still stranger regions, where the nature of that ill-fated planet was even more extraordinary”',
+        plain: 'Still stranger regions. The comparison is with earlier chapters, and Beelzebub keeps raising it.',
+      },
+      {
+        theme: 0,
+        idea: 'And the vision: “and we encountered, or rather there came within the field of our vision, a much greater number of the various one-brained and two-brained beings which are called ’wild’”',
+        plain: 'Came within the field of our vision. Beelzebub corrects himself mid-sentence, and the correction is precise.',
+      },
+      {
+        theme: 0,
+        idea: 'And their business: “and which at that time came there from remote parts of the continent of Ashhark in order to hunt for prey, that is, to procure their ’first being-food.’”',
+        plain: 'First being-food. To hunt is to eat, and Beelzebub refuses the romantic word.',
+      },
+      {
+        theme: 0,
+        idea: 'And the danger: “These wild beings were then particularly dangerous, not only for the three-brained beings but also for the quadruped beings”',
+        plain: 'Dangerous to both. The animals are counted among the victims from the first page.',
+      },
+      {
+        theme: 0,
+        idea: 'And the cause: “that your favorites, with the cunning proper to them, had already made their slaves, compelling them to work solely for the satisfaction of their egoistic needs.”',
+        plain: 'Slaves, and solely for egoistic needs. Beelzebub states the domestication of animals as an injustice.',
+      },
+      {
+        theme: 0,
+        idea: 'And the second cause: “just at that period there was being crystallized in their presences, again due to the abnormal conditions of being-existence established by the three-brained beings there, a special function”',
+        plain: 'A special function, again due to abnormal conditions. The same causal formula, and it is becoming a rhythm.',
+      },
+      {
+        theme: 0,
+        idea: 'And the deference: “about which I shall tell you at the proper time.”',
+        plain: 'At the proper time. Beelzebub defers, and the deferral is itself a promise.',
       },
       {
         theme: 1,
-        idea: 'At Sincratorza Beelzebub found a settlement of “Self-tamers” who had come from Pearl-land.',
-        plain: 'Self-tamers are beings who try to tame themselves by their own efforts, without a genuine Messenger. In Beelzebub’s account this is what remains of a teaching once its living source is gone.',
+        idea: 'And the consequence: “It was chiefly on account of these wild beings that the regions through which our route lay were almost inaccessible to the three-brained beings of that period”',
+        plain: 'Almost inaccessible. The wild beings determine the route, and Beelzebub says chiefly.',
       },
       {
         theme: 1,
-        idea: 'The practices of the Self-tamers were preserved, but the understanding behind them had thinned.',
-        plain: 'A practice transmitted without the state of being that made it meaningful becomes a technique without a purpose. The robe and the prayers remain; the work does not.',
+        idea: 'And the rule: “It was possible for them to pass through these places only, as they say, ’by day’”',
+        plain: 'As they say. Beelzebub quotes the rule and marks it as theirs.',
+      },
+      {
+        theme: 1,
+        idea: 'And the reason: “that is, when in the atmosphere of their planet the process of Aieioiuoa takes place in the active element Okidanokh.”',
+        plain: 'Aieioiuoa in the atmosphere. The law from the earlier chapter now governs a caravan route.',
+      },
+      {
+        theme: 1,
+        idea: 'And the mechanism: “during this time of the ’krentonalnian’ position of their planet in relation to their sun, almost all the wild beings were in the being-state called ’sleep’”',
+        plain: 'Krentonalnian position. The astronomical term and the ordinary one appear together.',
+      },
+      {
+        theme: 1,
+        idea: 'And the definition: “that is, in the state in which the energy necessary for their ordinary existence is automatically elaborated in their presences”',
+        plain: 'Energy elaborated automatically. Sleep is defined as a process, not as an absence.',
+      },
+      {
+        theme: 1,
+        idea: 'And the contrast: “whereas in three-centered beings, on the contrary, energy is elaborated only when that same sacred process is not occurring in the atmosphere, that is to say, during what they call ’night.’”',
+        plain: 'On the contrary. The sleep of the two kinds is exactly inverted, and Beelzebub gives the inversion as a fact.',
+      },
+      {
+        theme: 1,
+        idea: 'And the practical rule: “At night great vigilance was required and they had to erect artificial shelters to protect themselves and their ’belongings’ from the wild beings”',
+        plain: 'Artificial shelters, and belongings in scare-quotes. Everything they carry is called a belonging.',
+      },
+      {
+        theme: 1,
+        idea: 'And the reason: “for during that period of the krentonalnian position of the planet Earth these wild beings are wide awake and take their first being-food.”',
+        plain: 'Wide awake and take their first being-food. The predators are working when the travellers rest.',
+      },
+      {
+        theme: 1,
+        idea: 'And the habit: “since by then they had become accustomed to using for this purpose chiefly the planetary bodies of weaker beings of other forms arising on their planet”',
+        plain: 'Accustomed to using, and weaker beings. The habit is learned, and Beelzebub says by then.',
+      },
+      {
+        theme: 1,
+        idea: 'And the consequence: “they would prowl about at night and seize such beings in order to make use of their planetary bodies to satisfy this need.”',
+        plain: 'Prowl, seize, and use. Three verbs, and the last is the one Beelzebub means.',
+      },
+      {
+        theme: 1,
+        idea: 'And their qualities: “These wild beings, particularly the smallest ones, were already perfected to the highest degree in wiliness and cunning”',
+        plain: 'Perfected to the highest degree in wiliness. Beelzebub admires the cunning, and it was produced by the same conditions.',
+      },
+      {
+        theme: 1,
+        idea: 'And the cause: “of course also owing to the abnormally established conditions of ordinary being-existence of the three-brained beings there.”',
+        plain: 'Of course also. Even animal cunning is traced to human conditions, and Beelzebub does not hesitate.',
+      },
+      {
+        theme: 1,
+        idea: 'And the watch: “So all along our route we, and especially those we had hired for the semiconscious work, had to be extremely watchful and alert at night in order to protect ourselves, our quadruped workers, and our supplies.”',
+        plain: 'Extremely watchful, three times over. The list of what must be protected ends with the supplies.',
       },
       {
         theme: 2,
-        idea: 'The settlement split into two sections: the Orthodoxhydooraki and the Katoshkihydooraki.',
-        plain: 'The immediate cause was a revolt of the wives — a family quarrel that hardened into a permanent schism. Beelzebub reports it with perfect deadpan.',
+        idea: 'And the image: “A pack of wild beings would gather around our camp at night, having come there to pounce on something suitable for their first being-food”',
+        plain: 'Gather around our camp at night. The siege is daily, and Beelzebub reports it without drama.',
       },
       {
         theme: 2,
-        idea: 'The lesson is that a teaching without a living source splits at the first real disagreement.',
-        plain: 'The form survives; the power behind it does not. This is Beelzebub’s recurring thesis, illustrated here with a community of Self-tamers.',
+        idea: 'And the comparison: “they were rather like a mob of your favorites on the ’floor of the stock exchange’”',
+        plain: 'The floor of the stock exchange. Beelzebub compares predators to traders, and the comparison is deliberate.',
+      },
+      {
+        theme: 2,
+        idea: 'And the second: “or at an ’election of representatives’ to some society or other”',
+        plain: 'An election of representatives. Two images, and the second is the sharper one.',
+      },
+      {
+        theme: 2,
+        idea: 'And the description of that society: “whose nominal aim is the common pursuit of a means to a happy existence for all their fellow beings”',
+        plain: 'Nominal aim. Beelzebub’s word does all the work: the aim is nominal.',
+      },
+      {
+        theme: 2,
+        idea: 'And the qualification: “regardless of their notorious ’castes.’”',
+        plain: 'Regardless of their notorious castes. The castes survive the professed aim, and Beelzebub calls them notorious.',
+      },
+      {
+        theme: 2,
+        idea: 'So the comparison is exact: a mob pressing for advantage, and a pack pressing for food, are the same behaviour.',
+        plain: 'The same behaviour in two settings. Beelzebub’s simile is an argument, not an ornament.',
+      },
+      {
+        theme: 2,
+        idea: 'And the defence: “We kept huge fires burning all night to ’scare away’ the wild beings”',
+        plain: 'Huge fires, and scare away in scare-quotes. Beelzebub quotes his own method sceptically.',
+      },
+      {
+        theme: 2,
+        idea: 'And the transgression: “and our biped workers, although forbidden to do so, destroyed with poisoned ’kilnapara’ arrows the ones that came too near our camp”',
+        plain: 'Although forbidden to do so. The workers disobey, and Beelzebub records the prohibition first.',
+      },
+      {
+        theme: 2,
+        idea: 'And the loss: “Yet not a single night passed without some of what are called ’lions,’ ’tigers,’ and ’hyenas’ carrying off one or more of our quadruped beings”',
+        plain: 'Not a single night. The losses are nightly, and the species are named in their own words.',
+      },
+      {
+        theme: 2,
+        idea: 'And the result: “so that their number shrank daily.”',
+        plain: 'Shrank daily. Beelzebub counts the animals, and the counting is the point.',
+      },
+      {
+        theme: 2,
+        idea: 'And the reflection: “It is true, my boy, that this way back to the Sea of Beneficence took us much longer than the way we had come”',
+        plain: 'Much longer. The journey home is slower, and Beelzebub concedes it before defending it.',
+      },
+      {
+        theme: 2,
+        idea: 'And the justification: “but what we saw and heard during our journey of the strangeness of the psyche of your favorites fully justified the extra time spent.”',
+        plain: 'Fully justified. The value of the journey is psychic observation, and Beelzebub says so.',
+      },
+      {
+        theme: 2,
+        idea: 'And the duration: “We traveled under these conditions for more than a month of their time”',
+        plain: 'More than a month of their time. Beelzebub dates the journey in Earth months, and marks whose time.',
+      },
+      {
+        theme: 2,
+        idea: 'And the arrival: “and finally came upon a small settlement of three-brained beings who, as we learned, had only recently migrated there from Pearl-land”',
+        plain: 'Recently migrated from Pearl-land. The settlement is new, which is why it is isolated.',
+      },
+      {
+        theme: 3,
+        idea: 'And the name: “The name of this settlement was ’Sincratortsa’ and later on, when the surrounding region was populated, this place became its chief center”',
+        plain: 'Sincratortsa, and later its chief centre. The name outlived its village.',
+      },
+      {
+        theme: 3,
+        idea: 'And the change: “The whole country also came to be known by that name, though afterward the name was changed several times, and it is now called ’Tibet.’”',
+        plain: 'Changed several times, and now called Tibet. Beelzebub supplies the modern name for the reader.',
+      },
+      {
+        theme: 3,
+        idea: 'And the arrival: “As we came upon these beings just when night was falling, we asked them for ’shelter’”',
+        plain: 'Just when night was falling. The hour matters, because night is when the packs come.',
+      },
+      {
+        theme: 3,
+        idea: 'And the welcome: “And when they gave us permission to stay in their settlement, we were very glad at the prospect of a night’s rest”',
+        plain: 'Permission to stay, and very glad. Beelzebub allows himself gladness, and it is earned.',
+      },
+      {
+        theme: 3,
+        idea: 'And the exhaustion: “for we were all so exhausted by the constant warfare with the wild beings that it was imperative for us, especially for our biped workers, to spend at least one night in peace.”',
+        plain: 'Constant warfare, and one night in peace. Beelzebub calls the month a warfare, and means it literally.',
+      },
+      {
+        theme: 3,
+        idea: 'And the discovery: “In the course of the conversation that evening, it transpired that all the beings of this settlement belonged to a sect, well known in Pearl-land under the name of the ’Self-Tamers’”',
+        plain: 'Self-Tamers. The name is theirs, and Beelzebub gives it without gloss.',
+      },
+      {
+        theme: 3,
+        idea: 'And its origin: “formed by followers of that very religion which, as I have already told you, purported to be based on the direct instructions of Saint Buddha.”',
+        plain: 'Purported to be based on direct instructions. Beelzebub’s word purported is the whole judgement.',
+      },
+      {
+        theme: 3,
+        idea: 'And the particularity: “the beings of your planet have yet another particularity that long ago became proper to them alone, which consists in this, that no sooner does some new ’havatviernoni,’ or ’religion,’ arise among them than its followers begin to split up into different camps”',
+        plain: 'Havatviernoni, and proper to them alone. The splitting is presented as a planetary habit.',
+      },
+      {
+        theme: 3,
+        idea: 'And the next step: “and each of these soon forms what is called a ’sect’ of its own”',
+        plain: 'Soon forms a sect. The speed is part of the observation.',
+      },
+      {
+        theme: 3,
+        idea: 'And the first strangeness: “those who belong to such a sect never call themselves ’sectarians,’ as the name is considered offensive, they are called this only by those who do not belong to their sect”',
+        plain: 'Never call themselves sectarians. The word is an accusation, and Beelzebub notes who applies it.',
+      },
+      {
+        theme: 3,
+        idea: 'And the second, which is the sharp one: “The adherents of a sect are ’sectarians’ for others only as long as they have no ’guns’ and ’ships’ at their disposal”',
+        plain: 'Only as long as they have no guns and ships. The label depends on power, and Beelzebub states the condition flatly.',
+      },
+      {
+        theme: 3,
+        idea: 'And the consequence: “but as soon as they get hold of enough guns and ships, what had been a particular sectarian doctrine at once becomes the dominant religion.”',
+        plain: 'At once becomes the dominant religion. A heresy and an orthodoxy differ only in armaments.',
+      },
+      {
+        theme: 3,
+        idea: 'So Beelzebub’s digression is not about Buddhism: it is a general law about how any belief becomes official.',
+        plain: 'A general law, not a local anecdote. The digression is the chapter’s thesis about institutions.',
+      },
+      {
+        theme: 3,
+        idea: 'And the application: “The beings both of this settlement and of many other districts in Pearl-land had become sectarians after having broken away from the religion whose doctrine I had studied in detail, and which later was known as ’Buddhism’”',
+        plain: 'Broken away, and later was known as Buddhism. Beelzebub names the religion by its later name, and marks the change.',
+      },
+      {
+        theme: 3,
+        idea: 'And the principle they distorted: “This sect of the Self-Tamers arose owing to that distorted understanding of one of the principles of the Buddhist religion which, as I have already told you, they called ’suffering in solitude.’”',
+        plain: 'Suffering in solitude. The principle is a distortion, and Beelzebub says distorted understanding.',
+      },
+      {
+        theme: 3,
+        idea: 'And the consequence for the settlement: “And it was in order to give themselves up to this famous ’suffering,’ without hindrance from others like themselves, that these beings with whom we spent the night had settled so far away from their own people.”',
+        plain: 'Without hindrance from others like themselves. They fled their own people in order to be free to suffer.',
+      },
+      {
+        theme: 3,
+        idea: 'And Beelzebub’s reaction: “everything I learned that night and saw the next day of the devotees of that sect made such a painful impression upon me that for many of their ’centuries’ I could never recall it without ’shuddering.’”',
+        plain: 'For many of their centuries. Beelzebub measures his shuddering in Earth centuries, and quotes the word shuddering.',
+      },
+      {
+        theme: 3,
+        idea: 'And the promise: “And so I should like to tell you in some detail about what I then saw and learned.”',
+        plain: 'In some detail. The narrative promises detail, and the detail follows.',
+      },
+      {
+        theme: 4,
+        idea: 'And the invention: “During our conversation that evening I learned that while still in Pearl-land, before their migration to this isolated place, the leaders of this sect had invented a special form of ’suffering.’”',
+        plain: 'Invented a special form of suffering. The word invented is Beelzebub’s, and it is decisive.',
+      },
+      {
+        theme: 4,
+        idea: 'And the decision: “They had decided to withdraw to some inaccessible place where other beings, not belonging to their sect and not ’initiated’ into its ’arcana,’ would be unable to prevent them from inflicting upon themselves this particular form of ’suffering’ they had invented.”',
+        plain: 'Unable to prevent them. The withdrawal is to guarantee that nobody interferes with the practice.',
+      },
+      {
+        theme: 4,
+        idea: 'And the search: “After a long search, they finally found this place that we had come upon by chance, and saw that it was well suited to their purpose.”',
+        plain: 'By chance, and well suited. The travellers found by accident what the sect had searched for.',
+      },
+      {
+        theme: 4,
+        idea: 'And the migration: “As they were already solidly organized and materially secure, in the face of great difficulties they migrated with their families to this place”',
+        plain: 'Solidly organized and materially secure. The migration was an operation, and it had resources behind it.',
+      },
+      {
+        theme: 4,
+        idea: 'And the character of the place: “which was almost inaccessible to their ordinary countrymen and which, as I have already said, they named ’Sincratortsa.’”',
+        plain: 'Almost inaccessible to their ordinary countrymen. The isolation was the requirement.',
+      },
+      {
+        theme: 4,
+        idea: 'And the beginning: “At first, while they were settling down in this new place, they existed more or less in harmony”',
+        plain: 'More or less in harmony. Beelzebub hedges even the harmony, and the hedge is enough.',
+      },
+      {
+        theme: 4,
+        idea: 'And the discovery: “but when they began actually putting into practice the special form of ’suffering’ they had invented, their families, and particularly their wives, having discovered what that form of suffering really was, rebelled and made a great outcry”',
+        plain: 'Particularly their wives, and a great outcry. The families found out, and Beelzebub says particularly.',
+      },
+      {
+        theme: 4,
+        idea: 'And the result: “which resulted in a schism.”',
+        plain: 'A schism. One word, and it ends the harmony.',
+      },
+      {
+        theme: 4,
+        idea: 'And the timing: “This schism had occurred not long before our arrival at Sincratortsa and already small groups were beginning to migrate to new places that they considered even more suitable for an isolated existence.”',
+        plain: 'Small groups already migrating. The schism was recent, and it was already splitting again.',
+      },
+      {
+        theme: 4,
+        idea: 'And the pledge: “It turned out that the leaders of the sect, while they were still in Pearl-land, had pledged themselves to withdraw completely from beings like themselves, and to stop at nothing in order to attain liberation”',
+        plain: 'Stop at nothing. The pledge was absolute, and Beelzebub quotes it exactly.',
+      },
+      {
+        theme: 4,
+        idea: 'And its object: “from the consequences of the properties of that organ of which the divine teacher, Saint Buddha, had spoken”',
+        plain: 'The organ, unnamed here. Beelzebub quotes the teacher’s silence about the name.',
+      },
+      {
+        theme: 4,
+        idea: 'And its duration: “Their pledge committed them to exist in a certain way until their planetary bodies were completely destroyed, in other words, until their death”',
+        plain: 'Until their planetary bodies were completely destroyed. Beelzebub translates death into his own terms.',
+      },
+      {
+        theme: 4,
+        idea: 'And its purpose: “to ’purify’ what they called their ’souls’ of all the alien deposits due to that organ kundabuffer which, as Saint Buddha had told them, their ancestors had once possessed”',
+        plain: 'Alien deposits, and the organ named at last. The purification is of deposits, and Beelzebub quotes their word souls.',
+      },
+      {
+        theme: 4,
+        idea: 'And the promised reward: “And having freed themselves from these consequences, they would acquire the possibility, as the divine teacher had also said, of reblending with the all-embracing Holy Prana.”',
+        plain: 'Reblending with the all-embracing Holy Prana. The reward is a merging, and it was promised by the teacher.',
+      },
+      {
+        theme: 4,
+        idea: 'And the failure: “their wives on learning its true nature had rebelled, many of these sectarians, under the influence of their wives, declined to carry out the obligations they had assumed in Pearl-land”',
+        plain: 'Under the influence of their wives. Beelzebub states the cause without apology, and it is the cause he gives.',
+      },
+      {
+        theme: 4,
+        idea: 'And the result: “and as a result they split up into two independent parties.”',
+        plain: 'Two independent parties. The same division that appears in other chapters, and it comes from a marriage.',
+      },
+      {
+        theme: 5,
+        idea: 'And the new names: “From then on these sectarians, formerly called the ’Self-Tamers,’ began to be called by different names”',
+        plain: 'Different names. The old name is dropped as soon as the split occurs.',
+      },
+      {
+        theme: 5,
+        idea: 'And the first: “Those who remained faithful to the obligations they had taken upon themselves were called ’Orthodoxhaidooraki’”',
+        plain: 'Orthodoxhaidooraki. The faithful keep the long name, and Beelzebub reproduces it exactly.',
+      },
+      {
+        theme: 5,
+        idea: 'And the second: “while those who had renounced certain of the obligations assumed in their native land were called ’Katoshkihaidooraki’”',
+        plain: 'Katoshkihaidooraki. The renouncers get a name of their own, and both names come from the same root.',
+      },
+      {
+        theme: 5,
+        idea: 'And the monastery: “At the time of our arrival in Sincratortsa, the sectarians named ’Orthodoxhaidooraki’ had established, not far from their original settlement, a well-organized ’monastery’ where their special form of suffering was in full swing.”',
+        plain: 'Well-organized, and in full swing. Two phrases, and the second is the one that matters.',
+      },
+      {
+        theme: 5,
+        idea: 'And the next day: “we passed very near this monastery of the Orthodoxhaidooraki sect of the Buddhist religion. And as it was the hour of day when we usually made a halt to feed our quadruped workers, we asked the monks to allow us to stop for a while in the shelter of their monastery.”',
+        plain: 'To feed our quadruped workers. The request is practical, and the animals are the reason for it.',
+      },
+      {
+        theme: 5,
+        idea: 'And the reception: “Strange and unusual as it may seem, these beings who bore the name of ’monk’ did not refuse our objectively just request”',
+        plain: 'Objectively just request. Beelzebub judges the request by an objective standard, and says so.',
+      },
+      {
+        theme: 5,
+        idea: 'And the contrast: “but admitted us at once, without any of the swaggering that has become proper there throughout the centuries to monks of all doctrines.”',
+        plain: 'Of all doctrines. Beelzebub generalises from one house to every monastery on the planet.',
+      },
+      {
+        theme: 5,
+        idea: 'And the consequence: “Thereupon we unexpectedly found ourselves in the ’holy of holies’ of this doctrine, just that sphere which the beings of the planet Earth, from the very beginning, have been so ingenious in hiding from observation.”',
+        plain: 'The holy of holies, and ingeniously hidden. Beelzebub praises the ingenuity of the concealment.',
+      },
+      {
+        theme: 5,
+        idea: 'And the method: “In other words, they become so skillful at wiseacring and making a ’mystery’ of something, and then so thoroughly concealing this ’mystery’ by all sorts of means, that even beings with Pure Reason cannot penetrate to the heart of it.”',
+        plain: 'Even beings with Pure Reason. The concealment defeats the best Reason, and Beelzebub says so.',
+      },
+      {
+        theme: 5,
+        idea: 'And the plan: “The monastery of the Orthodoxhaidooraki sect of the Buddhist religion occupied a large square surrounded by a massive wall, which protected those within from beings of their own kind and from wild beings.”',
+        plain: 'From beings of their own kind and from wild beings. The wall is against both, and the first is the point.',
+      },
+      {
+        theme: 5,
+        idea: 'And the buildings: “In the center of this vast walled enclosure stood a large, solidly built structure that formed the main part of the monastery.”',
+        plain: 'Solidly built. Beelzebub notes the permanence of the construction.',
+      },
+      {
+        theme: 5,
+        idea: 'And the division: “In one half of this building the monks carried on their ordinary being-existence; and in the other they practiced those manipulations that were the special feature of the belief of their sect, but which to outsiders were ’arcana.’”',
+        plain: 'One half ordinary, one half arcana. The split inside the building matches the split inside the sect.',
+      },
+      {
+        theme: 5,
+        idea: 'And the cells: “Along the inner side of the encircling wall, and built solidly into the wall itself, was a row of small cell-like compartments, set close together”',
+        plain: 'Built solidly into the wall. The cells are not rooms; they are masonry.',
+      },
+      {
+        theme: 5,
+        idea: 'And the difference: “And it was precisely in the nature of these cell-like structures that lay the difference between this monastery and monasteries in general on the planet Earth.”',
+        plain: 'Precisely in the nature of these structures. Beelzebub isolates what is unusual, and it is architectural.',
+      },
+      {
+        theme: 6,
+        idea: 'And the description: “These sentry-box structures were entirely walled in on all sides, except for a small opening near the bottom, through which, with great difficulty, a hand could be thrust”',
+        plain: 'Sentry-box structures. Beelzebub’s word is a soldier’s box, and the hand is thrust with difficulty.',
+      },
+      {
+        theme: 6,
+        idea: 'And the purpose: “It was within these ’cells’ that the ’deserving’ members of the sect were to be perpetually immured”',
+        plain: 'Deserving, in scare-quotes, and perpetually. Beelzebub quotes their criterion and their duration.',
+      },
+      {
+        theme: 6,
+        idea: 'And the occupation: “and there they were to occupy themselves with certain manipulations of what they call their ’emotions’ and ’thoughts’ until the total destruction of their planetary existence”',
+        plain: 'Until the total destruction of their planetary existence. The sentence ends at death, and Beelzebub does not soften it.',
+      },
+      {
+        theme: 6,
+        idea: 'And the connection: “And it was when the wives of these sectarians known as ’Self-Tamers’ found out about all this that they raised their great outcry.”',
+        plain: 'Found out about all this. Beelzebub returns to the wives, and the outcry is now explained.',
+      },
+      {
+        theme: 6,
+        idea: 'And the rules: “In the religious teaching of this sect there was a full explanation of just what manipulations had to be practiced on oneself, and for how long, in order ultimately to merit being immured in one of these ’cells’”',
+        plain: 'A full explanation, and to merit. The immurement is a prize, and the rules for earning it are written down.',
+      },
+      {
+        theme: 6,
+        idea: 'And the ration: “there to receive once every twenty-four hours a piece of bread and a small jug of water.”',
+        plain: 'Bread and a small jug of water, every twenty-four hours. The ration is exact, and it is exact in the source.',
+      },
+      {
+        theme: 6,
+        idea: 'And the occupancy: “When we were admitted within the walls of that terrible monastery, every one of these monstrous ’cells’ was occupied”',
+        plain: 'Every one occupied, and monstrous. Beelzebub admits the impression before the description is finished.',
+      },
+      {
+        theme: 6,
+        idea: 'And the attendants: “and the care of the immured, that is, giving them once every twenty-four hours through the tiny opening a piece of bread and a small jug of water, was undertaken with great reverence by other sectarians, themselves candidates for immurement”',
+        plain: 'With great reverence, and themselves candidates. The attendants are waiting for the same box.',
+      },
+      {
+        theme: 6,
+        idea: 'And their state: “who while awaiting their turn existed in the large building in the center of the monastery square.”',
+        plain: 'Awaiting their turn. The building is a queue, and Beelzebub says so by implication.',
+      },
+      {
+        theme: 6,
+        idea: 'And the end: “Your immured favorites did indeed remain in those monstrous sepulchers until their motionless and half-starved existence, so full of deprivation, came to an end.”',
+        plain: 'Motionless and half-starved. Three adjectives, and Beelzebub calls the cells sepulchers.',
+      },
+      {
+        theme: 6,
+        idea: 'And the replacement: “As soon as the companions of the immured learned that one of them had ceased to exist, his planetary body was removed from the improvised sepulcher and at once, in place of the being who had thus destroyed himself, another unfortunate fanatic of that maleficent religious teaching was walled up.”',
+        plain: 'At once, in place of the being. The replacement is immediate, and the dead are called destroyed themselves.',
+      },
+      {
+        theme: 6,
+        idea: 'And the supply: “And the ranks of these fanatical monks were always being filled with other members of that peculiar sect constantly coming from Pearl-land.”',
+        plain: 'Always being filled. The sect in Pearl-land keeps supplying the wall.',
+      },
+      {
+        theme: 6,
+        idea: 'And the knowledge: “In Pearl-land itself all the adherents of that sect already knew of the existence of this specially convenient place for accomplishing the ’crowning act’ of their religious doctrine”',
+        plain: 'Specially convenient, and the crowning act. Beelzebub quotes their euphemism and lets it stand.',
+      },
+      {
+        theme: 6,
+        idea: 'And the basis: “which was supposedly based on the exact instructions of Saint Buddha”',
+        plain: 'Supposedly, and exact instructions. Two hedges in five words, and both are Beelzebub’s.',
+      },
+      {
+        theme: 6,
+        idea: 'And the agents: “and in every large center they even had what are called ’agents’ to help them get there.”',
+        plain: 'Agents, to help them get there. The arrangement is administered, and Beelzebub names the officials.',
+      },
+      {
+        theme: 6,
+        idea: 'And the departure: “Having rested and fed our biped and quadruped workers, we left behind us that melancholy place of sacrifice to the wretched organ”',
+        plain: 'Melancholy place of sacrifice. Beelzebub names what he saw, and the naming is the only comment he allows.',
+      },
+      {
+        theme: 6,
+        idea: 'And the aside: “which, according to the ruminations of certain Most High Cosmic Individuals, for some reason or other, had to be implanted in the presence of the former three-brained beings of that ill-fated planet.”',
+        plain: 'For some reason or other. Beelzebub concedes that the reasons of the Highest are unknown to him.',
+      },
+      {
+        theme: 6,
+        idea: 'And the sigh: “Eh-h-h-h-kh… my boy,” sighed Beelzebub, “as you can imagine, it was scarcely with agreeable sensations or happy reflections that we departed from that place.”',
+        plain: 'Eh-h-h-h-kh. Beelzebub sighs in the text, and the sigh is transcribed.',
+      },
+      {
+        theme: 7,
+        idea: 'And the return: “Continuing our route toward the Sea of Beneficence, we again passed through a region having high projections of many different forms, with conglomerations of intraplanetary minerals that had erupted to the surface from great depths.”',
+        plain: 'Erupted from great depths. Beelzebub describes the geology in his own vocabulary, and it is geology.',
+      },
+      {
+        theme: 7,
+        idea: 'And the fact: “Here I must say something about an exceedingly strange fact I observed concerning that part of the surface of your planet.”',
+        plain: 'An exceedingly strange fact. Beelzebub flags the observation before giving it.',
+      },
+      {
+        theme: 7,
+        idea: 'And the first sighting: “The first time I passed through this region, now called ’Tibet,’ its peaks were, it is true, unusually far above the surface of the Earth, but did not differ particularly from similar elevations on other continents”',
+        plain: 'Did not differ particularly. The first time, the mountains were ordinary among mountains.',
+      },
+      {
+        theme: 7,
+        idea: 'And the second: “But during my sixth and last personal sojourn on the planet Earth, when my way took me once more through those memorable regions, I observed that in no more than a few score of their centuries the whole of this region had projected so far above the rest of the planet”',
+        plain: 'A few score of their centuries. Beelzebub dates the change, and it is fast on his scale.',
+      },
+      {
+        theme: 7,
+        idea: 'And the comparison: “that no heights on any of the other continents could even be compared with it”',
+        plain: 'Could not even be compared. The change is not one of degree on Beelzebub’s evidence.',
+      },
+      {
+        theme: 7,
+        idea: 'And the instance: “the principal chain of peaks in the region we were passing through, which the beings there call a ’mountain range,’ had in the interval projected so far upward that some of its peaks are to this day the loftiest of all the abnormal projections of that ’vainly long-suffering planet’”',
+        plain: 'Vainly long-suffering planet. Beelzebub’s epithet returns, and the peaks are the loftiest abnormal projections.',
+      },
+      {
+        theme: 7,
+        idea: 'And the aside: “And I dare say that if you climbed one you might perhaps be able, with the aid of a ’teskooano,’ to ’distinguish clearly’ the opposite side of this peculiar planet”',
+        plain: 'With the aid of a teskooano. Beelzebub offers Hassein a telescopic view of the far side of the Earth.',
+      },
+      {
+        theme: 7,
+        idea: 'And the first thought: “When I first observed that strange phenomenon taking place on your highly original planet, I at once thought that it very likely contained the germ for the arising of some future misfortune on a great cosmic scale”',
+        plain: 'The germ for a future misfortune. Beelzebub reads the geology as a prophecy.',
+      },
+      {
+        theme: 7,
+        idea: 'And the study: “Later, when I made a statistical study of that abnormal phenomenon, my first apprehension grew all the more”',
+        plain: 'A statistical study. Beelzebub’s method is measurement, and the measurement increased his fear.',
+      },
+      {
+        theme: 7,
+        idea: 'And the increase: “because in one section of my statistics it was shown that the height of the mountain chain increased from ’decade to decade’”',
+        plain: 'From decade to decade. The rate is given, and it is the reason for the alarm.',
+      },
+      {
+        theme: 7,
+        idea: 'And the second finding: “The same section also showed when and how terrestrial ’planetary tremors’ or, as your favorites call them, ’earthquakes,’ occur as a result of the excessive height of those Tibetan peaks.”',
+        plain: 'When and how, and as a result of the height. The statistics connect the peaks to the quakes.',
+      },
+      {
+        theme: 7,
+        idea: 'And the qualification: “Although planetary tremors, or earthquakes, are often provoked in that planet of yours by other intraplanetary disharmonies resulting from the two great transapalnian perturbations”',
+        plain: 'Often provoked by other disharmonies. Beelzebub allows other causes, and then limits them.',
+      },
+      {
+        theme: 7,
+        idea: 'And the main claim: “nevertheless most of the planetary tremors there, especially in recent centuries, have taken place solely on account of those excessive elevations”',
+        plain: 'Most, and solely. The claim is strong, and Beelzebub narrows it to recent centuries first.',
+      },
+      {
+        theme: 8,
+        idea: 'And the cause: “And this is because, due to these excessive elevations, equally disproportionate projections have arisen in the presence of the atmosphere of that planet”',
+        plain: 'Disproportionate projections in the atmosphere. The effect is not only in the stone.',
+      },
+      {
+        theme: 8,
+        idea: 'And the term: “in other words, what is called the ’blastegoklornian sphere’ of the atmosphere of the Earth has acquired, and in certain places continues to acquire, a materialized presence that projects too far”',
+        plain: 'Blastegoklornian sphere. The atmosphere has a materialized presence, and it projects too far.',
+      },
+      {
+        theme: 8,
+        idea: 'And the consequence: “to permit the ’reciprocal blending of the results’ of all the planets of that system”',
+        plain: 'Too far to permit the blending. The overhang blocks a cosmic process.',
+      },
+      {
+        theme: 8,
+        idea: 'And the mechanism: “Thus, during the movement of the Earth, in the course of the process known as the ’common-system harmony,’ its atmosphere ’hooks on,’ as it were, at certain times to the atmospheres of other planets or comets of that system”',
+        plain: 'Hooks on. Beelzebub’s image for a quake is a catch, and he puts it in scare-quotes.',
+      },
+      {
+        theme: 8,
+        idea: 'And the result: “And owing to these ’hookings-on,’ ’planetary tremors’ or ’quakes’ occur in corresponding places in the common presence of your planet.”',
+        plain: 'In corresponding places. The quakes are local, and they correspond to the overhangs.',
+      },
+      {
+        theme: 8,
+        idea: 'And the further factor: “I must also explain to you that the region of the common presence of the planet where these ’tremors’ occur depends upon the position occupied by the planet itself in the process of the ’common-system harmonious movement’”',
+        plain: 'Depends upon the position. Where a quake occurs is a question of orbital position, not of geology.',
+      },
+      {
+        theme: 8,
+        idea: 'And the warning: “Be that as it may, if this abnormal growth of the Tibetan mountains continues, sooner or later a catastrophe on a general cosmic scale is inevitable.”',
+        plain: 'Inevitable, if it continues. Beelzebub states a condition and a consequence, and leaves the condition open.',
+      },
+      {
+        theme: 8,
+        idea: 'And the assurance: “However, if this menace I perceive becomes evident, the Most High, Most Sacred Cosmic Individuals will no doubt take the proper measures at the proper time.”',
+        plain: 'No doubt. Beelzebub’s confidence here is qualified, and the qualification is the word no doubt.',
+      },
+      {
+        theme: 8,
+        idea: 'And the interruption: “’Please, please, Your Right Reverence!’ interrupted Ahoon, and he rattled off the following”',
+        plain: 'Please, please, and rattled off. Ahoon interrupts, and Beelzebub lets him.',
+      },
+      {
+        theme: 8,
+        idea: 'And the titles: “’Allow me to report to Your Right Reverence some information I happened to pick up about the growth of those Tibetan mountains you have deigned to mention’”',
+        plain: 'Deigned to mention. Ahoon’s flattery is exact, and Beelzebub accepts it without comment.',
+      },
+      {
+        theme: 8,
+        idea: 'And the source: “’Just before our flight from the planet Karatas, continued Ahoon, I had the pleasure of meeting the Archangel Vilooar, the governor of our solar system, and His Magnificence condescended to recognize me and to speak with me.’”',
+        plain: 'The governor of our solar system. Ahoon has met the administrator, and he reports the meeting.',
+      },
+      {
+        theme: 8,
+        idea: 'And the memory: “’Perhaps Your Right Reverence remembers that while we were existing on the planet Zernakoor, His Magnificence the Archangel Vilooar was still an ordinary angel, and often used to drop in to see us.’”',
+        plain: 'Still an ordinary angel. The governor was once a visitor, and Ahoon remembers him.',
+      },
+      {
+        theme: 8,
+        idea: 'And the petition: “’at the last, most high, most sacred reception of finally reintegrated Cosmic Results, a certain Individual, Saint Lama, had had the privilege in the presence of all the Sacred Individuals, of personally presenting at the feet of our Endless Uni-Being a petition regarding the abnormal growth of some of the elevations of a planet belonging, apparently, to that solar system’”',
+        plain: 'A petition, and apparently. Ahoon reports the petition, and hedges about which system it concerned.',
+      },
+      {
+        theme: 8,
+        idea: 'And the answer: “’And our All-Gracious Endlessness, granting his request, immediately commanded that the Archangel Looisos be sent to that solar system where, as one already familiar with it, he might clarify on the spot the causes of these projections and take appropriate measures.’”',
+        plain: 'The request is granted at once, and the response is instant, and Beelzebub’s fear was misplaced.',
+      },
+      {
+        theme: 8,
+        idea: 'And the news: “’That is why His Conformity the Archangel Looisos is just now hurriedly winding up his current affairs in order to set off for that planet.’”',
+        plain: 'Hurriedly winding up his current affairs. The administrator is already on his way.',
+      },
+      {
+        theme: 8,
+        idea: 'And Beelzebub’s relief: “’Good, good, dear Ahoon,’ commented Beelzebub, and he added ’Thank you for this information’”',
+        plain: 'Good, good, dear Ahoon. Beelzebub thanks the servant, and the thanks is genuine.',
+      },
+      {
+        theme: 8,
+        idea: 'And the joke: “’What you have just said will undoubtedly help to destroy the anxiety that arose in my presence when I first noticed the abnormal growth of those Tibetan mountains, namely, my anxiety that the precious memory of our wisest of the wise, the infinitely revered Mullah Nasr Eddin, might completely disappear from the Universe.’”',
+        plain: 'The anxiety was that Mullah Nasr Eddin’s memory might disappear. Beelzebub’s real fear was literary, and he says so.',
+      },
+      {
+        theme: 8,
+        idea: 'And the note that follows: “Having said this, and allowing his face to assume its customary expression, Beelzebub went on”',
+        plain: 'Allowing his face to assume its customary expression. The joke is over, and Beelzebub puts his face back.',
+      },
+      {
+        theme: 9,
+        idea: 'And the end of the journey: “We continued our journey through the region now called ’Tibet,’ encountering hardships of every kind, and we finally came to the source of the river named ’Keria Chi’”',
+        plain: 'Hardships of every kind, and the source of a river. Beelzebub ends the travel narrative at a source.',
+      },
+      {
+        theme: 9,
+        idea: 'And the water: “A few days later, sailing down the river to the Sea of Beneficence, we regained our ship Occasion.”',
+        plain: 'Sailing down, and the ship Occasion. The vessel has a name, and it is the one from earlier chapters.',
+      },
+      {
+        theme: 9,
+        idea: 'And the new beginning: “After this third descent of mine to the planet Earth I did not go there again in person for a considerable period”',
+        plain: 'The third descent. Beelzebub numbers his visits, and the numbering matters to his chronology.',
+      },
+      {
+        theme: 9,
+        idea: 'And the substitute: “nevertheless from time to time I observed these favorites of yours attentively through my big teskooano.”',
+        plain: 'Through my big teskooano. He watches from a distance, and he says attentively.',
+      },
+      {
+        theme: 9,
+        idea: 'And the reason: “And I did not go there for a long time for the following reason: soon after returning to Mars, I became interested in an enterprise that the Martian three-brained beings were just then carrying out on the surface of their planet.”',
+        plain: 'An enterprise on Mars. The chapter turns to engineering, and Beelzebub’s interest is declared.',
+      },
+      {
+        theme: 9,
+        idea: 'And the description of Mars: “the planet Mars is for the system Ors, to which it belongs, a ’mdnel-haootian link’ in the transformation of cosmic substances”',
+        plain: 'Mdnel-haootian link. Beelzebub gives Mars a function in the system, and names it.',
+      },
+      {
+        theme: 9,
+        idea: 'And the consequence: “consequently it has a ’keskestasantnian firm surface,’ that is to say, one half of its surface consists of land presence and the other of ’saliakooriapnian’ masses”',
+        plain: 'Half land, half water, and the words are Beelzebub’s.',
+      },
+      {
+        theme: 9,
+        idea: 'And the translation: “or, as your favorites would say, one half of it is land in one continuous continent, and the other half is covered with water.”',
+        plain: 'One continuous continent. Beelzebub gives the ordinary description, and it is oddly flat.',
+      },
+      {
+        theme: 9,
+        idea: 'And the food: “as the three-brained beings of the planet Mars use only ’prosphora’ or, as your favorites call it, ’bread,’ for their first being-food, they always sow ’wheat’ on the land half of their planet.”',
+        plain: 'Prosphora, or bread. The Martians eat what the favourites call bread, and they sow wheat for it.',
+      },
+      {
+        theme: 9,
+        idea: 'And the problem: “But since the wheat derived the moisture it needed for the ’evolving djartklom’ only from what is called ’dew,’ the yield from one grain of wheat was only a seventh part of the total process of the sacred Heptaparaparshinokh”',
+        plain: 'Dew only, and a seventh part. The shortfall is measured against the law of seven.',
+      },
+      {
+        theme: 9,
+        idea: 'And the insufficiency: “As this amount of wheat was insufficient for their needs, and in order to get more they would have to utilize the planetary saliakooriap”',
+        plain: 'Insufficient, and the remedy is the sea. The problem is quantitative, and Beelzebub states it as such.',
+      },
+      {
+        theme: 9,
+        idea: 'And the debate: “the three-centered beings there had been talking ever since our arrival of bringing the necessary quantity of saliakooriap from the opposite side of the planet to the side where their being-existence proceeded.”',
+        plain: 'Talking ever since our arrival. The plan predates Beelzebub’s visit, and it was still only talk.',
+      },
+      {
+        theme: 9,
+        idea: 'And the decision: “Several of their years later, they finally decided the question and made the necessary preparations, and just before I returned from the planet Earth they set to work digging special ’canals’ for conducting the saliakooriap.”',
+        plain: 'Several of their years later. Beelzebub dates the decision, and the digging begins as he leaves.',
+      },
+      {
+        theme: 9,
+        idea: 'And the character of the work: “This undertaking, my boy, was extremely complicated, and to carry it out the beings of the planet Mars were constantly inventing all sorts of ’machines’ and ’appliances,’ among which were many original and ingenious ones”',
+        plain: 'Original and ingenious. Beelzebub praises Martian invention, and he does so rarely.',
+      },
+      {
+        theme: 9,
+        idea: 'And the reason for his interest: “and as I was always interested in any new invention, I was very much taken by this work.”',
+        plain: 'Very much taken. Beelzebub’s fascination is with inventions, and he admits it.',
+      },
+      {
+        theme: 9,
+        idea: 'And the access: “By the courtesy of those kind Martians I spent nearly all my time at these works, and that is why during this period I very seldom descended to the other planets of that solar system.”',
+        plain: 'Nearly all my time at these works. Beelzebub was a spectator at the site, and he says so.',
+      },
+      {
+        theme: 9,
+        idea: 'And the friendship: “Occasionally, however, for a rest, I flew to the planet Saturn to visit Gornahoor Harharkh, who meanwhile had become my real essence-friend”',
+        plain: 'My real essence-friend. Beelzebub uses the same phrase for the Martian friend of another chapter.',
+      },
+      {
+        theme: 9,
+        idea: 'And the telescope: “and to whom I am indebted for such a marvel as my big teskooano which, as I have already told you, increases the visibility of remote concentrations 7,000,285 times.”',
+        plain: '7,000,285 times. The figure is exact, and it is given again at the close of the chapter.',
+      },
+      {
+        theme: 9,
+        idea: 'So the chapter ends where it began: with travel, and with an instrument that extends the sight.',
+        plain: 'Travel and an instrument. The chapter’s frame is a journey, and its closing gift is a telescope.',
       },
     ],
   },
