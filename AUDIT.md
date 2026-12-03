@@ -1624,3 +1624,128 @@ Raoorkh."
 After chapter 23, **4,180 cards** are in the app and **12 chapters** remain
 above 1,200 book characters per card, needing about **265** more quote-verified
 cards. Worst first: 19, 27, 21, 44, 32, 20, 18, 22, 1, 46, 26, 17.
+
+---
+
+## Round 13 — chapter 19, "Beelzebub's Tale About His Second Descent"
+
+Chapter 19 was the worst-covered chapter left in the book: **47,890 book
+characters on 7 cards**, 6,841 per card against a book-wide norm of roughly
+1,050. The seven cards were a sketch — Atlantis, three religions, a priest, a
+lesson — and the gist mentioned only Ashhark, Abdil and the offerings. It is
+now **56 themes and 199 cards**, 241 characters per card.
+
+### What the chapter actually says
+
+The descent is dated: *"I descended to your planet Earth for the second time
+only eleven of their centuries after my first descent."* The catastrophe that
+followed the first was *"local in character"*; Atlantis *"was engulfed within
+the planet"* and new land masses rose in its place. The tribe survived because
+a year beforehand their *"tribal pythoness"* had prophesied migration to a
+smaller continent, **Grabontzi**, now Africa — and she could do it *"thanks to
+a special being-property which … can be acquired by beings only intentionally
+by means of what is called 'being-partkdolgduty.'"*
+
+Looisos explains the second catastrophe mechanically: when two large fragments
+were torn away at the first disaster, *"the 'center of gravity' of its entire
+presence had no time to shift to a corresponding new position,"* and the
+planet moved with it out of place until the moment it finally did shift. The
+Moon and **Anulios** became independent *kofenshars*. Then the errand: a surplus
+of sacred **askokin** from Earth is *"seriously hindering the correct exchange
+of substances between the Moon and its atmosphere."* The task given to
+Beelzebub is not to stop the slaughter by force — an *"extreme sacred process"*
+was available and ruled out — but to make the notion untenable *"by making use
+of the being-Reason they have in their presence."*
+
+He lands on the **Colhidius** (the Caspian), sails fifteen terrestrial days up
+the **Oxoseria** (now the Amu Darya, diverted north by a minor tremor into the
+hollow that became the Aral Sea), and reaches **Koorkalai** in **Tikliamish**.
+The three groups of Ashhark — Tikliamish (now the Karakum), Maralpleicie (the
+Gobi) and Pearl-land (Hindustan) — shared one crystallized striving: *"instead
+of the impulse called 'needful striving for self-perfection,' … a also needful
+but very strange striving … to have all the other beings of their planet
+consider their country the 'center of culture' of the whole Earth."*
+
+### The argument, which is the spine of the chapter
+
+He begins in the *kaltaani* — later chaikhanas, ashkhanas, caravanserais, now
+cafés, restaurants and clubs — *"because … there was no place where one could
+observe and study so well the specific peculiarities of the psyche of the
+beings of a country."* There he meets the priest **Abdil**, in whom *"the
+function called 'conscience,' which should be present in every three-centered
+being, was not yet altogether atrophied."*
+
+The custom is at its height: vows of slaughter for good fortune, and *"if it
+turned out otherwise, they would increase the slaughter."* Beings were divided
+into clean and unclean, slaughtered in special places — the most celebrated on
+a mountain where a wonder-worker named **Aliman** was supposed to have been
+*"taken up alive"* — and the victims were mostly slaves and captives of
+conquered communities, *"beings of a conquered community which had lost its
+importance through the action of the law of 'Solioonensius.'"* Sometimes the
+strong brought the weak: *"a father … brought his son; a husband his wife."*
+
+The talk with Abdil runs from faith to the value of the life destroyed. Beel-
+zebub concedes faith first — *"It is very good to have faith in something,
+whatever it may be, even if you don't know exactly in whom or in what"* — and
+gives its function: *"it is by faith, and by faith alone, that there can appear
+the intensity of being-self-consciousness necessary for everyone."* Only then
+does he ask the question: *"what has the destruction of the existence of
+another being to do with this faith — above all when you destroy it in the name
+of its Creator?"*
+
+The hinge is one sentence: *"For Him there is no difference between the life of
+men and the life of beings of any other form."* Everything after it is
+worked out by example — the fish that cannot sit at the table, the man who
+cannot live in water, the donkey created two-brained because *"that
+organization of its common presence is necessary for cosmic existence on the
+planet,"* man created also as a *"field of hope,"* and the unequal distribution
+of power explained by a surplus of cosmic substances that Great Nature
+transforms in the donkey *"into the power and strength of certain of its organs
+for its present existence alone."* Then the sheep and the lion: *"a lion is
+'unclean' simply because men are afraid of it."* Then the dog and the cat, and
+the rule drawn from them: *"A cat must not be despised for this, nor beaten,
+nor humiliated, on the contrary it should be given its due, as occupying a
+higher rung on the ladder of evolution of 'self-consciousness.'"* The chapter
+ends its doctrinal part with a counsel quoted from **Arhoonilo** of
+Desagroanskrad: bow to the being higher in Reason, be just toward the lower,
+*"for you once occupied the same place."*
+
+### The priest, and what happened to him
+
+Two days of thinking, then a sermon at the festival of **Zadik** that *"shocked
+no one, for he spoke better and more beautifully than ever before"* and ran
+into the next day. The evidence of the change is dietary and unambiguous: priests
+then lived on their offerings, and *"after this famous sermon of his no one
+brought him any of these customary offerings, but only brought or sent him
+fruits, flowers, all kinds of handiwork."* He became overnight the
+*fashionable priest* of Koorkalai — and the whole priesthood became alarmed,
+because *"if the custom of sacrificial offerings were to disappear, their own
+excellent incomes would disappear also."* Slander, sermons proving the exact
+opposite, bribery of beings with *hasnamussian* properties, poison in the
+offerings; then a high court sitting four days and an **irrevocable** expulsion,
+with further persecution organized at the same meeting. The beings who had sent
+flowers the day before became his bitter enemies. *"Such is the psyche of the
+beings of that peculiar planet."*
+
+Then the crowning act: *"that is to say, they killed him."* Beelzebub moves the
+planetary body onto the raft he had kept on the Oxoseria for the return
+journey, and takes it to Mars, where the tribesmen and several kind Martians
+bury it with their own ceremonies. *"In any case this was the first and will
+surely be the last 'grave,' as your favorites call it."* The story reaches the
+Most Great Archangel **Setrenotsinarco**, who *"manifested his approval by
+giving to the appropriate being a command concerning the soul of this terrestrial
+friend of mine."* And the last line of the chapter is an aside: among the
+beings awaiting him on Mars, *"by the way, was your grandmother … designated for
+me as the passive half for the continuation of my line."*
+
+### Checks
+
+`pcheck.py 19` → 181 quote-bearing cards OK, **0 BAD**. `chk.py 19` → proper
+nouns none, non-verbatim quotes 0, numerals none. `tsc -p` clean. 56 unique
+titles, 56 unique summaries, max 8 cards per theme, no empty theme, every theme
+title keyword present in its own cards' `idea:` text. `npm test` ALL PASS with
+a 13-assertion chapter 19 block; `npm run build` 541 ms.
+
+Deck total is now **4,372 cards**. Chapters still above 1,200 book characters
+per card: **11**, needing about **305** more cards. Worst first: 27, 21, 44, 32,
+20, 18, 22, 1, 46, 26, 17.

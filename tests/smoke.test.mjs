@@ -526,6 +526,62 @@ check(
 for (let i = 0; i < ch23slides + 2; i++) await key('ArrowRight');
 check('chapter 23 reaches its end', text().includes('End of chapter'));
 
+// --- Chapter 19: rebuilt from the second-descent material ---
+const { tales3: t3c } = await server.ssrLoadModule('/src/data/tales3.ts');
+const ch19 = t3c.find((c) => c.id === 'tales-19');
+check('chapter 19 exists', !!ch19);
+const ch19slides = ch19.themes.length + ch19.cards.length;
+check('chapter 19 has 56 themes', ch19.themes.length === 56, ch19.themes.length + ' themes');
+check('chapter 19 has 199 cards', ch19.cards.length === 199, ch19.cards.length + ' cards');
+check(
+  'every chapter 19 card points at a real theme',
+  ch19.cards.every((c) => c.theme >= 0 && c.theme < ch19.themes.length),
+);
+check(
+  'every chapter 19 theme has at least one card',
+  ch19.themes.every((_, ti) => ch19.cards.some((c) => c.theme === ti)),
+);
+check(
+  'chapter 19 themes are balanced',
+  Math.max(...ch19.themes.map((_, ti) => ch19.cards.filter((c) => c.theme === ti).length)) <= 10,
+);
+check(
+  'chapter 19 titles are unique',
+  new Set(ch19.themes.map((t) => t.title)).size === ch19.themes.length,
+);
+check(
+  'chapter 19 carries the Koorkalai through-line',
+  ch19.cards.some((c) => c.idea.includes('Ashhark')) &&
+    ch19.cards.some((c) => c.idea.includes('Abdil')) &&
+    ch19.cards.some((c) => c.idea.includes('Koorkalai')) &&
+    ch19.cards.some((c) => c.idea.includes('selchanakh')),
+);
+check(
+  'chapter 19 keeps the geography and the second catastrophe',
+  ch19.cards.some((c) => c.idea.includes('Grabontzi')) &&
+    ch19.cards.some((c) => c.idea.includes('center of gravity')) &&
+    ch19.cards.some((c) => c.idea.includes('Oxoseria')) &&
+    ch19.cards.some((c) => c.idea.includes('Tikliamish')),
+);
+check(
+  'chapter 19 keeps the argument against sacrifice',
+  ch19.cards.some((c) => c.idea.includes('field of hope')) &&
+    ch19.cards.some((c) => c.idea.includes('Arhoonilo')) &&
+    ch19.cards.some((c) => c.idea.includes('eighteenth commandment')) &&
+    ch19.cards.some((c) => c.idea.includes('Setrenotsinarco')),
+);
+await go('#/read/tales/19');
+check(
+  'chapter 19 view shows its title',
+  text().includes('Beelzebub\u2019s Tales About His Second Descent onto the Planet Earth'),
+);
+check(
+  'chapter 19 reader opens on theme 1',
+  text().includes(`Theme 1 of ${ch19.themes.length}`) && text().includes(`1 / ${ch19slides}`),
+);
+for (let i = 0; i < ch19slides + 2; i++) await key('ArrowRight');
+check('chapter 19 reaches its end', text().includes('End of chapter'));
+
 // --- Glossary / settings ---
 await go('#/glossary');
 check('glossary renders', text().includes('Words and names') && text().includes('Heptaparaparshinokh'));

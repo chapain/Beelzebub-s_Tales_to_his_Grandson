@@ -167,60 +167,1228 @@ export const tales3: Chapter[] = [
     label: 'Chapter 19',
     part: 'First Book',
     title: 'Beelzebub’s Tales About His Second Descent onto the Planet Earth',
-    gist: 'After Atlantis sank, the survivors multiplied on a new continent, Ashhark. Beelzebub describes their religions, the custom of sacrificial offerings, and a priest who spoke against it.',
+    gist: 'Beelzebub’s second descent comes eleven of their centuries after the first. He lands on the Caspian and works up the river Oxoseria to Koorkalai, where he begins in the cafés and meets a priest named Abdil in whom the function called conscience had not yet altogether atrophied. The task is not to forbid sacrificial offerings but to make their premise untenable.',
     themes: [
       {
-        title: 'After the catastrophe',
-        summary: 'The world had changed: a new continent, new peoples and new centres of life.',
+        title: 'The second descent',
+        summary: 'Eleven of their centuries after the first, and a planet that has already lost one continent.',
       },
       {
-        title: 'The religions of sacrifice',
-        summary: 'Three groups, three religions, and one custom in common: killing other beings to please the gods.',
+        title: 'The second catastrophe',
+        summary: 'Atlantis engulfed within the planet, and new land masses in its place.',
+      },
+      {
+        title: 'How the tribe escaped',
+        summary: 'A prophecy made a year beforehand, and a smaller continent that was spared.',
+      },
+      {
+        title: 'The ability behind the prophecy',
+        summary: 'A being-property that can only be acquired intentionally.',
+      },
+      {
+        title: 'The etherogram from the Center',
+        summary: 'An announcement, and the arrival of a number of Sacred Individuals on Mars.',
+      },
+      {
+        title: 'Looisos',
+        summary: 'The same being who administered the first catastrophe, now an archangel.',
+      },
+      {
+        title: 'Why the second catastrophe happened',
+        summary: 'An explanation given with a shade of self-satisfaction.',
+      },
+      {
+        title: 'Moon and Anulios',
+        summary: 'Two detached fragments, now independent, though small, additional planets.',
+      },
+      {
+        title: 'The askokin surplus',
+        summary: 'A surplus of a sacred cosmic substance, and what it is hindering.',
+      },
+      {
+        title: 'The request',
+        summary: 'An appeal to avoid an extreme sacred process by using the being-Reason they have.',
+      },
+      {
+        title: 'Beelzebub’s resolve',
+        summary: 'What he set out to become, and the phrase he uses for it.',
+      },
+      {
+        title: 'The Caspian and the Caucasus',
+        summary: 'Where the ship alighted, and what those places are called now.',
+      },
+      {
+        title: 'The Oxoseria',
+        summary: 'A great river diverted by a minor tremor, and its old bed still visible.',
+      },
+      {
+        title: 'Tikliamish, and what became of it',
+        summary: 'The richest and most fertile country, later covered by sands.',
+      },
+      {
+        title: 'Maralpleicie and Pearl-land',
+        summary: 'Two more countries, and the deserts they are now.',
+      },
+      {
+        title: 'The striving all three shared',
+        summary: 'One needful impulse replaced by another, and the struggles it produced.',
+      },
+      {
+        title: 'Koorkalai and the kaltaani',
+        summary: 'The capital, and the establishments he went to first.',
+      },
+      {
+        title: 'Why he began in the cafés',
+        summary: 'The one place where the peculiarities of a psyche can be studied.',
       },
       {
         title: 'The priest Abdil',
-        summary: 'A man who dared to say that the custom was wrong, and who was heard.',
+        summary: 'A being Beelzebub met often enough to make the task possible.',
       },
       {
-        title: 'The lesson',
-        summary: 'What a custom based on fear can teach us about changing human behaviour.',
+        title: 'The function called conscience',
+        summary: 'Not yet altogether atrophied, and what followed from that.',
+      },
+      {
+        title: 'The custom at its height',
+        summary: 'What was promised for good fortune, and what happened when good fortune did not come.',
+      },
+      {
+        title: 'Clean and unclean',
+        summary: 'A division of all other forms of beings, and the reason for it.',
+      },
+      {
+        title: 'The places of slaughter',
+        summary: 'Public slaughter-houses, and the mountain where the most celebrated stood.',
+      },
+      {
+        title: 'The victims',
+        summary: 'Who was brought, by whom, and under what law.',
+      },
+      {
+        title: 'The last conversation: faith',
+        summary: 'What Beelzebub says about faith before he says anything about sacrifice.',
+      },
+      {
+        title: 'Faith and self-consciousness',
+        summary: 'The reason faith is desirable, stated as a mechanism.',
+      },
+      {
+        title: 'What has destruction to do with this',
+        summary: 'The question put to the priest, and the value of the life destroyed.',
+      },
+      {
+        title: 'The two evils',
+        summary: 'What the destroyer loses, and what he diminishes.',
+      },
+      {
+        title: 'An invention of men',
+        summary: 'The claim that certain creatures were to be destroyed in honour.',
+      },
+      {
+        title: 'For Him there is no difference',
+        summary: 'The statement Beelzebub puts in the priest’s mouth about the Creator.',
+      },
+      {
+        title: 'The fish and the organs',
+        summary: 'An example about a medium, and why it does not apply.',
+      },
+      {
+        title: 'The donkey',
+        summary: 'An example about a two-brained being, and the law behind its dullness.',
+      },
+      {
+        title: 'A field of hope',
+        summary: 'What a three-brained being was created for, and what he does instead.',
+      },
+      {
+        title: 'The same value',
+        summary: 'The comparison Beelzebub insists on, and the reason for it.',
+      },
+      {
+        title: 'Two legs and four',
+        summary: 'An argument about strength, answered with a distribution of substances.',
+      },
+      {
+        title: 'The unequal distribution of power',
+        summary: 'Why the surplus is given to one being and transformed in another.',
+      },
+      {
+        title: 'All beings equally necessary',
+        summary: 'The scope of the claim, stated without qualification.',
+      },
+      {
+        title: 'The most deplorable thing',
+        summary: 'The conviction of the destroyer, and the commandment that would end it.',
+      },
+      {
+        title: 'The vandal',
+        summary: 'An analogy, and the reply it is designed to produce.',
+      },
+      {
+        title: 'God forgives everything',
+        summary: 'A law in the world, and the duty it does not remove.',
+      },
+      {
+        title: 'The sheep and the lion',
+        summary: 'Two animals, two classifications, and the actual reason for both.',
+      },
+      {
+        title: 'The dog and the cat',
+        summary: 'Two psyches at two gradations, and what each does when mistreated.',
+      },
+      {
+        title: 'Arhoonilo’s saying',
+        summary: 'A counsel about beings higher and lower than yourself.',
+      },
+      {
+        title: 'Two days of thinking',
+        summary: 'The effect of the conversation, and what it produced.',
+      },
+      {
+        title: 'The sermon at Zadik',
+        summary: 'A festival sermon that shocked no one, and what the congregation did.',
+      },
+      {
+        title: 'The offerings change',
+        summary: 'What the flock stopped bringing, and what they brought instead.',
+      },
+      {
+        title: 'The fashionable priest',
+        summary: 'Overnight fame, and the alarm it caused among his colleagues.',
+      },
+      {
+        title: 'The priesthood alarmed',
+        summary: 'An income, an authority, and the methods used to defend both.',
+      },
+      {
+        title: 'The trial',
+        summary: 'A high court, four days, and an irrevocable sentence.',
+      },
+      {
+        title: 'The turning of the ordinary beings',
+        summary: 'How quickly admiration becomes enmity, and Beelzebub’s comment on it.',
+      },
+      {
+        title: 'They killed him',
+        summary: 'The crowning act of treachery, and the one servant who stayed.',
+      },
+      {
+        title: 'The body and the raft',
+        summary: 'What Beelzebub did the same day, and why.',
+      },
+      {
+        title: 'The result',
+        summary: 'What the death did not prevent, and the assessment Beelzebub gives.',
+      },
+      {
+        title: 'The burial on Mars',
+        summary: 'A first and a last grave, and the ceremonies used.',
+      },
+      {
+        title: 'Setrenotsinarco',
+        summary: 'An approval reached the right being, and what it concerned.',
+      },
+      {
+        title: 'The grandmother',
+        summary: 'A being awaiting him on Mars, and the designation she had been given.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub’s second descent came after Atlantis had sunk beneath the sea.',
-        plain: 'The survivors had multiplied and were living on a new continent called Ashhark, which is the Asia of today.',
+        idea: '“I descended to your planet Earth for the second time only eleven of their centuries after my first descent.”',
+        plain: 'Eleven of their centuries. The interval is given as a figure, not as an era.',
       },
       {
         theme: 0,
-        idea: 'Three large independent groups had been established on the newly formed continent of Ashhark: the first in a region then called Tikliamish, the second in a region known as Maralpleicie, and the third in a country which still exists and was then called Pearl-land.',
-        plain: 'Each group developed its own \u201cvavatviernonis\u201d \u2014 the book\u2019s word for the psychic strivings whose total process the beings themselves call \u201creligion\u201d. Although these religions have nothing in common, one religious custom is widely spread among all three groups.',
+        idea: 'And the character of what had happened in between: “Shortly after my first descent a second catastrophe had occurred to that planet, but this one was local in character and did not threaten disaster on a great cosmic scale.”',
+        plain: 'Local in character. The chapter distinguishes scale at the very first sentence, and keeps distinguishing it.',
       },
       {
         theme: 1,
-        idea: 'Each group developed its own religion, and all of them practiced sacrificial offerings.',
-        plain: 'They destroyed the lives of other beings in order to please their gods and idols, in enormous numbers.',
+        idea: 'What the second catastrophe did: “the continent of Atlantis, which at the time of my first descent had been the largest continent and the chief place of existence of the terrestrial three-brained beings, was engulfed within the planet along with other large and small land masses, as were most of the three-brained beings existing upon them, together with almost everything they had achieved and acquired in the course of centuries.”',
+        plain: 'Engulfed within the planet — not sunk beneath the sea. The beings and their achievements went with it.',
       },
       {
         theme: 1,
-        idea: 'The custom rested on the idea that the gods are pleased by destruction.',
-        plain: 'If the gods like it, the reasoning went, they will help us. Fear and bargaining, not understanding, were at the root of the practice.',
+        idea: '“In their place there emerged from within the planet other land masses forming new continents and islands, most of which still exist.”',
+        plain: 'New continents emerged in its place, and most of them still exist. The chapter is writing a geography, not a lament.',
+      },
+      {
+        theme: 1,
+        idea: 'And the location it names: “It was on this very continent of Atlantis that the city of Samlios was situated where, do you remember, that young countryman of ours had existed who was the cause of my first descent in person.”',
+        plain: 'Samlios, where the young countryman had existed. The chapter reminds the reader where the first descent began.',
       },
       {
         theme: 2,
-        idea: 'A priest of Tikliamish named Abdil began to speak against the custom.',
-        plain: 'He argued that the gods could not want the destruction of other beings. His speeches attracted large crowds.',
+        idea: 'The survivors: “thanks to diverse circumstances, many of the three-brained beings who have taken your fancy nevertheless survived, and by the time of my second descent in person their posterity had already multiplied so much that they were now breeding on almost all the newly formed land masses.”',
+        plain: 'Many survived, and multiplied until they bred on almost all the new land masses.',
       },
       {
         theme: 2,
-        idea: 'His words began to reduce the practice, and he became the most sought-after priest in the country.',
-        plain: 'The change came not from force but from a new idea that people could understand.',
+        idea: 'And the tribe: “the beings of our tribe existing on that planet at the time of this catastrophe all escaped that ’apocalyptic end.’” They escaped “for the following reasons.”',
+        plain: 'All of the tribe escaped. Beelzebub then gives the reasons rather than letting it stand as luck.',
+      },
+      {
+        theme: 2,
+        idea: 'The reason: “a year before this catastrophe our ’tribal pythoness’ made a prophecy in which she called upon all our tribe to leave the continent of Atlantis and migrate to a smaller continent not far away, where they were to exist on a definite part of its surface that she indicated.”',
+        plain: 'A prophecy made a year beforehand, naming a definite part of a definite surface. The precision is what made it work.',
+      },
+      {
+        theme: 2,
+        idea: 'And the continent: “This smaller continent was then called ’Grabontzi’ and the part the ’pythoness’ indicated did indeed escape the terrifying perturbation that occurred to all the other parts of the common presence of that ill-fated planet.” And the result: “As a consequence of this perturbation the continent of Grabontzi, existing today under the name of ’Africa,’ became much larger, as other land masses emerged from the water spaces of the planet and were added to it.”',
+        plain: 'Grabontzi became much larger as land masses were added to it, and is now called Africa.',
       },
       {
         theme: 3,
-        idea: 'The chapter shows that a custom founded on fear can be weakened by a courageous voice.',
-        plain: 'It also shows how quickly such a custom returns when the voice is gone. The underlying fear was never dealt with.',
+        idea: 'The ability behind the prophecy is named, and its condition: “she was able to do this thanks to a special being-property which, by the way, can be acquired by beings only intentionally by means of what is called ’being-partkdolgduty,’ about which I will tell you later.”',
+        plain: 'A being-property acquirable only intentionally, by means of being-partkdolgduty. The prophecy was not inspiration; it was an attainment.',
+      },
+      {
+        theme: 3,
+        idea: 'Note what Beelzebub declines to do. He names the property, states how it is acquired, and defers the explanation. He does not elaborate to make the prophecy more impressive.',
+        plain: 'He gives the condition and moves on. The deferment is explicit: about which I will tell you later.',
+      },
+      {
+        theme: 4,
+        idea: 'The occasion of the descent: “One day, on the planet Mars, we received an etherogram from the Center announcing the imminent appearance of certain Most High Sacred Individuals.”',
+        plain: 'An etherogram from the Center announcing an imminent appearance.',
+      },
+      {
+        theme: 4,
+        idea: 'And what appeared: “within half a Martian year, a number of archangels, angels, cherubim, and seraphim did appear there, the majority of whom had been members of the Most High Commission that had come to Mars at the time of the first great catastrophe to the planet Earth.”',
+        plain: 'The majority had already been at the first catastrophe. The same commission, back.',
+      },
+      {
+        theme: 5,
+        idea: 'Among them: “His Conformity, the Angel—now already Archangel—Looisos who, during the first great catastrophe to the planet Earth, as you remember I recently told you, had been one of the chief administrators in charge of averting the possible consequences of that general cosmic misfortune.”',
+        plain: 'Looisos, now an archangel, who had been one of the chief administrators at the first catastrophe.',
+      },
+      {
+        theme: 5,
+        idea: 'The visit: “the day after the second appearance of those Sacred Individuals, His Conformity, accompanied by one of the seraphim, his second assistant, did me the honor to come to my house.”',
+        plain: 'He came to Beelzebub’s house with a second assistant. The formality is in the phrase did me the honor.',
+      },
+      {
+        theme: 5,
+        idea: 'And the reason for the repeated descents, given in Looisos’s own words: “after the collision of the comet Kondoor with the planet Earth, he and other responsible cosmic Individuals administering the affairs of ’harmonious world-existence’ had frequently descended to this solar system to observe the effect of the measures they had taken to ward off the consequences of that cosmic miscalculation.”',
+        plain: 'A cosmic miscalculation, and beings who kept coming back to observe its effect. The chapter does not hide the error.',
+      },
+      {
+        theme: 6,
+        idea: 'Why the second catastrophe happened: the admission, introduced with the words “And we descended,” His Conformity continued: “because, although we had taken every possible precaution and had assured everyone that everything would be quite all right, we ourselves were not totally convinced that some unforeseen unpleasantness might not await us in the future.”',
+        plain: 'They had assured everyone that everything would be quite all right, and were not themselves convinced. Beelzebub records the assurance and the doubt in a single sentence.',
+      },
+      {
+        theme: 6,
+        idea: 'And the result: “it turned out that our apprehensions were partly justified though, thanks to chance, not in a serious form, that is to say, not on a general cosmic scale, since this new catastrophe affected only the planet Earth.”',
+        plain: 'Partly justified, and saved from being serious by chance rather than by design.',
+      },
+      {
+        theme: 6,
+        idea: 'The mechanism of the second catastrophe: “When, during the first disaster, two large fragments were detached from this planet, the ’center of gravity’ of its entire presence had no time to shift to a corresponding new position.” And the consequence: “As a result, right up to the time of the second catastrophe, this planet existed with its ’center of gravity’ out of place.”',
+        plain: 'The centre of gravity had no time to shift, and the planet existed with it out of place for an entire period. A mechanical cause, stated plainly.',
+      },
+      {
+        theme: 6,
+        idea: 'And the trigger: “it was just when the ’center of gravity’ finally shifted to the true center of the planet that the second catastrophe occurred.”',
+        plain: 'The catastrophe happened at the moment of correction. The repair was the event.',
+      },
+      {
+        theme: 7,
+        idea: 'The reassurance, delivered with a qualifier Beelzebub does not soften: “But from now on, added His Conformity with a shade of self-satisfaction, ’the existence of this planet will be quite normal from the point of view of common-cosmic harmony. This second cataclysm has finally put our minds completely at rest, and has convinced us that a catastrophe on a cosmic scale can never again occur on account of the planet Earth.’”',
+        plain: 'A shade of self-satisfaction. Beelzebub reports the confidence and marks it as confidence.',
+      },
+      {
+        theme: 7,
+        idea: 'And the two fragments: “not only has this planet once more acquired a normal movement in the general cosmic equilibrium, but its two detached fragments, now called ’Moon’ and ’Anulios,’ have also acquired a normal movement and have become independent, though small, ’kofenshars,’ that is, additional planets, of the solar system Ors.”',
+        plain: 'The Moon and Anulios, now independent though small additional planets of the solar system Ors.',
+      },
+      {
+        theme: 8,
+        idea: 'The new business: “I have appeared to you, Your Reverence, just in order to talk over with you the future welfare of the large fragment of that planet existing today under the name of ’Moon.’”',
+        plain: 'The subject is the future welfare of the Moon. The visit was about a fragment, not about the beings.',
+      },
+      {
+        theme: 8,
+        idea: 'And the problem: “on that small, unexpectedly arisen planet, this regular process of the formation of an atmosphere is being hindered by an undesirable circumstance due to the three-brained beings existing on the planet Earth.”',
+        plain: 'The formation of an atmosphere on the Moon is being hindered — by the beings on Earth. The scale of the problem and the scale of the cause are wildly disproportionate, and the chapter says so by juxtaposition.',
+      },
+      {
+        theme: 8,
+        idea: 'The mechanism: “there is already a surplus of the sacred ’askokin’ required from the planet Earth for the maintenance of its former parts, a surplus, that is, of those vibrations that arise during the process of ’rascooarno’ of beings of every exterior form on that planet from which this sacred cosmic substance is required.”',
+        plain: 'A surplus of askokin — vibrations arising during rascooarno of beings of every exterior form. The surplus is not sin; it is a物质 balance.',
+      },
+      {
+        theme: 8,
+        idea: 'And the consequence: “this surplus of the sacred ’askokin’ is already seriously hindering the correct exchange of substances between the Moon and its atmosphere, with the danger that the atmosphere may in consequence be formed abnormally, and later become an obstacle to the harmonious movement of the whole system Ors, and perhaps again give rise to yet another catastrophe on a great cosmic scale.”',
+        plain: 'An abnormally formed atmosphere, an obstacle to the whole system, and perhaps another catastrophe. The chain is spelled out to its end.',
+      },
+      {
+        theme: 9,
+        idea: 'The request: “since you are in the habit of often visiting various planets of this solar system, you should undertake the task of descending specially to the planet Earth and of trying to instill into the consciousness of these strange three-brained beings some idea of the senselessness of this notion of theirs.”',
+        plain: 'Instill an idea of the senselessness of the notion. The task is not to stop the slaughter by force but to make the idea untenable.',
+      },
+      {
+        theme: 9,
+        idea: 'And the reason for preferring that route: “to consent to undertake, in the name of our Uni-Being Creator, a task that would spare us the necessity of resorting to some extreme sacred process, unbecoming for any three-centered beings, and would, in some simpler way, remove this undesirable phenomenon by making use of the being-Reason they have in their presence.”',
+        plain: 'An extreme sacred process was available and was ruled out as unbecoming. The simpler way uses the being-Reason they already have.',
+      },
+      {
+        theme: 9,
+        idea: 'The farewell, shouted from above: “when he was fairly high up, he added in a loud voice: ’Thereby, Your Reverence, you will be rendering a great service to our Uni-Being All-Embracing Endlessness.’”',
+        plain: 'A great service to the All-Embracing Endlessness, shouted on the way up. The chapter ends the visit with a flourish.',
+      },
+      {
+        theme: 10,
+        idea: 'Beelzebub’s resolve, and the phrase he uses for what he wanted to become: “I resolved to carry out this task at all costs and to be worthy, If only by this specific aid to our Unique Burden-Bearing Endlessness, of becoming a particle, though an independent one, of everything existing in the Great Universe.”',
+        plain: 'To become a particle, though an independent one, of everything existing. The aim is stated as a status, not as a reward.',
+      },
+      {
+        theme: 10,
+        idea: '“So, my boy, imbued with this resolve, the next day I flew on the same ship Occasion to your planet Earth.”',
+        plain: 'The next day, on the same ship. The resolve produces no delay.',
+      },
+      {
+        theme: 11,
+        idea: 'The landing: “This time our ship alighted on a sea then called the ’Colhidius,’ recently formed by perturbations during the second great disaster to your planet. This sea was situated in the northwestern part of the great, newly arisen continent of Ashhark.”',
+        plain: 'A sea recently formed by the same perturbations, on the northwestern part of a newly arisen continent.',
+      },
+      {
+        theme: 11,
+        idea: 'And the modern names, given together: “the continent of Ashhark is now called ’Asia’; the Colhidius Sea, the ’Caspian’; and all the Frianktzanaralis together are now known as the ’Caucasus.’”',
+        plain: 'Ashhark is Asia, the Colhidius is the Caspian, and the Frianktzanaralis are the Caucasus. Three names, three centuries of forgetting.',
+      },
+      {
+        theme: 11,
+        idea: 'Beelzebub adds that the places still exist “but of course they now have other names.” The observation runs through the whole book: the geography survives, the names do not.',
+        plain: 'The sea and the lands still exist. Only the names changed.',
+      },
+      {
+        theme: 12,
+        idea: 'Why that sea: “The Occasion alighted on the Colhidius, or Caspian, Sea because it was the most convenient place for mooring our ship; moreover, it offered great advantages for my further travels, since a large river, which watered almost the entire country of Tikliamish, flowed into it from the east.”',
+        plain: 'Convenient for mooring, and convenient for travel. Beelzebub gives practical reasons and does not dress them up.',
+      },
+      {
+        theme: 12,
+        idea: 'And the capital: “On the banks of this river stood the capital, the city of ’Koorkalai.’”',
+        plain: 'The capital stood on the banks of that river.',
+      },
+      {
+        theme: 12,
+        idea: 'The river’s fate: “although this large river, then called the ’Oxoseria,’ still exists today, it no longer flows into the Caspian Sea because, as a result of a minor planetary tremor, it was diverted to the north about halfway down its course and flowed into one of the hollows on the surface of the continent of Ashhark, where it gradually formed a small sea still known as the ’Aral Sea.’”',
+        plain: 'A minor planetary tremor diverted a great river into a hollow, and the hollow became the Aral Sea. The chapter explains a real geographic feature by a minor tremor.',
+      },
+      {
+        theme: 12,
+        idea: '“By close observation the old bed of that great river now called the ’Amu Darya’ can be seen even at the present day.”',
+        plain: 'The old bed can still be seen. Beelzebub offers evidence the reader can check.',
+      },
+      {
+        theme: 13,
+        idea: 'Tikliamish at the time: “the country of Tikliamish had come to be considered, as indeed it was, the richest and most fertile of all the lands suitable for ordinary being-existence on that planet.”',
+        plain: 'The richest and most fertile of all the lands suitable for ordinary being-existence. Beelzebub says as indeed it was.',
+      },
+      {
+        theme: 13,
+        idea: 'And what became of it: “when a third great catastrophe occurred to that ill-fated planet, this flourishing country, along with other more or less fertile regions, was covered by ’kashmanoonoms,’ or as they say, by ’sands.’”',
+        plain: 'Covered by kashmanoonoms, or sands. The word for sand is given before its translation.',
+      },
+      {
+        theme: 13,
+        idea: '“After this third catastrophe the country of Tikliamish was long known as the ’Hungry Desert’; but nowadays the different parts have different names, and what was once its principal part is called ’Karakum,’ which means ’black sands.’”',
+        plain: 'Long known as the Hungry Desert, and its principal part now called Karakum, which means black sands. The meaning survives inside the name.',
+      },
+      {
+        theme: 14,
+        idea: 'The second group: “the country then called ’Maralpleicie.’ Later, when this second group established a central place of existence, they called it the city of ’Gob,’ and for a long time the whole country was called ’Goblandia.’”',
+        plain: 'Maralpleicie became Goblandia after a city called Gob.',
+      },
+      {
+        theme: 14,
+        idea: '“This region in its turn was covered by ’kashmanoonoms,’ and today the chief part of this once flourishing country is known simply as the ’Gobi Desert.’”',
+        plain: 'The same sands. Two countries, one cause, one result.',
+      },
+      {
+        theme: 14,
+        idea: 'The third group: “the place of its existence was in the southeastern part of the continent of Ashhark, opposite Tikliamish, and on the other side of those abnormal projections of the continent that had been formed during the second catastrophe to this ill-fated planet.” Its place “was then called Pearl-land.”',
+        plain: 'Opposite Tikliamish, beyond projections formed during the catastrophe. The geography is a record of the disaster.',
+      },
+      {
+        theme: 14,
+        idea: '“The name of this region also was changed many times, and at present the whole of that part of the land surface of your planet is known as ’Hindustan’ or ’India.’”',
+        plain: 'Pearl-land is now Hindustan or India. Three countries, three name changes, one pattern.',
+      },
+      {
+        theme: 15,
+        idea: 'The shared condition of all three groups: “there Was present in all the three-brained beings of these three independent groups, instead of the impulse called ’needful striving for self-perfection,’ which should be in every three-brained being, an also needful but very strange striving already thoroughly crystallized, to have all the other beings of their planet consider their country the ’center of culture’ of the whole Earth.”',
+        plain: 'The impulse that should be in every three-brained being — needful striving for self-perfection — replaced by a striveing to be considered the center of culture of the whole Earth.',
+      },
+      {
+        theme: 15,
+        idea: 'Note the structure of the sentence: the new striving is described as “also needful.” Beelzebub does not call it unnecessary. He calls it needful and strange, and that combination is the point.',
+        plain: 'Also needful. Not a mistake — a needful striving aimed at the wrong object.',
+      },
+      {
+        theme: 15,
+        idea: 'And the consequence: “this very strange needful striving had become for each of the three-centered beings of your planet the principal meaning and aim of existence and, in consequence, bitter struggles, both material and psychic, were constantly proceeding among the beings of the three independent groups for the attainment of this aim.”',
+        plain: 'Bitter struggles, material and psychic, among three groups, all for the same aim. The aim is comparative, so it can never be satisfied.',
+      },
+      {
+        theme: 16,
+        idea: 'The journey: “From the Colhidius Sea, now the Caspian, we then set off on ’selchanakhs,’ that is, on rafts of a special kind, up the river Oxoseria or, as it is now called, the ’Amu Darya.’” And the distance: “We sailed for fifteen terrestrial days and finally arrived at the capital of the beings of the first Asiatic group.”',
+        plain: 'Fifteen terrestrial days up a river on rafts of a special kind. The travel is measured in the planet’s own days.',
+      },
+      {
+        theme: 16,
+        idea: 'And what he went to first: “As soon as we were settled in the city of Koorkalai I began visiting the ’kaltaani’ there, that is, those establishments which were later called on the continent of Ashhark ’chaikhanas,’ ’ashkhanas,’ ’caravanserais,’ and so on, and which contemporary beings on that planet, especially those breeding on the continent of ’Europe,’ call ’cafés,’ ’restaurants,’ ’clubs,’ ’dance halls,’ ’meeting places,’ and so on.”',
+        plain: 'Kaltaani, then chaikhanas and ashkhanas and caravanserais, then cafés, restaurants, clubs, dance halls and meeting places. The point is the number of names for one kind of room.',
+      },
+      {
+        theme: 17,
+        idea: 'The reason, and it is methodological: “I began with these establishments because on the planet Earth, in those days just as now, there was no place where one could observe and study so well the specific peculiarities of the psyche of the beings of a country.”',
+        plain: 'No place where the peculiarities of a national psyche could be studied so well. He went to the cafés because that is where a psyche is visible.',
+      },
+      {
+        theme: 17,
+        idea: 'And what he needed it for: “this was exactly what I needed in order to make clear to myself their real, inner essence-attitude toward the custom of sacrificial offerings, and to enable me more readily to draw up a plan of action to achieve the aim for which I had made this second descent to your planet.”',
+        plain: 'To establish their real inner essence-attitude, and then to draw up a plan of action. Observation precedes strategy, in that order.',
+      },
+      {
+        theme: 18,
+        idea: 'The meeting: “During my visits to those kaltaani I met a number of beings, among whom was one I happened to see rather often. This three-brained being whom I frequently met was by profession a ’priest’; his name was Abdil.”',
+        plain: 'A priest named Abdil, seen often enough to become a friend. The task depended on an acquaintance.',
+      },
+      {
+        theme: 18,
+        idea: 'And Beelzebub’s excuse for the length of the account: “since most of my personal activities during this second descent were concerned with the external circumstances in which this priest Abdil had become involved, and since I had to go to a great deal of trouble on his account, I shall tell you about him more or less in detail.”',
+        plain: 'He had to go to a great deal of trouble on the man’s account. The detail is justified by the trouble, not by the importance.',
+      },
+      {
+        theme: 18,
+        idea: 'Abdil’s standing: “was not a priest of the highest rank, he was well versed in the teaching of the religion then dominant in Tikliamish, and also knew well the psyche of the followers of that religion, particularly of course of the members of what is called his ’flock.’”',
+        plain: 'Not of the highest rank, but versed in the teaching and in the psyche of his own flock. The knowledge that mattered was local.',
+      },
+      {
+        theme: 19,
+        idea: 'The discovery: “in the being of the priest Abdil, owing to many external circumstances, among others his heredity and the conditions in which he had been prepared to become a responsible being, the function called ’conscience,’ which should be present in every three-centered being, was not yet altogether atrophied.”',
+        plain: 'The function called conscience was not yet altogether atrophied. Not absent — not yet altogether. The degree matters.',
+      },
+      {
+        theme: 19,
+        idea: 'And the causes are given as external: heredity, and the conditions in which he had been prepared to become a responsible being. Nothing in the chapter credits Abdil with having earned it.',
+        plain: 'Heredity and preparation conditions. The capacity arrived; he did not produce it.',
+      },
+      {
+        theme: 19,
+        idea: 'The result: “when he recognized with his Reason certain cosmic truths I explained to him, he at once acquired in his presence almost that attitude toward other beings that is proper to all normal three-brained beings of the whole universe; in other words he became ’compassionate’ and ’sensitive’ to the beings around him.”',
+        plain: 'Almost that attitude proper to all normal three-brained beings of the whole universe. The standard is normal, and he nearly reaches it.',
+      },
+      {
+        theme: 20,
+        idea: 'The state of the custom: “on the continent of Ashhark the terrible custom of sacrificial offerings was then at its height, and that the destruction of various weak ’one-brained’ and ’two-brained’ beings was proceeding everywhere in incalculable numbers.”',
+        plain: 'At its height, and proceeding everywhere in incalculable numbers. Beelzebub gives no figure, and says incalculable.',
+      },
+      {
+        theme: 20,
+        idea: 'The mechanism of the vows: “whenever the members of a household appealed to some imaginary ’god’ or make-believe ’saint,’ they invariably vowed that in return for good fortune they would destroy, in honor of that god or saint, the existence of some being, or even of several at once.”',
+        plain: 'A vow: destroy a being’s existence in honour of the god, in return for good fortune.',
+      },
+      {
+        theme: 20,
+        idea: 'And the asymmetry that makes it a system rather than an accident: “if by chance good fortune befell them, they would fulfill their vow with the utmost piety; while if it turned out otherwise, they would increase the slaughter, in the hope of eventually winning the favor of their imaginary patron.”',
+        plain: 'Good fortune: fulfil the vow piously. No good fortune: increase the slaughter. The custom is structured so that failure produces more of it, never less.',
+      },
+      {
+        theme: 21,
+        idea: 'The classification: “these favorites of yours went so far as to divide the beings of all other forms into ’clean’ and ’unclean.’”',
+        plain: 'All other forms of beings divided into clean and unclean.',
+      },
+      {
+        theme: 21,
+        idea: 'And the criterion, which is neither moral nor biological: “They called ’unclean’ those beings the destruction of whose existence was supposedly displeasing to their gods, and ’clean’ those beings whose destruction was supposedly most agreeable to the various fantastic idols they revered.”',
+        plain: 'Clean means most agreeable to the idols. The classification is about preference, not about the being.',
+      },
+      {
+        theme: 21,
+        idea: 'Beelzebub returns to this classification later in the chapter and gives the actual reason for it. The priest will be told what clean and unclean really mean, and the explanation is about fear.',
+        plain: 'The real reason is withheld here and given later, in the conversation. The chapter sets up the answer before the question is asked.',
+      },
+      {
+        theme: 22,
+        idea: 'The scale: “these sacrifices were offered not only privately by individual beings in their own houses, but also by large groups and sometimes by the whole populace.”',
+        plain: 'Private, by large groups, and sometimes by the whole populace. The custom was not confined to temple occasion.',
+      },
+      {
+        theme: 22,
+        idea: 'And the places: “They even had special places for slaughterings of this kind, preferably near buildings erected in memory of something or somebody, usually of some ’saint’—a ’saint,’ of course, whom they themselves had elevated to sainthood.”',
+        plain: 'Preferably near a memorial to a saint — “a saint, of course, whom they themselves had elevated to sainthood.” Beelzebub adds that clause because it is the whole point.',
+      },
+      {
+        theme: 22,
+        idea: 'The most celebrated site: “on top of a small mountain, where once upon a time a certain wonder-worker, Aliman, was supposed to have been ’taken up alive’ to some heaven or other.”',
+        plain: 'On top of a small mountain, where a wonder-worker named Aliman was supposed to have been taken up alive. The qualifier supposed is doing work.',
+      },
+      {
+        theme: 22,
+        idea: 'And the seasonal pattern: “especially at set times of the year, they destroyed vast numbers of beings called ’oxen,’ ’sheep,’ ’doves,’ and so on—and sometimes even beings like themselves.”',
+        plain: 'At set times of the year, vast numbers — and sometimes beings like themselves.',
+      },
+      {
+        theme: 23,
+        idea: 'The human victims, and who brought them: “in the last case, the strong usually brought the less strong to be sacrificed: a father, for instance, brought his son; a husband his wife; an elder brother his younger brother, and so on.”',
+        plain: 'A father brought his son; a husband his wife; an elder brother his younger brother. Beelzebub lists the relations without commentary.',
+      },
+      {
+        theme: 23,
+        idea: 'And the majority: “for the most part the victims were ’slaves,’ who were usually what are called ’captives,’ in other words, beings of a conquered community which had lost its importance through the action of the law of ’Solioonensius’; that is, in a period when the tendency to reciprocal destruction was intensified in the presence of your favorites.”',
+        plain: 'The victims were mostly slaves and captives from conquered communities, “which had lost its importance through the action of the law of Solioonensius.” Beelzebub names the law and then glosses it.',
+      },
+      {
+        theme: 23,
+        idea: 'The continuity, stated without softening: “This custom of ’pleasing their gods’ by destroying the existence of other beings is still followed on your planet, though not on the same scale as when these abominations were perpetrated on the continent of Ashhark.”',
+        plain: 'Still followed, though not on the same scale. The chapter refuses to treat the custom as historical.',
+      },
+      {
+        theme: 24,
+        idea: 'The last conversation begins with the relationship developing: “From our earliest meetings, the sensitivity and concern with which he spoke about beings like himself always touched me deeply.”',
+        plain: 'The sensitivity and concern touched Beelzebub deeply. The attachment is recorded, not hidden.',
+      },
+      {
+        theme: 24,
+        idea: 'And the striving it produced: “there arose, and eventually became crystallized in my presence, a ’really functioning needful striving’ toward him, as though he were a kinsman of my own nature.”',
+        plain: 'A really functioning needful striving toward him, as though he were a kinsman of my own nature. The phrase mirrors the striving named three themes earlier — and here it is pointed at a person rather than at a reputation.',
+      },
+      {
+        theme: 24,
+        idea: 'The law invoked: “according to the cosmic law that ’every cause gives birth to a corresponding result,’ the priest Abdil began to experience ’silnegordpana’ toward me, or as your favorites would say, a feeling of ’trusting another as oneself.’”',
+        plain: 'Silnegordpana, which the favorites call trusting another as oneself. Beelzebub gives both names, and notes that the reciprocity is lawful rather than sentimental.',
+      },
+      {
+        theme: 24,
+        idea: 'And the plan: “no sooner was all this clearly evident to my Reason than the idea occurred to me to avail myself of this first terrestrial friend of mine to accomplish the task for the sake of which my second descent had been made. And I then began intentionally leading all our conversations toward the question of sacrificial offerings.”',
+        plain: 'Intentionally leading all our conversations toward the question. Beelzebub admits that the direction was deliberate.',
+      },
+      {
+        theme: 24,
+        idea: 'The promise of fidelity, before a word is said about faith: “Although many years have passed since I talked with that terrestrial friend of mine, I can still remember one of our conversations and repeat it to you word for word.”',
+        plain: 'Word for word, many years later. The claim of exactness is made explicitly, before any of the words are given.',
+      },
+      {
+        theme: 24,
+        idea: 'And what the talk cost: “it served as the starting point of all the events which, though they brought the planetary existence of my terrestrial friend to a painful end, nevertheless opened to him the possibility of continuing the task of self-perfecting.”',
+        plain: 'It brought his planetary existence to a painful end, and opened the possibility of continuing the task of self-perfecting. Both clauses are given, in that order.',
+      },
+      {
+        theme: 25,
+        idea: 'Beelzebub begins with a concession about faith, and it is generous: “You have a religion, a faith in something. It is very good to have faith in something, whatever it may be, even if you don’t know exactly in whom or in what—even if you have not the least idea of the significance and the possibilities of what you have faith in.”',
+        plain: 'Faith in something, whatever it may be, even without knowing in whom or in what. The concession is total, and it is what makes the rest of the argument land.',
+      },
+      {
+        theme: 25,
+        idea: '“To have faith, whether consciously or even quite unconsciously, is very necessary and desirable for every being.”',
+        plain: 'Necessary and desirable for every being, consciously or unconsciously held. He is not attacking religion.',
+      },
+      {
+        theme: 25,
+        idea: 'The reason faith is desirable, given as a mechanism: “it is by faith, and by faith alone, that there can appear the intensity of being-self-consciousness necessary for everyone, as well as the valuation of one’s own personal being as a particle of everything existing in the Universe.”',
+        plain: 'By faith, and by faith alone, the intensity of being-self-consciousness appears — and with it the valuation of one’s own being as a particle of everything existing. The same phrase as Beelzebub’s own resolve.',
+      },
+      {
+        theme: 25,
+        idea: 'Note the structure of the argument. Beelzebub does not begin by denying the gods. He accepts faith, states its function, and then asks what the slaughter has to do with it.',
+        plain: 'First the concession, then the function, then the question. The order prevents the conversation from becoming a defence of atheism.',
+      },
+      {
+        theme: 26,
+        idea: 'The central question, put directly: “But what has the destruction of the existence of another being to do with this faith—above all when you destroy it in the name of its Creator? Does not that ’life,’ which He created as He created yours, have the same value as your own?”',
+        plain: 'What has the destruction of another being to do with faith — above all when you destroy it in the name of its Creator. The question is put as a question about value, not about permission.',
+      },
+      {
+        theme: 26,
+        idea: 'And the charge that follows: “Making use of your psychic strength and cunning, that is, those data with which our Common Creator has endowed you for the perfecting of your Reason, you take advantage of the psychic weakness of other beings and destroy their existence.”',
+        plain: 'Psychic strength and cunning used against psychic weakness. The gifts given for perfecting Reason are described as being turned into an advantage over the weak.',
+      },
+      {
+        theme: 27,
+        idea: 'Beelzebub then names the two evils, and neither of them is the death of the victim: “by destroying the existence of other beings you reduce for yourself the number of factors, the sum of whose results can alone provide the conditions required for the self-perfecting of beings like yourself.”',
+        plain: 'You reduce the number of factors whose results could provide the conditions for your own self-perfecting. The first harm falls on the destroyer’s own conditions.',
+      },
+      {
+        theme: 27,
+        idea: 'And the second: “you diminish or entirely destroy the hopes of our Common Father Creator in those possibilities put into you as a three-brained being upon whom He counts as a help for the future.”',
+        plain: 'You diminish or entirely destroy the hopes placed in you as a being upon whom He counts as a help for the future. Neither evil is divine anger; both are about lost possibilities.',
+      },
+      {
+        theme: 27,
+        idea: 'And the address Beelzebub uses: “Do you understand, you wretched creature, what an evil deed, in the objective sense, you commit by this?”',
+        plain: 'In the objective sense. The qualifier is Beelzebub’s standard move: the deed is evil objectively, whatever the actor believes about it.',
+      },
+      {
+        theme: 28,
+        idea: 'The absurdity is located in the imagining, before any question of consequence: “The absurdity of this terrible being-action is already obvious in your imagining that by destroying the existence of another being you are doing something pleasing to the very One who intentionally created that being.”',
+        plain: 'Beelzebub does not begin with the victim. He begins with the idea the destroyer holds about what the act is for, and shows that the idea is self-contradictory.',
+      },
+      {
+        theme: 28,
+        idea: 'And the question he puts: “Can it be that the thought has never even entered your head that if our Common Father Creator also created this ’life,’ He probably did so for some definite purpose?”',
+        plain: 'A question about purpose, offered as though it had never occurred to anyone. Beelzebub treats the omission as an oversight rather than a denial.',
+      },
+      {
+        theme: 28,
+        idea: 'The appeal to honest thinking: “Think a little, not like a ’Khorassanian donkey,’ as you have been used to thinking during your whole existence, but think a little honestly and sincerely, as is proper for a being to think who is, as you say yourself, made ’in the image of God.’”',
+        plain: 'Beelzebub takes the priest’s own formula — made in the image of God — and uses it as the standard the priest is failing to meet.',
+      },
+      {
+        theme: 28,
+        idea: 'And the test he proposes: “Could it be that, when creating you and the beings you destroy, our Creator would have written on the foreheads of certain of His own Creatures that they were to be destroyed in His honor and glory? Anyone who thinks seriously and sincerely about it, even an idiot from ’Albion’s Isles,’ will be able to understand that this could never be.”',
+        plain: 'The test is available to anyone who thinks seriously, including an idiot from Albion’s Isles. No special faculty is required, and that is the point.',
+      },
+      {
+        theme: 28,
+        idea: 'The conclusion: “This is only an invention of men—men who say they are ’in the image and likeness of God’; it does not come from Him who created men and these other beings of different forms which they destroy, as they fancy, for His pleasure and satisfaction.”',
+        plain: 'Only an invention of men. Beelzebub separates the invention from its author, and names the author as men rather than as the Creator.',
+      },
+      {
+        theme: 29,
+        idea: 'The hinge of the whole argument: “For Him there is no difference between the life of men and the life of beings of any other form.”',
+        plain: 'For Him there is no difference. Everything else in the chapter follows from this one sentence, and Beelzebub states it flatly rather than building to it.',
+      },
+      {
+        theme: 29,
+        idea: 'And the sentence that follows it in the text: men are called ’life’, and the beings of other exterior forms are called ’life.’ Beelzebub gives both halves of the statement, and gives them in the same breath.',
+        plain: 'The same word applied to both. Beelzebub does not soften the man’s case, and he does not sentimentalise the other forms either.',
+      },
+      {
+        theme: 29,
+        idea: 'The explanation offered: “In His wisdom He has foreseen that Nature should adapt different exterior forms of beings to the conditions and circumstances in which the process of their existence is destined to flow.”',
+        plain: 'The differences are described as foreseen and adapted, not as ranked. The word Beelzebub uses is adapt, which is a functional term.',
+      },
+      {
+        theme: 30,
+        idea: 'The first example, addressed to the priest directly: “Take yourself, for example: with your internal and external organs, could you go jump into the water and live there like a fish?”',
+        plain: 'The example is not about fish. It is about whether organs can be judged outside the medium they work in.',
+      },
+      {
+        theme: 30,
+        idea: 'And the answer he supplies: “Of course not, because you have neither the ’gills,’ ’fins,’ nor ’tail’ of a fish: you are not a ’life’ destined to exist in a medium such as water.”',
+        plain: 'The incompatibility is anatomical, not moral. The word destined does the work: each form is directed to a medium.',
+      },
+      {
+        theme: 30,
+        idea: 'And the consequence of trying: “If it occurred to you to go live in the water, you would soon choke, and sink to the bottom, where you would become hors d’oeuvre for those same fish who, in their own medium, would naturally be incomparably stronger than you.”',
+        plain: 'The example establishes that strength is medium-relative. In water the man is the weakest thing present.',
+      },
+      {
+        theme: 30,
+        idea: 'And the reverse: “It is the same for the fish. Could one of them come and sit at this table with us and sip the ’green tea’ we are now enjoying? Certainly not! It has not the corresponding organs for manifestations of this kind.”',
+        plain: 'The symmetry is exact, and Beelzebub draws it out himself. Neither form is demoted; each is simply limited.',
+      },
+      {
+        theme: 30,
+        idea: 'And the purpose stated for the fish: it was created for the water, “which is the only one where it can manifest itself effectively, and fulfill the purpose of its existence preordained by the Creator.”',
+        plain: 'Being effective in a medium is the criterion. Beelzebub never says the fish is lower; he says the fish is effective where the man is not.',
+      },
+      {
+        theme: 30,
+        idea: 'Then the human organs are listed for what they are for: “Again in your case, your external and internal organs were created by our Common Creator in a corresponding manner. You are given feet so that you can walk, and hands to prepare and take the necessary food.”',
+        plain: 'Each organ is given a function, and the list is deliberately prosaic. Feet, hands, food.',
+      },
+      {
+        theme: 30,
+        idea: 'And the highest function named: “Your nose and the organs connected with it are so adapted that you may take in and transform in yourself those cosmic substances that serve, in three-brained beings like yourself, to coat the two higher being-bodies.”',
+        plain: 'The highest use of the organs is to coat the two higher being-bodies — one of which, the text adds, rests the hope of the Common All-Embracing Creator.',
+      },
+      {
+        theme: 30,
+        idea: 'And the principle behind all of it: “In short, our Common Creator has given Nature the corresponding principle that enables her to coat and adapt all your internal and external organs in accordance with that sphere in which the process of existence of beings with such a brain-system as yours is destined to flow.”',
+        plain: 'The adapting belongs to Nature, under a principle the Creator gives. The Creator supplies the principle; Nature does the work.',
+      },
+      {
+        theme: 31,
+        idea: 'The donkey is introduced as an example about the priest’s own property: “To illustrate this, take your own ’donkey,’ now tied up in its stall. Even in regard to your own donkey, you abuse the possibilities given you by our Common Creator.”',
+        plain: 'Beelzebub moves from a fish in water to an animal the priest owns, and the move is deliberate: the same question, closer to home.',
+      },
+      {
+        theme: 31,
+        idea: 'And the explanation of the donkey’s condition: “for if this donkey is compelled to stand unwillingly in your stable, it does so only because it was created two-brained; and it was created two-brained because that organization of its common presence is necessary for cosmic existence on the planet.”',
+        plain: 'The donkey’s brain system is a functional requirement for cosmic existence, not a deficiency. Beelzebub gives the reason twice, in the reverse order.',
+      },
+      {
+        theme: 31,
+        idea: 'The conclusion about dullness: “And therefore it is according to law that the possibility of ’logical mentation’ is lacking in your donkey’s presence and, in consequence, it is according to law that it should be what you call ’dull-witted’ or ’stupid.’”',
+        plain: 'Beelzebub accepts the labels as lawfully correct and refuses to draw a value conclusion from them. According to law, twice.',
+      },
+      {
+        theme: 32,
+        idea: 'The contrast, and it is a possibility rather than a rank: “As for yourself, although you were created for this same purpose of cosmic existence on planets, you were created also as a ’field of hope’ for our Common All-Gracious Creator, in other words, with the possibility of coating in your presence that Higher Sacred for whose arising the whole of our now existing world was created.”',
+        plain: 'Created as a field of hope, with the possibility of coating the Higher Sacred for whose arising the whole world was created. The difference between man and donkey is what may be coated, not who is worth more.',
+      },
+      {
+        theme: 32,
+        idea: 'And the charge: “Yet in spite of the possibilities given you, that is, in spite of your having been created three-brained and thus capable of logical mentation, you do not use this sacred property for its preordained purpose, but manifest it as ’cunning’ toward His other creatures such as, for example, your own donkey.”',
+        plain: 'The same faculty, used in the opposite direction. The three-brained organization is described as capable, and then described as misused.',
+      },
+      {
+        theme: 33,
+        idea: 'The comparison Beelzebub insists on: “Apart from the possibilities given you of consciously coating this Higher Sacred in your presence, your donkey has the same value for the common-cosmic process, and consequently for our Common Creator, as yourself, since each of you is predestined for some definite purpose, and all these different purposes, taken together, constitute the meaning of everything existing.”',
+        plain: 'Note how carefully the exception is stated. The difference is real and Beelzebub names it first; the equality applies apart from it, so the claim is not an overstatement.',
+      },
+      {
+        theme: 33,
+        idea: 'And the reason the purposes add up: each being is predestined for a definite purpose, and all these different purposes taken together constitute the meaning of everything existing. Beelzebub does not say the purposes are equal in kind.',
+        plain: 'The meaning is in the totality. No single purpose is more meaningful than another, because meaning here is a property of the whole.',
+      },
+      {
+        theme: 33,
+        idea: 'And the reduction: “The only difference between you and your donkey lies in the form and quality of functioning of the internal and external organization of your common presence.”',
+        plain: 'Form and quality of functioning — not worth. Beelzebub reduces the whole question of difference to organization.',
+      },
+      {
+        theme: 34,
+        idea: 'The illustration: “For instance, you have only two legs, whereas your donkey has four, any one of which is immeasurably stronger than yours.”',
+        plain: 'The argument about strength is raised honestly. Beelzebub does not pretend the donkey is weaker.',
+      },
+      {
+        theme: 34,
+        idea: 'And the answer: “Can you on those two weak legs of yours carry as much as that donkey can? Certainly not, because your legs were given you only for carrying yourself and the little that is necessary for the normal existence of a three-brained being as foreseen by Nature.”',
+        plain: 'The legs were given for carrying the man and his necessities. For that purpose, two legs are sufficient — which is the only measure the chapter accepts.',
+      },
+      {
+        theme: 35,
+        idea: 'The objection is raised in the priest’s voice before it is answered: “This unequal distribution of power and strength, which at first sight may appear unjust on the part of our Most Just Creator.”',
+        plain: 'Beelzebub states the objection himself, and states it as an appearance at first sight. He does not dodge it.',
+      },
+      {
+        theme: 35,
+        idea: 'And the answer: “was made by Great Nature solely because the surplus of cosmic substances granted you by the foresight of the Creator and by Nature for the purpose of personal self-perfecting is not given to your donkey, but instead of this Great Nature herself transforms this surplus of cosmic substance in the donkey’s presence—without, of course, the donkey being aware of it—into the power and strength of certain of its organs for its present existence alone, thus enabling it to manifest that power incomparably better than you.”',
+        plain: 'The surplus granted for self-perfecting is not given to the donkey; Nature transforms it there into strength for that being’s present existence alone, without the donkey being aware of it. The surplus is spent on development in one case and on muscle in the other.',
+      },
+      {
+        theme: 35,
+        idea: 'And the purpose of the whole arrangement: “And these manifestations of the different powers of beings of diverse forms constitute in their totality the exterior conditions that alone make it possible for three-brained beings like yourself consciously to perfect the ’germ of Reason’ placed in their presence to the required gradation of pure Objective Reason.”',
+        plain: 'The different powers of beings of diverse forms, taken in their totality, are the exterior conditions that alone make conscious perfecting possible; the variety is instrumental, and Beelzebub says so without apology.',
+      },
+      {
+        theme: 36,
+        idea: 'The scope of the claim, stated without qualification: “I repeat: all beings, large and small, of all brain systems without exception, existing on the Earth, within the Earth, in the air, or beneath the waters—all are equally necessary to our Common Creator for the common harmony of universal existence.”',
+        plain: 'On the Earth, within the Earth, in the air, or beneath the waters — all equally necessary for the common harmony of universal existence. Four locations, and no exception is left open.',
+      },
+      {
+        theme: 36,
+        idea: 'And the ground: “And since all these forms of beings, taken as a whole, constitute the form of the process of universal existence required by our Creator, the essence of each being is equally dear and equally valuable to Him.”',
+        plain: 'The value follows from the totality, not from the individual. Each being is dear because the whole process requires its form.',
+      },
+      {
+        theme: 36,
+        idea: 'And the formulation: “For our Common Creator all beings are only particles of the existence of one whole Essence spiritualized by Himself.”',
+        plain: 'All beings are particles of the existence of one whole Essence. The same word Beelzebub used for his own aim: a particle of everything existing.',
+      },
+      {
+        theme: 36,
+        idea: 'The indictment that follows from the premise: “But what do we see around us here now? One of the forms of beings created by Him, the very form in whose presence He has placed all His hopes for the future welfare of everything existing, taking advantage of its superiority to lord it over other forms, destroying their existence right and left.”',
+        plain: 'The form on which all His hopes are placed is the one doing the destroying. Beelzebub sets the two facts side by side and lets them work.',
+      },
+      {
+        theme: 36,
+        idea: 'And the ubiquity of the act: these monstrous and sacrilegious deeds are committed in every house and on every square, yet it never enters the head of any of these unfortunates that the beings destroyed are just as dear to their Creator as the destroyers are.',
+        plain: 'Beelzebub includes himself in the address. The indictment is never about other people, and the word unfortunates is his, not theirs.',
+      },
+      {
+        theme: 37,
+        idea: 'The most deplorable thing is not the act: “And the most deplorable thing is that every man who destroys the existence of other beings in honor of his revered idols does so with all his heart, convinced beyond any doubt that he is doing a ’good deed.’”',
+        plain: 'With all his heart, convinced beyond any doubt. The conviction is worse than the act, because it removes the possibility of correction.',
+      },
+      {
+        theme: 37,
+        idea: 'And the correction Beelzebub proposes: “If any one of them should become aware that in destroying the existence of another being he is not only committing an evil deed against the true God and every real saint, but is even causing them, in their essence, sorrow and grief that there should exist in the Great Universe such monsters made ’in the image of God,’ who can manifest themselves so ruthlessly and without conscience toward other creatures of our Common Father—I repeat, if any one of them should become aware of this, he would certainly agree with all his heart never again to destroy the existence of beings of other forms for sacrificial offerings.”',
+        plain: 'The single condition is that he become aware, and that alone would end it. The whole method of this chapter rests on that sentence: the destroyer, if he became aware, would stop.',
+      },
+      {
+        theme: 37,
+        idea: 'And the commandment it would produce: “Then perhaps on the Earth also there would be observed the eighteenth commandment of our Common Creator—’Love everything that breathes.’”',
+        plain: 'Beelzebub presents the commandment as a consequence of awareness, not as a new law to be adopted. The word is perhaps, and he means it.',
+      },
+      {
+        theme: 38,
+        idea: 'The analogy: “Destroying the existence of His other creatures as an offering to God is just like some vandal breaking into your house and wantonly destroying all the ’goods’ there that have taken you years to collect and cost you so much labor and suffering.”',
+        plain: 'The analogy moves the question from theology to property. Beelzebub chooses an image the priest cannot answer from his own tradition.',
+      },
+      {
+        theme: 38,
+        idea: 'And the question it forces: “Picture to yourself what I have just said and then tell me would you like it? Would you thank the shameless vandal who broke into your house? No! A million times no! On the contrary, your whole being would be outraged, you would want to punish the scoundrel, and with every fiber of your psyche you would try to find a means of revenge.”',
+        plain: 'Beelzebub uses the priest’s own capacity for outrage as the measure of the wrong. The answer is not argued; it is demanded from feeling.',
+      },
+      {
+        theme: 38,
+        idea: 'And the reply he anticipates, in the priest’s own voice: “You would no doubt reply that all this is true enough and so on and so forth, ’but after all I am only a man.’”',
+        plain: 'Beelzebub puts the anticipated excuse into the priest’s mouth before answering it, which is how the argument avoids becoming a debate.',
+      },
+      {
+        theme: 39,
+        idea: 'The answer: “Yes, indeed, you are only a man. It is fortunate that God is God, and not vindictive and evil like man. Certainly He will not punish you or take revenge upon you, as you would have done to the vandal who destroyed the goods it had taken you years to collect.”',
+        plain: 'The comparison is made in God’s favour, and the point is that divine forgiveness is not a licence. Beelzebub grants the mercy and refuses to let it excuse anything.',
+      },
+      {
+        theme: 39,
+        idea: 'The distinction he then draws: “It goes without saying God forgives everything—this has even become a law in the world.”',
+        plain: 'A law in the world, stated as a fact about the world rather than as a doctrine. Beelzebub reports it and moves on.',
+      },
+      {
+        theme: 39,
+        idea: 'And the duty it does not remove: “But His creatures—men in this case—should not abuse His all-gracious and everywhere-penetrating Goodness, it is their duty not only to watch over all that He has created but also to maintain it.”',
+        plain: 'That does not remove the duty. The duty is twofold: to watch over what was created, and to maintain it.',
+      },
+      {
+        theme: 40,
+        idea: 'The question Beelzebub returns to, twenty themes after he first raised it: “Yet here on Earth men have even divided beings of all other forms into ’clean’ and ’unclean.’ Tell me, what guided them when they made this division? Why, for instance, is a sheep ’clean’ and a lion ’unclean’? Are they not equally beings? This also was invented by men.”',
+        plain: 'The classification is answered here rather than where it was first named. Beelzebub lets the reader hold the question for a long time before giving the reason.',
+      },
+      {
+        theme: 40,
+        idea: 'And the answer, which is about capability: “But why this invention, why this distinction? Simply because the sheep is a weak being, and moreover stupid, and they can do just what they like with it.”',
+        plain: 'The criterion is what can be done with impunity. Beelzebub states it in the plainest available words and does not dress it up.',
+      },
+      {
+        theme: 40,
+        idea: 'And the lion: “But men call the lion ’unclean’ only because they dare not do what they like with it. The lion is cleverer and above all stronger than they are.”',
+        plain: 'Unclean means dangerous. The two words clean and unclean turn out to record fear in one direction and confidence in the other.',
+      },
+      {
+        theme: 40,
+        idea: 'The illustration: “Not only will the lion not allow itself to be destroyed, it will not even let people come near it. And if anyone should venture too close, this Mister Lion would give him such a crack on the noddle that our hero’s life would fly away to regions concerning which the less said the better.”',
+        plain: 'Beelzebub allows himself one joke in the middle of the argument. The image is exactly the point: the classification tracks resistance.',
+      },
+      {
+        theme: 40,
+        idea: 'And the summary: “I repeat, a lion is ’unclean’ simply because men are afraid of it; it is a hundred times stronger than they are, a hundred times superior. A sheep is ’clean’ because it is much weaker than they and, as I said before, much more stupid.”',
+        plain: 'The whole classification collapses into fear. Beelzebub repeats the summary because the reader has now heard enough examples to need it.',
+      },
+      {
+        theme: 41,
+        idea: 'The principle stated generally: “Every being, according to its nature and the gradation of Reason attained by its ancestors and transmitted by heredity, occupies a definite place among beings of other forms.”',
+        plain: 'Every being occupies a definite place according to its nature and the gradation of Reason attained by its ancestors. The place is inherited, and Beelzebub says so plainly.',
+      },
+      {
+        theme: 41,
+        idea: 'The example he chooses: “To clarify what I have just said, a good example is the difference between the presence, already definitely crystallized, of the psyche of your dog and your cat.”',
+        plain: 'Two domestic animals, chosen because the priest knows both and because the difference between them is visible without argument.',
+      },
+      {
+        theme: 41,
+        idea: 'The dog: “You have only to pet your dog a little and get it used to anything you please, and it will become affectionate and obedient to the point of abasement. It will follow you around and cut every sort of caper just to please you.”',
+        plain: 'Beelzebub describes the behaviour without approving of the treatment. The dog’s obedience is presented as a fact about its gradation.',
+      },
+      {
+        theme: 41,
+        idea: 'And what the dog will take: “You can take liberties with it, beat it, be thoroughly mean to it; it will never turn on you, but only grovel still more at your feet.”',
+        plain: 'This is the hardest sentence in the chapter for a modern reader, and Beelzebub does not soften it. He is describing what a lower gradation does when mistreated.',
+      },
+      {
+        theme: 41,
+        idea: 'But the cat: “But try this sort of thing on your cat. Do you think it will respond to these indignities as your dog did, and cut the same humble capers for your amusement? Never in the world! Even if the cat is not strong enough to retaliate at once, it will never forget how you treated it, and sooner or later will get its revenge.”',
+        plain: 'Memory replaces strength. The cat cannot win at once, and that is exactly why the treatment matters.',
+      },
+      {
+        theme: 41,
+        idea: 'And the evidence he offers: “There are stones of cats that have pounced on a man while he slept and bitten his throat, and I can well believe it, knowing what the cat’s reasons may have been.”',
+        plain: 'Beelzebub says he can believe it, knowing the cat’s reasons — which is the whole point about gradations of Reason rather than about cats.',
+      },
+      {
+        theme: 41,
+        idea: 'And the conclusion, which is a claim about desert rather than about worth: “No, the cat will stand up for itself, it knows its own value, it is proud, and this is simply because it is a cat, and its nature is at that gradation of Reason which belongs to it according to the merits of its ancestors.”',
+        plain: 'The cat knows its own value. Beelzebub uses the same word — value — that he used for the donkey, and means it the same way.',
+      },
+      {
+        theme: 41,
+        idea: 'And the rule that follows: “In any case no being, not even a man, should be angry with a cat for this. Is it the cat’s fault that it is a cat, and that owing to the merits of its ancestors its presence occupies that gradation of ’self-consciousness’? A cat must not be despised for this, nor beaten, nor humiliated, on the contrary it should be given its due, as occupying a higher rung on the ladder of evolution of ’self-consciousness.’”',
+        plain: 'A higher rung gets more, not less. The cat must not be beaten, and the reason is not kindness — it is that beating it would be denying its gradation.',
+      },
+      {
+        theme: 42,
+        idea: 'The counsel, quoted rather than asserted: “By the way, my dear Hassein, on this subject of the mutual relations of beings, a famous former prophet from the planet ’Desagroanskrad,’ the great Arhoonilo, now the assistant to the Chief Investigator of the whole Universe on matters of objective morality, once said.”',
+        plain: 'Note where the counsel comes from. Beelzebub does not originate it; he quotes a prophet from another planet whose present office is specified.',
+      },
+      {
+        theme: 42,
+        idea: 'And the saying itself: “If a being is higher than you in Reason, you should bow before him and try to imitate him in everything, but if he is lower than you, you should be just toward him, for you once occupied the same place, according to the Sacred Scale of Reason of our Creator and All-Maintainer.”',
+        plain: 'The reason given for justice is not the lower being’s worth but the speaker’s own past position. It is owed because of where you came from.',
+      },
+      {
+        theme: 42,
+        idea: 'And the effect of citing it: the counsel converts the whole preceding argument into a rule of conduct. Bow to the higher, be just toward the lower, and the classification of clean and unclean loses its purpose.',
+        plain: 'Beelzebub ends the doctrinal part of the talk with a rule rather than a conclusion. The rule is actionable, which is what he has been asking for throughout.',
+      },
+      {
+        theme: 43,
+        idea: 'The effect of the conversation: “So, my dear boy, this last conversation with that Earth friend of mine, the priest Abdil, made such a strong impression on him that for two whole days he did nothing but think and think.”',
+        plain: 'Two whole days of nothing but thinking. Beelzebub records the duration as a fact, not as a figure of speech.',
+      },
+      {
+        theme: 43,
+        idea: 'And the result: “In short, the result of it all was that he began to cognize and sense almost as he should have about the custom of ’sacrificial offerings.’”',
+        plain: 'Almost as he should have. Beelzebub’s phrasing is careful throughout this chapter: almost that attitude, almost as he should have. He never claims an arrival.',
+      },
+      {
+        theme: 43,
+        idea: 'And what two days of thinking produced: a change in what the man cognized and sensed, not in his station, his income, or his safety. Beelzebub measures the result by the only measure he uses — the inner one.',
+        plain: 'The chapter does not claim Abdil arrived anywhere. It claims he moved, and that the movement was enough to change what he did next.',
+      },
+      {
+        theme: 44,
+        idea: 'The setting: “Several days after this conversation of ours, one of the two big religious festivals in Tikliamish took place, the festival called ’Zadik’; and in the temple where he was the chief priest my friend Abdil, instead of delivering the usual sermon at the close of the ceremony, suddenly began speaking about ’sacrificial offerings.’”',
+        plain: 'At the festival called Zadik, in place of the usual sermon at the close of the ceremony. The occasion is given precisely, because the timing matters.',
+      },
+      {
+        theme: 44,
+        idea: 'And Beelzebub was present: he went to the temple that day and was one of those who heard him speak. The account that follows is eyewitness, and Beelzebub says so.',
+        plain: 'The account is eyewitness. Beelzebub places himself in the congregation rather than reporting second-hand.',
+      },
+      {
+        theme: 44,
+        idea: 'The reception: “although the theme of this sermon was unusual for such an occasion and such a place, it shocked no one, for he spoke better and more beautifully than ever before.”',
+        plain: 'The content was radical and the delivery was not. Beelzebub is explicit that the reception turned on the manner of speaking.',
+      },
+      {
+        theme: 44,
+        idea: 'And the effect on the congregation: he illustrated the theme with so many vivid and persuasive examples that many of his listeners began to weep, and the sermon lasted into the next day instead of the customary half hour or so, with nobody wishing to leave.',
+        plain: 'A customary half hour stretched into the next day. Beelzebub measures the effect in duration, which is the only kind of measurement available for a congregation.',
+      },
+      {
+        theme: 44,
+        idea: 'And what the congregation did when it was over: everyone remained standing for a long time as if spellbound. Beelzebub reports the behaviour without interpreting it.',
+        plain: 'Spellbound, and standing. The chapter records what bodies did, and leaves the reader to draw the conclusion.',
+      },
+      {
+        theme: 45,
+        idea: 'The dissemination: “In the days that followed, certain passages from his sermon began to circulate among those who had not been there to hear it.”',
+        plain: 'The sermon left the temple. Beelzebub marks the moment the talk stopped being a single event and became a text.',
+      },
+      {
+        theme: 45,
+        idea: 'And the custom that made the change measurable: “It is interesting to remark that it was the custom at that time for priests to exist solely on the offerings of their parishioners, and this priest Abdil had been receiving from his flock all kinds of food for his ordinary existence, for instance the roasted and boiled ’corpses’ of beings of various exterior forms, such as chickens, sheep, geese, and so on.”',
+        plain: 'Beelzebub flags the remark himself as interesting, and it is the most concrete evidence in the chapter: a priest’s income was literally the offerings.',
+      },
+      {
+        theme: 45,
+        idea: 'And the change: “But after this famous sermon of his no one brought him any of these customary offerings, but only brought or sent him fruits, flowers, all kinds of handiwork, and other such products.”',
+        plain: 'One sermon changed what a whole congregation brought to its priest. The evidence is dietary, and it is unambiguous.',
+      },
+      {
+        theme: 45,
+        idea: 'Note what this demonstrates about the chapter’s thesis. Abdil did not argue the custom down by force or by law; he made its premise untenable, and the practice changed within days.',
+        plain: 'That is exactly the task Looisos described at the beginning: not an extreme sacred process, but a simpler way that uses the being-Reason they already have.',
+      },
+      {
+        theme: 46,
+        idea: 'The fame: “My terrestrial friend became overnight the ’fashionable priest’ of Koorkalai. And not only was the temple where he officiated always crammed with the citizens of the town, but he was also in great demand to preach in other temples.”',
+        plain: 'Overnight, and fashionable — a word Beelzebub takes from the report rather than from his own judgement.',
+      },
+      {
+        theme: 46,
+        idea: 'And the reach: “He delivered many sermons against sacrificial offerings, and the number of his admirers kept on growing, so that soon he was famous not only among the beings of the capital but throughout the whole country of Tikliamish.”',
+        plain: 'The chapter tracks the spread precisely: one temple, then the capital, then the whole country. Each step is dated in the narrative.',
+      },
+      {
+        theme: 47,
+        idea: 'Then the reversal, and Beelzebub names the cause without ambiguity: “I do not know how it would all have ended had not the whole priesthood—that is, men-beings of the same profession as my friend—become alarmed by his popularity.”',
+        plain: 'Beelzebub says he does not know how it would have ended. The sentence is honest about the limits of his knowledge, and the chapter respects them.',
+      },
+      {
+        theme: 47,
+        idea: 'And what the alarm produced: his colleagues began to oppose everything he preached, which is the first sign that the objection was to the man rather than to the argument.',
+        plain: 'The opposition is total and immediate. Beelzebub does not say the colleagues answered him; he says they opposed him.',
+      },
+      {
+        theme: 47,
+        idea: 'And the reason, stated as an interest: “Obviously his colleagues were afraid that if the custom of sacrificial offerings were to disappear, their own excellent incomes would disappear also, and their authority would soon totter and finally crumble away altogether.”',
+        plain: 'Beelzebub gives the motive in plain terms and does not attribute it to theology. Income and authority are named together.',
+      },
+      {
+        theme: 47,
+        idea: 'The escalation: “Day by day the number of the priest Abdil’s enemies increased, and they spread new slanders and innuendoes about him in order to lessen his popularity and destroy his authority.”',
+        plain: 'The stated aim is not truth but authority. Beelzebub reports the aim as it was stated by those who had it.',
+      },
+      {
+        theme: 47,
+        idea: 'And the method: “His colleagues began delivering sermons in their temples proving the exact opposite of everything Abdil had said.”',
+        plain: 'The same form, the same skill, the opposite content. The institution had the machinery and used it.',
+      },
+      {
+        theme: 47,
+        idea: 'Then the bribery: “At last things came to such a pass that the priesthood bribed various beings with ’hasnamussian’ properties to plan and commit all sorts of outrages upon this poor Abdil.”',
+        plain: 'Beelzebub names the property category rather than describing the acts. The reader is left to supply the rest.',
+      },
+      {
+        theme: 47,
+        idea: 'And the attempts: “And indeed these terrestrial nullities tried several times to destroy his existence by sprinkling poison on the various edible offerings brought to him.”',
+        plain: 'The same offerings that had changed — from corpses to fruit — were now the weapon. Beelzebub does not comment on the symmetry.',
+      },
+      {
+        theme: 47,
+        idea: 'And the counter-current: “In spite of all this, the number of sincere admirers of his preaching grew daily.”',
+        plain: 'Beelzebub records both trends at once, and the institution chose the other one. The word sincere is his, and it is aimed at the admirers.',
+      },
+      {
+        theme: 48,
+        idea: 'The institution acts: “Finally the whole corporation of the priesthood could stand it no longer and one sad day my friend was brought to trial before the ecclesiastical high court, which sat for four days.”',
+        plain: 'A high court, sitting four days. Beelzebub gives the duration, as he gave the duration of the sermon.',
+      },
+      {
+        theme: 48,
+        idea: 'And the sentence: “By sentence of the high court, this Earth friend of mine was irrevocably expelled from the priesthood, and at the same meeting his colleagues also organized further ways of persecuting him.”',
+        plain: 'The sentence and the persecution are one event, organized at the same meeting. Beelzebub reports the sequence without editorialising.',
+      },
+      {
+        theme: 48,
+        idea: 'Note the word irrevocably. The chapter uses it, and then the persecution continues anyway — which tells the reader what irrevocable meant in practice.',
+        plain: 'Beelzebub reports the word rather than endorsing it. The reader is left to notice that nothing about the sentence was in fact irrevocable.',
+      },
+      {
+        theme: 49,
+        idea: 'The turning of the ordinary beings: “All this, of course, had a strong effect on the psyche of the ordinary beings, so that even those who had formerly respected him the most began to avoid him and to repeat all sorts of calumnies about him.”',
+        plain: 'The turning begins with the ones who respected him most. Beelzebub says of course, as though it were the only outcome available.',
+      },
+      {
+        theme: 49,
+        idea: 'And the speed: “The very ones who the day before had sent him flowers and other offerings, those who had almost worshiped him, were soon affected by the constant gossip and became his bitter enemies, as though he had not only insulted them personally but had slaughtered all their near and dear ones.”',
+        plain: 'The day before, flowers; soon, bitter enemies. Beelzebub names the mechanism — constant gossip — and the scale of the distortion it produced.',
+      },
+      {
+        theme: 49,
+        idea: 'And his verdict on the whole episode: “Such is the psyche of the beings of that peculiar planet.”',
+        plain: 'Four words, and they are the chapter’s conclusion about the beings rather than about the priesthood. The formula recurs throughout the book and works the same way here.',
+      },
+      {
+        theme: 49,
+        idea: 'Note what the verdict does not say. It does not say the beings are evil. It says this is their psyche — a description offered as characteristic, which is how the whole book describes them.',
+        plain: 'A description, not a judgement. Beelzebub withholds the verdict and supplies the description, which is harder to argue with.',
+      },
+      {
+        theme: 50,
+        idea: 'The summary of what his wish produced: “In short, my friend’s sincere wish for the good of those around him caused him only pain and suffering.”',
+        plain: 'Beelzebub states the consequence without resolving it. The wish was sincere and the result was pain, and he does not pretend otherwise.',
+      },
+      {
+        theme: 50,
+        idea: 'And the escalation to the end: “But even this would hardly have mattered, if in a crowning act of treachery his colleagues, aided by other ’godlike’ terrestrial beings, had not brought all this to an end; that is to say, they killed him.”',
+        plain: 'Beelzebub declines to euphemise, and the phrase that is to say is placed before the fact rather than after it. The word godlike is his, and it is not a compliment.',
+      },
+      {
+        theme: 50,
+        idea: 'The isolation: “This happened in the following way. My friend had no relatives at all in the city of Koorkalai, as he was born in some distant place. And the hundreds of servants and other terrestrial nullities who had flocked around him when he was in a prominent position gradually left him when he lost his importance.”',
+        plain: 'The chapter counted the hundreds earlier; now it counts them leaving. Beelzebub uses the same dismissive phrase for both.',
+      },
+      {
+        theme: 50,
+        idea: 'And the one who stayed: “Toward the end there remained only one very aged being, who had been with him for a long time. To tell the truth, this old man had stayed with him only on account of the infirmities of age which, owing to abnormal being-existence, are the inevitable lot of most of your favorites.”',
+        plain: 'Beelzebub states the motive without condemnation. The man stayed because he could not leave, and Beelzebub says so in the same sentence as the loyalty.',
+      },
+      {
+        theme: 50,
+        idea: 'And the reason it still mattered: “He simply had no other place to go, and that was why he did not desert my friend, but stayed with him even after he had lost his importance and was being persecuted.”',
+        plain: 'The single unselfish act in the chapter comes from a man with no options left. Beelzebub reports it as it stands, without making it a virtue.',
+      },
+      {
+        theme: 51,
+        idea: 'The discovery: “Well, this old man went into my friend’s room one sad morning and saw that his planetary body had been hacked to pieces. Knowing of my friendship with him, he ran at once to tell me about it.”',
+        plain: 'The report comes from the one servant who stayed, and Beelzebub records that the man ran at once. The detail is small and it is the only loyalty in the story.',
+      },
+      {
+        theme: 51,
+        idea: 'And Beelzebub’s own state: “I have already told you that I had begun to love the priest Abdil as though he were one of my own kin. So when I heard about this terrible event, there almost occurred in my presence a ’skinikoonartsino,’ that is to say, the connections between my separate being-centers were almost shattered.”',
+        plain: 'The same vocabulary the book uses for a being coming apart, applied here to Beelzebub. The word almost is doing real work.',
+      },
+      {
+        theme: 51,
+        idea: 'What he did instead of grieving: “But later that same day I became afraid that some unconscionable being might commit further outrages on my friend’s planetary body and I decided to ward off at least that danger.”',
+        plain: 'The concern is for the body, not for retribution. Beelzebub does not mention punishment anywhere in the passage.',
+      },
+      {
+        theme: 51,
+        idea: 'The action: “So I immediately hired several suitable beings for a large sum of money and, unbeknownst to anybody else, had his planetary body removed and placed temporarily on my ’selchanakh,’ or raft, which was moored not far away on the Oxoseria River.”',
+        plain: 'Hired for a large sum, unbeknownst to anybody, and placed on the raft. The chapter gives the money and the secrecy as facts.',
+      },
+      {
+        theme: 51,
+        idea: 'And the reason the raft was there: “and which I had kept there with the intention of returning on it to the Colhidius Sea, and to our ship Occasion.” Beelzebub notes the word temporarily, and the plan was open.',
+        plain: 'A contingency that turned out to be the only available instrument. The raft had been kept for the return journey, and nothing else was planned for the body.',
+      },
+      {
+        theme: 52,
+        idea: 'The result, and it is the chapter’s assessment of its own episode: “This sad end of my friend Abdil’s existence did not prevent his sermons and exhortations from having a strong effect on a growing number of beings.”',
+        plain: 'The death did not stop the work. Beelzebub states the result as a fact and does not claim credit for it.',
+      },
+      {
+        theme: 52,
+        idea: 'And the measurable outcome: “And indeed the quantity of sacrificial slaughterings began to diminish perceptibly and it became evident that, even if this custom were not abolished, it would at least be considerably mitigated.”',
+        plain: 'Not abolished — considerably mitigated. Beelzebub gives the weaker of the two possible claims, and gives it as enough.',
+      },
+      {
+        theme: 52,
+        idea: 'And his own standard: “And for the time being that was enough for me.”',
+        plain: 'The task Looisos set was to make the notion untenable, and by that standard it succeeded. For the time being is Beelzebub’s own qualifier.',
+      },
+      {
+        theme: 53,
+        idea: 'The departure: “As there was no reason for me to stay there any longer, I decided to return at once to the Colhidius Sea, and then to consider what to do with the planetary body of my friend.”',
+        plain: 'No reason to stay, and an unresolved question about the body. Beelzebub leaves the question open across a journey rather than closing it.',
+      },
+      {
+        theme: 53,
+        idea: 'The summons: “When I reached our ship Occasion I found an etherogram from Mars, informing me of the arrival there of another party of beings from the planet Karatas, and asking for my speedy return.”',
+        plain: 'An etherogram about arrivals from Karatas, asking for his speedy return. The message is unrelated to the body, and that is the point.',
+      },
+      {
+        theme: 53,
+        idea: 'And the idea it produced: “Thanks to this etherogram a very strange idea came into my head, namely, that instead of disposing of my friend’s planetary body on the Earth, I might take it with me and give it to the presence of the planet Mars.”',
+        plain: 'A very strange idea, prompted by an unrelated message. Beelzebub does not pretend the decision followed from deliberation.',
+      },
+      {
+        theme: 53,
+        idea: 'And the reason he gives himself: “I decided to carry out this idea, for I feared that in their hatred, my friend’s enemies might make a search for his planetary body; and if they happened to hear where it had been returned to the presence of their planet or, as your favorites say, ’buried,’ they would no doubt find it and perpetrate further outrages upon it.”',
+        plain: 'The fear is practical, and it decides the matter. Beelzebub flags buried as the favorites’ word before using it.',
+      },
+      {
+        theme: 53,
+        idea: 'The burial: “And so, on the ship Occasion I soon ascended from the Colhidius Sea to the planet Mars, where the beings of our tribe, with the aid of several kind Martians who had already learned of the events that had just taken place on the Earth, paid due respect to the planetary body that I had brought back with me.”',
+        plain: 'The tribesmen and the kind Martians did it together. Beelzebub records the cooperation without commenting on it.',
+      },
+      {
+        theme: 53,
+        idea: 'And the ceremonies: “They buried it with the ceremonies customary on the planet Mars, and over the burial place erected a suitable construction.”',
+        plain: 'Customary ceremonies, and a construction over the place. The chapter does not describe the construction, and Beelzebub does not invent one.',
+      },
+      {
+        theme: 53,
+        idea: 'And the significance Beelzebub attaches: “In any case this was the first and will surely be the last ’grave,’ as your favorites call it, for a being of the Earth on this at once so near yet so far and, for terrestrial beings, quite inaccessible planet Mars.”',
+        plain: 'As your favorites call it. He uses the word grave and immediately marks it as their word, not his — and then says the first and the last in the same breath.',
+      },
+      {
+        theme: 54,
+        idea: 'The recognition: “I learned afterward that this story came to the attention of the Most Great Archangel Setrenotsinarco, the All-Quarters Maintainer of that part of the Universe to which the system Ors belongs.”',
+        plain: 'The office is named in full, and the knowledge is second-hand: I learned afterward. Beelzebub marks the difference.',
+      },
+      {
+        theme: 54,
+        idea: 'And what was done: “and that he manifested his approval by giving to the appropriate being a command concerning the soul of this terrestrial friend of mine.”',
+        plain: 'Three agents, two reported. The approval is manifested, the command goes to the appropriate being, and the subject is the soul — but Beelzebub stops where his knowledge stops.',
+      },
+      {
+        theme: 55,
+        idea: 'The last line of the chapter returns to the frame: “On the planet Mars I did indeed find awaiting me several beings of our tribe, recently arrived from the planet Karatas.”',
+        plain: 'Beings of the tribe recently arrived from Karatas, awaiting him on Mars. The did indeed answers the summons two themes earlier.',
+      },
+      {
+        theme: 55,
+        idea: 'And the introduction: “Among them, by the way, was your grandmother, who, according to the indications of the chief ’zirlikner’ of the planet Karatas, had been designated for me as the passive half for the continuation of my line.”',
+        plain: 'The most consequential fact in the chapter is delivered as an aside, and the designation was arranged by a healer on another planet. Beelzebub reports it and moves on.',
+      },
+      {
+        theme: 55,
+        idea: 'The phrase by the way is doing a great deal of work. A being designated for the continuation of a line, selected by indication rather than by choice, is reported in the same tone as a greeting.',
+        plain: 'That is how the book reports such things. The reader is given the fact and left to weigh it, which is the same method the chapter used for everything else.',
       },
     ],
   },
