@@ -367,62 +367,1190 @@ export const tales5: Chapter[] = [
     book: 'tales',
     n: 42,
     label: 'Chapter 42',
-    part: 'Third Book',
+    part: 'Second Book',
     title: 'Beelzebub in America',
-    gist: 'Beelzebub visits America and describes its people: their energy and practicality, their neglect of the feeling centre, and the “Utopia” they believe they have built.',
-    themes: [
+    gist:
+      'The longest chapter in the book, and one of the sharpest satires in it. Hassein asks about the beings on the opposite side of the planet who are devotees of the “fox trot” — “Ah! You mean those Americans?” — and Beelzebub tells him about a sojourn in North America: New York, Chicago, Boston, the Majestic Hotel, Broadway, the restaurants under Prohibition, the slaughterhouses, Chatterlitz’s school of languages, Mister Bellybutton’s story parties, and the invention of advertising. Then the chapter turns: two statistics about the stomach and the sex function, the whole apparatus of preserved food and “comfortable seats”, a young Persian’s account of Europe, the Council of Kelnuan, the fox trot, two Asiatic fumigation rites, the St Petersburg institutes, and a closing chord about imitation that ends with a command to Hassein.',
+                themes: [
       {
-        title: 'The journey to America',
-        summary: 'How Beelzebub came to observe the newest civilization from the inside.',
+        title: 'Those Americans',
+        summary: '“Dollar businesses”, the Majestic Hotel, and a Mister who can only do as he pleases on Sundays.',
       },
       {
-        title: 'The American character',
-        summary: 'Energy, practicality, speed and a conviction of being at the forefront.',
+        title: 'Prohibition',
+        summary: 'A drink served in a lemonade bottle, and the German professor whose incantation needs exactly one thousand bottles.',
       },
       {
-        title: 'The lack of being',
-        summary: 'A civilization developed almost entirely in the thinking and moving centres.',
+        title: 'The language',
+        summary: 'Five words for five minutes to twenty-four hours of pay, and a journalist with a better secret.',
       },
       {
-        title: 'The Utopia',
-        summary: 'A society built for comfort, which does not satisfy.',
+        title: 'Chicago',
+        summary: 'Mister Bellybutton, the story party, the petting party — and the slaughterhouse that was not there.',
+      },
+      {
+        title: 'Advertising',
+        summary: 'The invention that destroyed the one being-function every three-brained being needs.',
+      },
+      {
+        title: 'The statistics',
+        summary: 'Almost half with spoiled stomachs, almost a quarter with impotence. Russia died from the mind; America will die from the stomach and sex.',
+      },
+      {
+        title: 'The stomach: what they eat',
+        summary: 'Nothing fresh. Hermetically sealed cans, fruit that is a “feast for the eye”, and bread polished until it is useless.',
+      },
+      {
+        title: 'The stomach: comfortable seats',
+        summary: 'The couch-bed of Tikliamish, the appendix, and the transatlantic voyage.',
+      },
+      {
+        title: 'What Asia knew',
+        summary: 'Sikharenionian vessels, koordiook fat, kovurma, yaghli-yemish — and the bread that resists the Hero-pass.',
+      },
+      {
+        title: 'Brother Asiman’s powder',
+        summary: 'A thimbleful once a day, five months in which nothing went wrong, and then the psyche.',
+      },
+      {
+        title: 'The second function: sex',
+        summary: 'Cleanliness, venereal disease, sooniat, abdast, and the ibrik.',
+      },
+      {
+        title: 'The young Persian',
+        summary: 'Why he drinks, the two organic attitudes of Persian men, and the khanate of Kilmantoosh.',
+      },
+      {
+        title: 'Polygamy and Europe',
+        summary: 'Seven lawful wives, the Grand Café, and the horns the “birds of passage” carry home.',
+      },
+      {
+        title: 'The disease scare and abdast',
+        summary: 'A habit he concealed from his European acquaintances, a dingy hotel, and the ibrik.',
+      },
+      {
+        title: 'The religions and their customs',
+        summary: 'All the great and genuine religions rest on the same truths; at the root of the Christian religion lies Judaism.',
+      },
+      {
+        title: 'Moses and the two rites',
+        summary: 'Tookha Tess Nalool Pan, the substance kulnabo, and the two rites the Great Moses created.',
+      },
+      {
+        title: 'Islam and the last fast',
+        summary: 'Why Islam leaned on custom, and the one good custom left to the Christian religion — with a litany of fish.',
+      },
+      {
+        title: 'The Council of Kelnuan',
+        summary: 'Hertoonano against Veggendiadi, the substance eknokh, and why the fast was instituted at all.',
+      },
+      {
+        title: 'Customs, past and present',
+        summary: 'The fox trot, two Asiatic fumigation rites, and Europe’s automatons.',
+      },
+      {
+        title: 'Education',
+        summary: 'Bon ton, the ribbon secret at the institute, and what happened to Elizabeth and Mary.',
+      },
+      {
+        title: 'The closing chord',
+        summary: 'Imitation, the false conviction at the root of it, high buildings, and a command to Hassein.',
+      },
+      {
+        title: 'The charge to Hassein',
+        summary: 'Writer’s itch, the command to visit New York, and the island of Balakhanira.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub travels to America and observes its people closely.',
-        plain: 'He is interested in the newest of the civilizations, the one that is most sure of its own success.',
+        idea: 'Two “dianosks” later, Hassein asks about the beings on the diametrically opposite side of the planet who are “great devotees of the ‘fox trot.’”',
+        plain: '“Ah! You mean those Americans?” “Yes, that’s it, those Americans!” joyously exclaimed Hassein.',
+      },
+      {
+        theme: 0,
+        idea: 'Beelzebub visited North America “just before my final departure from that solar system”, travelling from Paris — “which had been my last chief place of existence on that planet”.',
+        plain: 'He sailed “according to the custom of all contemporary what are called ‘dollar holders,’ and arrived in the capital city of North America, the city of ‘New York’ or, as it is sometimes called there, ‘the melting pot of the peoples of the earth.’”',
+      },
+      {
+        theme: 0,
+        idea: 'He went to a hotel called the “Majestic,” recommended by a Paris acquaintance and “additionally, though not officially, called ‘Jewish.’”',
+        plain: 'Then to a “Mister” with a letter of introduction. “On that continent every being of the male sex is called ‘Mister’ who does not wear what is called a ‘skirt.’”',
+      },
+      {
+        theme: 0,
+        idea: 'The Mister was, “as is proper to every genuine American businessman, up to his ears in countless, as is said there, ‘dollar businesses.’”',
+        plain: 'And this is general: “almost all the contemporary three-brained beings who constitute the basic population of this part of the surface of your planet are occupied exclusively with these ‘dollar businesses.’”',
+      },
+      {
+        theme: 0,
+        idea: 'The trades indispensable to being-existence “are practiced only by those beings from other continents who have gone there temporarily for the purpose, as is said, of ‘earning money.’”',
+        plain: '“If, for some reason or other, all the professional specialists necessary for their ordinary collective existence stopped coming from other continents to ‘earn money,’ it is safe to say that within a month the whole established order of their ordinary existence would completely break down, for there would be no one among them who could even so much as bake bread.”',
+      },
+      {
+        theme: 0,
+        idea: 'Beelzebub gives two causes. The first is “the law they themselves established in regard to the rights of parents over their children.”',
+        plain: 'The second is “the setting up in children’s schools of what are called ‘dollar savings banks,’ with the aim of implanting in children a love of these dollars.”',
+      },
+      {
+        theme: 0,
+        idea: 'Reading the letter of introduction set off “a strange process… which they call ‘unconscious preening.’”',
+        plain: 'It happened because the letter recommended a Mister considered “a ‘smart operator,’ that is to say, a ‘dollar expert.’” The Mister became “ready to place himself entirely at my disposal” — then remembered he could not.',
+      },
+      {
+        theme: 0,
+        idea: '“These unfortunate Americans, governed as they are by these dollar businesses of theirs, can do what they please only on Sundays, whereas it happened that the day I went to see him was not a Sunday.”',
+        plain: '“There on that continent, neither dollar businesses nor any others ever depend upon the beings themselves, on the contrary, it is your favorites who depend entirely on these businesses of theirs.”',
+      },
+      {
+        theme: 0,
+        idea: 'They agreed to meet on “their famous ‘Broadway’” — “not only the principal street of New York but… the longest street in any of the large contemporary cities of your planet.”',
+        plain: 'His taxi “did not happen to come from one of Mr Ford’s factories,” so he arrived too soon. The brokers “take their ‘constitutional’ before their famous ‘quick lunch’… the crowd became so thick that… I decided to go and sit down somewhere in a spot from which I could see my ‘Mister’ arriving.”',
+      },
+      {
+        theme: 0,
+        idea: 'He chose a restaurant, “from the windows of which all the passers-by could be seen.”',
+        plain: '“Nowhere else on that entire planet of yours… are there so many restaurants as in that city of New York. They are particularly numerous in the central part of the city, and the proprietors of these restaurants are chiefly ‘Armenians,’ ‘Greeks,’ and ‘Russian Jews.’”',
       },
       {
         theme: 1,
-        idea: 'He finds the Americans energetic, practical and quick to act.',
-        plain: 'They are good at organizing, building and getting things done. They take pride in doing rather than in being.',
+        idea: 'The power-possessing beings “have recently strictly prohibited ordinary beings from producing, importing, and consuming what are called ‘alcoholic beverages.’”',
+        plain: 'Yet in these restaurants “arak,” “douziko,” “Scotch whisky,” “Benedictine,” “vodka,” “Grand Marnier” and many others “are to be had in any quantity you please” — made “exclusively on what are called old ‘barges’ lying at sea off the shores of that continent.”',
       },
       {
         theme: 1,
-        idea: 'They are proud of their achievements and of their way of life.',
-        plain: 'The conviction that they are at the forefront of humanity is part of the atmosphere. It is rarely examined.',
+        idea: '“The very ‘tzimmes’ of this practice lies in this, that if you point your little finger and cover one half of your mouth with your right hand, while uttering the name of any liquid you fancy, then immediately, without more ado, that liquid is served at the table — only in a bottle purporting to be lemonade or the famous French ‘Vichy.’”',
+        plain: 'Beelzebub asks Hassein to “exert your will and… actualize in your presence a general mobilization of your ‘perceptive organs’” so as to understand how these liquids are prepared at sea on old barges.',
+      },
+      {
+        theme: 1,
+        idea: 'The only thing he learned: “in every recipe for these preparations there enter ‘sulphuric,’ ‘nitric,’ and ‘hydrochloric’ acids and, most important of all, the ‘incantation’ of the famous contemporary German Professor Kischmenhof.”',
+        plain: 'The incantation needs “precisely one thousand, because if there should be even one bottle more or one bottle less, the incantation will not work.” A single genuine bottle is set beside them for “often minutes”, then, “very slowly, while scratching the right ear with the left hand,” the words are pronounced — and all thousand are transformed, “each… even acquires the same label.”',
+      },
+      {
+        theme: 1,
+        idea: 'His first formula, invented “when a food shortage occurred in his fatherland, Germany,” was called “German chicken soup.”',
+        plain: 'Water in “a very commodious pot,” “a few very finely chopped leaves of parsley,” both kitchen doors opened wide, “and, while the incantation is pronounced very loudly, a chicken must be chased through the kitchen at full speed.”',
+      },
+      {
+        theme: 1,
+        idea: 'Used “on a colossal scale” during the war, because “a single chicken could do duty for quite a long time, because it could be chased and chased and chased, until for some reason or other, all by itself, the chicken, as is said there, ‘went on strike’ and declined to breathe the air any longer.”',
+        plain: 'Then “its owners would very solemnly roast it in the oven, and to celebrate this occasion would unfailingly invite all their relatives to dinner.”',
+      },
+      {
+        theme: 1,
+        idea: 'Professor Steiner, in his “scientific investigations of supernatural phenomena,” established mathematically that the hostess always recited the same speech.',
+        plain: 'Rolling her eyes to heaven and pointing to the chicken, she said it was a genuine “Pamir pheasant,” “specially sent to them from the Pamirs by their dear nephew who was stationed there as consul for their great ‘fatherland.’”',
+      },
+      {
+        theme: 1,
+        idea: 'The number of incantations “began to multiply after many of the beings of this peculiar planet had become specialists in supernatural phenomena, and came to be called ‘occultists,’ ‘spiritualises,’ ‘theosophists,’ ‘violet magicians,’ ‘chiromancers,’ and so forth.”',
+        plain: '“Besides being able to create ‘supernatural phenomena,’ these specialists also knew very well how to make ‘the opaque appear transparent.’”',
+      },
+      {
+        theme: 1,
+        idea: 'The prohibition’s real effect: “everybody without exception on that continent now consumes alcohol — even those who in other circumstances would probably never have done so.”',
+        plain: 'The same happened in Maralpleicie with poppy seeds. “The difference is that the beings in the country of Maralpleicie were addicted to the use of genuine poppy seeds, whereas in America, the beings now consume any liquid that comes their way, provided that it bears the name of an alcoholic liquid that exists somewhere on their planet.”',
+      },
+      {
+        theme: 1,
+        idea: 'The cigarette case: “every young man whose ‘mother’s milk’ is scarcely dry on his lips infallibly carries with him what seems to be a perfectly harmless-looking ‘cigarette case.’”',
+        plain: 'Everyone assumes he will smoke. “But not a bit of it! He just gives a peculiar little twist to this cigarette or cigar case and presto, a diminutive tumbler appears in his left hand, whereupon with his right hand he very slowly and very quietly pours out for himself… some kind of liquid — probably Scotch whisky, but concocted… on some old barge off the American coast.”',
+      },
+      {
+        theme: 1,
+        idea: 'Two young American women, a bottle of mineral water, and “one of the women gave a little twist to the handle of her fashionable umbrella, whereupon a liquid, probably Scotch whisky or something of the kind, began to flow from the handle.”',
+        plain: 'The Russia comparison: vodka was prohibited there “with the result that these beings soon accustomed themselves to drinking, instead of vodka, the no less famous ‘hanja,’ from the effects of which thousands of these unfortunate beings are still dying there daily.” Yet “in their skill at concealing their consumption of alcohol from the authorities, they are infinitely more ‘civilized’ than the beings of the community of Russia.”',
       },
       {
         theme: 2,
-        idea: 'Their development is almost entirely in the thinking and moving centres.',
-        plain: 'The feeling centre is neglected. Inner life is thin, and is replaced by activity and by the discussion of activity.',
+        idea: 'He ordered “a glass of their famous ‘orangeade’” — juice of oranges or “grapefruit”, drunk “always and everywhere, in incredible quantities.”',
+        plain: 'It “does occasionally refresh them in hot weather, yet in its action upon what are called the ‘mucous membranes’ of the stomach and intestines this drink of theirs is another of the many factors which, taken together, are leading — slowly but inevitably — to the destruction of that ‘unnecessary and negligible’ function called the ‘digestive function of the stomach.’”',
       },
       {
         theme: 2,
-        idea: 'Their restlessness keeps them from the quiet that real work requires.',
-        plain: 'The same energy that builds a continent also prevents a person from sitting still long enough to notice themselves.',
+        idea: 'He could already speak “English”, but “from the very first day… I experienced great difficulty in making myself understood because… this ‘English’ of theirs is rather special and in fact quite peculiar.”',
+        plain: 'So he set out to learn their “conversational English”. On the third day he saw an advertisement “reflected in the sky by projectors”: “SCHOOL OF LANGUAGES BY THE SYSTEM OF MISTER CHATTERLITZ / 13 North 293rd Street.” American English “could be learned in from five minutes to twenty-four hours.”',
+      },
+      {
+        theme: 2,
+        idea: 'Chatterlitz offered three forms. The first “teaches the conversational language to a man who is absolutely obliged to earn our American dollars.”',
+        plain: 'The second is “suitable for a man who, although not in need of our dollars, nevertheless likes to do ‘dollar business,’ and in his social relations with us Americans likes to be taken not for just anybody, but for a real ‘gentleman’ with an English upbringing.” The third “is required by whoever wishes to be able to procure, here, there, everywhere, and at any hour — Scotch whisky.”',
+      },
+      {
+        theme: 2,
+        idea: 'He chose the second and paid. Chatterlitz put the dollars “in an inside pocket — with a casual air, but in reality not without that avidity which has become proper to all the beings of your planet.”',
+        plain: 'The whole system needed five words: “1. maybe  2. perhaps  3. tomorrow  4. oh, I see  5. all right.” Utter any of them now and then and it proves “that in the first place, you know the English language very well, and that second, you are an ‘old hand’ at doing dollar business.”',
+      },
+      {
+        theme: 2,
+        idea: 'He never had occasion to use it. The next day a European journalist gave him a better secret.',
+        plain: '“When pronouncing any word of any European language, if you imagine that you have a hot potato in your mouth, some word of the English language is in general bound to come out. And furthermore, if you imagine that this hot potato is well sprinkled with ‘ground red pepper,’ then you will have the pronunciation of the local American English language to a T.”',
+      },
+      {
+        theme: 2,
+        idea: 'The journalist’s reasoning: English “is composed of a fortuitous mixture of almost all European languages, and hence contains several words for every ordinary idea, with the consequence that ‘you almost always hit on the right word.’”',
+        plain: '“And even supposing, without knowing it, you use a word that doesn’t exist in this language, no great harm is done, at worst, your hearer will only think that he himself is ignorant of it.” And: “if… your ‘American English’ does not prove to be ideal, you may cancel your subscription to our newspaper.”',
       },
       {
         theme: 3,
-        idea: 'They have built a Utopia of comfort, but it does not satisfy.',
-        plain: 'The tale calls it a Utopia because everything has been arranged for ease. What it cannot arrange is meaning.',
+        idea: 'From New York he went to Chicago — “this city is the second largest on that continent and is, one might say, a second capital of North America” — where his introduction was to Mister Bellybutton, “very amiable and obliging.”',
+        plain: 'On the first evening at friends’ house the young American beings were “exceedingly merry and lively” telling funny stories. He tips a waiter to see the kitchen of the restaurant first.',
       },
       {
         theme: 3,
-        idea: 'The chapter ends with the passengers being called away to eat.',
-        plain: 'The ship has its own life. The conversation is broken off, and the reader is left with the impression of a story still in motion.',
+        idea: 'The kitchen: “nothing but a ‘midget’ gas stove, like the ones in the rooms of ‘confirmed bachelors,’ or of ‘man-haters,’ that is to say, ‘worthless old maids.’”',
+        plain: 'The menu had listed “no fewer than seventy-eight different dishes”; he reckoned three hundred pots and pans were needed for one stove. What he found was “this ‘pimple of a stove’” and “a bull-necked cook of Scottish origin reading the newspaper.”',
+      },
+      {
+        theme: 3,
+        idea: 'The cook rises “without haste, very heavily”, takes down a small “bachelor’s frying pan”, empties an entire tin of canned food in, then a second can but only a little, stirs, arranges it “with precision on a plate”, sits back down and resumes his newspaper.',
+        plain: 'He did all this “with the most complete indifference, like a real automaton.” The waiter, who had ordered the elaborate dish “in a peculiar English”, was an “aspirant to ‘American multimillionairedom.’”',
+      },
+      {
+        theme: 3,
+        idea: 'Their laughter “lingered in the room like smoke on days when the wind is south over the chimneys of the American factories where their sausages called ‘hot dogs’ are prepared.”',
+        plain: '“Any one of these young American storytellers could have given a dozen points to their famous ‘Boccaccio.’” Boccaccio wrote the Decameron, “the favorite book of the beings belonging to almost all the communities there.”',
+      },
+      {
+        theme: 3,
+        idea: 'On the second evening a pretty young American girl sat beside him and, “in the middle of the conversation… without rhyme or reason, began stroking my neck.”',
+        plain: 'He assumed it was a flea — then saw that all the young American beings present were stroking each other. In the street Bellybutton called him a “simpleton” and a “hick”: “why, we have just been to a ‘petting party.’” The night before was a “story party.”',
+      },
+      {
+        theme: 3,
+        idea: 'A third kind of party, the “swimming party”, where young people bathe together “but of course in special bathing suits.”',
+        plain: '“But if for some reason or other you don’t like such ‘tame affairs,’ we can go to others that are not open to everybody… At these ‘private parties,’ we can if you like find something more ‘substantial.’” He declined — a telegram had summoned him back to New York.',
+      },
+      {
+        theme: 4,
+        idea: 'The central accusation of the chapter. Advertising is the cause of “the continuous ‘dwindling,’ at an accelerating tempo, of the psyche of all the three-brained beings breeding on that unfortunate planet of yours.”',
+        plain: 'It has destroyed “that unique being-function, proper to all three-brained beings, which until the last century still arose in their presence spontaneously, and is everywhere called the ‘sane instinct to sense the truth at the heart of reality.’”',
+      },
+      {
+        theme: 4,
+        idea: '“In the place of this function… there has gradually been crystallized another special function, whose action induces in them a constant doubt about everything.”',
+        plain: 'And that doubt is itself manufactured. Years earlier in Europe he had bought a book by “a very famous writer” with a chapter on the Chicago slaughterhouses.',
+      },
+      {
+        theme: 4,
+        idea: 'The writer described a slaughterhouse “superlatively well organized”, with ecstasies over its machines and its “marvelous cleanliness.”',
+        plain: '“Not only… does humaneness toward beings of other forms reach ‘divine’ proportions in this slaughterhouse, but the machines are perfected to such a point that it is almost as if by driving a live ox through a door at one end, some ten minutes later out of a door at the other end you get, if you wish, hot sausages ready to eat” — all “untouched by human hands.”',
+      },
+      {
+        theme: 4,
+        idea: 'A serious Russian magazine lauded the Chicago slaughterhouses “in the same terms”, and “thereafter, I heard of these Chicago slaughterhouses from a thousand different beings, many of whom had presumably been eyewitnesses.”',
+        plain: '“Before my arrival in the city of Chicago, I was already fully convinced that a ‘marvel’ unprecedented on the Earth existed there.” He had installed mechanical devices on Mars and “always took a great interest in every sort of machine.”',
+      },
+      {
+        theme: 4,
+        idea: 'What he found. The guide was “an employee of a branch of some bank that was connected with this slaughterhouse.” The yards were “on a considerably larger scale… much dirtier than any I had seen in other countries.”',
+        plain: 'One annex was cold storage; another was where “they destroyed the existence of quadruped beings simply with sledgehammers, and also skinned them” — for beings “obliged by the code of their religion to destroy quadruped beings in a special way.”',
+      },
+      {
+        theme: 4,
+        idea: '“Nowhere, my dear boy, had I laid eyes on a single machine, with the exception of the rollers on rails which all slaughterhouses use for moving the heavy carcasses, and as for the filth in this Chicago slaughterhouse, I had seen more than enough.”',
+        plain: '“In cleanliness and general organization, the slaughterhouse of the city of Tiflis, which I had seen two years before, could have given many points to this slaughterhouse of the city of Chicago.” In Tiflis “you would not find anywhere on the floor a single drop of blood, whereas in Chicago, everywhere, at every step, there were pools of it.”',
+      },
+      {
+        theme: 4,
+        idea: '“Obviously some group of American businessmen, resorting as always to their inveterate ‘advertising,’ had decided to advertise these Chicago slaughterhouses also, in order to spread a false notion of them over the whole planet, totally unrelated to reality.”',
+        plain: '“And since the sacred being-function of conscience is completely atrophied among contemporary terrestrial journalists and reporters, they have succeeded in crystallizing, in almost all your favorites breeding on all the continents, a monstrously exaggerated notion of the slaughterhouses of Chicago.”',
+      },
+      {
+        theme: 4,
+        idea: 'The Mullah Nasr Eddin touch: “Only he will become a friend of the cloven-hoofed who perfects himself to such a high degree of Reason and being that he can make an elephant out of a fly.”',
+        plain: '“They have become so skillful at ‘making elephants out of flies,’… that at the present time if one meets a genuine American elephant, one has ‘to remember oneself with the whole of one’s being’ not to get the impression that it is only a fly.”',
+      },
+      {
+        theme: 5,
+        idea: 'In New York he prolonged his stay “merely according to the being-associations inevitably flowing in me”, collecting material “by the way” for statistics comparing “the prevalence of being-illnesses and strange ‘subjective vices.’”',
+        plain: 'He gave half his rest time to investigating, going to various provincial centres where he “stayed nowhere longer than one or two days, except in the city of ‘Boston’ or, as it is sometimes called, the ‘city of those who escaped the degeneration of nations.’ There I existed for a whole week.”',
+      },
+      {
+        theme: 5,
+        idea: 'The central statistical finding: “in the common presence of almost half the three-brained beings I met there, the function that serves for the transformation of the first being-food is disharmonized or, as they would say, their ‘digestive systems are spoiled.’”',
+        plain: '“And that almost a quarter of them have, or are candidates for having, that form of disease specific to beings there which they call ‘impotence,’ thanks to which disease, a great many of the contemporary beings of your planet are deprived forever of the possibility of continuing their species.”',
+      },
+      {
+        theme: 5,
+        idea: 'The prediction: “if things go on in this way, the same fate will soon befall this large independent group… as recently befell that large community which was called ‘monarchic Russia.’”',
+        plain: 'But the mechanism differs. Russia’s destruction “took place on account of the abnormalities of the Reason of the ‘power-possessing beings’ there, whereas the process of destruction of this community of America will take place on account of organic abnormalities.”',
+      },
+      {
+        theme: 5,
+        idea: '“In other words, the ‘death’ of the first community came, as they say, from the mind, whereas the death of the second will come from the stomach and sex of its beings.”',
+        plain: '“It has been known since ancient times that… the possibility of long existence for a three-brained being of your planet depends exclusively on the normal working of these two being-functions, that is, upon the state of their digestion and upon the functioning of their sex organs.”',
+      },
+      {
+        theme: 5,
+        idea: 'America “is still quite young, it is still, as they say on your planet, like an infant, all ‘peaches and cream.’” There is time to mend — if the initial impetus is caught early.',
+        plain: '“In our Great Megalocosmos, it is even considered a law for all beings with Reason that one must always and in everything guard against the initial impetus, because on acquiring momentum, it becomes a force which is the fundamental mover of everything existing in the Universe, leading everything back to Prime Being.”',
+      },
+      {
+        theme: 6,
+        idea: 'The first disharmony. “From the very beginning of the formation of their community, they gradually got accustomed… never to consume as their first being-food anything fresh whatsoever, but to make use exclusively of products that are already in a state of decomposition.”',
+        plain: 'They “‘preserve,’ ‘freeze,’ and ‘essencify’ beforehand all these products of theirs and only use them when most of the ‘active elements’ required for normal existence have already been volatilized out of them.”',
+      },
+      {
+        theme: 6,
+        idea: 'The root of it is not chemistry but effort. When beings “ceased to actualize the being-efforts indispensable for them, they gradually lost the possibility of crystallizing in their common presence those being-data which would enable them—even in the absence of guidance from any true directing knowledge—to sense instinctively the harmfulness for themselves of one or another of their manifestations.”',
+        plain: 'The instinct that would have warned them was lost, so nothing but theory remained — and theory said that preserving was progress.',
+      },
+      {
+        theme: 6,
+        idea: 'The physics of it: “as soon as the prime connection between any product used as ‘first being-food’ and Great Nature is severed, then even if this product is kept completely isolated, that is to say, ‘hermetically sealed,’ ‘frozen,’ or ‘essencified,’ it must, like everything else in the Universe, solely by the action of time, change and decompose.”',
+        plain: '“No matter how hermetically these cans of products may be sealed, as soon as the time of ‘disintegration’ arrives, the constituent ‘active elements’ infallibly begin to separate from the whole mass” — as “drops” or small “bubbles” that “dissolve” when the cans are opened, and volatilize into space.',
+      },
+      {
+        theme: 6,
+        idea: 'The preserve displays. “Thanks to their wiseacring with the fruit trees… various ‘scientists of new formation’ have succeeded little by little in making these American fruits at the present time just a ‘feast for the eye,’ and no longer a form of being-nourishment.”',
+        plain: '“By the time they are ripe they contain scarcely anything destined by Great Nature for consumption by beings.” Objective Science has a term for it: “absoizomosa” — “it absorbs from its surrounding medium cosmic substances useful only for the coating of what is called its ‘automatically reproducing subjective presence.’”',
+      },
+      {
+        theme: 6,
+        idea: 'The seven aspects of the fundamental commandment: “the beings of all the innumerable separate groups there adopted only one… namely, ‘to strive to acquire inner and outer purity’ — and this single aspect, which in a distorted form they made their ideal, is conveyed in the following words: ‘Help everything around you, both the animate and inanimate, to acquire a beautiful appearance.’”',
+        plain: '“Especially in the last two centuries there, they have striven to achieve this ‘beautiful appearance’ — but of course, only for those various external objects which in the given period chanced to become, as they expressed it, ‘fashionable.’” “It has been of no concern to them whether any external object had any substance whatsoever in itself — what was important was that it should have what they call a ‘striking appearance.’”',
+      },
+      {
+        theme: 6,
+        idea: 'The New York fruit stores: “is it an exhibition of paintings by ‘futurists’ of the city of Berlin… or is it a display in the famous perfumery shops for foreigners in the ‘world capital,’ the city of Paris?”',
+        plain: 'There is greater variety in the colour and shape of the “jars” and “bottles” than anywhere on the continent of Europe. He bought “about forty jars of all shapes, containing fruit preserves of every shade of color” for beings from Asia and Europe; “when they consumed them for their first being-food, all I needed was to see them wince and change color.”',
+      },
+      {
+        theme: 6,
+        idea: 'Bread — “prosphora”. The two continents were formed, partly, “with a layer of what is called ‘soil’ that was and still is very suitable for the production of that ‘divine grain.’”',
+        plain: '“The soil surface of these continents, if utilized consciously, is capable of yielding in a single what is called ‘good season’ the fullness of one complete process of the sacred Heptaparaparshinokh, in other words, a ‘forty-nine-fold’ harvest.”',
+      },
+      {
+        theme: 6,
+        idea: 'On getting dollars they “acquired… ‘a sense of superiority’” and “wiseacred with all their might with this divine gram.”',
+        plain: '“They employed every possible means to, so to say, ‘deform’ this divine gram in order to give its product a ‘beautiful and striking appearance.’” Machines “‘scrape,’ ‘comb,’ ‘smooth,’ and ‘polish’ this wheat… until they bring about the complete destruction of all those ‘active elements’ concentrated on the surface of the grain just underneath what is called the ‘husk.’”',
+      },
+      {
+        theme: 6,
+        idea: 'The result: “the prosphora, or bread, made from the wheat that arises in such abundance on this continent now contains nothing useful for the beings who consume it, and from its consumption there is produced in their presences nothing but noxious gases and what are called there ‘intestinal worms.’”',
+        plain: 'The dark joke: “by producing these worms in themselves, they unconsciously greatly assist their planet in honorable service to the Most Great Common-Cosmic Trogoautoegocrat. For are not these worms also beings, through whom cosmic substances are also transformed?”',
+      },
+      {
+        theme: 6,
+        idea: 'What they sell other continents is the appearance. “Astonishingly smart fellows, these Americans! Even their bread is extraordinary, so superb, so white, just marvelous — really the splendor of splendors of modern civilization.”',
+        plain: '“In their naïveté they give that which is the best and most useful of what Nature has formed for their normal existence in this divine grain to their pigs — or simply burn it.”',
+      },
+      {
+        theme: 7,
+        idea: 'The second disharmony: the “comfortable seats” of the “water closets” — “one of the chief factors in the disharmony now proceeding in them, and in almost all the beings of other continents — who… have recently begun to imitate them zealously.”',
+        plain: 'The invention gives “a new incentive for devoted service to their god, ‘self-calming,’ which… was and still is the principal evil engendering and evoking in them all the abnormalities of their psyche.”',
+      },
+      {
+        theme: 7,
+        idea: 'The example “as luminous as an ‘American billboard’”: the rich install beside their water closets “a small table, a telephone, and what is called a ‘radiographic apparatus,’ so that while sitting there comfortably, they may carry on their ‘correspondence,’ talk on the telephone… about all their ‘dollar businesses,’ quietly read the newspapers… or finally, listen to the musical compositions of various ‘hasnamusses.’”',
+        plain: 'Which, “as soon as they become fashionable, every American ‘businessman’ is bound to know.”',
+      },
+      {
+        theme: 7,
+        idea: 'The mechanism: “In former times… they assumed the posture required for this function. Later, when these being-data had definitely ceased to be crystallized in them, and they began discharging this function only automatically, their planetary body… could automatically, simply by what is called ‘animal instinct,’ adopt the required posture.”',
+        plain: '“But now that American beings have invented these comfortable seats… their planetary body can no longer adapt itself even instinctively to the required posture, with the consequence that certain muscles, which actualize this inevitable being-function, have gradually become atrophied, and thus they have become subject to what is called ‘constipation’ and, in addition, to several specific new diseases, which in the whole of our Great Universe arise exclusively in the presence of these strange three-brained beings.”',
+      },
+      {
+        theme: 7,
+        idea: 'The second cause is “blatantly obvious”, and it thrives “under, as it were, a ‘cap of invisibility.’” The cause itself “lies in the ruling passion of the strange beings of this large group to go as often as possible to the continent of Europe.”',
+        plain: 'The organ involved is the “toospooshokh” — “as they call it in their scientific terminology, ‘appendix.’” Its function is “storing up, in the form of what are called ‘gases,’ various connective cosmic substances… so that later these gases by their pressure may help the act of elimination of the waste residue of this food” — “only at certain definite times according to the subjective habit of each being.”',
+      },
+      {
+        theme: 7,
+        idea: 'The voyage cause: “thanks to their frequent voyages to the continent of Europe — the round trip taking from twelve days to a month — conditions are created involving a daily change of time for the fulfillment of this established function.”',
+        plain: '“When… they go for a period of several days without performing this indispensable function of theirs, the ‘gases’ collected in this organ, not being utilized… gradually escape from their presences unproductively into space — the totality of these manifestations… making existence on these passenger ships of theirs almost intolerable for a being with a normally developed organ for perceiving odors.”',
+      },
+      {
+        theme: 7,
+        idea: 'The precedent. The beings of the Tikliamishian civilization — “who… were nothing but ‘savages’” — also invented conveniences for “this same prosaic yet indispensable being-need.” Against that, the American invention “might be called ‘child’s play.’”',
+        plain: 'They built “a sort of ‘comfortable couch bed’ which could be used for sleeping as well as for what is called ‘lounging’… a lever by the side of the bed had only to be touched lightly to enable one instantly, in the bed itself, to perform this same indispensable need ‘freely,’ of course very ‘costly’ and also with the ‘greatest chic.’” “These famous beds were the cause of great and momentous events.”',
+      },
+      {
+        theme: 7,
+        idea: 'They came to be called “if you wish to enjoy felicity, then enjoy it with a bang.” And at that time the planet underwent “chirnooanovo” — “in order to conform with a displacement of the center of gravity of this solar system… the center of gravity of this planet itself was also displaced.”',
+        plain: 'Normally that displacement increases “the ‘blagonooarirnian sensation’ or, as it is otherwise called, ‘remorse of conscience’ for one’s past deeds contrary to one’s own convictions.”',
+      },
+      {
+        theme: 7,
+        idea: 'But on Earth “instead of this ‘remorse of conscience,’ there usually arise and become widely propagated certain specific processes, called the ‘reciprocal destruction of microcosmoses in the tetartocosmos’ — processes which they look upon as epidemics.”',
+        plain: '“In ancient times… ‘kaliunium,’ ‘morkrokh,’ ‘selnoano,’ and so on, and today by the names of ‘black death,’ ‘cholera,’ ‘Spanish influenza,’ and so on.”',
+      },
+      {
+        theme: 7,
+        idea: 'And the ancient names for the modern diseases: “kolbana,” “tirdiank,” “moyasul,” “champarnakh” = “tabes dorsalis,” “sclerosis disseminata,” “hemorrhoids,” “sciatica,” “hemiplegia.”',
+        plain: 'All “widely spread among the majority of those using these exceedingly ‘comfortable couch beds.’”',
+      },
+      {
+        theme: 7,
+        idea: 'The Tikliamish “revolutionaries” had noticed something: “due to the complete absence of the actualization of being-partkdolgduty, the data for hasnamussian properties had begun to be crystallized more intensively than usual,” and they “decided to take advantage of it for their own purposes.”',
+        plain: '“Thanks to their peculiar inherency called ‘suggestibility,’… all the beings around them of course believed this ‘propaganda,’… there gradually crystallized in each of them… that strange and relatively prolonged psychic state that I would call the ‘loss of sensation of self.’” “In consequence of this… they set about destroying not only all these ‘wonder-beds’ but also the existence of the beings who used them.”',
+      },
+      {
+        theme: 7,
+        idea: 'The warning to America: if its “civilization” continues “in the same spirit and at its present rate, they also will unquestionably civilize themselves to the degree of having ‘couch-beds’ as astonishing as were those beds called ‘if you wish to enjoy felicity, enjoy it with a bang.’”',
+        plain: 'Meanwhile, other ancestors had “at different times ‘racked their brains’… to discover some practical means for reducing the time spent on the inevitable being-necessity to feed themselves. But each time… they became convinced, after a brief trial, that these products… always deteriorated with time and became worthless for their first being-food.”',
+      },
+      {
+        theme: 8,
+        idea: 'The beings of Maralpleicie “were ‘competing’ in everything with the beings of the country of Tikliamish” and preserved their edible products “not in ‘poison-exuding’ tin cans… but in what were then called ‘sikharenionian’ vessels.”',
+        plain: 'They “were made out of very finely ground ‘mother-of-pearl,’… yolks of hens’ eggs, and a glue obtained from a fish named the ‘Choozna sturgeon.’… These vessels had the appearance and quality of the unpolished glass jars now existing on your planet.”',
+      },
+      {
+        theme: 8,
+        idea: 'But “certain beings with good sense… observed that, in beings who habitually used products preserved in this way, what is called ‘organic shame’ was progressively atrophied.”',
+        plain: 'So they spread the information, all ceased, and “the knowledge that such a method had ever existed failed to reach even the fifth or sixth generation after them.” This is the pattern of the old communities: discover the harm, communicate it, others observe “as impartially as possible,” and all cease the practice.',
+      },
+      {
+        theme: 8,
+        idea: '“On the continent of Asia they only use what is called ‘koordiook’ fat for this purpose… a substance that accumulates in great quantity around the tail of a certain form of two-brained quadruped being named ‘sheep.’”',
+        plain: 'It “contains no cosmic crystallizations harmful to the common presence of three-brained beings, and is itself one of the chief products used for their first being-food.”',
+      },
+      {
+        theme: 8,
+        idea: 'And the tin cans. “The metals of which the contemporary beings of the continent of America make the cans… after a definite time exude certain of their active elements, some of which are, as they say, very ‘poisonous’ for the common presence of beings in general.”',
+        plain: '“These poisonous active elements… remaining in hermetically closed cans, are unable to volatilize into space. And meeting certain elements in the products… that correspond to them by ‘kinship of class,’ determined by the number of vibrations, these active elements combine with them according to the cosmic ‘law of fusion,’ and later of course these combined elements enter the organism of the beings who consume these products.”',
+      },
+      {
+        theme: 8,
+        idea: 'Raw versus cooked: the Americans “prefer to preserve them in the raw state”; Asia preserves “all their food products roasted or boiled… because products preserved in this way do not decompose as rapidly as when raw.”',
+        plain: 'Boiling or roasting induces “an artificial ‘chemical fusion’ of certain active elements… whereby many active elements useful for beings can remain in the products for a comparatively long time.”',
+      },
+      {
+        theme: 8,
+        idea: 'The Triamazikamno in bread: “the crystallization of cosmic substances proceeds, as always, in accordance with the Law of Triamazikamno, whose three holy forces are represented by substances from three relatively independent sources.”',
+        plain: 'The Holy Affirming, or active principle, is “‘water’”; the Holy Denying, or passive principle, is “‘flour,’ obtained from the divine wheat grain”; and the Holy Reconciling, or neutralizing principle, is “the substances obtained from burning, or as your favorites say, from ‘fire.’”',
+      },
+      {
+        theme: 8,
+        idea: '“Prosphora, or bread, is generally made everywhere by beings who are aware of its sacred significance. Only your contemporary favorites prepare it without any consciousness of what they do, merely as a practice automatically transmitted to them by inheritance.”',
+        plain: 'Water “is in itself, one might say, a ‘natural mechanical mixture,’ and can be preserved only provided that it keeps its connection with Nature.” If “the link between this ‘water’ and Nature is cut, that is, if a little of this water is taken out of a river and kept separately in some receptacle, after a certain time the water in this vessel inevitably begins, little by little, to be destroyed or, as is otherwise said, to ‘decompose’… this water soon begins ‘to stink.’” The mixture of water with flour yields “only a temporary mechanical mixture, or what is called ‘dough.’”',
+      },
+      {
+        theme: 8,
+        idea: 'But baked over fire, the fusion becomes permanent: bread “will now resist the merciless Hero-pass.”',
+        plain: '“Bread made in this way can dry, crumble, or even to all appearances completely disintegrate, yet the elements of water… will remain active among what are called the ‘enduring prosphorian active elements.’”',
+      },
+      {
+        theme: 8,
+        idea: 'The real difference between the continents is experience. The Asian ancestors’ communities “had lasted for many centuries, and who therefore had a long practical experience behind them, whereas the community of those American beings was just, as our wise teacher would say, ‘born yesterday.’”',
+        plain: 'Two preparations survive to this day. “Kovurma”: “small pieces of well-roasted meat are packed tightly into ‘earthenware jars’ or ‘boordooks,’ that is, specially treated goatskins. Melted sheep’s-tail fat is then poured over these roasted pieces of meat.”',
+      },
+      {
+        theme: 8,
+        idea: '“Although the pieces of roasted meat thus covered with fat will also gradually spoil, for a relatively long period they do not become poisonous.”',
+        plain: 'Eaten cold or heated. “When heated, it is as if the meat came from a freshly killed animal.”',
+      },
+      {
+        theme: 8,
+        idea: '“Yaghli-yemish”: “various fruits freshly picked and strung on a cord in the form of a ‘necklace’ and thoroughly boiled in water, these odd ‘necklaces’ are then cooled, and dipped several times in melted sheep’s-tail fat, after which they are hung up somewhere and allowed to dry in an airy place.”',
+        plain: '“However long it hangs, fruit prepared in this way scarcely ever spoils… they are dipped into hot water for a moment, whereupon all the fat melts off and entirely disappears, and the fruit itself has the same flavor as if it had been freshly picked from the tree.”',
+      },
+      {
+        theme: 8,
+        idea: 'Yet the Asians “who are more prosperous prefer fresh fruit… because, thanks to their inherited capacities as direct descendants of the beings of long-standing ancient communities, in most of them the crystallizing of data for the instinctive sensing of reality proceeds more intensively.”',
+        plain: 'Then the chapter’s most extraordinary passage: “certain beings again attempted not only to find a method to preserve edible products but were even searching for some means for spending the least possible time on this inevitable being-need of consuming the first being-food, and they discovered what came close to being a very satisfactory method.”',
+      },
+      {
+        theme: 9,
+        idea: '“I not only knew personally the terrestrial three-brained being who, thanks to his conscious labors, discovered this method, but was even present at several conclusive experiments he conducted on possible ways of applying it to beings. His name was Asiman.”',
+        plain: 'He belonged to a group “who had recognized their slavish dependence upon certain causes within them, and had organized a collective existence for working on themselves to become free from this inner slavery.” The group “originally existed in the country formerly called ‘Pearl-land,’ and now called ‘India’,” but migrated “across what are now called the ‘Himalayan Mountains’” when “beings from the continent of Europe appeared there and began disturbing them and hindering their peaceful work.”',
+      },
+      {
+        theme: 9,
+        idea: 'Asiman was “well versed in the science then called ‘alchemy’.” He sought a “chemical preparation” whose introduction into himself would let a being “exist without spending so many hours in preparing and consuming all sorts of products for his first being-food.”',
+        plain: 'He found “a combination of chemical substances in the form of a ‘powder,’ one small ‘thimbleful’ of which, taken once every twenty-four hours, enabled a being to exist without consuming anything else but water, and to fulfill all his being-obligations satisfactorily.”',
+      },
+      {
+        theme: 9,
+        idea: 'When Beelzebub visited, “they had all been using this preparation for five months”; and large-scale experiments “showed them that in the long run even this preparation could not suffice for normal being-existence.”',
+        plain: 'So “they not only entirely ceased using this powder, but even destroyed the very formula for preparing it that Brother Asiman had found.” Their document of that day recorded what the powder did.',
+      },
+      {
+        theme: 9,
+        idea: 'The powder acted on “the ‘wandering nerves’ of the stomach”: “not only did the need for food immediately cease in beings but the desire to consume any edible product whatsoever also entirely disappeared. And if one of them was obliged to swallow something it took a long time for the resulting disagreeable state to pass.”',
+        plain: '“At first no change had been noticed… even their weight did not diminish. It was only after five months that its harmful effect became evident… by the progressive weakening of the power and sensitivity of their perceptive organs… their voices grew weaker, and their sight, hearing, and so on got worse.”',
+      },
+      {
+        theme: 9,
+        idea: '“Furthermore, in certain of them, preceding the derangement of their being-functions, changes were observed in their general psychic state.”',
+        plain: 'Three comparisons. A brother of “God’s angels” becomes “as testy as a man who has just undergone the full treatment by a famous European nerve specialist.” Beings “as placid as the little ‘butter lambs’ that the pious place on the festal table” would “get as exasperated as a German professor when some Frenchman… discovers something new in contemporary science.”',
+      },
+      {
+        theme: 9,
+        idea: 'The third comparison names the book itself: a lover like “a contemporary terrestrial suitor for a rich widow — of course before he has received a single penny from her — would turn just as spiteful as one of those venomous persons who, foaming at the mouth, will hate that poor author who is now writing about you and me in his book entitled An Objectively Impartial Criticism of the Life of Man.”',
+        plain: '“This poor upstart author… will be hated by the ‘full-blooded materialists’ and by the ‘ninety-six-carat deists’ and even by those of the three-brained beings who have taken your fancy who, as long as their stomachs are full and their ‘mistresses’ are making no ‘scenes,’ are ‘incorrigible optimists’ but who, on the contrary, when their stomachs are empty become ‘hopeless pessimists.’”',
+      },
+      {
+        theme: 9,
+        idea: 'The Mullah Nasr Eddin, in full: “‘Ekh, brother’ Here on Earth if you tell the truth you’re a big fool, whereas if you cheat and he you are only a ‘scoundrel,’ though also a big one.”',
+        plain: '“So better do nothing, and just recline on your couch and learn how to sing like the sparrow that has not yet been turned into an ‘American canary.’”',
+      },
+      {
+        theme: 10,
+        idea: 'The second function. “The chief cause, in my opinion, is their negligence, ‘rooted in their essence and already a part of their nature,’ in keeping their sex organs clean.”',
+        plain: '“The care that they take of their faces and their use of what are called ‘cosmetics’… are only equaled by their neglect of their sex organs.”',
+      },
+      {
+        theme: 10,
+        idea: 'The beings of Europe share the blame, for the American group “is almost entirely formed from beings who came, and continue to come, from various large and small groups populating the continent of Europe.”',
+        plain: '“Their fathers or grandfathers were, and in emigrating… they brought with them all their European customs.” Hence the warning: “when I tell you how the matter stands as regards the question of sex among the Americans, bear in mind that everything I say also refers to the beings of the continent of Europe.”',
+      },
+      {
+        theme: 10,
+        idea: '“Venereal diseases” are “so widespread on these two continents that at the present time you can scarcely find a being who has not had one or another form of them.”',
+        plain: '“Many… are entirely absent in the beings of the old Asiatic communities, whereas among European and American beings, they are almost epidemic.”',
+      },
+      {
+        theme: 10,
+        idea: 'The disease called “clap” or “gonorrhea”: on Europe and America “almost all the beings both of male and female sex have this disease in one or another of its different phases, while on the continent of Asia it is met with only on the borders.”',
+        plain: 'In Persia, “among the beings dwelling in the central, eastern, southern, and western areas of this relatively large territory, these diseases are not to be found at all. But in the northern part, especially in the region called ‘Azerbaijan,’… the percentage of beings infected… increases in proportion to their proximity to this Russia.”',
+      },
+      {
+        theme: 10,
+        idea: '“In India… and in parts of China, this disease has recently become widespread, chiefly in those places where they come into contact with European beings of the community of England.”',
+        plain: '“The chief disseminators… are, on the northwest, the beings of the large community of Russia, and on the east, those of the community of England.”',
+      },
+      {
+        theme: 10,
+        idea: 'Asia’s protection: “most of the beings of this continent have retained several very good customs… which have reached them from their remote ancestors. These customs are so deeply implanted by their religion in their everyday existence that, by observing them mechanically without any wiseacring, beings are more or less protected from certain evils.”',
+        plain: 'The first is “sooniat” — circumcision. It “not only saves most of the Asiatic beings of responsible age from numerous venereal diseases, but also safeguards most of the children and youths against that ‘scourge’ known on Earth under the name of ‘onanism,’ which wreaks such havoc among the young people of the continents of Europe and America.” The ritual “consists in cutting what they call the ‘frenum’ and the ‘prepuce’ of the penis.”',
+      },
+      {
+        theme: 10,
+        idea: '“According to my statistics, the ‘scourge’… ‘children’s onanism,’ is scarcely met with among those who observe this custom of ‘circumcision,’ whereas the young beings who fail to observe this custom are, without exception, susceptible to this sexual abnormality.”',
+        plain: 'The second custom is “abdast”: “nothing but the obligatory ablution of the sex organs after each visit to what is called the ‘water closet.’” “Thanks chiefly to this second custom, most of your favorites breeding on the continent of Asia are free of many ‘venereal diseases’ and other ‘sexual abnormalities.’”',
+      },
+      {
+        theme: 11,
+        idea: 'Beelzebub asks about the Persian’s other vice: “your ‘drooling’ after petticoats? Why, you run after every skirt as long as it is around the hips of someone with long hair!”',
+        plain: 'The young Persian says the habit has “still another interesting psychological explanation.” They move inside the Grand Café and order “champagne.”',
+      },
+      {
+        theme: 11,
+        idea: 'Persian men have “data in their nature for these two distinct ‘organic attitudes’” toward women, dividing them into two categories: “the woman as the present or future mother” and “the ‘woman-female,’ as one might say.”',
+        plain: '“This characteristic… began to be formed in them only recently, about two and a half centuries ago.”',
+      },
+      {
+        theme: 11,
+        idea: 'His uncle, a mullah “whom everyone called behind his back a ‘mullah of the old school’,” explained it: two or three centuries ago “for reasons evidently ensuing from certain higher world laws, people began making war on each other more intensively than usual everywhere on the Earth, especially among us in Asia, while at the same time in most of the men the feeling of piety very definitely diminished and in some of them entirely disappeared.”',
+        plain: '“Just at that period a certain form of psychic disease spread among the men, and many of those afflicted with it either became quite insane or committed suicide.”',
+      },
+      {
+        theme: 11,
+        idea: '“Certain wise people of different independent groups on the continent of Asia, with the help of various representatives of medicine — which, by the way, was at that time on a much higher level than contemporary medicine — began very earnestly to search for the causes.”',
+        plain: 'Their findings: “the men who contracted this disease were exclusively those in whose subconscious… there no longer arose any impulse of faith in anyone or anything, and… those adult men who periodically performed the normal ritual of intercourse with women were immune to this disease.”',
+      },
+      {
+        theme: 11,
+        idea: 'The rulers were alarmed: “almost all the regular troops at their disposal consisted of adult men and, moreover, the constant wars did not permit them to live normally with their families.”',
+        plain: 'They “were obliged to conclude a truce, and either to go in person or send their representatives to the capital of what was then called the ‘khanate of Kilmantoosh,’ in order jointly to find a way out.”',
+      },
+      {
+        theme: 11,
+        idea: 'Their conclusion: “the only way to deal with the situation… would be through the establishment of what is called ‘prostitution’ everywhere on the continent of Asia, as it now exists on the continent of Europe, and that this would succeed only if the power-possessing people deliberately cooperated in its development.”',
+        plain: '“Almost all the chiefs of state of that time fully agreed… and, from then on, without experiencing any remorse of conscience, they not only began to encourage and aid all women in general — with the exception of their own daughters — to engage in this occupation, so abhorrent and repulsive to the nature of every normal person, but also gave generous assistance to all those women, of whatever caste or religion, who wished to go anywhere for this dirty purpose… as if it were the most considerate and humane manifestation.”',
+      },
+      {
+        theme: 11,
+        idea: 'The mullah uncle’s defense, spoken during Ramadan while awaiting the call to the meal hour: “It is wrong and unjust of you to blame and despise all women of this kind. Most of them are not personally responsible for their sad lot, the real culprits are their parents, husbands, and guardians.”',
+        plain: '“The only ones to be blamed and despised are their parents or guardians who, while these children were at the age of preparation for adulthood and did not as yet have their own common sense, allowed the arising in them of the property called ‘laziness.’”',
+      },
+      {
+        theme: 11,
+        idea: '“The organization of women’s psyche is such that… the active principle must unfailingly participate in every initiative and in every good manifestation of theirs.”',
+        plain: 'And then the sharpest sentence of the passage: “It is thanks to the various ideas concerning ‘rights of women’ that are current throughout the contemporary world under the catchwords of ‘equal rights,’ ‘equal opportunities,’ ‘women’s suffrage,’ and so on, ideas which are naive to the understanding of a man who has lived his life normally but which are unconsciously accepted by the majority of men today.”',
+      },
+      {
+        theme: 11,
+        idea: 'Women “gradually absorb this automatic laziness into their very nature, where it remains as an increasingly irresistible need.”',
+        plain: '“A woman with such a nature obviously does not wish to fulfill the obligations of a genuine ‘woman-mother,’ and since being a prostitute enables her to do nothing and even to experience great pleasure, there is gradually formed… an irresistible tendency to become a ‘woman-female.’”',
+      },
+      {
+        theme: 11,
+        idea: '“As the data proper to all women for the impulse of ‘shame’ are not atrophied all at once… not one of them, in spite of all her mental wishing, can bear to become a prostitute in her own native country, each of them cries… to get away to some other country.”',
+        plain: 'The prevailing misery “is due… exclusively to those contemporary men in whom… there arises a similar ‘essential organic need to do nothing but enjoy oneself,’ and one of the ways in which this ‘scum’ of contemporary society satisfies that criminal need is by enticing and helping such women to leave their native land.” As the proverb has it: “‘One fisherman recognizes another from afar.’”',
+      },
+      {
+        theme: 11,
+        idea: 'In Persia the foreign women “were unable to mix with the general mass of Persian women, with the consequence that from then on there began to exist among us the two categories of women.”',
+        plain: '“Every normal Persian considers a ‘woman-mother,’ to whatever religion she may belong and regardless of family and personal relationships, as his own sister, while women of the second category are simply like animals, infallibly evoking in him a feeling of aversion.”',
+      },
+      {
+        theme: 11,
+        idea: 'The test case: “suppose… the youngest and most beautiful woman of Persia found herself in bed with a man of her locality.”',
+        plain: '“This man — provided… that he is not under the influence of opium or alcohol — would be organically unable, no matter how strong his desire, to treat her as a female. He would regard her as his own sister… considering her as ‘possessed by an unclean power,’ and would try his best to help her ward off this danger.”',
+      },
+      {
+        theme: 11,
+        idea: 'The Persian’s own history: “I lived until my twentieth year in Persia, respecting these morals and traditions, like every ordinary normal Persian.”',
+        plain: '“At twenty, I happened to inherit some shares which made me a partner in a certain large firm which exported Persian dried fruit to various European communities,” and he became “its chief representative in the countries of the continent of Europe.” “First I went to Russia, then to Germany, Italy, and other European countries, ending up here in France, where I have already spent seven years.”',
+      },
+      {
+        theme: 12,
+        idea: '“In the life of none of these foreign countries is there such a sharp distinction between these two types of women… as I saw and felt during my entire youth in my native country. Everywhere in these countries the attitude toward women is purely mental, that is, only imaginary, not organic.”',
+        plain: '“Here for instance, however unfaithful his wife may be, a husband will never know it unless he sees it or hears of it. But among us in Persia, without having seen anything or heard any gossip, a husband can tell instinctively whether his wife is unfaithful, and the same thing applies to the woman.”',
+      },
+      {
+        theme: 12,
+        idea: 'European scientists had investigated this too: “generally where the customs of ‘polyandry’ or ‘polygamy’ prevail… a certain ‘psycho-organic’ particularity is acquired in people in their relations as husbands and wives.”',
+        plain: 'Persian law permits polygamy: “as followers of Islam, we have the custom of polygamy, that is to say, each man is permitted by law to have as many as seven” wives. And “this psycho-organic particularity in our Persian people, by the way, is that in none of the lawful wives is there any feeling of the husband’s infidelity in regard to his other lawful wives.” And: “This feeling never appears in any of the wives except when the husband is unfaithful” — that is, only with a strange woman.',
+      },
+      {
+        theme: 12,
+        idea: '“It is only now… living here in Europe… that I fully appreciate our custom of polygamy, so wisely established and so beneficial for both men and women.”',
+        plain: '“Although every man among us is permitted several wives and not just one, as is the case here in Europe where the Christian religion predominates, yet the honesty and conscientiousness of our men toward their wives are beyond all comparison.”',
+      },
+      {
+        theme: 12,
+        idea: 'The Grand Café: “besides the ordinary professional prostitutes and ‘gigolos’ who are constant fixtures, you will always see hundreds of men and women sitting at the little tables, chatting gaily.”',
+        plain: '“At first sight you would say that these men and women are married couples… But as a matter of fact it is practically certain that in the whole of this Grand Café not one of these couples… are legally man and wife, even though each one of them may be the legal husband or wife of someone else.”',
+      },
+      {
+        theme: 12,
+        idea: 'The “birds of passage” “have had to scheme for a whole year and cook up every kind of story to convince their ‘legal halves’ of the need for their trip.”',
+        plain: 'Once in Paris they “do their utmost, to the greater glory of the nuptial hymn ‘Isaiah, Rejoice,’… to decorate the foreheads of their stay-at-home legal halves with the largest possible ‘artistic horns.’”',
+      },
+      {
+        theme: 12,
+        idea: '“In the European conditions of family life, if you see a man and a woman together and, during their conversation, notice certain lively tones in their voices and smiles appearing on their faces, you can be quite sure that very soon… they will most effectively present their ‘legal half’ with a pair of the most magnificent horns.”',
+        plain: '“Hence any somewhat cunning man here can pass for a very honorable man and the ‘patriarchal father of a family.’… People usually show even more respect for such a man than for one who is unable to have any mistresses at all.” And “here these ‘honorable husbands’ who can afford it have, in addition to their one legal wife, not seven but sometimes even seven times seven ‘illegal wives.’”',
+      },
+      {
+        theme: 12,
+        idea: 'Those who cannot afford several “spend almost the whole of their time ‘drooling,’ that is, they do nothing all day long but ogle and, as it were, ‘devour with their eyes’ every woman they meet. In other words, in their thoughts and their feelings they betray their one ‘legal wife’ innumerable times.”',
+        plain: 'The contrast: “Although among us in Persia a man can have as many as seven legal wives, all his thoughts and feelings are occupied day and night in planning as best he can both the inner and outer life of these wives of his, and the latter, in their turn, are absorbed in him and try their utmost, also day and night, to help him in his life duties.”',
+      },
+      {
+        theme: 12,
+        idea: '“As a rule, a European wife, as soon as she is married, considers her husband, in her heart of hearts, as her ‘own property.’”',
+        plain: '“After the first night, believing herself thenceforth secure in her ownership, she begins to devote the whole of her inner life to the pursuit of a certain ‘something,’ that is, to the pursuit of an indefinable ‘ideal’ which, thanks to their famous ‘education,’ is gradually formed in every European girl from early childhood, and is constantly being embellished, with more and more subtlety, by various contemporary conscienceless writers.”',
+      },
+      {
+        theme: 12,
+        idea: '“There is no longer formed in the being of women here that ‘something’ which should constantly maintain in her — as in our women — what is called ‘organic shame,’ or at least the disposition to it, a feeling that in my opinion is the basis of what is called ‘wifely duty.’”',
+        plain: '“It is the absence of this shame in European women that has gradually effaced the line dividing the ‘woman-mother’ from the ‘woman-prostitute.’” He would advocate polygamy for Europe “if only for the simple reason that, as statistics show, women here far outnumber men.”',
+      },
+      {
+        theme: 13,
+        idea: 'His own fall: “having been born and brought up in traditions of morality diametrically opposed to those prevailing here, I came here at an age when the animal passions in a man are especially strong… My Persian type attracted a great many young women who saw in me a new and original variety of male, and started up a regular hunt after me. They hunted me like big game.”',
+        plain: '“I was ‘big game’ for them not only on account of my specific type, but also on account of the gentleness and courtesy toward women which had been instilled in me from earliest childhood in my relationships with our Persian ‘women-mothers.’”',
+      },
+      {
+        theme: 13,
+        idea: '“One day, of course under the influence of alcohol… I fell for the first time, that is to say, as a future father of a family, I behaved abominably.” The environment plus alcohol caused a second fall.',
+        plain: '“Thereafter everything kept on going downhill until in this respect I am now a most filthy animal.” And: “At times now, whenever I happen to be completely free from the influence of alcohol, I suffer moral anguish and loathe myself with the whole of my being, and at such moments I quickly turn again to alcohol to forget myself and thus drown my sufferings.” “What will come next I do not know or care to know. Moreover, I always try to struggle with myself not to think about it.”',
+      },
+      {
+        theme: 13,
+        idea: 'The disease scare. About five years ago “such a spell of depression that even alcohol had scarcely any effect on me”; he began “fretting about my health almost like a hysterical woman.”',
+        plain: 'Local specialists found nothing, so he consulted “the leading specialists in the whole of Europe… regardless of cost” — affordable because “owing to the World War, transportation had broken down everywhere and the price of commodities had gone sky high, and our firm, having very large stocks of dried fruit in all our warehouses, had made considerable profits that year.”',
+      },
+      {
+        theme: 13,
+        idea: '“These European celebrities, after all kinds of highly ‘detailed’ investigations and what are called ‘chemical analyses’ of their own invention, unanimously pronounced that there was not the slightest trace of venereal disease in my organism.”',
+        plain: 'That “implanted in me such a strong desire and curiosity to clear up this question that from then on it became a sort of mama with me, a kind of ‘idée fixe.’” “From that time on, my serious observation and study of everything concerning these diseases animated and justified what I called my ‘wretched life,’ and gave it meaning.”',
+      },
+      {
+        theme: 13,
+        idea: '“In these books, hundreds of theories and hundreds of hypotheses were given about the causes of venereal infection, but I could not discover one convincing explanation of why some people are infected with these diseases and others not.”',
+        plain: 'His conclusion from all the literature: “people become infected by venereal disease owing exclusively to their uncleanliness.”',
+      },
+      {
+        theme: 13,
+        idea: '“I do not dress any more cleanly than anyone else living here in Europe, I wash my hands and face every morning like everyone else, once a week I make a point of going to a Turkish bath… And yet the fact remained that with my loathsome life I ran every risk of infection.”',
+        plain: 'Two convictions: “the first, that sooner or later anyone having relations with these women must inevitably be infected, and the second, that only cleanliness protects one from such infection.”',
+      },
+      {
+        theme: 13,
+        idea: 'Then he remembers abdast: “suddenly I remembered a certain habit of mine which I have always scrupulously concealed from my European acquaintances, the habit which we in Persia call ‘abdast.’”',
+        plain: '“Every follower of Islam must conform to this practice, but it is followed scrupulously only by Muslims of the Shi’ite sect, and as almost the whole of Persia is composed of Shi’ites, the custom is nowhere so widely spread as among us.” “The custom of abdast consists… in never failing to wash the sex organs after each visit to the ‘water closet.’”',
+      },
+      {
+        theme: 13,
+        idea: '“Each family has certain appurtenances… consisting of a special vessel, a particular kind of jug, called ‘ibrik.’ And the richer the family, the more of these jugs they must have, since one of them must be put at the disposal of every newly arrived guest.”',
+        plain: '“I could not live a single day without making these ‘ablutions.’ In fact, it is much easier for me to go without washing my face, even when I have a hangover, than not to wash certain parts of my body with cold water after going to the ‘water closet.’”',
+      },
+      {
+        theme: 13,
+        idea: 'The inconvenience: “here in Paris, I could easily afford to live at the best hotel with every modern convenience, but thanks to this habit of mine, I am obliged to live in some dingy hotel far from the center.”',
+        plain: '“Since the building is of old construction, it still has ‘old-fashioned’ water closets instead of these new American inventions, and it is just that old system which is the most convenient and suitable for this habit of mine.” “Who knows? Perhaps I even half-consciously chose France as my chief dwelling place because it is still possible to find everywhere, especially in the provinces, water closets of the old system such as we have in Persia.”',
+      },
+      {
+        theme: 13,
+        idea: '“In the other countries of Europe this ‘Asian system,’ as they call it, scarcely exists any more. It has been almost entirely supplanted by the American system with its ‘comfortable, well-polished easy chairs’ upon which I, personally, could only loll and read their famous book entitled The Decameron.”',
+        plain: 'The Decameron returns as a punch line — the same book that the young American storytellers were measured against at the story party.',
+      },
+      {
+        theme: 14,
+        idea: 'The Persian’s conclusion: “if I had hitherto escaped infection by some nasty disease, it was solely because I frequently wash my sex organs with cold water.” And: “Blessed forever be the memory of those who created for us that beneficial custom!”',
+        plain: 'Then he looks at “a party of Americans sitting nearby who were arguing about whether women dress better in England or America,” and asks the question that opens the next movement of the chapter.',
+      },
+      {
+        theme: 14,
+        idea: '“How is it that since living here in Europe, where people profess the religion practiced by almost half of humanity, I have so far not come across a single good custom in their ordinary life whereas, among those of us who profess Islam, there are so many that are excellent?… Were there no good ordinances established by the founders of that great religion for the ordinary life of its followers?”',
+        plain: 'Beelzebub answers “in such a form that he would not suspect who I was nor what was my genuine nature.”',
+      },
+      {
+        theme: 14,
+        idea: '“That religion had many more good customs than any of the other religions today; in none of the ancient religious teachings were so many good regulations laid down for ordinary everyday life as in the teaching on which the Christian religion was founded.”',
+        plain: '“But if the followers of this great religion themselves, especially those who were called the ‘Fathers of the Church’ of the Middle Ages, treated this teaching, step by step, as Bluebeard treated his wives — abusing them and destroying all their beauty and charm — that, indeed, is quite a different matter.”',
+      },
+      {
+        theme: 14,
+        idea: 'The governing principle: “all the great and genuine religions… are always based on the same truths. The difference between these religions lies only in the definite indications given for the observance of certain details concerning what are called ‘rituals.’”',
+        plain: '“And this difference results from the way the great founders intentionally adapted their indications to suit the degree of mental development of the people of the given epoch.” And: “At the root of every new doctrine upon which a religion is based, dogmas are always to be found belonging to earlier religions and already well fixed in the life of the people.” “There is nothing new under the sun.”',
+      },
+      {
+        theme: 14,
+        idea: '“At the root of the doctrine upon which the Christian religion is founded there was placed almost the whole of the previously existing great teaching, now called Judaism.”',
+        plain: 'Its founders “changed only its outer details to conform to the degree of mental development of the contemporaries of Jesus Christ.” It “made provision, as is said, both for the soul and for the body, and even gave all the necessary indications for a peaceful and happy existence.”',
+      },
+      {
+        theme: 15,
+        idea: '“Even certain good customs such as ‘sooniat,’ or circumcision, now existing among you in Islam, passed to you from the Judaic religion. This custom was included at first in the Christian religion also, and at the beginning it was obligatory, and was strictly observed by all its followers. Only later, no one knows why, it suddenly disappeared entirely from this religion.”',
+        plain: '“This custom… was first created and introduced into the Judaic doctrine by the Great Moses,” a fact Beelzebub says he discovered “in a very ancient Chaldean manuscript.”',
+      },
+      {
+        theme: 15,
+        idea: 'On the journey from Egypt to Canaan Moses noticed a disease then called “moordoorten”, “which contemporary people call ‘onanism’,” spreading among the children and youths.',
+        plain: 'His research “led this incomparable sage to write a book entitled Tookha Tess Nalool Pan, which in contemporary language means ‘The Quintessence of My Reflections.’”',
+      },
+      {
+        theme: 15,
+        idea: 'The book’s principle: “the human organism has been brought to such perfection by Great Nature that each and every organ has been provided with a means of defense against every external contingency, and hence that if any organ should function incorrectly in people, it must always be people themselves who are to blame, on account of their own established conditions of everyday life.”',
+        plain: 'Chapter VI, Verse XI describes a waste substance called “kulnabo”, “elaborated in the organism of beings for the purpose of neutralizing other substances necessary for the functioning of their sex organs… from their infancy.”',
+      },
+      {
+        theme: 15,
+        idea: 'The discharge points: “in boys at the place between the ‘toolkhtotino’ and the ‘sarnuonino,’ and in girls at the place between the ‘kartotakhnian hills.’”',
+        plain: 'The terms gloss the glans and prepuce of the penis, and the “labia majora and labia minora, or, in ordinary language, the ‘large and small lips.’”',
+      },
+      {
+        theme: 15,
+        idea: '“Contemporary medicine has no name at all for the substance ‘kulnabo,’ which is entirely unknown to it as an independent substance.”',
+        plain: 'It names only the whole mass — “smegma” — “composed of entirely heterogeneous substances, secreted by various glands having nothing in common with each other, such as the ‘sebaceous glands,’ the ‘Bartholinian glands,’ the ‘Cowperian,’ the ‘nolniolnian,’ and others.”',
+      },
+      {
+        theme: 15,
+        idea: 'The cause is clothing: “the clothing that people have invented for themselves, unforeseen by Nature, prevents these factors from freely effecting the processes of elimination and volatilization, with the result that the ‘kulnabo,’ remaining for a long time in these places, promotes the arising of ‘perspiration,’ which is the very best medium for the multiplication of bacteria… And this multiplication provokes… ‘itching.’”',
+        plain: '“On account of this itching children begin, unconsciously at first, to rub or scratch these places.”',
+      },
+      {
+        theme: 15,
+        idea: '“Since it is in these parts of the organism that there are concentrated all the nerve endings created by Nature for the special sensation required for the accomplishment of the sacred process of ‘elmooarno,’… they experience from this rubbing or scratching a certain peculiar, pleasant sensation.”',
+        plain: '“And from then on, sensing instinctively from which of their actions this pleasant sensation is evoked in them, they begin to rub these places intentionally, even when there is no itching. And thus the ranks of the little ‘moordoortenists’ on the Earth are always increasing by leaps and bounds.”',
+      },
+      {
+        theme: 15,
+        idea: 'Moses’ remedy came “not from the incomparable book Tookha Tess Nalool Pan, but from the contents of a very ancient papyrus”: he created two religious rites, “sikt ner tchorn” for boys and “tziel pootz kann” for girls, “their practice was obligatory.”',
+        plain: '“Sikt ner tchorn” was “identical with your ‘sooniat’. It consisted in cutting what is called the ‘vojiano’ or the ‘frenum penis’ of boys, whereby the connection is severed between the head of the genital member and the skin covering it, thus permitting the free movement of this skin.”',
+      },
+      {
+        theme: 15,
+        idea: 'Its purpose: “to make sure that, through all kinds of accidental contacts, the totality of substances accumulating in the places I spoke of would of itself be mechanically eliminated, and thus cease to become a factor for the arising of that maleficent itching.”',
+        plain: '“He acquired his medical knowledge during his stay in Egypt as a pupil of the high priests, to whom this knowledge had come down from their ancestors of the continent of Atlantis, those first and last genuinely learned beings of the Earth, the members of the Society of Akhldanns.”',
+      },
+      {
+        theme: 15,
+        idea: '“I, being a good diagnostician and able to tell from one glance at a man’s face what disharmony there is in his organism, can safely say that this terrible children’s disease of ‘onanism’ is scarcely ever found among those children upon whom this rite has been performed, whereas the children whose parents fail to observe this custom are almost all subject to it.”',
+        plain: 'The rare exceptions “are the children of parents who are cultured in the full sense of the word.”',
+      },
+      {
+        theme: 15,
+        idea: 'The key claim: “if their children experience in their nervous system the sensation of the climax of what is called the ‘ooamonooanossnian process’ even once before they reach maturity, they will never be fully capable of normal mentation when they become adult.”',
+        plain: 'And on education: cultured parents “do not consider that the education of children consists in badgering them to learn by rote as much poetry as possible, composed by ‘moordoortenist psychopaths,’ or in teaching them to shake hands politely with their friends and acquaintances, for… unfortunately it is these ‘accomplishments’ which constitute the whole education of children today.”',
+      },
+      {
+        theme: 15,
+        idea: '“It was only after the death of the great King Solomon that the rite of ‘tziel pootz kann’ ceased to be observed even by the followers of the Judaic religion, and only the rite of ‘sikt ner tchorn’ continued to be performed automatically, and reached the contemporary representatives of that race.”',
+        plain: 'And from Judaism it passed to the Christians, who “at first” observed it too.',
+      },
+      {
+        theme: 16,
+        idea: '“If only the teaching of the divine Jesus Christ had been fully respected in its original form, the religion founded upon it with such unprecedented wisdom would not only be the best of all existing religions, but even of all religions that might arise and exist in the future.”',
+        plain: '“To return to your Islam, except for the custom of polygamy, it contains nothing which cannot also be found in the Judaic and Christian teachings.” Polygamy “was introduced into the daily life of people after the founding of the Christian religion,” on the basis of the scientific deductions of “the Arabian learned being Naoolan el-Aool, famous in his time.”',
+      },
+      {
+        theme: 16,
+        idea: 'Islam “appeared much later, and it was intentionally restricted by its great founders, who had in mind to lay particular stress on certain everyday customs.”',
+        plain: 'The reason: “at that time two facts had become clearly manifest — the decline of the Christian religion, and the disappearance in ordinary people of the capacity for ‘contemplation,’ that is, for the state in which alone the truths indicated in detail by genuine religious teachings can be understood.”',
+      },
+      {
+        theme: 16,
+        idea: 'So “the great creators of Islam decided, on the one hand, to simplify the teaching itself, and on the other hand, to emphasize certain customs so that the everyday life of the followers of this new religion, who had lost the capacity for contemplation… might flow, even if mechanically, in a more or less tolerable manner.”',
+        plain: '“They established and laid particular stress on the practices of ‘sooniat,’ ‘abdast,’ and polygamy.” And: “thanks to polygamy, the foundation of family life among them rests on a reciprocal so to say ‘psycho-organic support’ that is almost entirely absent among the followers of the Christian religion.”',
+      },
+      {
+        theme: 16,
+        idea: '“Of all the useful customs introduced by the great founders of the Christian religion… nothing now remains except the custom of periodic fasting.”',
+        plain: '“And even this last surviving good custom is either disappearing completely… or is undergoing such changes year by year that for those who ‘fast’ no shock is obtained from its observance, although it was just for that shock that this fast was established.”',
+      },
+      {
+        theme: 16,
+        idea: 'The Russian Orthodox “took their religion in its entirety from the Orthodox Greeks.” The Mullah Nasr Eddin verdict: “What does it matter if I sing like a donkey as long as they call me a nightingale?” — “what does it matter that they receive no ‘shock’ whatever from the fast?”',
+        plain: '“As for what should or should not be eaten during a fast, it is just in that question that the ‘left paw of the curly-haired dog of ex-Emperor Wilhelm’ lies buried.”',
+      },
+      {
+        theme: 16,
+        idea: 'The informant “came from the sect of the ‘Old Believers.’ Old Believers are those Orthodox Christians whose ancestors, several centuries ago, refused to submit to new rules then laid down by ‘somebody or other,’ and who remained faithful followers of the previous rules.”',
+        plain: 'He also described the Russian habit “after the second glass of genuine Russian vodka, of calling their acquaintances by various pet names, such as ‘old dear,’ ‘my zapoopoonchik,’ ‘my pot-bellied beauty,’ ‘my little brown Jug.’” “Never mind, old dear! We shall soon be having Lent and then we shall feast together on genuine Russian dishes.”',
+      },
+      {
+        theme: 16,
+        idea: '“During ‘meat days’ we almost always eat the same things. But during fasts, especially during Lent, it is quite a different story! Not a day goes by but one is privileged to enjoy the most succulent dishes.”',
+        plain: '“This discovery of mine is miles beyond the discovery of that old codger Copernicus, who when he was once lying dead drunk on the ground sensed clearly, it seems, that the Earth goes round.” “In our own mother Moscow alone, hundreds of thousands of such discoveries are probably made every day!” “I discovered that up till now we have all been complete fools and hopeless idiots ever to have imagined… that for the host of varied and tasty dishes during Lent we are indebted to the famous art of our chefs and cooks.”',
+      },
+      {
+        theme: 16,
+        idea: 'The revelation came “the day our incomparable Doonyasha finally succeeded in placing within the layers of stuffing in the pies to accompany the ‘gromwell soup with turbot livers’ a series of secondary layers.”',
+        plain: '“If, during fasts, we have such varied and tasty dishes, we are indebted to our blessed and glorious fish alone.”',
+      },
+      {
+        theme: 16,
+        idea: 'The litany of fish: “the Most Honorable Sturgeon and the Estimable Sterlet and the Respected Sole and the Ever-memorable Turbot and Her Serene Highness the Salmon and the Musical Tench and the Always-supple Mackerel and the Eternally Angry Pike and the Sanctimonious Carp and the Lively Trout and the Superb Whitefish and the Proud Herring and that Powerful Personality the Bream, and all our other benefactors and protectors.”',
+        plain: '“These names of theirs are not just names, but real music.” “Can one really compare the musical harmonies of various Beethovens and Chopins, or other fashionable triflers, with the sounds of the names of these blessed fish?”',
+      },
+      {
+        theme: 16,
+        idea: '“O Blessed Fish, ye who were the first to be created by our Creator. Have mercy on us and sustain us, even on ‘meat days.’ Amen.”',
+        plain: 'Then “the worthy Orthodox Russian Christian drained a monster glass of genuine refined Russian vodka and stared fondly at a little statue of ‘Venus and Psyche’ standing nearby.”',
+      },
+      {
+        theme: 16,
+        idea: 'Beelzebub’s one incomprehension: “where did these Russian ‘sorry Orthodox’ get the idea that during the Christian fasts… they may eat the flesh of fish?… The Greeks have never eaten and do not now eat the flesh of fish during fasts. Even today the Greeks eat fish during Lent only on one day.”',
+        plain: '“A fast permitting the consumption of the flesh of fish not only gives no shock at all to those who are fasting, but is even directly contrary to what the divine Jesus Christ intended and taught.”',
+      },
+      {
+        theme: 17,
+        idea: 'Now the Council of Kelnuan, from “an ancient ‘Judeo-Essenian’ manuscript.” Fasting “was instituted among the followers of the teaching of Jesus Christ long after his death, that is, in the 214th year after his birth.”',
+        plain: 'It was “authorized and introduced into the Christian religion by the great secret ‘Council of Kelnuan’… held in the locality of Kelnuk, lying on the shores of the Dead Sea.” It was “held in secret because, at that epoch, the followers of the teaching of Jesus Christ were ruthlessly persecuted everywhere by the power-possessing people.”',
+      },
+      {
+        theme: 17,
+        idea: '“These power-possessors persecuted them because they greatly feared that if everybody lived according to this teaching… all the motives for displaying their power would disappear, thereby depriving them of those impulses the satisfaction of which tickled their inner god, ‘self-love.’”',
+        plain: 'The founding debate was “between two famous learned men, namely, the great Hertoonano and the illustrious Greek philosopher, Veggendiadi.” Hertoonano represented the followers “settled on the shores of the Red Sea”; Veggendiadi those “in Greece.”',
+      },
+      {
+        theme: 17,
+        idea: '“The philosopher Veggendiadi was well known for his learning only in his own country, while Hertoonano was famous all over the Earth. He was considered the highest authority on the laws of the inner organization of man, and also an authority on the science then called ‘alchemy’ — not of course that science of which contemporary people have a notion.”',
+        plain: 'Veggendiadi “affirmed and demonstrated for two days that it was absolutely necessary to spread the concept… that to kill animals for the purpose of consuming their flesh for food was the greatest sin, and that at the same time meat was very harmful to health.”',
+      },
+      {
+        theme: 17,
+        idea: 'Hertoonano: “I fully concur in all the evidence and arguments set forth here by our brother in Christ, the philosopher Veggendiadi. I will even add to all he has said that to cut short other lives merely to stuff one’s own belly is an infamy of infamies such as only man is capable of.”',
+        plain: '“Had I not also been interested in this question for many years and had I not reached certain entirely different conclusions… I would not have hesitated a moment but would have urged and conjured you all… cry aloud in all the public squares ‘Stop! People! Stop! Stop eating meat! This practice of yours is not only contrary to all the commandments of God, but is the cause of all your diseases.’”',
+      },
+      {
+        theme: 17,
+        idea: '“As you see, I am not doing this. And I am not doing so only because during my long years of unremitting study of this question, I reached… an entirely different conclusion… never will there be a time on this Earth when all people profess one and the same religion. Hence, in addition to our Christian religion, other religions will always exist.”',
+        plain: '“If one part of mankind eats meat and the other part does not, then… the greatest of evils would befall the people who abstain from its consumption.” “My detailed experiments have shown me, for example, that among people who do not eat meat but who nevertheless live among those who do, the formation of what we call ‘will power’ ceases.”',
+      },
+      {
+        theme: 17,
+        idea: '“Although people’s bodily health improves when they do not consume meat, as long as such abstainers are in contact with those who do consume it, their psychic state inevitably deteriorates, even if the state of their organism continues to improve.”',
+        plain: '“Thus, for people who abstain from meat a good result can be obtained only if they live in complete isolation…”',
+      },
+      {
+        theme: 17,
+        idea: '“As regards those who constantly consume meat, or products containing the element called ‘eknokh,’ although the state of their organism seems to undergo no change, their psyche, especially its chief traits, sometimes designated by the general word ‘character,’ gradually loses its positive and moral qualities and changes for the worse beyond all recognition.”',
+        plain: 'Hertoonano had two supporters: “the rich shepherd Alla Ek Linokha, who helped me with his money, and the scientist, respected by us all, El Koona Nassa, who let me use his remarkable invention, an apparatus called ‘arostodossokh.’”',
+      },
+      {
+        theme: 17,
+        idea: '“With this remarkable apparatus I was able for several years to keep under daily observation the general state of the organism of thousands of people who lived under test conditions at the expense of the good shepherd Alia Ek Linokha.” — “May our Creator multiply his flocks!”',
+        plain: 'Two facts he established categorically. First, “people accustomed for so many centuries to consuming meat… would never, with their weak wills, be able to make themselves renounce it.” Second, even if they decided and kept to it for a time, “they would never be able to abstain from eating it for a long enough period to acquire a total aversion to it” — because “never on the Earth will it occur that all people have the same religion or form a single government, and without these conditions there can never exist any suggestive, prohibitive, penal, or other kind of compulsory influence, common to all.”',
+      },
+      {
+        theme: 17,
+        idea: '“Although people’s psyche does indeed deteriorate from the constant introduction into the organism of the substance ‘eknokh,’ yet it is only at certain times of the year that this substance has a particularly harmful effect.”',
+        plain: 'His proposal: spread “the custom of abstaining at certain designated times of the year from the use of products in the formation of which the substance ‘eknokh’ plays a dominant part.” But “the substance ‘eknokh’ participates in the formation of all living organisms without exception, wherever they may exist — on the surface of the Earth, within its depths, in the water, in the atmosphere… as for example in the amniotic fluid of every species of pregnant female, and in such products as milk, eggs, caviar, and so on.”',
+      },
+      {
+        theme: 17,
+        idea: '“The ideas expressed by the great Hertoonano so astounded and agitated all the members of the Council of Kelnuan that the commotion made it impossible for him to continue, so he was obliged to abandon his speech and descend from the rostrum.”',
+        plain: 'By day’s end they decided unanimously “to specify, with the help of the great Hertoonano, those times of the year when the effects of the substance ‘eknokh’ were most harmful… and to spread widely… the custom of fasting at those times.” “With this, the Judeo-Essenian manuscript ended.”',
+      },
+      {
+        theme: 17,
+        idea: 'Beelzebub’s point about the fasts: the custom was created to guard against eknokh, “But the sorry Russian Orthodox Christians… eat the flesh of fish during their fast, that is, those very organisms which… contain that harmful substance ‘eknokh.’”',
+        plain: 'The Mullah Nasr Eddin: “‘Ekh! People, people’ Why are you people? If only you were not people, perhaps you would be more intelligent.”',
+      },
+      {
+        theme: 17,
+        idea: 'The chapter’s verdict on custom-making. “Certain customs which have reached your contemporary favorites from remote antiquity are exceedingly good… because they were invented and introduced into the process of ordinary existence by terrestrial three-brained beings who had brought the perfecting of their Reason up to a very high degree — a degree that unfortunately none of your contemporary favorites any longer attains.”',
+        plain: '“The only customs that contemporary beings are able to create are those that further degrade the quality of their psyche.”',
+      },
+      {
+        theme: 18,
+        idea: 'The diagnosis of Europe, stated as a process: “the data crystallized in them during tens of centuries for aiding the formation of a being ‘in the image of God’ and not simply of an ‘animal,’ as they would say, are decrystallized year by year.”',
+        plain: 'The Mullah Nasr Eddin verdict: “‘There is everything in him except himself.’”',
+      },
+      {
+        theme: 18,
+        idea: '“Owing to the complete absence of good patriarchal customs and to their notorious ‘education,’ the contemporary beings of that continent have already become completely transformed into what are called ‘automatons’ or living mechanical puppets.”',
+        plain: '“At the present time, they can become animated and manifest themselves outwardly only when one happens to press the ‘buttons’ corresponding to impressions already present in them and mechanically perceived during their preparatory age.” And “unless these ‘buttons’ are pressed, the beings there are nothing more… than ‘assorted pieces of meat.’”',
+      },
+      {
+        theme: 18,
+        idea: '“One of the principal causes of this state of the beings of contemporary civilization is also that same ‘onanism’ of theirs. This disease, which in recent times is almost epidemic, is a consequence of their education which inculcates… the idea that it is absolutely improper to speak to children about the question of sex.”',
+        plain: '“This idea, considered so trifling by their naive Reason… regarding it simply as a question of ‘decency’ or ‘indecency,’ — is the chief cause of their phenomenal psychic ‘mechanicality.’” And “in the totality of fixed concepts which they call ‘education,’ there is even a certain section elucidating and designating exactly what is ‘decent’ and what is ‘indecent’ to say to children.”',
+      },
+      {
+        theme: 18,
+        idea: '“When Uncle Sam happens to have drunk a little too much gin, he always says, between drinks ‘When nothing’s right, only then it’s all right.’” — “But for myself, I will only say ‘Wicked moon!’”',
+        plain: 'Then the fox trot.',
+      },
+      {
+        theme: 18,
+        idea: '“They have recently made a practice of always dancing, here, there, and everywhere, a certain dance called the ‘fox trot.’ At the present time this ‘fox trot’ is the rage everywhere. They dance it at all times of the day and night, not only the young, still unformed beings… but also those whose faces clearly express… that in respect of the duration of their existence… ‘not only do they have one foot in the grave, but even both.’”',
+        plain: '“What is experienced by a being during this fox trot is exactly the same as what proceeds during that children’s disease which the Great Moses called ‘moordoorten.’” “The Great Moses devoted half of his existence to eradicating this disease from among children — a disease that certain of your contemporary favorites of responsible age have resurrected almost deliberately, one might say, and spread not only among children but also among adults and even among the aged.”',
+      },
+      {
+        theme: 18,
+        idea: 'The first rite: the Kolenian Lurs, “Kolenian gypsies” between Persia and Afghanistan, whose custom “however stupid it may appear, produces the same result as the Persian custom of ‘ablution’ or ‘abdast.’”',
+        plain: '“This gypsy tribe is regarded as the lowest and filthiest of all the tribes existing on the Earth. And indeed, they are so filthy that their clothes are always swarming with the insects called ‘lice.’ By the way, their custom of ‘self-fumigation’ also serves to destroy these insects.” And yet “not only do no venereal diseases exist among them but they have never even heard that such diseases can be contracted.”',
+      },
+      {
+        theme: 18,
+        idea: 'Every family has an “ateshkam” “or stool of a special form, which they regard as sacred”, and a “tandoor” — “a special kind of earthen pit… that serves as a hearth on which they bake bread and prepare food.” Fuel: “keeziak” — “a fuel composed of the dung of quadruped animals.”',
+        plain: '“When the family of gypsies returns home in the evening they first remove all their clothes and shake them out over the tandoor.”',
+      },
+      {
+        theme: 18,
+        idea: '“The lice crawl out of their clothes, fall into the fire, and explode before burning, and the sounds of the explosion of these lice, large and small, produce a surprising ‘musical symphony.’… Sometimes these explosions of lice give one the impression that dozens of their machine guns are being fired somewhere not far off.”',
+        plain: '“They lower their sacred family stool into the tandoor, and in turn, from the oldest to the youngest, they step onto the stool… all the others sing their sacred canticle, while the one standing upon the stool, bending his knees, slowly and solemnly lowers and raises himself and at the same time recites prayers. The custom requires that he should do this until all parts of his sex organs have been warmed by the tandoor.”',
+      },
+      {
+        theme: 18,
+        idea: 'The second rite: the Toosooli Kurds in Transcaucasia “not far from ‘Mount Ararat.’” “This tribe is not dirty like the ‘Kolenian gypsies.’ On the contrary, these people, from their daily bathing in the ‘Aras River’ and their life in the open — they are chiefly shepherds — are not only very clean but they even do not give off the specific odor peculiar to the people of almost all the small tribes which populate this great Asia.”',
+        plain: 'Each family has a “saklia” “which serves as a dwelling and for the reception of guests”; in a corner by the entrance a sacred “mangaal” — “a hearth on which a fire of charcoal or keeziak is constantly smoldering” — and near it “a small wooden box called ‘ktalnotz’, which is always kept supplied with the roots of a certain plant.”',
+      },
+      {
+        theme: 18,
+        idea: '“Before going into the principal section of the hut, each member of the family and each guest, of either sex, must enter this sacred mangaal in order to ‘purify’ himself, as they say, from the influence of those evil spirits by which man is surrounded when he is busy with honest work.”',
+        plain: '“Everyone on going into the hut must approach and take a few roots out of the hanging box and throw them into the fire, and then, in the smoke from the burning of these roots, fumigate the sex organs.” “If it is a woman, she simply spreads her skirt and stands over the mangaal. If it is a man, he either takes off or lets down his ‘sharvars’ and also stands over the smoke.”',
+      },
+      {
+        theme: 18,
+        idea: '“Only after such ‘purification’ can they enter the main room, otherwise, as they believe, not only will evil influences be brought into the house, but through the accumulation of these influences a man might contract very serious diseases.”',
+        plain: '“These sacred mangaals are usually screened off by the very best ‘djedjims,’ that is, special fabrics woven only by the Kurd.”',
+      },
+      {
+        theme: 18,
+        idea: 'The two rites compared: “I personally saw hundreds of them, which at first sight seemed no less strange and barbarous but, upon a serious and impartial study of their hidden meaning, always revealed the same aims on the one hand, the destruction of the noxious carriers of various diseases, and on the other, the strengthening of moral shame.”',
+        plain: '“But on the continent of Europe I found scarcely a single custom specially created either for purposes of hygiene or for instilling a moral sense among the masses.” Europe’s thousands of customs exist “only to have the possibility of pleasing one another, or to conceal the real state of affairs.” And “the customs prevailing there at present increase year by year the opposition between the personality and the Reason of those beings.”',
+      },
+      {
+        theme: 19,
+        idea: 'St Petersburg. He lived several months in the capital and became acquainted with an elderly couple — the husband a “senator”, his wife “a member of ‘high society’ and a ‘patroness’ of several charitable organizations.”',
+        plain: '“I often used to visit them and enjoyed playing chess with the senator — a customary pastime there among what are called ‘respectable people.’” “This elderly couple had several daughters. All the older daughters were already ‘settled,’ that is, married, only the youngest, who was twelve years old, remained at home.”',
+      },
+      {
+        theme: 19,
+        idea: 'The girl was sent to “a special ‘boarding school,’ a higher educational establishment called an ‘institute.’” “She came home only on Sundays and holidays.”',
+        plain: 'The senator was sent on an “‘inspection tour’ somewhere far off in Siberia” and his wife suffered “from what is called liver trouble”, so the parents asked Beelzebub to look after the girl, “who by that time had become a pet of mine.”',
+      },
+      {
+        theme: 19,
+        idea: '“All the pupils of this ‘genteel establishment’ were dressed alike and all wore their hair alike, in two braids hanging down their backs, each one tied at the end with a ribbon.”',
+        plain: '“What caught my eye was a certain peculiarity in these ribbons and braids. On some of the pupils the ribbons simply hung down their backs, but on the others the ends of these ribbons were tied together in a certain way.”',
+      },
+      {
+        theme: 19,
+        idea: 'He asked the girl, Sonia. “She immediately blushed and kept silent, pensively gazing into her tea, and then after a certain time replied nervously.” — “It’s not just a simple thing with us. Although it is our big institute secret, I cannot help telling you about it as you are my friend.”',
+        plain: '“The way we tie our ribbons was invented on purpose by the pupils so that they could recognize one another; that is, know to which club a pupil belongs, without the teachers or inspectresses… knowing or suspecting the secret.”',
+      },
+      {
+        theme: 19,
+        idea: '“All the pupils of our institute are divided into two categories, one category is what is called the ‘men’s club’ and the other the ‘women’s club.’”',
+        plain: '“All new arrivals at the institute were at first members of the women’s club, and only later, if any pupil proved to be daring toward the teachers or in general showed herself very active in some way or other, then by the common consent of all the pupils she was enrolled as a member of the men’s club, and from that moment on, tied the ends of the ribbons of her two braids together.” “Our clubs sometimes meet in an empty classroom or dormitory, but more often in the lavatories.”',
+      },
+      {
+        theme: 19,
+        idea: 'A men’s-club member “has the right to choose and order about as many as she likes of the members of the women’s club, and these latter are obliged to obey every whim… for example, make her bed in the morning, copy her lessons, share with her the presents coming from home.”',
+        plain: '“The chief occupation in the clubs consists of reading together forbidden books procured by one of the pupils, principally one very rare manuscript bought with money raised by general subscription. This manuscript expounds in detail the whole of the teaching of the famous poetess.”',
+      },
+      {
+        theme: 19,
+        idea: '“Sappho is the name of a certain Greek poetess who was the first to discover there on your planet the ‘way to real happiness’ for innumerable women of the Greco-Roman as well as of the contemporary civilization.”',
+        plain: '“This great creator of ‘women’s happiness’ had her dwelling place on the island of ‘Lesbos’, and the name of this island was the origin of the title of those women who… are called ‘lesbians.’”',
+      },
+      {
+        theme: 19,
+        idea: 'Beelzebub’s conclusion: “this monstrous phenomenon could not exist among the rising generation there if the notion were not prevalent that it is exceedingly ‘indecent’ to talk to children about the ‘question of sex.’”',
+        plain: '“This notion of ‘decency’ has come down to contemporary civilization as a heritage from the beings of the epoch called the ‘Middle Ages.’ These candidates for hasnamusses of the Middle Ages, who were the chief destroyers of the real meaning of the teaching of the divine teacher Jesus Christ, also devised and introduced, as a rule of everyday existence, the invention called ‘bon ton.’”',
+      },
+      {
+        theme: 19,
+        idea: '“The only things that the people of contemporary civilization teach their children are the inventions collected by various candidates for hasnamuss individuals in their manuals under the title of ‘bon ton.’”',
+        plain: '“Contemporary people, even if they see their favorite son or daughter ‘going to rot,’ simply cannot and, despite their ‘mental wish,’ dare not explain frankly to their children the harmfulness and sin of these criminal habits.”',
+      },
+      {
+        theme: 19,
+        idea: 'The first case. In another St Petersburg institute, the headmistress found that one of her pupils “had behaved contrary to their famous ‘rules of decency,’ reprimanded her so harshly and so unfairly that, as a result, the accused and her friend — two growing girls, having the germs of the data for becoming normal ‘women-mothers’ — hanged themselves.”',
+        plain: '“Among the pupils of this establishment was a certain young girl named Elizabeth… this thirteen-year-old Elizabeth became great friends with another young girl, named Mary, who like herself was not yet developed.”',
+      },
+      {
+        theme: 19,
+        idea: 'On the “spring holiday” or “May Day” outing the two friends were in different groups. “Out in the fields Elizabeth happened to see not far off a certain quadruped animal called a ‘bull,’ and not wishing her bosom friend, Mary, to miss seeing this dear animal, she shouted, ‘Mary! Mary! Look, there’s a bull!’”',
+        plain: '“No sooner had she uttered the word ‘bull’ than all the what are called mistresses swarmed around this poor Elizabeth, vehemently upbraiding her.” “‘How dare you utter the word “bull”! Don’t you know that that quadruped animal occupies itself with what no well-brought-up person would on any account speak of, still less a pupil of such a genteel institute as ours?’”',
+      },
+      {
+        theme: 19,
+        idea: 'The headmistress: “‘Shame on you!’ she cried, ‘Using a word considered so very, very indecent.’”',
+        plain: 'Elizabeth, bursting into tears: “‘But what should I have called that quadruped animal if it actually is a bull?’”',
+      },
+      {
+        theme: 19,
+        idea: '“‘The word you have used for that animal… is what the riffraff call it. But you, since you are here in the institute, are no longer one of the riffraff, so you should always find out how to call indecent things by names that do not sound indecent to the ear. For instance… you should have called, “Look, Mary, there goes a beefsteak,” or “Mary, look, there goes something that is very good to eat when we are hungry,” and so forth.’”',
+        plain: 'Elizabeth’s outburst: “‘Oh, you wretched old maids! Striped hobgoblins! Spawn of deepest hell! Just because I called a thing by its name, you instantly begin to suck my blood. Be thrice damned.’”',
+      },
+      {
+        theme: 19,
+        idea: '“Whereupon she fainted, at which the headmistress herself fainted, followed in turn by several class mistresses and inspectresses, who also fainted.”',
+        plain: 'Those who had not fainted “raised such a hullabaloo as normally occurs only in the town of Berdichev when the Jewish women are bargaining in the marketplace.”',
+      },
+      {
+        theme: 19,
+        idea: 'They held “a ‘teachers council’ then and there in the field, under the presidency of the headmistress, and it was decided that immediately on their return to town, they would telegraph Elizabeth’s father… as she was expelled from the institute with loss of the right to enter any other similar institution in the Russian Empire.”',
+        plain: '“That evening, an hour after the pupils returned, one of the porters of the institute happened to find in the woodshed these two young, as yet undeveloped future mothers, hanging by ropes fastened to the beams.”',
+      },
+      {
+        theme: 19,
+        idea: 'The note in Mary’s pocket: “‘I am heart and soul with my dear Elizabeth, and no longer wish to live with nonentities like you, so I am going with her to a better world.’”',
+        plain: '“This case interested me so much that I began, privately of course, to investigate psychoanalytically, from every aspect, the psyche of all those taking part in this sad story.” “At the moment of her violent outburst, the psyche of poor Elizabeth was in a state of what is called ‘chaos.’”',
+      },
+      {
+        theme: 19,
+        idea: '“It would have been astonishing if such ‘chaos’ had not existed in the psyche of this thirteen-year-old girl… She had been brought to that stifling, noisy city and had been kept shut up for a long time in an improvised cage.”',
+        plain: 'The spring passage: “In the distance, cows are at pasture, nearby, at one’s feet, snowdrops shyly peep out of the earth, a little bird flies by one’s ear, on the right a quite unknown bird is singing, and on the left, the sense of smell is quickened by the perfume of some hidden flower.”',
+      },
+      {
+        theme: 19,
+        idea: 'The sudden appearance of the bull, “reminding her of the one at home on the farm of her father’s estate — and which had enjoyed the affection of all the children, who secretly even took it bread from the table — set off in this impressionable young girl an impulse for corresponding associations resulting in a feeling of sincere happiness, and since she was still unspoiled… she instantly wished to share her happiness with her bosom friend.”',
+        plain: '“Now I ask you, what should she have called this quadruped being, since it actually was a bull? Should it really have been ‘beefsteak’? — as advised by the ‘honorable’ headmistress of this ‘honorable’ higher educational institution, created especially for the ‘education of children’ according to that barbarous system existing at the present time, to their misfortune.”',
+      },
+      {
+        theme: 20,
+        idea: 'A reassurance about America before the close: “in my opinion there remains among them the highest percentage of beings in whose presence this possibility is not entirely lost.”',
+        plain: 'The migrants “are chiefly beings from the ‘common folk’ and not the offspring of European beings belonging to the ruling caste in whom, thanks to the predisposition to hasnamussian properties transmitted by inheritance from generation to generation during long centuries, so much ‘inner swagger’ exists at the present time that it would never permit them to blend with the general mass in order to strive together, with common efforts, to become such three-brained beings as they ought to be.”',
+      },
+      {
+        theme: 20,
+        idea: '“It was owing to the almost total absence of the offspring of the European ruling caste among these American beings, and to the fact that as a mass they formed a milieu in which it was still possible for members of our tribe to exist without having to be exposed to emanations coming from surrounding beings that have a harmful action on the ‘subjectively natural inner forces’ of every being, that I was able, during my stay among them, to rest as I desired.”',
+        plain: 'The Mullah Nasr Eddin on searching Europe for beings with such possibilities: “with a high-powered electric arc lamp.”',
+      },
+      {
+        theme: 20,
+        idea: 'The closing chord: “the thoughts which began in my mentation on the last day of my sojourn among them in the city of New York, and ended on the steamer as it was moving away from that continent toward the east.”',
+        plain: '“That day I was sitting in one of their peculiar cafés named ‘Childs,’ situated at what is called ‘Columbus Circle,’ waiting for the beings from the continent of Europe who had accompanied me to America.”',
+      },
+      {
+        theme: 20,
+        idea: 'The passers-by “seemed to differ in appearance — of course thanks chiefly to that baneful terrestrial invention recently fixed in them which they call ‘fashion’, and by which they are more enslaved than the beings of any other continent — but who nevertheless somehow seemed to me, in respect of their ‘inner content,’ astonishingly alike.”',
+        plain: '“The beings of this new community represent the hotbed of the intensive manifestation of that already long-established particularity in the totality of their strange psyche, which one of the highest Sacred Individuals once described as the periodic ‘fundamental source from which issue new causes of abnormalities.’”',
+      },
+      {
+        theme: 20,
+        idea: 'The definition of imitation: “what constitutes the ‘overall subjective appearance’ of each of those three-brained beings such as clothes, gestures, manners, and in general all the habits they acquire in the process of their existence, is purely and simply an imitation of everything considered by the ‘free’ beings of other independent communities of other continents.”',
+        plain: '“‘Free’ in the sense that they have already experienced and consequently been dis-illusioned with everything the process of ordinary existence can give — as unworthy of manifestation by beings similar to themselves.”',
+      },
+      {
+        theme: 20,
+        idea: 'The circularity: “the beings of almost all the other communities on this planet… imitate to the full all the innovations of the beings of this young community… and now it was clear on the other hand that all the external manifestations of the beings of this new group… consist only in those bad habits which… have become fixed and inherent in the common presence of the ordinary beings of their communities.”',
+        plain: '“While among your favorites on the planet Earth I became an expert, indeed truly a ‘virtuoso,’ in behaving so as to appear like them, and to pass unnoticed or, as they say, ‘not to catch the eye.’”',
+      },
+      {
+        theme: 20,
+        idea: '“Sitting on deck, and watching the twinkling of the lights on the shores of that continent gradually growing fainter as the steamer moved away toward the east… I succeeded in making almost entirely clear to myself just why and how this incongruity could have arisen on that ill-fated planet.”',
+        plain: '“I established a number of facts that might have enabled this incongruity to arise, but afterward, when I began… to eliminate, one by one, all those that ensue logically from one another, I eventually came upon a fact, insignificant at first glance, which to my astonishment turned out to be the original cause of this abnormality.”',
+      },
+      {
+        theme: 20,
+        idea: 'The root cause: “this famous ‘education’ of theirs… inevitably engenders data in the common presence of each of them during the period of their preparation for responsible existence… for the definite conviction that in former epochs on their planet, beings similar to them had never perfected themselves to that Reason which their contemporaries have attained and may even surpass.”',
+        plain: 'And so “all of them, particularly in the last thirty centuries, had become convinced during their responsible existence that their contemporary ‘civilization’ is simply the result of the direct continuation of the development of their Reason, which began at the very appearance of three-brained beings on their planet.”',
+      },
+      {
+        theme: 20,
+        idea: 'The mechanism: beings “accidentally come into possession of something regarded at the time as desirable — which at once invests them with authority — and discover, also accidentally, some idea that has existed many times in past epochs, they pass it off and broadcast it as having been thought of by themselves.”',
+        plain: '“Then the beings of other groups, through the absence in them, due to wrong education, of any data… that engender in their presence an ‘instinctive sensing of reality’ and a ‘broad outlook,’ believe that this ‘something desirable’ is appearing on their planet for the very first time… And they forthwith begin to imitate the first group in everything, both the good and the bad, even if it is completely contrary to all that exists and is well fixed in their ordinary life, merely in order to possess what ‘for today’ is considered desirable.”',
+      },
+      {
+        theme: 20,
+        idea: '“I then even remembered that I had once before seriously reflected on this subject during my fifth sojourn on the surface of your planet, when the city of Babylon was considered the ‘center of culture’ of your favorites.”',
+        plain: '“According to all my observations of them since the disappearance of the continent of Atlantis, this peculiarity of their mentation, which is so difficult to understand through any ‘logical analysis,’ by engendering in them the false conviction I have spoken of, has always been, so to speak, the ‘center-of-gravity cause’ of almost all the unfortunate events, both large and small, in the process of their collective existence.”',
+      },
+      {
+        theme: 20,
+        idea: '“Thanks to this false conviction resulting from their strange mentation, and thanks also to the effect on the whole functioning of their feeling of the consequences of the properties of the organ kundabuffer, which inevitably arise in their presence at responsible age and are called ‘envy,’ ‘greed,’ and ‘jealousy,’ it always happens there that when the beings of one group become the possessors of some ‘innovation’ which at that time is considered desirable, the beings of all the other groups… immediately experience the desire to have the same thing.”',
+        plain: '“In most cases because of that maleficent habit fixed in their everyday existence which they express by the words ‘never stand in the way of progress’, and from that moment on, there arises in each of them… first the need to imitate the beings of that group and second the indubitable certainty that these beings must exist ‘very correctly’ since they have been able to acquire what is then regarded as desirable.”',
+      },
+      {
+        theme: 20,
+        idea: '“The piquant strangeness of the mentation of your favorites is that there never occurs in it the process called ‘reflection,’ whereby they might understand, even if only approximately, the true reasons why some beings possess that which evokes in others ‘envy,’ ‘greed,’ ‘jealousy,’ and so on.”',
+        plain: '“And so, my boy, although the beings of this new group have not acquired any of the results attained by the conscious labor and intentional suffering of the three-brained beings of past epochs and have absolutely nothing of their own, and their entire inner content, as well as their outer manifestations, consist only of everything bad that exists among contemporary beings of other independent groups, these latter now imitate to the full whatever is invented by the beings of this new group solely because they have now accidentally become the possessors of just that which in the objective sense is most despicable, yet which, owing to the abnormal conditions of the ordinary existence of these unfortunates, is considered desirable.”',
+      },
+      {
+        theme: 20,
+        idea: '“Of all the maleficent inventions of the beings of this contemporary community that has accidentally acquired authority, the most harmful for their common presence, that is, the one whose bad effects will be the most difficult to rectify in the future, is the custom they have established of passing a large part of the time of their existence in very high buildings.”',
+        plain: 'To explain the harm he first returns to “that ‘maleficent practice’ existing there at the present time called ‘sport,’ I said that, at the beginning, the duration of existence of these favorites of yours was ‘fulasmtamnian,’ that is to say, it was prolonged until their ‘kesdjan body’ was completely coated in them and perfected up to the required gradation of Reason, but that later, when very abnormal conditions of ordinary being-existence began to be established there, Great Nature was constrained to actualize their presence and also the subsequent process of their existence according to the principle of ‘itoklanotz,’ that is, in conformity with the results of certain surrounding causes.”',
+      },
+      {
+        theme: 20,
+        idea: '“Ever since then, one of these causes has been the ‘degree of density of vibrations’ of their second being-food or, as they themselves would say, the ‘degree of concentration’ of the air they breathe.”',
+        plain: 'This cosmic formation “is also constituted according to the fundamental common-cosmic law of the sacred Triamazikamno, and thus is actualized by means of its three independent holy forces, that is, three heterogeneous cosmic substances.”',
+      },
+      {
+        theme: 20,
+        idea: 'The three substances: “the first is the emanation of the sun of that system in which this cosmic formation serves as the second food for beings. The second are the substances transformed by the planet itself where the beings who absorb this food exist. And the third are those substances which are transformed through the other planets of this system, and reach this planet through their radiations.”',
+        plain: '“And so, the process of fusion of all the substances necessary for the normal formation and existence of beings can proceed in the required proportion in the atmosphere only within a certain distance above the surface of the planet because, owing to the second-order cosmic law called ‘tenikdoa’ or, as your favorites would call it, the ‘law of gravity,’ the substances which actualize the second holy force of the sacred Triamazikamno cannot penetrate beyond a definite height in the atmosphere.”',
+      },
+      {
+        theme: 20,
+        idea: 'The chapter’s last explanatory sentence leaves the conclusion to Hassein: “In my opinion, you yourself can envisage all the consequences of what I have just described, and assemble in yourself the data required for your own opinion of the significance of this invention of theirs.”',
+        plain: '“I think that by now, my boy, I have fully satisfied your curiosity about these ‘dollar fox-trotting followers’ of their famous ‘Christian Science.’” And: “In the name of Objective Justice it now only remains for me to remark that whatever these Americans may be today, and whatever they may become in the future, during the period I existed among them I had the possibility of resting inwardly, and for this I now ought to express to them my sincere thanks.”',
+      },
+      {
+        theme: 21,
+        idea: 'The command. “And you, my heir, you who have been receiving and will receive by inheritance everything acquired by me during my long existence — of course only insofar as you yourself will deserve it by your own conscious being-existence and honorable service to our Eternal All-Common Father Maintainer, Our Endlessness — I command you, if you should happen to be on the planet Earth, to visit without fail the city of New York or, if by then this city no longer exists, then at least to stop at the place where it once was, and pronounce aloud, with all your being.”',
+        plain: '“‘In this place, my beloved grandfather, my just teacher, Beelzebub, passed a few agreeable moments of his existence.’”',
+      },
+      {
+        theme: 21,
+        idea: 'The second charge: “I charge you to find out what form, maleficent for their descendants — if, of course, by that time their descendants continue to arise — has been taken by the ‘disease,’ very widespread then, which one of their Misters, by the name of Onanson, called ‘writer’s itch.’”',
+        plain: '“Indeed, my boy, having had a more or less close relationship with many of them during my stay there, I soon found out that almost every one of them either had already written a book, was just writing one at the moment, or was getting ready to ‘burst into print.’”',
+      },
+      {
+        theme: 21,
+        idea: '“This peculiar ‘disease,’ prevalent among almost all the beings of this continent, without distinction of age or sex, had assumed epidemic proportions among the ‘youth,’ that is, those who are just at the beginning of responsible age, particularly those with runny noses and many pimples on their faces.”',
+        plain: '“In this connection you should take note that there flourishes among these beings one feature of the strange psyche of your favorites which has become rooted in their collective existence and which may be formulated thus: ‘the concentration of interest on any idea that has accidentally become the question of the day.’”',
+      },
+      {
+        theme: 21,
+        idea: '“And so some of them, who turned out to be a little more ‘cunning’ than the rest, and in whom the data for the being-impulse called ‘instinctively to refrain from all manifestations which may lead one’s fellow-beings into error’ were more atrophied, organized various ‘schools’ and composed all sorts of ‘manuals,’ in which they showed in detail just what the sequence of words should be so that all written expositions should be better perceived and assimilated by the reader.”',
+        plain: '“As a result, all those who attended these ‘schools’ or read these ‘manuals,’ who were themselves… exactly such types as our teacher, Mullah Nasr Eddin, refers to as ‘nullities emitting an atmosphere of unendurable vibrations,’ began to wiseacre according to all these rules.”',
+      },
+      {
+        theme: 21,
+        idea: '“And from then on, since the process of reading had become an organic need of the beings of this new group… and since, moreover, it was possible to appreciate the contents of any work only by reading it through, all the beings of this continent, seduced by every kind of ‘flashy’ title, began to read and read, until finally it became definitely noticeable that their mentation, already sufficiently ‘diluted’ without this, became ever more and more ‘diluted.’”',
+        plain: 'The closing image of the chapter’s argument: the whole continent reading itself into ever greater dilution, and Hassein charged with finding out what it has become.',
+      },
+      {
+        theme: 21,
+        idea: '“I was not speaking lightly when I said, ‘if by that time their descendants continue to arise,’ because I then noticed the same extraordinary singularity with regard to the new conformation of the planetary body of beings of the female sex that I had once noticed long before in the process of the ordinary existence of these strange three-brained beings, and parallel with this, I carefully observed all its consequences.”',
+        plain: '“This curious phenomenon first occurred there before the loss of the continent of Atlantis, in the process of existence of a small group of three-brained beings originating from various large communities of that time. These beings existed in isolation on the then famous island called ‘Balakhanira,’ which was situated to the east of the continent of Atlantis, and was engulfed within the planet at the same time as Atlantis itself.”',
+      },
+      {
+        theme: 21,
+        idea: '“This small group died out owing to the same strange particularity of the formation of the planetary body of the beings of the female sex, and the manner in which the continuation of their species ceased was then called by the learned members of the Society of Akhldanns ‘dezsoop-sentozirosso.’”',
+        plain: '“This extraordinary phenomenon, which took place in the course of several centuries before their race finally disappeared, was the gradual narrowing of what is called the ‘pelvis’ in the beings of the female sex.”',
+      },
+      {
+        theme: 21,
+        idea: '“This progressive narrowing of the pelvis took place at such a rate that two centuries before their race finally vanished, the ‘appearance in God’s world’ of their so to say haphazard conceptions was effected by the means then called ‘sitrik,’ and now called ‘Caesarian section.’”',
+        plain: 'The chapter ends there, exactly as Beelzebub’s tales always end: “At this point in Beelzebub’s tales, a cross-current or eddy began in the ether which penetrated the whole of the ship Karnak. This signified that the passengers were being summoned to the ‘djamdjampal,’ that is, the refectory of the ship, where all the passengers assembled periodically to partake of the second and the first being-foods. So Beelzebub, Hassein, and Ahoon ended their conversation and hastened to the djamdjampal.”',
       },
     ],
   },
