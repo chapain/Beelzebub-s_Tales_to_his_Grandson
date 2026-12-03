@@ -225,6 +225,11 @@ export function Library({ navigate }: { navigate: (to: string) => void }) {
                   <h2 className="mt-1 font-serif text-2xl sm:text-3xl">{book.title}</h2>
                   <p className="mt-0.5 text-sm italic text-muted">{book.subtitle}</p>
                   <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted">{book.blurb}</p>
+                  {book.provenance && (
+                    <p className="mt-3 max-w-3xl rounded-lg border border-line bg-surface px-3 py-2 text-xs leading-relaxed text-muted">
+                      {book.provenance}
+                    </p>
+                  )}
                   <div className="mt-3 flex items-center gap-3">
                     <div className="h-1 w-40 overflow-hidden rounded-full bg-line">
                       <div

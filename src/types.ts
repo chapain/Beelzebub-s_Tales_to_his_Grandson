@@ -42,6 +42,11 @@ export interface BookMeta {
   subtitle: string;
   blurb: string;
   firstPublished: number;
+  /**
+   * Shown wherever the book is introduced, when the slides for this book are
+   * editorial summaries rather than verbatim quotations from the source.
+   */
+  provenance?: string;
 }
 
 /** A chapter the reader imported from their own copy of the book. */

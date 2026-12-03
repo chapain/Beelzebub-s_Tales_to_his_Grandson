@@ -54,6 +54,11 @@ export function ChapterView({ book, n, navigate }: { book: string; n: number; na
         </p>
         <h1 className="mt-2 font-serif text-3xl leading-tight sm:text-4xl">{chapter.title}</h1>
         {chapter.gist && <p className="mt-4 text-base leading-relaxed text-muted">{chapter.gist}</p>}
+        {bookMeta.provenance && (
+          <p className="mt-4 rounded-lg border border-line bg-surface px-3 py-2 text-xs leading-relaxed text-muted">
+            {bookMeta.provenance}
+          </p>
+        )}
 
         <div className="mt-6 flex flex-wrap items-center gap-3">
           {hasGuide && (

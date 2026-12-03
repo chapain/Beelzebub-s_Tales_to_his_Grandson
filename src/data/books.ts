@@ -27,6 +27,8 @@ export const BOOKS: BookMeta[] = [
     blurb:
       'The practical side of the work: five talks given in New York from 1930, compiled from the typescripts preserved by two of his students, and an unfinished essay on the outer and inner world of man that breaks off mid-sentence.',
     firstPublished: 1975,
+    provenance:
+      'No text of the third series is available to quote from. The slides here are written as chapter guides and summaries rather than as quoted passages; the first and second series quote their sources word for word.',
   },
 ];
 
