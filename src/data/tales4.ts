@@ -5139,60 +5139,1622 @@ export const tales4: Chapter[] = [
     label: 'Chapter 32',
     part: 'Second Book',
     title: 'Hypnotism',
-    gist: 'Beelzebub explains hypnotism: why it works only on human beings, how the split between two consciousnesses made it possible, and why ordinary waking life is already a kind of hypnosis.',
+    gist: 'Beelzebub’s account of hypnotism from the inside: a property unique to the beings of this planet, the two consciousnesses it exposes, the science lost with Mesmer and nearly lost again, and the theories that grew up around it.',
     themes: [
       {
-        title: 'A property unique to Earth',
-        summary: 'Only the beings of Earth can be put into a hypnotic state.',
+        title: 'The sixth sojourn, and the profession',
+        summary: 'Beelzebub settles on Earth and becomes a physician of an unusual kind.',
       },
       {
-        title: 'Two consciousnesses',
-        summary: 'The division into waking consciousness and subconsciousness.',
+        title: 'The only ones with access to every class',
+        summary: 'Access to every class, confidence, and the sincerity they evoke.',
       },
       {
-        title: 'Ordinary life as hypnosis',
-        summary: 'The hypnotic state is the ordinary state, accelerated and concentrated.',
+        title: 'A second aim: genuine assistance',
+        summary: 'Personal purpose, and help for those Beelzebub calls unfortunates.',
       },
       {
-        title: 'The danger and the opportunity',
-        summary: 'The same split that makes people easy to manipulate makes self-observation possible.',
+        title: 'Experience he already had',
+        summary: 'From his previous elucidations of subtleties of the psyche.',
+      },
+      {
+        title: 'A property they did not formerly possess',
+        summary: 'Formerly, like all other three-brained beings, they did not have it.',
+      },
+      {
+        title: 'The divided zoostat',
+        summary: 'Being-consciousness split into two with nothing in common.',
+      },
+      {
+        title: 'Almost half of all the reasons',
+        summary: 'Beelzebub tells Hassein what he will understand if he tries.',
+      },
+      {
+        title: 'Inherent only in this planet',
+        summary: 'Without these beings, no being-notion of hypnotism would exist anywhere.',
+      },
+      {
+        title: 'They name only the accelerated state',
+        summary: 'Waking existence under the property, but the name reserved for concentration.',
+      },
+      {
+        title: 'No wide horizon, and rapid forgetting',
+        summary: 'No wide horizon, and itoklanotz makes them forget very quickly.',
+      },
+      {
+        title: 'The law of type, and character',
+        summary: 'Not knowing the law, they ascribe the illogical to traits of character.',
+      },
+      {
+        title: 'First observed at Gob',
+        summary: 'By the learned beings of the country of Maralpleicie.',
+      },
+      {
+        title: 'Forgotten, and the revival sat upon',
+        summary: 'The periodic destruction, and the learned beings of new formation.',
+      },
+      {
+        title: 'Mesmer, and the duality of consciousness',
+        summary: 'An Austro-Hungarian who noticed the real duality in his experiments.',
+      },
+      {
+        title: 'Pecking to death',
+        summary: 'The particularity proper to the learned beings of new formation.',
+      },
+      {
+        title: 'Thousands of books, and one opening',
+        summary: 'Thousands of them, and the same opening every time.',
+      },
+      {
+        title: 'The more idiots squared, the more they criticize',
+        summary: 'Beelzebub’s observation about the proportion.',
+      },
+      {
+        title: 'The science he would have revived',
+        summary: 'The only one absolutely necessary, and the one that might have saved them.',
+      },
+      {
+        title: 'The same thing repeated',
+        summary: 'Just before Beelzebub left the planet forever: a Frenchman, and cancer.',
+      },
+      {
+        title: 'The unshakable conviction',
+        summary: 'What crystallizes from the behaviour of the learned beings.',
+      },
+      {
+        title: 'The sacred antkooano',
+        summary: 'The process Ashiata Shiemash counted on, and what it is.',
+      },
+      {
+        title: 'The rule, and the condition',
+        summary: 'Where the process can take place, and what makes it possible.',
+      },
+      {
+        title: 'How the truths become known',
+        summary: 'Beings who learn a truth share it with others, little by little.',
+      },
+      {
+        title: 'Triamazikamno, and the Holy Reconciling',
+        summary: 'The excess of the third holy force, and where it comes from.',
+      },
+      {
+        title: 'Egoaitoorassian being-will',
+        summary: 'The something that the excess of the third force engenders.',
+      },
+      {
+        title: 'What the hypnotic state consists in',
+        summary: 'The spiritual part passing into the functioning of the passive state.',
+      },
+      {
+        title: 'Two facts to be known first',
+        summary: 'One from Nature’s self-adaptability, one from the beings’ own conditions.',
+      },
+      {
+        title: 'The two-system zoostat',
+        summary: 'Great Nature adapted herself to the two-system zoostat.',
+      },
+      {
+        title: 'Two inkliatzanikshanas of different tempo',
+        summary: 'Each evokes one consciousness, and vice versa.',
+      },
+      {
+        title: 'Tempodavlakshernian circulation',
+        summary: 'The center of gravity of the blood pressure, in two parts.',
+      },
+      {
+        title: 'The second fact: education',
+        summary: 'Every available means used to fix impressions from the first moment.',
+      },
+      {
+        title: 'Artificial perceptions as real consciousness',
+        summary: 'Isolated, acquiring independent functioning, and so regarded.',
+      },
+      {
+        title: 'The sacred data become the subconscious',
+        summary: 'Faith, Hope, Love and Conscience, isolated and remaining apart.',
+      },
+      {
+        title: 'Maleficent in the objective sense',
+        summary: 'Beelzebub gives both the objective and the subjective verdict.',
+      },
+      {
+        title: 'The six being-skernalitsioniks they count as five',
+        summary: 'The sense organs, and the count the beings arrive at.',
+      },
+      {
+        title: 'What the localization plays no part in',
+        summary: 'Neither the planetary body’s functioning nor the acquisition of Objective Reason.',
+      },
+      {
+        title: 'Material for the confrontative logic',
+        summary: 'What the impressions should have served, and what they are called instead.',
+      },
+      {
+        title: 'All his being-judgments purely subjective',
+        summary: 'At responsible age, with no connection to the genuine impulses.',
+      },
+      {
+        title: 'The bond that is established',
+        summary: 'The lawful cosmic phenomena that link all three-brained beings.',
+      },
+      {
+        title: 'They arise with every kind of data',
+        summary: 'At their arising their presence contains no logicnestarian growths.',
+      },
+      {
+        title: 'The artificially formed consciousness',
+        summary: 'Fixed exclusively under the direction of parents or teachers.',
+      },
+      {
+        title: 'The subconscious always believes',
+        summary: 'Since it has no growths for confrontation and criticism.',
+      },
+      {
+        title: 'By altering the tempo of the blood circulation',
+        summary: 'The localization suspended, and the sacred data blending freely.',
+      },
+      {
+        title: 'The Tikliamishian civilization',
+        summary: 'Discovered first at Maralpleicie, and obtained by being-hanbledzoin.',
+      },
+      {
+        title: 'Hanbledzoin is the blood of the kesdjan body',
+        summary: 'And what it serves, by analogy with the planetary body.',
+      },
+      {
+        title: 'Three distinct and independent cosmic sources',
+        summary: 'The number of formed being-bodies determines the composition of the blood.',
+      },
+      {
+        title: 'Aiëssakhladonn',
+        summary: 'From the direct emanations of the Most Holy Sun Absolute, serving the soul.',
+      },
+      {
+        title: 'How the substances enter',
+        summary: 'First being-food, breathing and the pores, and contemplation.',
+      },
+      {
+        title: 'The fulasmtamnian existence',
+        summary: 'Before the change, the second being-food transformed normally.',
+      },
+      {
+        title: 'The change to itoklanotz',
+        summary: 'Great Nature constrained to make it, and the crystallizations that ceased.',
+      },
+      {
+        title: 'The new disease',
+        summary: 'Not used up for its purpose, concentrating in certain atmospheric strata.',
+      },
+      {
+        title: 'The apparatuses foreordained by Nature',
+        summary: 'Beings as apparatuses, and no substrata for djartklom.',
+      },
+      {
+        title: 'The names given to it',
+        summary: 'Different at different times, and different again among contemporary beings.',
+      },
+      {
+        title: 'Back to hypnotism, and the confusion',
+        summary: 'Another serious factor for a psyche confused enough without it.',
+      },
+      {
+        title: 'Beelzebub’s interest, and Ashiata Shiemash',
+        summary: 'The usual investigations, and the misunderstanding made clear.',
+      },
+      {
+        title: 'Brade and Charcot',
+        summary: 'Whom the contemporary learned beings name as the originators.',
+      },
+      {
+        title: 'Hasnamuss signs, and a mama’s darling',
+        summary: 'And Beelzebub’s verdict on both men, delivered in a clause each.',
+      },
+      {
+        title: 'Pedrini the abbot',
+        summary: 'A confessor for a convent, and the nun who often came to him.',
+      },
+      {
+        title: 'Diabolical suggestions',
+        summary: 'Her complaint, made during confession, and the abbot’s interest.',
+      },
+      {
+        title: 'The portrait, and the frame',
+        summary: 'The lover found out by evoking sincerity; the frame encrusted with stones.',
+      },
+      {
+        title: 'The manifestations',
+        summary: 'Pale, turned to stone, and then the same in all details.',
+      },
+      {
+        title: 'Two hours, and no memory',
+        summary: 'She recovered, and knew and remembered nothing of what happened.',
+      },
+      {
+        title: 'Doctor Bambini',
+        summary: 'The acquaintance turned to for help, and equally interested.',
+      },
+      {
+        title: 'The Persian turquoise',
+        summary: 'Found after several séances, and then generalised.',
+      },
+      {
+        title: 'Almost any being, and shining objects',
+        summary: 'The generalisation the two beings reached.',
+      },
+      {
+        title: 'The manifestations vary with each subject',
+        summary: 'Former being-experiences, and accidental connections.',
+      },
+      {
+        title: 'The learned beings began to wiseacre',
+        summary: 'When they learned impressions could be changed quickly.',
+      },
+      {
+        title: 'Hypnotic treatment, and physician-hypnotists',
+        summary: 'The names given, and the question they still cannot answer.',
+      },
+      {
+        title: 'Hundreds of theories, and thousands of volumes',
+        summary: 'Muddling the Reason of beings already sufficiently muddled.',
+      },
+      {
+        title: 'New being-kalkali, and names of ism',
+        summary: 'Essential strivings appearing as definite new teachings.',
+      },
+      {
+        title: 'Patriarchality, and religious feeling',
+        summary: 'The two data that still helped them, and their final disappearance.',
+      },
+      {
+        title: 'Almost half my patients',
+        summary: 'Ill on account of the wide dissemination of that maleficent science.',
+      },
+      {
+        title: 'Women, children, and men under the thumb',
+        summary: 'Wives, children, and men under the thumb of their mistresses.',
+      },
+      {
+        title: 'Psychoanalysis',
+        summary: 'A new maleficent means nourished on the same effect.',
+      },
+      {
+        title: 'A sacred process in the temples',
+        summary: 'In the Tikliamishian period, performed before the whole congregation.',
+      },
+      {
+        title: 'No being-impulse of contrition',
+        summary: 'The contemporary absence, and the adaptation for tickling kundabuffer.',
+      },
+      {
+        title: 'It is lucky they do not know',
+        summary: 'Beelzebub’s hope, and the method discovered by the beings of Italy.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub says the property of being hypnotized is found only among the beings of Earth.',
-        plain: 'If human beings did not exist, there would be no such thing as hypnotism anywhere in the universe.',
+        idea: 'The opening: “AND SO, Beelzebub continued, during this sixth and last sojourn of mine on the surface of the planet Earth, I decided to settle there for a long stay and to become a professional physician.”',
+        plain: 'The sixth and last sojourn. Beelzebub marks the journey as final, and the decision as a settlement rather than a visit.',
+      },
+      {
+        theme: 0,
+        idea: 'And the choice: “I did indeed become one, only not such as most of them are, I chose instead the profession of what they call ’physician-hypnotist.’”',
+        plain: 'Not such as most of them are. Beelzebub became a physician and then specifies which kind, and the qualification follows the admission.',
       },
       {
         theme: 1,
-        idea: 'It arose after the destruction of Atlantis, when the functioning of their being-consciousness divided into two.',
-        plain: 'Two separate consciousnesses gradually formed, which people later called the conscious and the subconscious mind.',
+        idea: 'The first reason: “in recent centuries they are the only ones on that planet who have access to all the ’classes’ or ’castes’ I spoke of.”',
+        plain: 'The only ones with access. Beelzebub gives a practical reason first: the profession reached every class, which no other did.',
       },
       {
         theme: 1,
-        idea: 'These two consciousnesses have nothing in common with each other.',
-        plain: 'They can hold different opinions, different desires and different memories at the same time, which is why people so often contradict themselves.',
+        idea: 'And the second part: “since they inspire great confidence and possess authority, they evoke in ordinary beings a sincerity that enables these professionals to penetrate, as is said, their ’inner world.’”',
+        plain: 'As is said. Beelzebub marks the phrase inner world as reported, and the mechanism is confidence producing sincerity producing access.',
       },
       {
         theme: 2,
-        idea: 'The hypnotic state is not a special state; it is the ordinary state, accelerated and concentrated.',
-        plain: 'Most of waking life already flows under this influence. The hypnotic state only makes the results obvious.',
+        idea: 'And the second aim: “I chose this profession in order to have the possibility, while attaining my personal aim, also to give genuine medical assistance to some of those unfortunates.”',
+        plain: 'While attaining my personal aim. Beelzebub does not pretend the assistance was the motive; he puts it alongside, and calls the beings unfortunates.',
       },
       {
         theme: 2,
-        idea: 'This is why people can be manipulated without knowing it.',
-        plain: 'Suggestions enter the subconscious and are acted on later, while the waking consciousness believes it has decided for itself.',
+        idea: 'And the need: “during recent times, among all the beings of whatever class, on all the continents of that planet, there has been—and there still is—a great need for such physicians.”',
+        plain: 'There has been—and there still is. Beelzebub extends the need from the past into the present, and the dashes carry the extension.',
       },
       {
         theme: 3,
-        idea: 'The learned beings of the city of Gob first studied this property and made it a science.',
-        plain: 'They called it the study of the irresponsible manifestations of personality. The knowledge was real, and it was dangerous.',
+        idea: 'And the experience: “I may say that I already had a wide experience in this specialty, since during my previous elucidations of certain subtleties of the psyche of individual favorites of yours.”',
+        plain: 'I may say. Beelzebub hedges the claim of wide experience, and grounds it in earlier work on subtleties of the psyche.',
       },
       {
         theme: 3,
-        idea: 'The same split is what makes real self-observation possible.',
-        plain: 'One part can watch the other. Without that division, a person could never notice their own mechanicalness.',
+        idea: 'And the recourse: “I had had recourse many times to the methods used there by this kind of physician.”',
+        plain: 'Many times. The methods were already familiar to him before he adopted the profession, which is why the choice was possible.',
+      },
+      {
+        theme: 4,
+        idea: 'The former condition: “I must tell you that formerly your favorites, like all the other three-brained beings of the Universe, did not possess the particular psychic property.”',
+        plain: 'Like all the other three-brained beings. Beelzebub places the beings in the company of the rest of the Universe, and then removes them from it.',
+      },
+      {
+        theme: 4,
+        idea: 'And what the property permits: “that permits them to be brought into what is called a ’hypnotic state.’”',
+        plain: 'Brought into. The property is passive: the being is brought, not brought by his own effort, and Beelzebub keeps the passive construction.',
+      },
+      {
+        theme: 5,
+        idea: 'The cause: “To fall into such a state became proper to your favorites owing to certain combinations in their psyche arising from the disharmony of the functioning of their common presence.”',
+        plain: 'Disharmony of the functioning. The capacity is a symptom of a divided presence, and Beelzebub states the cause before the consequence.',
+      },
+      {
+        theme: 5,
+        idea: 'And the timing: “This strange psychic property appeared soon after the destruction of Atlantis and became fixed in the presence of every one of them.”',
+        plain: 'Soon after the destruction of Atlantis, and every one of them. Beelzebub dates the property and universalises it in the same sentence.',
+      },
+      {
+        theme: 5,
+        idea: 'And the division: “from the time when their ’zoostat,’ that is, the functioning of their ’being-consciousness,’ began to be divided.”',
+        plain: 'Zoostat, glossed as the functioning of being-consciousness. Beelzebub gives the technical term and the contemporary equivalent together.',
+      },
+      {
+        theme: 5,
+        idea: 'And the result: “two entirely different consciousnesses having nothing in common with each other, the first of which they called simply ’consciousness,’ and the second, when they finally noticed it in themselves, the ’subconscious.’”',
+        plain: 'Having nothing in common. Beelzebub quotes the beings’ own names for the two, and notes that they noticed the second only later.',
+      },
+      {
+        theme: 6,
+        idea: 'The value of the point: “you will perhaps understand almost half of all the reasons why the psyche of your favorites breeding on the planet Earth has finally become such a unique phenomenon.”',
+        plain: 'Almost half of all the reasons. Beelzebub estimates the yield of the explanation, and the estimate is modest for a single fact.',
+      },
+      {
+        theme: 6,
+        idea: 'And the condition: “If you try to represent clearly to yourself and to transubstantiate in the corresponding parts of your common presence what I am about to explain.”',
+        plain: 'Transubstantiate in the corresponding parts. Beelzebub asks Hassein to locate the explanation in his own presence, not merely to hear it.',
+      },
+      {
+        theme: 7,
+        idea: 'And the uniqueness: “if they did not exist, then in the whole of our Great Universe there would not exist even a being-notion of ’hypnotism.’”',
+        plain: 'Not even a being-notion. Beelzebub’s claim is stronger than uniqueness: without these beings the word itself would have no referent anywhere.',
+      },
+      {
+        theme: 7,
+        idea: 'And the scope: “this psychic peculiarity of falling into a ’hypnotic state’ is, as I have just said, inherent only in the three-brained beings of this planet of yours.”',
+        plain: 'As I have just said. Beelzebub marks the statement as a repetition, which is how he flags a point he wants fixed.',
+      },
+      {
+        theme: 8,
+        idea: 'The naming: “although during the last twenty centuries almost the entire ordinary waking existence of most of the three-brained beings who have taken your fancy, particularly of the contemporary ones, has proceeded under the influence of this property of theirs.”',
+        plain: 'Twenty centuries, and almost the entire waking existence. Beelzebub scales the influence up before he scales the naming down.',
+      },
+      {
+        theme: 8,
+        idea: 'And the restriction: “they give the name of ’hypnotic state’ only to that state during which the process of this peculiar property flows in them at an accelerated rate and produces concentrated results.”',
+        plain: 'Only to the accelerated. The name is reserved for the concentrated case, which is why the ordinary case goes unnoticed.',
+      },
+      {
+        theme: 9,
+        idea: 'The first reason for not noticing: “in the absence of normal self-perfecting, they lack what is called a ’wide horizon.’”',
+        plain: 'In the absence of normal self-perfecting. Beelzebub makes the blindness a consequence of failed development rather than of intelligence.',
+      },
+      {
+        theme: 9,
+        idea: 'And the second: “arising and existing according to the principle of itoklanotz, it has become proper to them to forget very quickly what they perceive.”',
+        plain: 'The principle of itoklanotz. Beelzebub names the principle and its effect: rapid forgetting of what is perceived.',
+      },
+      {
+        theme: 9,
+        idea: 'And when the results concentrate: “all incongruous manifestations, their own and those of others, become so real that they are strikingly obvious and unavoidably perceptible even to their bobtailed Reason.”',
+        plain: 'Even to their bobtailed Reason. Beelzebub allows that the concentrated state defeats the beings’ usual defenses, and the concession is measured.',
+      },
+      {
+        theme: 10,
+        idea: 'And the fallback: “even if certain of them should by chance notice something illogical in their own manifestations or those of another, then, not having the knowledge of the ’law of type,’ they ascribe it to the traits of character of the given being.”',
+        plain: 'Traits of character. Beelzebub gives the substitution exactly: an absent law is replaced by a judgement about the individual.',
+      },
+      {
+        theme: 11,
+        idea: 'The first observation: “This abnormal property of their psyche was first observed by the learned beings of the city of Gob in the country of Maralpleicie.”',
+        plain: 'Gob, and Maralpleicie. Beelzebub gives both the city and the country, and marks the observers as learned beings rather than physicians.',
+      },
+      {
+        theme: 11,
+        idea: 'And the science built on it: “they even made it the basis for a serious and detailed branch of their science.”',
+        plain: 'Serious and detailed. Beelzebub’s praise is real: the branch was not a triviality in its original form.',
+      },
+      {
+        theme: 11,
+        idea: 'And its spread: “which spread over the whole planet under the name of ’the science of nonresponsible manifestations of personality.’”',
+        plain: 'The science of nonresponsible manifestations of personality. Beelzebub quotes the title in full, and the title is itself a diagnosis.',
+      },
+      {
+        theme: 12,
+        idea: 'The forgetting: “when the turn of their ’periodic process of reciprocal destruction’ came around again, this important branch of their science, which was still comparatively normal, began gradually to be forgotten.”',
+        plain: 'The periodic process. Beelzebub attributes the loss to the beings’ recurring destruction, and marks the branch as important even in forgetting it.',
+      },
+      {
+        theme: 12,
+        idea: 'And the comparison: “like all their good attainments, and finally it also entirely disappeared.”',
+        plain: 'Like all their good attainments. Beelzebub files this loss with every other, and the word also marks it as one more.',
+      },
+      {
+        theme: 12,
+        idea: 'And the revival: “it was only many centuries later that this branch of science showed signs of reviving.”',
+        plain: 'Only many centuries later. Beelzebub gives the interval, and the sign was a sign rather than a recovery.',
+      },
+      {
+        theme: 12,
+        idea: 'And the crushing: “thanks to the fact that at this period most of the learned beings had already become ’learned beings of new formation,’ they ’sat upon’ this revival so hard.”',
+        plain: 'Sat upon. Beelzebub quotes the phrase, and the agency is the new formation rather than the subject matter.',
+      },
+      {
+        theme: 12,
+        idea: 'And the result: “before the poor thing had time to develop, it soon found its way onto the common rubbish heap.”',
+        plain: 'The poor thing. Beelzebub’s pity is for the science, not for the beings, and the rubbish heap is the destination.',
+      },
+      {
+        theme: 13,
+        idea: 'And the man: “A learned being named Mesmer, by birth from the country called ’Austria-Hungary’ and modest unlike his contemporaries.”',
+        plain: 'Modest unlike his contemporaries. Beelzebub notes the difference as a difference from his peers, and gives the country by its contemporary name.',
+      },
+      {
+        theme: 13,
+        idea: 'And the observation: “once happened to notice clearly in the course of certain of his experiments the real duality of consciousness in beings like himself.”',
+        plain: 'In beings like himself. Mesmer observed the duality in his own kind, and Beelzebub marks the observation as clear rather than inferred.',
+      },
+      {
+        theme: 13,
+        idea: 'And the devotion: “He was greatly impressed by this and devoted himself entirely to this question which interested him.”',
+        plain: 'Devoted himself entirely. Beelzebub records the commitment, and the phrase which interested him is flat by design.',
+      },
+      {
+        theme: 13,
+        idea: 'And the near-success: “Continuing to observe and to study, he almost succeeded in understanding it.”',
+        plain: 'Almost succeeded. Beelzebub uses almost deliberately: the understanding was within reach and then was taken away.',
+      },
+      {
+        theme: 14,
+        idea: 'And the particularity: “when he began making practical experiments to clear up certain details, it was then that there was manifested toward him a particularity proper to the ’learned beings of new formation.’”',
+        plain: 'Proper to the learned beings of new formation. Beelzebub locates the obstacle in a type of being rather than in individuals.',
+      },
+      {
+        theme: 14,
+        idea: 'And its name: “This particularity of the terrestrial ’learned beings of new formation’ is called ’pecking to death.’”',
+        plain: 'Pecking to death. Beelzebub gives the beings’ own term, and the term is more accurate than any euphemism would be.',
+      },
+      {
+        theme: 14,
+        idea: 'And the cause: “as this honest Austro-Hungarian learned being conducted his experiments not as all the learned scientists of ’new formation’ had become mechanized to do.”',
+        plain: 'Not as . . . had become mechanized to do. Beelzebub identifies the offense as a manner of working rather than a finding.',
+      },
+      {
+        theme: 14,
+        idea: 'And the outcome: “the process of ’pecking to death’ of this poor Mesmer was so effective that for nearly two centuries it has continued from generation to generation.”',
+        plain: 'For nearly two centuries, from generation to generation. Beelzebub gives the duration and the mechanism of transmission together.',
+      },
+      {
+        theme: 15,
+        idea: 'And the books: “all the books now dealing with the question of ’hypnotism’—and there are thousands of them—always begin by saying.”',
+        plain: 'Thousands, and always begin. Beelzebub notes both the volume and the uniformity of the opening.',
+      },
+      {
+        theme: 15,
+        idea: 'And the content: “that this Mesmer was neither more nor less than a rogue with an ’itching palm,’ and a charlatan of the first water.”',
+        plain: 'A charlatan of the first water. Beelzebub quotes the two accusations exactly, and the second is the stronger of the two.',
+      },
+      {
+        theme: 15,
+        idea: 'And the flattery attached: “but that our ’honest’ and ’great’ learned beings soon saw through him and prevented him from doing serious mischief.”',
+        plain: 'Our honest and great. Beelzebub reproduces the self-praise embedded in the accusation, and the quotation marks are his.',
+      },
+      {
+        theme: 16,
+        idea: 'And the proportion: “The more the contemporary learned beings of this peculiar planet are ’idiots squared,’ the more they criticize Mesmer.”',
+        plain: 'The beings are idiots squared. Beelzebub states a correlation rather than a cause, and the correlation is the observation.',
+      },
+      {
+        theme: 16,
+        idea: 'And the behaviour: “and say or write every possible kind of absurdity to discredit him.”',
+        plain: 'Every possible kind. Beelzebub does not limit the absurdity, and the phrase marks the effort as exhaustive.',
+      },
+      {
+        theme: 17,
+        idea: 'And what was lost: “they criticize just that honest and humble learned being of their planet who, if he had not been ’pecked to death,’ would have revived the only science.”',
+        plain: 'The only science. Beelzebub uses the superlative, and the counterfactual is stated in the same breath.',
+      },
+      {
+        theme: 17,
+        idea: 'And for what: “which is absolutely necessary for them and by means of which alone they might perhaps be saved from the consequences of the properties of the organ kundabuffer.”',
+        plain: 'Might perhaps be saved. Beelzebub keeps the possibility conditional, and the object of the saving is the kundabuffer’s consequences.',
+      },
+      {
+        theme: 18,
+        idea: 'And the repetition: “just before I left that planet forever, precisely the same thing as had occurred to this Mesmer was being repeated there.”',
+        plain: 'Precisely the same thing. Beelzebub marks the pattern as exact rather than analogous, and dates it to his own departure.',
+      },
+      {
+        theme: 18,
+        idea: 'And the victim: “an honest and humble learned being belonging to the community of ’France,’ who after persistent and conscientious labors.”',
+        plain: 'Persistent and conscientious. Beelzebub credits the labour, and the community is named by its contemporary designation.',
+      },
+      {
+        theme: 18,
+        idea: 'And the discovery: “came across the possibility of curing that terrible disease so widely spread in recent times that it now exists on a general planetary scale.”',
+        plain: 'On a general planetary scale. Beelzebub measures the disease by its spread, and the measurement is what makes the cure important.',
+      },
+      {
+        theme: 18,
+        idea: 'And the name: “This terrible disease is called ’cancer.’”',
+        plain: 'The sentence is four words long and it stands alone. Beelzebub gives the name without further comment.',
+      },
+      {
+        theme: 18,
+        idea: 'And the same treatment: “other contemporary scientists thereupon manifested toward him that same particularity of ’pecking to death.’”',
+        plain: 'Thereupon. Beelzebub marks the immediacy, and the phrase thereupon does the work of a whole paragraph of commentary.',
+      },
+      {
+        theme: 19,
+        idea: 'And the conviction: “possibly now, my boy, there begin to be crystallized in your presence data for engendering an ’unshakable conviction.’”',
+        plain: 'Unshakable conviction, in quotation marks. Beelzebub names the belief the behaviour produces, and quotes the beings’ word for it.',
+      },
+      {
+        theme: 19,
+        idea: 'And its content: “that thanks to the learned beings of ’new formation’—in whom this particularity has been implanted of not failing to ’peck to death’ every colleague of theirs who does not conform to what has been established by the abnormal conditions of ordinary being-existence—what is called the sacred ’antkooano,’ upon which, among other things, the Very Saintly Ashiata Shiemash also counted, no longer proceeds.”',
+        plain: 'No longer proceeds. Beelzebub states the belief as a cessation of a cosmic process, and links it to Ashiata Shiemash.',
+      },
+      {
+        theme: 19,
+        idea: 'And the implanted particularity: “in whom this particularity has been implanted of not failing to ’peck to death’ every colleague of theirs who does not conform.”',
+        plain: 'Not failing to. Beelzebub describes the trait as a double negative, and the object is any colleague who does not conform.',
+      },
+      {
+        theme: 20,
+        idea: 'And Beelzebub’s source: “I chanced to learn about this ’essence-loving hope’ of his during my investigations of his very saintly activities there.”',
+        plain: 'Essence-loving hope. Beelzebub’s phrase for the conviction is his own and it is not complimentary.',
+      },
+      {
+        theme: 20,
+        idea: 'And the question: “Perhaps, my boy, you still do not know about the cosmic process of the sacred ’antkooano’?”',
+        plain: 'Perhaps. Beelzebub addresses Hassein’s ignorance without blaming it, and the question introduces a term new to the reader.',
+      },
+      {
+        theme: 20,
+        idea: 'And the definition: “The sacred ’antkooano’ is the name given to the process of perfecting Objective Reason in three-centered beings, which takes place by itself simply from the ’flow of time.’”',
+        plain: 'By itself simply from the flow of time. Beelzebub’s definition is minimal: no labor, no suffering, only time — which is why it is rare.',
+      },
+      {
+        theme: 21,
+        idea: 'And the rule: “as a rule, on all the planets of our Great Universe where three-brained beings breed, the perfecting of Objective Reason can proceed only from personal conscious labor and intentional suffering.”',
+        plain: 'Only from personal conscious labor. Beelzebub states the general rule in order to mark the antkooano as its exception.',
+      },
+      {
+        theme: 21,
+        idea: 'And the condition: “This sacred ’antkooano’ can take place only on those planets on which all cosmic truths have become known to all the beings there.”',
+        plain: 'To all the beings there. Beelzebub states the condition universally, and the condition is what almost no planet meets.',
+      },
+      {
+        theme: 22,
+        idea: 'And the mechanism: “those beings who by their conscious efforts learn some truth or other share it with others, and in this way, little by little, all cosmic truths become known.”',
+        plain: 'Little by little, and by sharing. Beelzebub describes a cumulative process driven entirely by individuals who teach what they learn.',
+      },
+      {
+        theme: 22,
+        idea: 'And the inclusiveness: “whatever may be their aspirations and degree of self-perfecting.”',
+        plain: 'Whatever their aspirations. The truths reach beings of every degree, and Beelzebub adds the clause to exclude exceptions.',
+      },
+      {
+        theme: 23,
+        idea: 'And the law: “it has been foreseen that during the action in their presence of the fundamental holy cosmic law of Triamazikamno, the excess of its third holy force.”',
+        plain: 'The excess of its third holy force. Beelzebub locates the mechanism inside the operation of a named cosmic law.',
+      },
+      {
+        theme: 23,
+        idea: 'And the name: “namely, the ’Holy Reconciling,’ obtained during the assimilation of cosmic truths of that order.”',
+        plain: 'Holy Reconciling. Beelzebub names the third force, and the source of the excess is the assimilation of truths.',
+      },
+      {
+        theme: 24,
+        idea: 'And what it crystallizes: “should by itself crystallize in them the data for engendering that ’something’ which is called ’egoaitoorassian being-will.’”',
+        plain: 'That something. Beelzebub quotes the vague term the beings use, and then supplies the technical name.',
+      },
+      {
+        theme: 24,
+        idea: 'And the agent: “intentionally actualized by our All-Foreseeing Common Endless Father in the three-brained beings of these planets.”',
+        plain: 'Intentionally actualized. Beelzebub attributes the arrangement to foresight, which is why the process is described as foreseen.',
+      },
+      {
+        theme: 25,
+        idea: 'The definition: “this property of ’falling into a hypnotic state,’ recently fixed in the common presence of your favorites, consists in this.”',
+        plain: 'Recently fixed. Beelzebub repeats the recency, and the colon announces a mechanical definition.',
+      },
+      {
+        theme: 25,
+        idea: 'And the content: “that the functioning of their ’zoo-stat,’ or as they themselves would say, their ’spiritual part,’ passes into that functioning of their common ’whole.’”',
+        plain: 'Zoo-stat, and the beings’ spiritual part. Beelzebub gives both names, and the passing is into the functioning of the passive state.',
+      },
+      {
+        theme: 25,
+        idea: 'And the remainder: “while the entire functioning of their planetary body remains as it has become proper for it to be during their ’waking state.’”',
+        plain: 'Remains as it has become proper. The body stays awake while the spiritual part goes passive, and Beelzebub marks the proper as acquired.',
+      },
+      {
+        theme: 26,
+        idea: 'The preparation: “in order that you should more clearly represent to yourself and understand the results flowing from this astonishing psychic property.”',
+        plain: 'Astonishing. Beelzebub allows the property is astonishing, and prepares two facts that must be known first.',
+      },
+      {
+        theme: 26,
+        idea: 'And the two sources: “one of these facts appears in their common presence owing to the cosmic law of the ’self-adaptability’ of Nature.”',
+        plain: 'Self-adaptability. Beelzebub names the law, and the first fact arises from it rather than from the beings’ choices.',
+      },
+      {
+        theme: 26,
+        idea: 'And the second: “the other derives from those abnormal conditions of ordinary being-existence they themselves have established.”',
+        plain: 'They themselves have established. Beelzebub assigns the second fact to the beings, and the contrast with the first is deliberate.',
+      },
+      {
+        theme: 27,
+        idea: 'And the adaptation: “from the time when, owing to their abnormal existence, there was formed in them the ’two-system zoostat,’ that is, two independent consciousnesses.”',
+        plain: 'Two-system zoostat. Beelzebub names the condition, and Great Nature adapted herself to it rather than removing it.',
+      },
+      {
+        theme: 27,
+        idea: 'And the result: “after your favorites reach a certain age, there begin to proceed in them two ’inkliatzanikshanas’ of different tempos.”',
+        plain: 'After a certain age. Beelzebub marks the onset, and gives the technical term for the two modes.',
+      },
+      {
+        theme: 28,
+        idea: 'And the reciprocity: “each of these ’inkliatzanikshanas’ or ’blood circulations’ of different tempo evokes the functioning of one of their consciousnesses.”',
+        plain: 'Evokes, and vice versa. Beelzebub states the relation as bidirectional, and the vice versa is in the source.',
+      },
+      {
+        theme: 28,
+        idea: 'And the reverse: “the intensive functioning of either consciousness evokes the mode of ’blood circulation’ corresponding to it.”',
+        plain: 'Corresponding to it. The correspondence is exact, which is what makes altering the tempo a usable intervention.',
+      },
+      {
+        theme: 29,
+        idea: 'And the determinant: “the difference between these two independent modes of blood circulation in their common presence depends on what is called the ’tempodavlakshernian circulation.’”',
+        plain: 'Tempodavlakshernian circulation. Beelzebub gives the technical term and then the medical equivalent.',
+      },
+      {
+        theme: 29,
+        idea: 'And the equivalent: “or, according to the expression of their contemporary ’medicine,’ the ’extent of filling of the blood vessels.’”',
+        plain: 'According to the expression of their contemporary medicine. Beelzebub marks the gloss as the beings’ own, and dates it to contemporary medicine.',
+      },
+      {
+        theme: 29,
+        idea: 'And the location: “in the conditions of the ’waking state,’ the ’center of gravity of the blood pressure’ in their common presence is situated in one part.”',
+        plain: 'The center of gravity of the blood pressure. Beelzebub borrows a mechanical phrase and applies it to the beings, and the two parts are the whole mechanism.',
+      },
+      {
+        theme: 29,
+        idea: 'And the other: “whereas in the conditions of the passive state it is in another part.”',
+        plain: 'In another part. Beelzebub does not name the part, and the omission leaves the mechanism open rather than complete.',
+      },
+      {
+        theme: 30,
+        idea: 'The second fact: “from the first moment of the arising of their offspring, in order to make them correspond to these abnormal conditions.”',
+        plain: 'From the first moment. Beelzebub dates the intervention to birth, and the aim is correspondence to abnormal conditions.',
+      },
+      {
+        theme: 30,
+        idea: 'And the means: “they intentionally try by every available means to fix in their ’logicnestarian localizations’ as many impressions as possible.”',
+        plain: 'By every available means. Beelzebub quotes the effort, and the object is the logicnestarian localizations.',
+      },
+      {
+        theme: 30,
+        idea: 'And the source of the impressions: “derived exclusively from the artificial perceptions due to the results of their abnormal existence.”',
+        plain: 'Exclusively, and artificial. Both words are Beelzebub’s emphasis, and together they exclude everything genuine.',
+      },
+      {
+        theme: 30,
+        idea: 'And the name: “and this maleficent action toward their offspring they call ’education.’”',
+        plain: 'They call education. Beelzebub states the beings’ word and his own verdict in the same sentence, and the verdict is maleficent.',
+      },
+      {
+        theme: 31,
+        idea: 'And the isolation: “the totality of these artificial perceptions gradually becomes isolated in their common presence and acquires its own independent functioning.”',
+        plain: 'Isolated, and independent. Beelzebub describes the process as separation rather than creation, and the independence is acquired.',
+      },
+      {
+        theme: 31,
+        idea: 'And the relation: “related with the functioning of their planetary body only as much as is necessary for its automatic manifestation.”',
+        plain: 'Only as much as is necessary. Beelzebub limits the connection to what automatic manifestation requires.',
+      },
+      {
+        theme: 31,
+        idea: 'And the misidentification: “it is this totality of artificial perceptions which, owing to their naïveté, they now regard as their real ’consciousness.’”',
+        plain: 'Owing to their naïveté. Beelzebub names the cause of the error, and the real consciousness is elsewhere.',
+      },
+      {
+        theme: 32,
+        idea: 'And the sacred data: “as for the sacred data put into them by Great Nature for genuine being-consciousness.”',
+        plain: 'Put into them by Great Nature. Beelzebub attributes the data to Nature rather than to the beings, and the contrast with education is the point.',
+      },
+      {
+        theme: 32,
+        idea: 'And what ought to have happened: “the consciousness which they ought to have from the very beginning of their preparation for responsible existence.”',
+        plain: 'Ought to have. Beelzebub uses the conditional, and the timing is the beginning of preparation rather than a later stage.',
+      },
+      {
+        theme: 32,
+        idea: 'And the impulses: “along with the properties inherent in them for engendering the genuine sacred being-impulses of Faith, Hope, Love, and Conscience.”',
+        plain: 'Faith, Hope, Love, and Conscience. Beelzebub lists the four in that order, and they are inherent rather than acquired.',
+      },
+      {
+        theme: 32,
+        idea: 'And the isolation: “these data also gradually become isolated in their presence and, remaining apart, they evolve independently.”',
+        plain: 'Remaining apart. Beelzebub marks the separation as gradual, and the evolution as independent of everyone’s intentions.',
+      },
+      {
+        theme: 32,
+        idea: 'And the naming: “and come to be regarded as what is called the ’subconscious.’”',
+        plain: 'Come to be regarded. Beelzebub’s verb is about perception rather than being: the subconscious is a name applied, not a nature confirmed.',
+      },
+      {
+        theme: 33,
+        idea: 'And the cause: “it is solely on account of this behavior toward their offspring.”',
+        plain: 'Solely. Beelzebub assigns single causation, and the behaviour is the education described two themes earlier.',
+      },
+      {
+        theme: 33,
+        idea: 'And the double verdict: “maleficent in the objective sense, but ’benevolent’ according to their naive subjective understanding.”',
+        plain: 'Maleficent in the objective sense, benevolent subjectively. Beelzebub gives both verdicts and marks which belongs to whom.',
+      },
+      {
+        theme: 33,
+        idea: 'And the consequence: “all the sacred data put into them by Great Nature for forming their real being-consciousness become isolated and remain during the entire period of their existence in an almost primitive state.”',
+        plain: 'For the entire period, and almost primitive. Beelzebub gives the duration and the qualifier, and the qualifier leaves room for variation.',
+      },
+      {
+        theme: 34,
+        idea: 'And the organs: “all the impressions inevitably perceived by means of the six ’being-skernalitsioniks’ or, in their terminology, ’sense organs.’”',
+        plain: 'Six, and in their terminology five. Beelzebub gives the technical count and the beings’ count in the same passage.',
+      },
+      {
+        theme: 34,
+        idea: 'And the parenthetical: “which, by the way, they count as five.”',
+        plain: 'By the way. Beelzebub inserts the discrepancy as an aside, and the aside is the kind of detail he uses to mark a claim as observed.',
+      },
+      {
+        theme: 34,
+        idea: 'And the predominance: “come to be localized and, acquiring their independent functioning, gradually become predominant in the whole of their common presence.”',
+        plain: 'Predominant in the whole. Beelzebub scales the result to the entire presence, and the graduality is stated.',
+      },
+      {
+        theme: 35,
+        idea: 'And the limitation: “Although this ’localization’ of accidentally perceived impressions exists in them and they are aware of its action.”',
+        plain: 'They are aware of its action. Beelzebub concedes awareness, and the awareness does not amount to control.',
+      },
+      {
+        theme: 35,
+        idea: 'And what it does not touch: “it plays no part in any functioning inherent in their planetary body or in the acquisition in their common presence of Objective Reason.”',
+        plain: 'Plays no part. Beelzebub excludes both the body’s functioning and the acquisition of Objective Reason, and the exclusion is total.',
+      },
+      {
+        theme: 36,
+        idea: 'And what they should serve: “should serve only as material for the confrontative logic of that real being-consciousness which they ought to have.”',
+        plain: 'Material for the confrontative logic. Beelzebub states the intended use, and the word material implies something worked on.',
+      },
+      {
+        theme: 36,
+        idea: 'And the misnaming: “which sometimes produces accidental results that they, in their naïveté, now confidently regard as mere reflexes.”',
+        plain: 'Confidently, and as mere reflexes. Beelzebub pairs the confidence with the downgrade, and the animal instinct is the name given.',
+      },
+      {
+        theme: 36,
+        idea: 'And the dismissal: “of their what is called ’animal instinct,’ quite insignificant in their opinion.”',
+        plain: 'In their opinion. Beelzebub attributes the insignificance to the beings rather than stating it, and the attribution is the critique.',
+      },
+      {
+        theme: 37,
+        idea: 'And the cause: “Thanks only to the fact that your favorites, especially the contemporary ones, do not know or even suspect the necessity.”',
+        plain: 'Do not know or even suspect. Beelzebub extends the ignorance from knowledge to suspicion, and the object is a necessity.',
+      },
+      {
+        theme: 37,
+        idea: 'And the failure: “but always and in everything intentionally help every one of the rising generation to perceive impressions only from what is abnormally artificial.”',
+        plain: 'Always and in everything, and intentionally. Beelzebub triples the emphasis, and the intention is what makes it culpable.',
+      },
+      {
+        theme: 37,
+        idea: 'And the result: “when any one of them reaches responsible age all his being-judgments and the deductions he draws from them are purely subjective.”',
+        plain: 'Purely subjective. Beelzebub states the outcome at responsible age, and the deductions inherit the quality of the material.',
+      },
+      {
+        theme: 38,
+        idea: 'And the disconnection: “these judgments and deductions have no connection either with the genuine being-impulses arising in him.”',
+        plain: 'No connection. Beelzebub states the absence plainly, and the impulses are the genuine ones named earlier.',
+      },
+      {
+        theme: 38,
+        idea: 'And the second connection: “or with those lawful cosmic phenomena that it is proper to the Reason of every three-brained being to sense.”',
+        plain: 'Proper to the Reason of every three-brained being. Beelzebub generalises the capacity, and the sensing is proper rather than optional.',
+      },
+      {
+        theme: 38,
+        idea: 'And the purpose: “by means of which a bond is established between all the three-brained beings of our Great Universe.”',
+        plain: 'A bond. Beelzebub describes the function of those phenomena as connection, and the scale is the whole Universe.',
+      },
+      {
+        theme: 38,
+        idea: 'And the end: “for the collective fulfillment of the common universal functioning, for which purpose everything existing in the Universe exists.”',
+        plain: 'For which purpose everything existing exists. Beelzebub closes the passage with the largest claim he makes in the chapter.',
+      },
+      {
+        theme: 39,
+        idea: 'And the starting point: “they arise, even today, with every kind of data for acquiring genuine being-Reason.”',
+        plain: 'Even today. Beelzebub marks the continuity, and the data are present at birth rather than lost later.',
+      },
+      {
+        theme: 39,
+        idea: 'And the absence: “at their arising their presence does not as yet contain any ’logicnestarian growths’ from which later their ’false consciousness’ is localized.”',
+        plain: 'Does not as yet contain. Beelzebub’s phrasing excludes an congenital cause, and the false consciousness is localized later.',
+      },
+      {
+        theme: 40,
+        idea: 'And the process: “during their development and preparation to become responsible beings, either by themselves or under the intentional direction.”',
+        plain: 'Either by themselves or under direction. Beelzebub allows both agencies, and the direction is attributed to parents or teachers.',
+      },
+      {
+        theme: 40,
+        idea: 'And those beings: “that is, those beings who undertake to prepare them for responsible existence.”',
+        plain: 'Undertake to prepare. Beelzebub defines teachers by the undertaking rather than by the qualification.',
+      },
+      {
+        theme: 40,
+        idea: 'And the fixation: “they begin to take in and fix exclusively those impressions which are data for impulses corresponding to the abnormally established conditions.”',
+        plain: 'Exclusively, and corresponding. Beelzebub states the selection principle, and the conditions are the abnormal ones.',
+      },
+      {
+        theme: 40,
+        idea: 'And the result: “and from then on there is gradually formed and predominates in their common presence this artificially formed ’consciousness’ of theirs.”',
+        plain: 'Artificially formed. Beelzebub’s adjective is the whole argument, and the predominance is gradual rather than sudden.',
+      },
+      {
+        theme: 41,
+        idea: 'And the subconscious described: “the totality of the spiritualized data localized in their presence for the purpose of genuine being-consciousness.”',
+        plain: 'Spiritualized data. Beelzebub describes the subconscious in positive terms before describing its limitations.',
+      },
+      {
+        theme: 41,
+        idea: 'And the absence: “since it neither has nor acquires any ’logicnestarian growths’ for confrontation and criticism.”',
+        plain: 'Neither has nor acquires. Beelzebub excludes both origin and acquisition, and the object is confrontation and criticism.',
+      },
+      {
+        theme: 41,
+        idea: 'And what it can do: “but from the very beginning has only the possibility of engendering the sacred being-impulses called ’Faith,’ ’Love,’ ’Hope,’ and ’Conscience.’”',
+        plain: 'Only the possibility. Beelzebub limits the subconscious to a possibility, and the four impulses are named in a new order.',
+      },
+      {
+        theme: 41,
+        idea: 'And the consequence: “it always believes, always loves, and always hopes in everything newly perceived.”',
+        plain: 'Always, three times. Beelzebub repeats the adverb, and the repetition is the description: the subconscious is uncritical by construction.',
+      },
+      {
+        theme: 42,
+        idea: 'By altering the tempo: “by altering the tempo of their blood circulation, it is possible to suspend for a time the action of the localization of their false consciousness.”',
+        plain: 'Suspend for a time. Beelzebub’s verb is suspension, not removal, and the false consciousness is named as the sovereign master in the next clause.',
+      },
+      {
+        theme: 42,
+        idea: 'And the now sovereign: “now the ’sovereign master’ of their common presence.”',
+        plain: 'Sovereign master, in quotation marks. Beelzebub borrows the beings’ own hierarchical language and applies it to a localization.',
+      },
+      {
+        theme: 42,
+        idea: 'And the result: “thus enabling the sacred data of their genuine consciousness to blend freely with the general functioning of their planetary body.”',
+        plain: 'Blend freely. Beelzebub describes the aim as blending rather than replacement, and the freeness is the point.',
+      },
+      {
+        theme: 42,
+        idea: 'And the three conditions: “if one then assists, in the required way, the crystallization of data which give rise in this localization to an idea contrary to what is already fixed there.”',
+        plain: 'In the required way. Beelzebub does not specify the manner, and the idea must be contrary to what is already fixed.',
+      },
+      {
+        theme: 42,
+        idea: 'And the target: “and if one directs the action of this idea to a disharmonized part of the planetary body.”',
+        plain: 'A disharmonized part. Beelzebub limits the intervention to parts already out of harmony, which is why it is medicine rather than magic.',
+      },
+      {
+        theme: 42,
+        idea: 'And the outcome: “one can bring about in that part a rapid change in the blood circulation.”',
+        plain: 'A rapid change. Beelzebub states the mechanism in material terms, and the rapidity is what distinguishes it from ordinary cure.',
+      },
+      {
+        theme: 43,
+        idea: 'And the discovery: “during the period of the Tikliamishian civilization, when the learned beings of the country of Maralpleicie discovered for the first time this possibility.”',
+        plain: 'For the first time. Beelzebub dates the discovery to a named civilization and a named country, and marks it as first.',
+      },
+      {
+        theme: 43,
+        idea: 'And the attempt: “and tried to put each other, at will, into this special state.”',
+        plain: 'At will, and each other. Beelzebub notes both the control and the mutuality, which is what makes the practice social rather than clinical.',
+      },
+      {
+        theme: 43,
+        idea: 'And the means: “they soon found out and understood how to obtain it with the help of what is called ’being-hanbledzoin.’”',
+        plain: 'Being-hanbledzoin. Beelzebub gives the cosmic substance and marks the discovery as soon rather than gradual.',
+      },
+      {
+        theme: 43,
+        idea: 'And the contemporary name: “that cosmic substance which in its essence the three-brained beings of contemporary civilization came very close to understanding.”',
+        plain: 'Came very close to understanding. Beelzebub allows the proximity and denies the understanding, and the gap is the whole point.',
+      },
+      {
+        theme: 43,
+        idea: 'And the term: “and which they called ’animal magnetism.’”',
+        plain: 'Animal magnetism. Beelzebub gives the contemporary name and does not gloss it, leaving the reader to connect it himself.',
+      },
+      {
+        theme: 44,
+        idea: 'And the definition: “’Hanbledzoin’ is nothing else than the ’blood’ of the ’kesdjan body’ of the being.”',
+        plain: 'Nothing else than. Beelzebub reduces the term to a single identification, and the reduction is the explanation.',
+      },
+      {
+        theme: 44,
+        idea: 'And the analogy: “just as the sum total of cosmic substances called ’blood’ serves for the nourishment and renewal of the planetary body.”',
+        plain: 'Nourishment and renewal. Beelzebub sets up the analogy before completing it, and the planetary body is the first term.',
+      },
+      {
+        theme: 44,
+        idea: 'And the conclusion: “so in the same way ’hanbledzoin’ serves for nourishing and perfecting the kesdjan body.”',
+        plain: 'Nourishing and perfecting. Beelzebub changes the second verb, and the perfection is what the planetary blood does not do.',
+      },
+      {
+        theme: 45,
+        idea: 'And the determinant: “the quality of the composition of the blood in the common presence of your favorites, as in all three-brained beings, depends on the number of being-bodies.”',
+        plain: 'Depends on the number of being-bodies. Beelzebub generalises beyond the favorites, and the determinant is structural rather than dietary.',
+      },
+      {
+        theme: 45,
+        idea: 'And the sources: “Blood, in the presence of three-brained beings, may be composed of substances arising from the transformation of three distinct and independent ’cosmic sources.’”',
+        plain: 'Three distinct and independent. Beelzebub states the number, and the independence means the sources do not blend.',
+      },
+      {
+        theme: 45,
+        idea: 'And the first: “the substances of that part of the being-blood designed by Nature for serving the planetary body arise from the transformation of substances of that planet.”',
+        plain: 'Designed by Nature. Beelzebub marks the design, and the source is the being’s own planet.',
+      },
+      {
+        theme: 45,
+        idea: 'And the second: “the substances designed for serving the kesdjan body of the being, which in their totality are called ’hanbledzoin,’ are obtained from the transformation of elements of other planets and of the sun itself.”',
+        plain: 'Other planets and the sun itself. Beelzebub widens the source beyond the planet, and the sun is named as a source in its own right.',
+      },
+      {
+        theme: 45,
+        idea: 'And the system: “of that system where this three-brained being has the place of his arising and existence.”',
+        plain: 'The place of his arising and existence. Beelzebub ties the source to the being’s own system, and the tie is local rather than universal.',
+      },
+      {
+        theme: 46,
+        idea: 'And the third: “that part of the being-blood which almost everywhere is called the sacred ’aiëssakhladonn.’”',
+        plain: 'Almost everywhere. Beelzebub hedges the universality of the name, and the hedge marks the term as local rather than fixed.',
+      },
+      {
+        theme: 46,
+        idea: 'And what it serves: “and which serves the highest part of the being called the ’soul.’”',
+        plain: 'The highest part, called the soul. Beelzebub gives the function first and the name second, and the name is the beings’.',
+      },
+      {
+        theme: 46,
+        idea: 'And its source: “derives from the direct emanations of our Most Holy Sun Absolute.”',
+        plain: 'Direct emanations. Beelzebub distinguishes direct emanation from the transformation used for the other two, and the difference is in the route.',
+      },
+      {
+        theme: 47,
+        idea: 'And the first route: “Substances required for the blood of the planetary body of beings enter into them through their ’first being-food.’”',
+        plain: 'First being-food. Beelzebub gives the technical term and the everyday one in the same sentence.',
+      },
+      {
+        theme: 47,
+        idea: 'And the second: “the substances needed both for coating and for perfecting the ’higher being-body,’ that is, the ’kesdjan body,’ enter into their common presence through their ’breathing.’”',
+        plain: 'Breathing. Beelzebub assigns the kesdjan body to respiration, and the coating and perfecting are both named.',
+      },
+      {
+        theme: 47,
+        idea: 'And the supplement: “and through certain what are called ’pores’ of the skin.”',
+        plain: 'What are called pores. Beelzebub marks the term as the beings’, and the pores are a secondary route.',
+      },
+      {
+        theme: 47,
+        idea: 'And the third: “the sacred cosmic substances required for the coating of the ’highest being-body,’ which they call the ’soul.’”',
+        plain: 'Required for the coating. Beelzebub states the necessity, and the soul is named by the beings rather than by him.',
+      },
+      {
+        theme: 47,
+        idea: 'And the only route: “these substances can be assimilated and correspondingly transformed and coated in them, just as in us, only through the process of what is called ’aiësiritoorassian contemplation.’”',
+        plain: 'Only through. Beelzebub excludes every other route for the soul’s substances, and the process is named rather than described.',
+      },
+      {
+        theme: 47,
+        idea: 'And the condition: “actualized in their common presence with the conscious participation of their three independent spiritualized parts.”',
+        plain: 'Conscious participation, and three independent parts. Beelzebub requires consciousness and specifies the number of parts involved.',
+      },
+      {
+        theme: 48,
+        idea: 'And the former state: “at first, after the destruction of the organ kundabuffer, when they, like all the other three-brained beings of our Great Universe, had a ’fulasmtamnian existence.’”',
+        plain: 'After the destruction of the organ kundabuffer. Beelzebub dates the state to the removal, and names the existence by its principle.',
+      },
+      {
+        theme: 48,
+        idea: 'And the normal transformation: “this second being-food was transformed normally, and all the principal elements composing it.”',
+        plain: 'Transformed normally. Beelzebub’s adverb carries the whole comparison with what follows.',
+      },
+      {
+        theme: 48,
+        idea: 'And the elements: “those which arise from transformations on their own planet and those which flow into their atmosphere from transformations in other concentrations of their solar system.”',
+        plain: 'From their own planet, and from other concentrations. Beelzebub gives both origins, and the second arrives through the atmosphere.',
+      },
+      {
+        theme: 48,
+        idea: 'And the assimilation: “were assimilated by their common presences according to definite data already in them.”',
+        plain: 'According to definite data already in them. Beelzebub makes assimilation dependent on prior data, which is why the change matters.',
+      },
+      {
+        theme: 48,
+        idea: 'And the surplus: “the surplus of certain of the component elements of this food, not used by individual beings, passed automatically, as with us, into the possession of meritorious beings.”',
+        plain: 'As with us. Beelzebub compares the beings to his own kind, and the surplus went to meritorious beings rather than being wasted.',
+      },
+      {
+        theme: 49,
+        idea: 'And the constraint: “Great Nature was constrained to change their ’fulasmtamnian existence’ into an existence according to the principle of itoklanotz.”',
+        plain: 'Was constrained. Beelzebub presents the change as forced on Nature rather than chosen, and the principle replaces the earlier one.',
+      },
+      {
+        theme: 49,
+        idea: 'And the cause: “when most of them began to exist in a manner unbecoming to three-brained beings.”',
+        plain: 'Unbecoming to three-brained beings. Beelzebub’s standard is fitness to the species, and the manner of existence failed it.',
+      },
+      {
+        theme: 49,
+        idea: 'And what ceased: “those definite crystallizations foreseen by Great Nature which compose the most important part of the second being-food.”',
+        plain: 'Foreseen by Great Nature. Beelzebub marks the foresight, and the part is described as the most important.',
+      },
+      {
+        theme: 49,
+        idea: 'And their purpose: “which, when assimilated by beings, are transformed into substances for the coating and perfecting of their ’kesdjan body.’”',
+        plain: 'Coating and perfecting. Beelzebub restates the purpose, and the cessation is stated as both conscious and automatic.',
+      },
+      {
+        theme: 50,
+        idea: 'And the accumulation: “since these substances, transformed in other cosmic concentrations, kept on flowing all the time into the atmosphere.”',
+        plain: 'Kept on flowing all the time. Beelzebub marks the persistence of the supply, and the atmosphere is where it collects.',
+      },
+      {
+        theme: 50,
+        idea: 'And the result: “there arose in recent centuries among your unfortunate favorites yet another new ’disease’ with a specially harmful action.”',
+        plain: 'Yet another. Beelzebub counts the diseases, and the recency is marked as recent centuries rather than ancient.',
+      },
+      {
+        theme: 50,
+        idea: 'And the mechanism: “not being used up for their predetermined purpose, these definite cosmic crystallizations, in the course of displacements of the atmosphere, concentrate in certain atmospheric strata.”',
+        plain: 'Not being used up. Beelzebub states the cause as unused surplus, and the concentration is in definite strata.',
+      },
+      {
+        theme: 50,
+        idea: 'And the entry: “and enter into your favorites, from time to time, in accordance with external surrounding conditions.”',
+        plain: 'From time to time. Beelzebub marks the intermittency, and the conditions are both external and internal.',
+      },
+      {
+        theme: 50,
+        idea: 'And the internal condition: “as well as with the inner state of their common presence, which by the way depends chiefly on the form of their mutual relationships.”',
+        plain: 'Depends chiefly on their mutual relationships. Beelzebub traces the inner state to how beings treat each other, and the aside is his.',
+      },
+      {
+        theme: 51,
+        idea: 'And the role: “so these cosmic crystallizations enter into them as into apparatuses foreordained by Nature.”',
+        plain: 'Apparatuses foreordained by Nature. Beelzebub describes the beings as equipment, and the foreordination removes their part in it.',
+      },
+      {
+        theme: 51,
+        idea: 'And the purpose: “for the transformation of cosmic substances needed for serving the aims of the Most Great Common-Cosmic Trogoautoegocrat.”',
+        plain: 'The aims of the Trogoautoegocrat. Beelzebub scales the function to the common-cosmic process, and the beings serve it whether they know it or not.',
+      },
+      {
+        theme: 51,
+        idea: 'And the failure: “not meeting with ’substrata’ that correspond to the requirements of the lawful process of ’djartklom.’”',
+        plain: 'Not meeting with substrata. Beelzebub names the missing condition, and djartklom is the lawful process it belongs to.',
+      },
+      {
+        theme: 51,
+        idea: 'And the effect: “these crystallizations, during their subsequent evolutionary or involutionary transformations into new crystallizations proper to this planet, even before these transformations are complete, produce upon planetary bodies the action.”',
+        plain: 'Evolutionary or involutionary. Beelzebub allows both directions, and the action is produced before the transformations complete.',
+      },
+      {
+        theme: 52,
+        idea: 'And the naming: “this disease, with such a definite cause, was given different names by your favorites at different times.”',
+        plain: 'With such a definite cause. Beelzebub contrasts the precision of the cause with the variety of the names.',
+      },
+      {
+        theme: 52,
+        idea: 'And the present: “and the contemporary beings likewise give it different names and wiseacre in all sorts of ways to explain its origin.”',
+        plain: 'Wiseacre in all sorts of ways. Beelzebub extends the habit to the present, and the explanation is the object of the wiseacring.',
+      },
+      {
+        theme: 52,
+        idea: 'And the list: “the most widely used at the present time are ’grippe,’ ’influenza,’ ’Spanish influenza,’ ’dengue,’ and others.”',
+        plain: 'And others. Beelzebub does not complete the list, and the incompleteness marks the proliferation rather than the enumeration.',
+      },
+      {
+        theme: 52,
+        idea: 'And the second kind of food: “certain of its elements continue to serve only for assisting the transformation of the first being-food.”',
+        plain: 'Only for assisting. Beelzebub reduces the second food’s remaining function to assistance, and the removal of used elements is named.',
+      },
+      {
+        theme: 53,
+        idea: 'And the return: “now, my boy, let us come back to that particular psychic property of your favorites.”',
+        plain: 'Let us come back. Beelzebub signals the return to the main subject after a long digression into cosmology.',
+      },
+      {
+        theme: 53,
+        idea: 'And the capacity: “in the capacity of a ’specialist in hypnotism.’”',
+        plain: 'Specialist in hypnotism. Beelzebub uses the beings’ professional title, and the quotation marks mark it as theirs.',
+      },
+      {
+        theme: 53,
+        idea: 'And the recency: “Although this ’hypnotism’ or, as they prefer to say, this branch of their ’science,’ arose and became official only recently.”',
+        plain: 'As they prefer to say. Beelzebub marks the preference, and the officiality is recent rather than established.',
+      },
+      {
+        theme: 53,
+        idea: 'And the effect: “it has already become another of the serious factors for a still greater confusion of the psyche.”',
+        plain: 'Another of the serious factors. Beelzebub counts the factors, and the psyche is described as confused enough without this.',
+      },
+      {
+        theme: 53,
+        idea: 'And the second effect: “and for deranging still further the functioning of their planetary body.”',
+        plain: 'Still further. Beelzebub extends the harm from the psyche to the body, and the derangement is additional rather than alternative.',
+      },
+      {
+        theme: 54,
+        idea: 'And the interest: “After I had become one of these professionals called a ’physician-hypnotist,’ I grew quite interested in this official ’science’ of theirs.”',
+        plain: 'Quite interested. Beelzebub’s interest is in the science as an object, not in its claims.',
+      },
+      {
+        theme: 54,
+        idea: 'And the investigation: “when I made my usual investigations of certain serious questions, for instance, of the results of the activities of the Very Saintly Ashiata Shiemash.”',
+        plain: 'The usual investigations. Beelzebub presents the inquiry as routine, and Ashiata Shiemash is given as an example.',
+      },
+      {
+        theme: 54,
+        idea: 'And the clarification: “I was also able to make clear to my Reason this ’misunderstanding’ there.”',
+        plain: 'To my Reason. Beelzebub scopes the clarification to his own Reason, and the misunderstanding is quoted as the beings’ framing.',
+      },
+      {
+        theme: 54,
+        idea: 'And the cause of the revival: “the impelling causes of the revival of this branch of their science, which occurred automatically as is usual today, consisted in certain exceedingly peculiar and, as they might say, ’piquant’ facts.”',
+        plain: 'Piquant. Beelzebub reports the beings’ word for their motives, and the word carries his judgement without his stating it.',
+      },
+      {
+        theme: 55,
+        idea: 'And the attribution: “contemporary learned beings maintain that the originator of this branch of their science was a certain English professor named Brade.”',
+        plain: 'Maintain. Beelzebub’s verb marks the claim as maintained rather than established.',
+      },
+      {
+        theme: 55,
+        idea: 'And the developer: “and that it was developed by the French physician Charcot, in reality this was not so at all.”',
+        plain: 'In reality this was not so at all. Beelzebub denies the attribution in the strongest form he uses, and the denial follows immediately.',
+      },
+      {
+        theme: 56,
+        idea: 'And the evidence: “My detailed investigations of this question, by the way, made it clear to me.”',
+        plain: 'By the way. Beelzebub inserts the investigations as an aside, and the clarity is his rather than the beings’.',
+      },
+      {
+        theme: 56,
+        idea: 'And the first verdict: “the former, Brade, had unmistakable signs of the properties of a hasnamuss.”',
+        plain: 'Unmistakable signs. Beelzebub claims certainty about Brade, and the diagnosis is the one defined in an earlier chapter.',
+      },
+      {
+        theme: 56,
+        idea: 'And the second: “and the latter, Charcot, the typical properties of a ’mama’s darling.’”',
+        plain: 'A mama’s darling. Beelzebub’s second diagnosis is domestic rather than cosmic, and the contrast with the first is the joke.',
+      },
+      {
+        theme: 56,
+        idea: 'And the conclusion: “And terrestrial types like this could never have discovered anything completely new.”',
+        plain: 'Could never have discovered. Beelzebub excludes novelty rather than disputing the observations, and the exclusion is general.',
+      },
+      {
+        theme: 57,
+        idea: 'And the man: “A certain Italian abbot, Pedrini by name, was what is called a ’confessor’ for a convent in his town.”',
+        plain: 'Confessor, and in his town. Beelzebub gives the office and the scale, and the setting is local rather than famous.',
+      },
+      {
+        theme: 57,
+        idea: 'And the nun: “A nun named Ephrosinia often came to this abbot for confession.”',
+        plain: 'Often came. Beelzebub marks the regularity, and the regularity is what made the case investigable.',
+      },
+      {
+        theme: 57,
+        idea: 'And the state: “it seems that she frequently fell into a certain particular state, and while in this state she displayed manifestations unusual for her environment.”',
+        plain: 'It seems that. Beelzebub hedges the report, and the manifestations are defined by their unusualness for the environment.',
+      },
+      {
+        theme: 58,
+        idea: 'And the complaint: “During confession she complained to the abbot Pedrini that at times she felt herself unmistakably under the influence of ’diabolical suggestions.’”',
+        plain: 'Unmistakably. Beelzebub keeps the nun’s certainty, and the explanation she offers is the one her environment provided.',
+      },
+      {
+        theme: 58,
+        idea: 'And the interest: “Everything she told him and the stories circulated about her intrigued the abbot Pedrini.”',
+        plain: 'Intrigued. Beelzebub uses the word for the abbot’s motive, and the intrigue covers both her account and the rumours.',
+      },
+      {
+        theme: 58,
+        idea: 'And the determination: “he became very much interested in verifying it all for himself.”',
+        plain: 'For himself. Beelzebub marks the abbot’s wish to verify personally, which is what distinguishes him from the learned beings.',
+      },
+      {
+        theme: 58,
+        idea: 'And the method: “he tried by every possible means to evoke sincerity in this nun.”',
+        plain: 'By every possible means. Beelzebub echoes the phrase he used for the beings’ education, and here the means serve sincerity.',
+      },
+      {
+        theme: 58,
+        idea: 'And the finding: “and succeeded in finding out that this young ’novice’ once had a lover, who had given her his portrait in a very beautiful frame.”',
+        plain: 'Once had a lover. Beelzebub states the finding plainly, and the beauty of the frame is noted before its importance is explained.',
+      },
+      {
+        theme: 58,
+        idea: 'And the timing: “during periods of ’rest’ from her prayers she allowed herself to gaze at this picture.”',
+        plain: 'Periods of rest. Beelzebub marks the intervals, and the gazing is permitted rather than accidental.',
+      },
+      {
+        theme: 58,
+        idea: 'And the association: “and it was just during these periods of ’rest’ that it seemed to her that she became ’possessed of the devil.’”',
+        plain: 'It seemed to her. Beelzebub locates the possession in the seeming, and the two quotes mark the experience as hers.',
+      },
+      {
+        theme: 59,
+        idea: 'And the request: “he asked the nun Ephrosinia to be sure to bring with her the next time the portrait of her lover, in its frame.”',
+        plain: 'In its frame. Beelzebub repeats the frame, and the insistence is what directs the reader to the object that matters.',
+      },
+      {
+        theme: 59,
+        idea: 'And the portrait: “There was nothing very special about the portrait itself, but the frame was indeed unusual.”',
+        plain: 'Nothing very special . . . but the frame. Beelzebub dismisses the image and directs attention to the setting, and the contrast is the finding.',
+      },
+      {
+        theme: 59,
+        idea: 'And the description: “being all encrusted with ’mother-of-pearl’ and various colored stones.”',
+        plain: 'Encrusted. Beelzebub gives the materials, and the encrustment is what makes the frame a source of shining objects.',
+      },
+      {
+        theme: 60,
+        idea: 'And the observation: “he suddenly noticed that something very strange was happening to the nun.”',
+        plain: 'Suddenly noticed. Beelzebub marks the spontaneity of the observation, and the abbot did not arrange for it.',
+      },
+      {
+        theme: 60,
+        idea: 'And the first stage: “First she became pale and for a certain time as if turned to stone.”',
+        plain: 'As if turned to stone. Beelzebub keeps the simile, and the immobility is the first stage rather than the whole state.',
+      },
+      {
+        theme: 60,
+        idea: 'And the second: “and then all at once there began in her precisely the same manifestations, in all details.”',
+        plain: 'Precisely the same, and in all details. Beelzebub emphasises the exactness, and the comparison is to a named event.',
+      },
+      {
+        theme: 60,
+        idea: 'And the comparison: “as occur between the newly married on what is called the ’first night.’”',
+        plain: 'What is called. Beelzebub marks the term as the beings’, and the comparison is explicit rather than euphemistic.',
+      },
+      {
+        theme: 60,
+        idea: 'And the abbot’s reaction: “the abbot Pedrini was all the more consumed with desire to understand the causes.”',
+        plain: 'All the more consumed. Beelzebub marks the increase in desire, and the object is causes rather than cures.',
+      },
+      {
+        theme: 61,
+        idea: 'And the recovery: “two hours after this strange state of hers began, she recovered.”',
+        plain: 'Two hours. Beelzebub gives the duration, and the recovery is stated as a fact rather than a cure.',
+      },
+      {
+        theme: 61,
+        idea: 'And the amnesia: “it was evident that she knew and remembered nothing of what had happened to her.”',
+        plain: 'Knew and remembered nothing. Beelzebub states both the knowledge and the memory as absent, and the evidence is evident.',
+      },
+      {
+        theme: 62,
+        idea: 'And the help: “as the abbot could not decipher this phenomenon by himself, he turned for help to one of his acquaintances.”',
+        plain: 'Could not decipher . . . by himself. Beelzebub presents the collaboration as necessary rather than convenient.',
+      },
+      {
+        theme: 62,
+        idea: 'And the man: “a certain Doctor Bambini.”',
+        plain: 'The sentence is four words. Beelzebub introduces the doctor without description, and the brevity leaves him unnamed beyond his office.',
+      },
+      {
+        theme: 62,
+        idea: 'And the interest: “he also became very much interested, and they both began to occupy themselves with this question.”',
+        plain: 'They both began. Beelzebub marks the joint occupation, and the question is the same one the abbot had pursued alone.',
+      },
+      {
+        theme: 63,
+        idea: 'And the experiments: “They first made a number of elucidatory experiments upon the nun Ephrosinia.”',
+        plain: 'First, and upon the nun. Beelzebub marks the order and the subject, and the experiments are elucidatory rather than therapeutic.',
+      },
+      {
+        theme: 63,
+        idea: 'And the séances: “after several what are called ’séances,’ they noticed.”',
+        plain: 'What are called. Beelzebub marks the term as the beings’, and the number is several rather than one.',
+      },
+      {
+        theme: 63,
+        idea: 'And the finding: “this nun invariably fell into this peculiar state when her gaze rested rather a long time on one of the brilliant colored stones.”',
+        plain: 'Invariably, and rather a long time. Beelzebub gives both the consistency and the duration, and the stone is named next.',
+      },
+      {
+        theme: 63,
+        idea: 'And the stone: “called a ’Persian turquoise,’ which was among the ornaments on the frame of the portrait.”',
+        plain: 'Persian turquoise. Beelzebub names the stone, and its position among the ornaments connects it to the frame described earlier.',
+      },
+      {
+        theme: 64,
+        idea: 'And the generalisation: “when they made experiments upon other people with this same ’Persian turquoise.’”',
+        plain: 'Other people. Beelzebub marks the move from one subject to others, and the same stone is used.',
+      },
+      {
+        theme: 64,
+        idea: 'And the result: “they became categorically convinced that almost any three-brained being, without distinction of sex.”',
+        plain: 'Categorically convinced. Beelzebub states the strength of their conviction, and the subject is almost any being.',
+      },
+      {
+        theme: 64,
+        idea: 'And the condition: “who gazes for a long time at shining and brilliant objects of certain kinds.”',
+        plain: 'Of certain kinds. Beelzebub leaves the kinds unspecified, and the condition is gaze, duration, and shining.',
+      },
+      {
+        theme: 64,
+        idea: 'And the fall: “falls into a state similar to the one that proceeded in the first subject of their experiments.”',
+        plain: 'Similar to. Beelzebub keeps the similarity rather than identity, and the first subject is the nun.',
+      },
+      {
+        theme: 65,
+        idea: 'And the variation: “the manifestations during this state vary with each subject.”',
+        plain: 'Vary with each subject. Beelzebub states the individuality, and the variation is in the manifestations rather than the state.',
+      },
+      {
+        theme: 65,
+        idea: 'And the dependence: “and depend on the being-experiences that were predominant on some former occasion.”',
+        plain: 'Predominant on some former occasion. Beelzebub traces the content to past experiences, and the predominance selects which.',
+      },
+      {
+        theme: 65,
+        idea: 'And the second dependence: “and on the shining objects with which a connection was accidentally established during these experiences.”',
+        plain: 'Accidentally established. Beelzebub marks the connection as accidental, and the mechanism is association formed under experience.',
+      },
+      {
+        theme: 66,
+        idea: 'And the spread: “as soon as information about the observations, deductions, and experiments of these two beings belonging to the community of ’Italy’ spread among the contemporary ’learned beings of new formation,’”',
+        plain: 'These two beings belonging to the community of Italy. Beelzebub names the community, and the spread is of all three elements.',
+      },
+      {
+        theme: 66,
+        idea: 'And the reaction: “many of them began to wiseacre about it.”',
+        plain: 'Began to wiseacre. Beelzebub’s standard reaction, and it precedes any medical use.',
+      },
+      {
+        theme: 66,
+        idea: 'And the discovery: “when by chance, as is usual for them, they finally learned that in this state it is possible to change formerly fixed impressions.”',
+        plain: 'By chance, as is usual for them. Beelzebub marks both the accident and the pattern, and the change is of formerly fixed impressions.',
+      },
+      {
+        theme: 66,
+        idea: 'And the use: “certain of them began to use this particular psychic property, inherent in them, for medical purposes.”',
+        plain: 'Inherent in them. Beelzebub reminds the reader that the property belongs to the users, and the purposes are medical.',
+      },
+      {
+        theme: 67,
+        idea: 'And the names: “they called this mode of healing ’hypnotic treatment,’ and those beings who practiced it were known as ’physician-hypnotists.’”',
+        plain: 'The two names. Beelzebub gives the practice and the practitioner, and both are in quotation marks as the beings’ own.',
+      },
+      {
+        theme: 67,
+        idea: 'And the unanswered question: “But what this state of theirs is and why it occurs in them remains even up till now a question.”',
+        plain: 'Even up till now. Beelzebub marks the persistence of the ignorance, and the question has two parts: what and why.',
+      },
+      {
+        theme: 67,
+        idea: 'And the thing they cannot answer: “that they cannot answer.”',
+        plain: 'That they cannot answer. Beelzebub states the incapacity as a fact about the beings rather than about the question.',
+      },
+      {
+        theme: 68,
+        idea: 'And the theories: “From that time on hundreds of ’theories,’ still current today, made their appearance.”',
+        plain: 'Hundreds, and still current. Beelzebub gives the number and the persistence together.',
+      },
+      {
+        theme: 68,
+        idea: 'And the volumes: “as well as thousands of heavy volumes devoted to this question.”',
+        plain: 'Heavy. Beelzebub’s adjective is physical as well as intellectual, and the volume is the medium of the muddling.',
+      },
+      {
+        theme: 68,
+        idea: 'And the effect: “muddling still further the Reason of the ordinary three-brained beings of this ill-fated planet.”',
+        plain: 'Already sufficiently muddled without that. Beelzebub repeats the phrase he used earlier, and the muddling is additional.',
+      },
+      {
+        theme: 68,
+        idea: 'And the comparison: “This branch of their science has come to be perhaps even more maleficent for them.”',
+        plain: 'Perhaps even more maleficent. Beelzebub hedges the comparison, and the objects of comparison are the ancient Hellenic fishermen and contemporary beings of Germany.',
+      },
+      {
+        theme: 69,
+        idea: 'And the new strivings: “there were acquired in the psyche of the ordinary beings of this ill-fated planet several new forms of what are called ’being-kalkali.’”',
+        plain: 'Being-kalkali, glossed as essential strivings. Beelzebub gives the term and the translation, and the acquisition is in the psyche.',
+      },
+      {
+        theme: 69,
+        idea: 'And the guise: “which appeared in the guise of certain definite new teachings.”',
+        plain: 'In the guise of. Beelzebub marks the teachings as appearances of strivings rather than as doctrines.',
+      },
+      {
+        theme: 69,
+        idea: 'And the names: “existing under the names of ’anoklinism,’ ’Darwinism,’ ’Anthroposophism,’ ’Theosophism,’ and many others.”',
+        plain: 'And many others. Beelzebub does not complete the list, and the closing phrase marks the proliferation.',
+      },
+      {
+        theme: 69,
+        idea: 'And the result: “with the result that even those two data in their presence, which still helped them to be at least a little as three-centered beings should be, have finally disappeared in them.”',
+        plain: 'Finally disappeared. Beelzebub marks the completion, and the data are the two named in the next theme.',
+      },
+      {
+        theme: 70,
+        idea: 'And the two data: “These essential data, which until quite recently have been present in them.”',
+        plain: 'Until quite recently. Beelzebub dates the loss, and the data are described as essential rather than optional.',
+      },
+      {
+        theme: 70,
+        idea: 'And what they engendered: “the being-impulses they called ’patriarchality’ and ’religious feeling.’”',
+        plain: 'Patriarchality, and religious feeling. Beelzebub gives the beings’ names for the two impulses, and both are now gone.',
+      },
+      {
+        theme: 70,
+        idea: 'And the second cause: “the further derangement in many of them of the abnormal functioning of their psyche.”',
+        plain: 'The further derangement. Beelzebub adds a second consequence beyond the kalkali, and the derangement is of an already abnormal function.',
+      },
+      {
+        theme: 70,
+        idea: 'And the degree: “which to their great misfortune had long since been disharmonized to the degree of ’alnokoorian cacophony.’”',
+        plain: 'Alnokoorian cacophony. Beelzebub names the degree, and the long since marks the duration of the disharmony.',
+      },
+      {
+        theme: 71,
+        idea: 'And the experience: “when I was existing on the continent called ’Europe’ and in neighboring countries.”',
+        plain: 'The continent called Europe. Beelzebub gives the contemporary name, and the practice is stated as his own.',
+      },
+      {
+        theme: 71,
+        idea: 'And the proportion: “almost half my patients were ill on account of the wide dissemination of that maleficent science.”',
+        plain: 'Almost half. Beelzebub gives a proportion from his own practice, and the cause is the dissemination rather than the treatment.',
+      },
+      {
+        theme: 71,
+        idea: 'And the mechanism: “the ’learned beings of new formation’ were writing many books full of preposterous theories.”',
+        plain: 'Preposterous theories. Beelzebub’s judgement is direct, and the books are the instrument of the dissemination.',
+      },
+      {
+        theme: 71,
+        idea: 'And the effect on readers: “when the ordinary beings read them they became infatuated with these fantasies.”',
+        plain: 'Infatuated. Beelzebub describes the reading as producing infatuation rather than understanding.',
+      },
+      {
+        theme: 71,
+        idea: 'And the result: “and began trying to put each other into this hypnotic state, thus bringing themselves to the point of becoming my patients.”',
+        plain: 'Bringing themselves. Beelzebub marks the self-infliction, and the patients are the producers of the theories.',
+      },
+      {
+        theme: 72,
+        idea: 'And the first group: “women whose husbands, having chanced to read these works, wished to suggest their egoistic desires.”',
+        plain: 'Their egoistic desires. Beelzebub names the motive without softening it, and the husbands are the readers.',
+      },
+      {
+        theme: 72,
+        idea: 'And the second: “the children of unreasonable parents.”',
+        plain: 'Unreasonable parents. Beelzebub assigns the cause to the parents, and the children are the patients.',
+      },
+      {
+        theme: 72,
+        idea: 'And the third: “and various men who were under the sway or, as is said there, ’under the thumb’ of their mistresses.”',
+        plain: 'Under the thumb. Beelzebub gives the idiom and marks it as local, and the men are patients rather than agents.',
+      },
+      {
+        theme: 72,
+        idea: 'And the summary: “and so on and so forth And all this because these sorry ’learned beings of new formation’ cooked up.”',
+        plain: 'Sorry. Beelzebub’s adjective is contemptuous, and the theories are described as cooked up rather than developed.',
+      },
+      {
+        theme: 72,
+        idea: 'And the verdict: “None of the theories current among them on the question of hypnotism corresponds in the least to reality.”',
+        plain: 'In the least. Beelzebub excludes partial correspondence, and the verdict covers every current theory.',
+      },
+      {
+        theme: 73,
+        idea: 'And the new means: “a new maleficent means began to nourish there for producing on the psyche of beings the same effect.”',
+        plain: 'Nourish. Beelzebub’s verb implies the means is fed by something, and the effect is the same as hypnotism’s.',
+      },
+      {
+        theme: 73,
+        idea: 'And the name: “And this new maleficent means is named ’psychoanalysis.’”',
+        plain: 'The sentence stands alone. Beelzebub gives the name without argument, and the placement beside hypnotism is the comparison.',
+      },
+      {
+        theme: 74,
+        idea: 'And the former practice: “the process of bringing someone into this state came to be regarded as a sacred process.”',
+        plain: 'Regarded as sacred. Beelzebub marks the regard, and the process is the same one now used as a diversion.',
+      },
+      {
+        theme: 74,
+        idea: 'And the setting: “and was performed only in their temples before the whole congregation.”',
+        plain: 'Only in their temples, and before the congregation. Beelzebub gives both the restriction and the audience.',
+      },
+      {
+        theme: 75,
+        idea: 'And the contrast: “But your contemporary favorites, on the contrary, do not feel in their presence the slightest ’being-impulse of contrition.’”',
+        plain: 'The slightest. Beelzebub excludes any degree, and the impulse is named in the beings’ technical language.',
+      },
+      {
+        theme: 75,
+        idea: 'And the second absence: “nor do they consider as ’sacred’ its concentrated manifestation, when intentionally evoked in case of need.”',
+        plain: 'In case of need. Beelzebub allows the legitimate use and notes that even it is not felt as sacred.',
+      },
+      {
+        theme: 75,
+        idea: 'And the adaptation: “they have even adapted the process itself and its accidentally obtained results.”',
+        plain: 'Accidentally obtained. Beelzebub marks the results as accidental, and the adaptation is deliberate.',
+      },
+      {
+        theme: 75,
+        idea: 'And the purpose: “for serving as a means of ’tickling’ certain of the definitively fixed consequences.”',
+        plain: 'Tickling. Beelzebub’s verb is dismissive, and the object is the fixed consequences of the organ kundabuffer.',
+      },
+      {
+        theme: 76,
+        idea: 'And the example: “even when they meet together to celebrate some established ’patriarchal rite’ such as a ’wedding,’ ’baptism,’ ’birthday.’”',
+        plain: 'Wedding, baptism, birthday. Beelzebub lists three rites, and the word even marks the ubiquity.',
+      },
+      {
+        theme: 76,
+        idea: 'And the diversion: “one of their great diversions is trying to bring one another into this state.”',
+        plain: 'Great diversions. Beelzebub’s phrase for what the beings consider serious, and the reciprocity is in one another.',
+      },
+      {
+        theme: 76,
+        idea: 'And the hope: “It is lucky that they do not know—and let us hope that they never will know—any other method.”',
+        plain: 'Let us hope that they never will. Beelzebub includes himself in the hope, and the method is the only safe one.',
+      },
+      {
+        theme: 76,
+        idea: 'And the method: “than the one discovered for the first time by those beings of the community of Italy, the abbot Pedrini and the doctor Bambini.”',
+        plain: 'Pedrini and Bambini. Beelzebub closes by naming the two who found the safe method, and the discovery is credited to them.',
+      },
+      {
+        theme: 76,
+        idea: 'And the description: “namely, that of gazing at a shining object, by which means, as I have already told you, certain of them can indeed be brought into this ’concentrated hypnotic state.’”',
+        plain: 'Indeed. Beelzebub concedes the efficacy of the simple method, and the concession contrasts with the theories he has dismissed.',
       },
     ],
   },
