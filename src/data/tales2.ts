@@ -1077,52 +1077,289 @@ export const tales2: Chapter[] = [
     n: 16,
     label: 'Chapter 16',
     part: 'First Book',
-    title: 'The Relative Understanding of Time',
-    gist: 'Beelzebub explains that time is not the same for everyone: it flows at a different pace for different beings and different worlds, and human beings mistake their own tempo for the only one.',
+    title: 'The Relativity of the Concept of Time',
+    gist:
+      'Beelzebub stops telling stories and explains something. First how the beings of Earth actually count time — and the point is that every unit they use is a cosmic motion they have renamed. Then what Objective Science says about Time itself: “Time in itself does not exist.” Then the drop of water in the decanter on the table, and the hypochondriacs. Then two numbers that settle the matter: forty-nine, and 389. And finally the answer to the question the chapter exists for — how old Hassein really is.',
     themes: [
       {
-        title: 'Time is relative',
-        summary: 'There is no single, universal flow of time that all beings share.',
+        title: 'How they count time',
+        summary:
+          'Year, month, day, hour, minute, second — each one a motion of a planet or a fragment, given an ordinary name.',
       },
       {
-        title: 'The heropass',
-        summary: 'The river of time, and how differently it moves for different beings.',
+        title: 'Time in itself does not exist',
+        summary:
+          'The definition Objective Science gives, and why Time alone in the whole Universe can be called the Ideally Unique Subjective Phenomenon.',
       },
       {
-        title: 'The human mistake',
-        summary: 'People assume that their own experience of time is the only possible one.',
+        title: 'A drop of water',
+        summary:
+          'The decanter on the table. Each drop is a whole independent world of microcosmoses, and Time flows for them in exactly the same sequence.',
+      },
+      {
+        title: 'The hypochondriacs',
+        summary:
+          'Why time drags phenomenally tediously — and what a whole lifetime in a drop of water amounts to, measured by our clocks.',
+      },
+      {
+        title: 'Forty-nine, and 389',
+        summary:
+          'Two figures that fix the comparison, and where Beelzebub got them from.',
+      },
+      {
+        title: 'How old Hassein is',
+        summary:
+          'Twelve by our reckoning. 4,668 years by the reckoning that follows from everything just said.',
+      },
+      {
+        title: 'Why human life got short',
+        summary:
+          'The first and principal cause, the two principles of being-existence, and what Nature had to do about it.',
+      },
+      {
+        title: 'An obvious absurdity',
+        summary:
+          'What all of this is for: to put Hassein in a position to understand the Heropass.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub says that time is not the same for everyone: it is relative.',
-        plain: 'What is a long time for one being may be a moment for another. There is no single clock for the universe.',
+        idea:
+          'Beelzebub’s stated purpose: “in order for you to have a more exact idea of the strange psyche of those three-brained beings who have taken your fancy … it is very necessary for you to have an accurate conception of how they calculate Time.”',
+        plain:
+          '“And of how the being-sensation in their presence of what is called the ‘process of the flow of Time’ has gradually changed and what it has become today.” Only then, he says, will Hassein be able to understand the events he has already described.',
+      },
+      {
+        theme: 0,
+        idea:
+          'In calculating Time the three-brained beings of that planet take the “year” as the basic unit, just as we do.',
+        plain:
+          'They define its duration as the time it takes for their planet to make a certain movement in relation to another cosmic concentration — the period during which their planet, in the process of “falling” and “catching up,” describes what is called a **“krentonalnian revolution”** around its sun.',
+      },
+      {
+        theme: 0,
+        idea:
+          'This corresponds to our reckoning of a year on the planet Karatas, based upon the period of time between those moments when the sun “Samos” and the sun “Selos” are nearest to each other.',
+        plain:
+          'A hundred of these years of theirs the beings of the Earth call a “century”.',
+      },
+      {
+        theme: 0,
+        idea:
+          'They divide the year into twelve parts and each part they call a “month”, determining its duration by the time it takes for the larger fragment, separated from the Earth — the one they now call “Moon” — to complete its full krentonalnian revolution around their planet.',
+        plain:
+          'It must be remarked that twelve krentonalnian revolutions of the Moon do not correspond exactly to a single krentonalnian revolution of their planet around its sun, “and they have therefore made some compromise or other in calculating these months of theirs, so that the total corresponds more or less to reality.”',
+      },
+      {
+        theme: 0,
+        idea:
+          'Further, they divide their month into thirty “days”. And a day they reckon as that span of time during which their planet makes a complete rotation on its axis.',
+        plain:
+          'Bear in mind, by the way, that they also use the word “day” to mean that “trogoautoegocratic” process we call “kshtatsavakht”, which periodically takes place in the atmosphere of their planet. And when this occurs, they say “it is daytime.” As regards the opposite process, which we call “kldatsakhti”, they call it “night” and say “it is dark.”',
+      },
+      {
+        theme: 0,
+        idea:
+          'So the whole Earthly scale, in the book’s own summary: a century of a hundred years; a year of twelve months; a month of an average of thirty days; a day of twenty-four hours; an hour of sixty minutes; a minute of sixty seconds.',
+        plain:
+          'Every one of those units is a motion of something, given a domestic name. The chapter is going to use this scale as the measuring rod for everything that follows.',
       },
       {
         theme: 1,
-        idea: 'The flow of time is called the heropass, and it is pictured as a river that carries everything along.',
-        plain: 'Beings do not move through time as they move through space. They are carried by it, and the speed of the current depends on where they are.',
+        idea:
+          'Genuine Objective Science defines the phenomenon thus: **“Time in itself does not exist, there is only the totality of the results issuing from all the cosmic phenomena present in a given place.”**',
+        plain:
+          'Time in itself no being can understand by Reason or perceive by any outer or inner being-function. It cannot even be sensed by any gradation of the instinct present in every more or less independent cosmic concentration.',
       },
       {
         theme: 1,
-        idea: 'A being on a higher world experiences the same period as much shorter than a being on a lower one.',
-        plain: 'The same event can be a blink for one being and a lifetime for another. This is why the tales speak of thousands of years as though they were days.',
+        idea:
+          'It is possible to evaluate Time only by comparing different cosmic phenomena occurring under the same conditions and in the same place where Time is being considered.',
+        plain:
+          'In the Great Universe all phenomena, without exception, are simply successive, lawful “fractions” of some whole phenomenon which has its prime arising on the Most Holy Sun Absolute — and these fractions are actualized according to the sacred Heptaparaparshinokh.',
+      },
+      {
+        theme: 1,
+        idea:
+          'Time alone has no objective significance, since it is not the result of the fractioning of any definite cosmic phenomenon.',
+        plain:
+          'Issuing from nothing, but always blending with everything while remaining self-sufficiently independent, **“Time alone in the whole of the Universe can be named and extolled as the ‘Ideally Unique Subjective Phenomenon.’”**',
+      },
+      {
+        theme: 1,
+        idea:
+          'Thus, my boy, Time — or, as it is sometimes called, the **“Heropass”** — is unique in having no source on which its origin depends.',
+        plain:
+          '“And it alone, like ‘divine Love,’ always flows independently and blends proportionately with all the phenomena present in all the arisings in any given place in our Great Universe.”',
+      },
+      {
+        theme: 1,
+        idea:
+          'Since Time has no source of its arising, Objective Science uses for its examination of Time the same “standard unit” used to determine the density and quality of all cosmic substances.',
+        plain:
+          'And this standard unit has always been the moment of what is called **“sacred egokoolnatsnarnian sensation”**, which appears in the Holy Cosmic Individuals dwelling on the Most Holy Sun Absolute whenever the vision of our Uni-Being Endlessness is directed into space and directly touches their presence.',
+      },
+      {
+        theme: 1,
+        idea:
+          'This standard unit was established to make it possible to define and compare with precision the different degrees of subjective sensation of conscious Individuals, as well as what are called the “diverse tempos” of the various objective phenomena.',
+        plain:
+          'And here is the chief particularity of the process of the flow of Time: **it is perceived in the same way and in the same sequence by the presences of all cosmic formations of different scales.**',
       },
       {
         theme: 2,
-        idea: 'People on Earth assume that their own experience of time is the only possible one.',
-        plain: 'Because they have never experienced anything else, they take their own tempo as the measure of reality.',
+        idea:
+          'To give Hassein some notion of this, Beelzebub takes the example on the table in front of them: the process of the flow of Time in any drop of water in that decanter.',
+        plain:
+          '“Each drop of water in that decanter is, in itself, a whole independent world — a world of ‘microcosmoses.’ In that little world, just as in other cosmoses, there arise and exist relatively independent, infinitesimal ‘individuals’ or ‘beings.’”',
       },
       {
         theme: 2,
-        idea: 'Beelzebub gives examples from the lives of different beings to show that the same period can feel long or short.',
-        plain: 'A short-lived creature experiences a day as a year. The comparison is meant to loosen our fixed idea of how long things take.',
+        idea:
+          'For the beings of that little world, Time flows in the same sequence as that in which it is sensed by all individuals in all other cosmoses.',
+        plain:
+          'Like the beings of other cosmoses, they are born, grow up, unite and separate for what are called “sexual results”, they also fall ill and suffer, and ultimately — like everything existing in which Objective Reason has not become fixed — they are as such destroyed forever.',
       },
       {
         theme: 2,
-        idea: 'The practical lesson is not to measure the world by your own inner clock.',
-        plain: 'What feels like a long time to you may be nothing to the universe, and what you dismiss as a moment may be decisive.',
+        idea:
+          'In the whole course of existence of the beings in this drop of water certain definite and successive “periods” of the flow of Time are also required.',
+        plain:
+          'A definite time is needed for their joys and for their sorrows — “in short, for every kind of indispensable being-experiencing, down to what are called ‘runs of bad luck’ and even including ‘periods of thirst for self-perfection.’”',
+      },
+      {
+        theme: 2,
+        idea:
+          'In general, the duration of the process of the flow of Time is perceived and sensed in the same way by all cosmic individuals and by all completely formed units endowed with instinct.',
+        plain:
+          'The only difference being due to the quality of their presence and of their state at the given moment.',
+      },
+      {
+        theme: 2,
+        idea:
+          'Although, from the standpoint of universal objectivity, the period of the flow of Time in that drop of water is entirely subjective, yet for the beings existing within the drop of water itself, this same period is perceived as objective.',
+        plain:
+          'Their experience acquires a sense of objectivity for them, “since they perceive the flow of Time according to the completeness of their own presence.”',
+      },
+      {
+        theme: 3,
+        idea:
+          'To clarify this, Beelzebub offers a second example: those beings called “hypochondriacs” who exist among the three-brained beings of the planet Earth.',
+        plain:
+          '“It often seems to these terrestrial hypochondriacs that time passes infinitely slowly or, as they would say, it ‘drags phenomenally tediously.’”',
+      },
+      {
+        theme: 3,
+        idea:
+          'In exactly the same way, it may occasionally seem to some infinitesimal beings in that drop of water — assuming, of course, that there happen to be “hypochondriacs” among them — that time drags phenomenally tediously.',
+        plain:
+          '“But in fact, according to the sensation of the duration of Time of your terrestrial favorites, the whole existence of these ‘microcosmoses’ lasts only a few of their ‘minutes,’ and sometimes only a few of their ‘seconds.’”',
+      },
+      {
+        theme: 4,
+        idea:
+          'Objective Science has established that all normal three-brained beings, and among them of course those arising on our planet Karatas, sense the sacred “egokoolnatsnarnian” action by which they define Time **forty-nine times more slowly** than it is sensed by the Sacred Individuals dwelling on the Most Holy Sun Absolute.',
+        plain:
+          'Consequently the process of the flow of Time is forty-nine times quicker for the three-brained beings of our Karatas than for the beings on the Sun Absolute — and this is the speed at which it also should flow for those breeding on the planet Earth.',
+      },
+      {
+        theme: 4,
+        idea:
+          'Moreover, it is calculated that during the period in which the sun Samos completes its movement of closest approach to the sun Selos — one “year” on our Karatas — the planet Earth completes **389 krentonalnian revolutions** around its sun Ors.',
+        plain:
+          'It follows from this that the Karatas year, according to the conventionally objective calculation of Time, is 389 times longer than the period which your favorites consider a year.',
+      },
+      {
+        theme: 4,
+        idea:
+          'These calculations were given to him in part by the great Arch-Engineer of the Universe, His Measurability, the Archangel **Algamatant** — “may he be perfected unto the Holy Anklad!”',
+        plain:
+          'He explained them when, on the occasion of the first misfortune to the planet Earth, he came to the planet Mars as one of the sacred members of the third Most High Commission. Further calculations came from the captain of the trans-space ship **Omnipresent**, with whom Beelzebub had several friendly talks on his journey home from exile.',
+      },
+      {
+        theme: 5,
+        idea:
+          'Now the point of all the arithmetic. Hassein, as a three-brained being who arose on the planet Karatas, is at present only a twelve-year-old boy.',
+        plain:
+          'And with regard to Being and Reason he is exactly like a boy of twelve on the planet Earth who is still unformed and not yet aware of himself — an age all three-brained beings there live through in the process of growing up to the Being of a responsible being.',
+      },
+      {
+        theme: 5,
+        idea:
+          'All the features of his whole psyche — his “character”, “temperament” and “inclinations”, in short all the particularities of his psyche manifested outwardly — are exactly the same as those of an immature and still pliant three-brained being on Earth at the age of twelve.',
+        plain:
+          'So the comparison is not loose. Beelzebub has just established that he is formed exactly as an Earthly twelve-year-old is formed, and that the Earthly reckoning of Time runs 389 times faster relative to his own world.',
+      },
+      {
+        theme: 5,
+        idea:
+          'Therefore, although according to our calculation of Time he is only a boy of twelve, nevertheless, according to the calculation based upon the subjective understanding of his favorites and their being-sensations of the flow of Time, **“you have already existed not twelve but all of 4,668 years.”**',
+        plain:
+          'That is the punchline of the chapter, and it is why the chapter exists. Hassein is not a child. He is an old being who happens to be unformed.',
+      },
+      {
+        theme: 6,
+        idea:
+          'Thanks to all this, Hassein will have material for clarifying certain factors that later were the cause of the gradual diminishing of the average normal length of their existence, until it has now become, in the objective sense, “almost nothing”.',
+        plain:
+          'Strictly speaking, this gradual diminution had not one but many and varied causes. Among these, the first and principal cause was that **Nature had to adapt herself correspondingly** in order to change their presence little by little into what it is now.',
+      },
+      {
+        theme: 6,
+        idea:
+          'Throughout the Universe there exist two “kinds”, or two “principles”, of duration of being-existence.',
+        plain:
+          'The first, called **“fulasmtamnian”**, is proper to all three-brained beings arising on any planet of our Great Universe. The fundamental meaning and aim of their existence is to serve as the vehicle for the transmutation of cosmic substances necessary for the “common-cosmic trogoautoegocratic process.”',
+      },
+      {
+        theme: 6,
+        idea:
+          'The second principle is the one to which all one-brained and two-brained beings are subject, wherever they may arise.',
+        plain:
+          'Their aim also consists in the transmutation of cosmic substances — but required, in their case, “not for purposes of common-cosmic character, but for that solar system alone, or even for that planet alone” within which they arise.',
+      },
+      {
+        theme: 6,
+        idea:
+          'In the beginning, after the organ kundabuffer with all its properties had been removed from their presence, the duration of their existence conformed to the “fulasmtamnian” principle.',
+        plain:
+          'They were obliged to exist until there was coated in them, and completely perfected in Reason, what is called the “kesdjan body” — “or, as they themselves later named it, the ‘astral body’ — which, by the way, contemporary beings know of only by hearsay.”',
+      },
+      {
+        theme: 6,
+        idea:
+          'But afterward they began to exist exceedingly abnormally: on the one hand they ceased to emanate the vibrations required by Nature for the maintenance of the detached fragments of their planet, while on the other, impelled by the chief peculiarity of their strange psyche, they began to destroy beings of other forms on their planet.',
+        plain:
+          'Thereby gradually diminishing the number of sources required for this purpose. And in order to obtain the equilibrium of the vibrations required, both in quality and quantity, **Nature herself was compelled to adapt the presence of the three-brained beings gradually to conform to the second principle, called “itoklanotz”** — to actualize them in the same way as one-brained and two-brained beings.',
+      },
+      {
+        theme: 6,
+        idea:
+          'Although in the beginning the reasons for the dwindling of the duration of their existence were not dependent on them, yet later the main grounds for all the sad results were — and are even more so today — the abnormal conditions of external ordinary being-existence established by them themselves.',
+        plain:
+          'Owing to these conditions the duration of their existence has become shorter and shorter, so that now, compared with three-brained beings of other planets in the whole Universe, the difference is as great as between their own duration of existence and that of the infinitesimal beings in the drop of water.',
+      },
+      {
+        theme: 7,
+        idea:
+          '“Do you understand now, my boy, that even the Most Great Heropass, that is, Time, has been compelled to actualize an obvious absurdity in the presence of those unfortunate three-brained beings who arise and exist on the planet Earth?”',
+        plain:
+          '“In any case, thanks to all I have explained to you, you will be able to put yourself in the position and understand the although merciless yet always, and in everything, just Heropass.” Having uttered these words, Beelzebub became silent.',
+      },
+      {
+        theme: 7,
+        idea:
+          'When he spoke again to his grandson it was with a deep sigh: “Ekh … my dear boy! Later, when I have told you more about the three-brained beings of that ill-fated planet Earth, you will understand it all for yourself and form your own opinion about everything.”',
+        plain:
+          'Although the primary cause of the general chaos reigning on that ill-fated planet was certain “unforeseeingnesses” from Above on the part of various Sacred Individuals, nevertheless **the chief cause of all the evils that followed is to be found in the abnormal conditions of ordinary being-existence they themselves gradually established**, and continue to establish, down to the present time.',
+      },
+      {
+        theme: 7,
+        idea:
+          'Although, according to the conventionally objective reckoning of Time, the beings of that ill-fated planet had their arising several decades ago, they have not as yet any being-sensation of cosmic phenomena, as is proper to all three-centered beings of the whole Universe.',
+        plain:
+          'Nor have these unfortunates even the least representation in their Reason of the true causes of these phenomena. “They do not even have an approximately correct representation of those cosmic phenomena that proceed around them on their own planet.” That is the last sentence of the chapter — and it is the reason the whole book exists.',
       },
     ],
   },

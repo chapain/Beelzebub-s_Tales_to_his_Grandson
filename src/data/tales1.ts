@@ -164,86 +164,226 @@ export const tales1: Chapter[] = [
     n: 2,
     label: 'Chapter 2',
     part: 'First Book',
-    title: 'Introduction: Why Beelzebub Was in Our Solar System',
-    gist: 'The story proper begins. Beelzebub, an old being who has already been pardoned and has returned home from his exile, is sailing with his grandson Hassein aboard the ship Karnak to a conference on a distant planet, and he explains why he once lived in our solar system.',
+    title: 'Prologue: Why Beelzebub Was in Our Solar System',
+    gist:
+      'The prologue, and it is dense with facts the rest of the book depends on. The year is 223 by objective time calculation — 1921 after the birth of Christ. The ship Karnak has left the “Assooparatsata”, the Milky Way, and is flying from the planet Karatas to the solar system Pandetznokh, whose sun is called the Pole Star, bound for a conference on the planet Revozvradendr. And Beelzebub explains why he was in our solar system at all: he was banished there. This chapter also contains the only account in the whole book of what Beelzebub did when he was young, and of exactly how the pardon came about.',
     themes: [
       {
-        title: 'The frame of the tale',
-        summary: 'Who is speaking, to whom, and where: an old being, his grandson, and a ship crossing space to a conference.',
+        title: 'The ship and the date',
+        summary:
+          'Year 223 by objective time calculation, or 1921 after the birth of Christ. The Karnak, the Milky Way, Karatas, Pandetznokh, the Pole Star, and a conference on Revozvradendr.',
       },
       {
-        title: 'The crime and the exile',
-        summary: 'What Beelzebub did when he was young, and why he was sent to our solar system.',
+        title: 'An old age he did not choose',
+        summary:
+          'He had come home to Karatas just before this voyage, after many years spent in conditions alien to his nature — and the years had aged him.',
       },
       {
-        title: 'What exile taught him',
-        summary: 'How the punishment became a school, and how he came to be pardoned.',
+        title: 'The intervention',
+        summary:
+          'What he did when he was young, in his own summary: he saw something “illogical”, found support among unformed comrades, and interfered in what was none of his business.',
       },
       {
-        title: 'Why he tells these tales',
-        summary: 'The purpose of the conversations that make up the book.',
+        title: 'The banishment',
+        summary:
+          'To the solar system Ors, whose inhabitants call it simply “the solar system”. Mars, a colony of three-centered beings, and an observatory that became famous everywhere in the Universe.',
+      },
+      {
+        title: 'How the pardon came',
+        summary:
+          'Not by appeal. A Messenger sent to Earth — Ashiata Shiemash — besought Endlessness to pardon him, because Beelzebub had fulfilled a special task indispensable to that Messenger’s mission.',
+      },
+      {
+        title: 'Back in the Center',
+        summary:
+          'His authority had not declined during the exile; on the contrary it had greatly increased. And that is why his old friends invited him to this conference.',
+      },
+      {
+        title: 'Hassein, and the glass bell',
+        summary:
+          'The son of Tooloof, taken on because his Reason needed developing, kept with his grandfather wherever he went — and Ahoon, the devoted old servant.',
+      },
+      {
+        title: 'Where the tale picks up',
+        summary:
+          'The highest deck, under a sort of glass bell, talking about Venus — and then word is brought that the captain wishes to speak with him.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'An unnamed narrator reports a conversation aboard the ship Karnak: the old Beelzebub talking, and a handsome boy always near him — his grandson Hassein.',
-        plain: 'The book presents itself as a reported conversation. Beelzebub talks, Hassein listens and asks, and the narrator sets it all down; that report is the frame of the whole book.',
+        idea:
+          '“It was in the year 223 after the creation of the world by objective time calculation, or, as would be said here on the Earth, in the year 1921 after the birth of Christ.”',
+        plain:
+          'Both reckonings are given in the first sentence of the book. The tale therefore begins in 1921 — which is worth noticing, because the conversation that follows is presented as having taken place on a ship in space.',
       },
       {
         theme: 0,
-        idea: 'Beelzebub, his kinsmen and his attendants are sailing aboard the Karnak from his home planet Karatas to the planet Revozvradendr, for a conference he had agreed to attend.',
-        plain: 'This is not the voyage home from exile: the pardon and the return happened before the story begins. The long trip to the conference gives him time to educate Hassein and to tell his stories.',
+        idea:
+          'Through the Universe flew the trans-space communication ship **Karnak**.',
+        plain:
+          'Having left the spaces of the “Assooparatsata”, that is, the “Milky Way”, it was flying from the planet “Karatas” to the solar system “Pandetznokh”, the sun of which is called the “Pole Star”.',
       },
       {
         theme: 0,
-        idea: 'Hassein asks questions the way a child does, and Beelzebub answers them seriously.',
-        plain: 'The grandson stands in for the reader. His naive questions allow the author to raise things a conventional adult would never think to ask.',
+        idea:
+          'On this trans-space ship was Beelzebub with his kinsmen and close companions.',
+        plain:
+          'He was on his way to the planet “Revozvradendr”, to a conference in which he had consented to take part, at the request of friends of long standing.',
+      },
+      {
+        theme: 0,
+        idea:
+          'Only the remembrance of these old friendships had induced him to accept the invitation, for he was no longer young, and so lengthy a voyage with its inevitable hardships was by no means an easy task for one of his years.',
+        plain:
+          'He is going because people he has known a long time asked him to. Not because he wants to.',
       },
       {
         theme: 1,
-        idea: 'Beelzebub was once a young and impatient being who served near the highest centre of the universe.',
-        plain: 'He was brilliant but not wise. He acted before he understood what his actions would set in motion.',
+        idea:
+          'A short time before this voyage Beelzebub had returned home to the planet Karatas, the place of his arising — and far from which, due to circumstances not depending on his essence, he had passed many years of his existence in conditions alien to his nature.',
+        plain:
+          'These long years of an existence unsuited to him, with all the perceptions and experiences foreign to his essence, had not failed to leave a noticeable mark on his common presence.',
       },
       {
         theme: 1,
-        idea: 'His rashness nearly caused a disaster in the cosmic order, and he was held responsible for it.',
-        plain: 'The crisis was not a small one. It threatened the harmony of the whole system, and the authorities decided he had to be removed.',
-      },
-      {
-        theme: 1,
-        idea: 'He was sent away, together with those who had followed him, to a remote solar system.',
-        plain: 'Our solar system is the place of his exile. It is described as a distant and neglected corner of the universe.',
+        idea:
+          'Time itself had by now inevitably aged him, and these unaccustomed conditions of existence had brought Beelzebub — “that same Beelzebub who had had so exceptionally strong, fiery, and splendid a youth” — to a no less exceptional old age.',
+        plain:
+          'The book’s first hero is introduced as an old man who was once brilliant. Both halves of that sentence matter.',
       },
       {
         theme: 2,
-        idea: 'The exiles settled on Mars, and Beelzebub later moved on to the Earth.',
-        plain: 'He lived among the beings of both planets for a very long time, so he knows their habits and their history at first hand.',
+        idea:
+          'Long, long before, when Beelzebub was still existing at home on the planet Karatas, he had been taken, owing to his extraordinarily resourceful intelligence, into service on the “Sun Absolute”, where our Lord Sovereign Endlessness has the fundamental place of His dwelling.',
+        plain:
+          'And there Beelzebub, with a number of others like himself, had become an attendant upon His Endlessness.',
       },
       {
         theme: 2,
-        idea: 'He says that the suffering of exile slowly made him wiser.',
-        plain: 'The punishment was not only a penalty. It became the school in which his understanding matured.',
+        idea:
+          'But then, owing to his youthful and still unformed Reason, as well as to his callow and impetuous mentation with its unequally flowing associations — that is, a mentation based on a limited understanding, which is natural for beings who have not yet become fully responsible —',
+        plain:
+          'Beelzebub “once saw something in the government of the world that seemed to him ‘illogical’ and, having found support among his comrades, unformed beings like himself, interfered in what was none of his business.”',
       },
       {
         theme: 2,
-        idea: 'On Earth he helped a messenger from above, Ashiata Shiemash, in a mission to assist human beings.',
-        plain: 'This service counted in his favour. It is the reason the exile was eventually lifted and he was allowed to go home.',
+        idea:
+          'Thanks to the force and impetuosity of Beelzebub’s nature, his intervention, supported by his comrades, soon captured all minds and brought the central kingdom of the Megalocosmos to the brink of revolution.',
+        plain:
+          'That is the whole of the crime, stated once in the book and never repeated in such plain terms. Not a sin. An intervention, in what was none of his business, that very nearly overthrew the Center.',
+      },
+      {
+        theme: 2,
+        idea:
+          'Having learned of this, His Endlessness, notwithstanding His all-lovingness and all-forgivingness, was constrained to banish Beelzebub and his comrades to one of the remote corners of the Universe.',
+        plain:
+          'To the solar system “Ors”, whose inhabitants call it simply “the solar system”. And He assigned as the place of their existence one of the planets of that solar system, namely the planet “Mars”, with the privilege of existing on other planets also, but only of that solar system.',
       },
       {
         theme: 3,
-        idea: 'Beelzebub decides to use the journey to tell Hassein the truth about life on Earth.',
-        plain: 'The tales are presented as a grandfather’s lessons to a boy, but they are plainly meant for us.',
+        idea:
+          'Among these exiles, besides Beelzebub’s comrades, were many who had merely sympathised with him, as well as the attendants and subordinates of Beelzebub and his friends.',
+        plain:
+          'They all arrived with their entire households, and in a short time there was formed on the planet Mars a whole colony of “three-centered beings” from various planets of the central part of our Great Universe.',
       },
       {
         theme: 3,
-        idea: 'He says the beings of Earth have lost any real understanding of themselves and of their place in the universe.',
-        plain: 'Their sciences and religions have grown up without the knowledge that would give them meaning. This is what the tales will try to correct.',
+        idea:
+          'As the years rolled by, many of these exiles, either on their own initiative or in response to needs of a general character, gradually migrated from Mars to other planets.',
+        plain:
+          '“But Beelzebub himself with his close attendants remained on the planet Mars, where he organized his existence more or less tolerably.” He did not relocate to Earth. He stayed on Mars.',
       },
       {
         theme: 3,
-        idea: 'He warns that much of what he is going to say will sound strange, and even unbelievable.',
-        plain: 'He is not surprised by that. Truth always looks absurd to people whose thinking has been formed in error.',
+        idea:
+          'One of his chief occupations was the setting up of an “observatory” on the planet Mars for the observation of remote points of the Universe as well as of the conditions of existence of beings on neighboring planets.',
+        plain:
+          '“And this observatory of his, by the way, later became well known and even famous everywhere in the Universe.” The same instrument that lets him describe the conditions of existence of beings on neighbouring planets is what he will use, in the later chapters, to research the beings of Earth.',
+      },
+      {
+        theme: 3,
+        idea:
+          'Although the solar system Ors had been neglected because of its remoteness from the Center and for many other reasons, the Most Holy Cosmic Individuals surrounding our Common Father Endlessness had sent Messengers from time to time to the planets of this solar system.',
+        plain:
+          'To regulate more or less the process of existence of the three-brained beings arising there, and to bring it into accord with the general world harmony.',
+      },
+      {
+        theme: 4,
+        idea:
+          'And thus to one of the planets of this solar system, the planet called “Earth”, a Messenger was once sent from our Endlessness — a certain **Ashiata Shiemash**.',
+        plain:
+          'The Messenger who is the subject of chapter 25, and whose entire work was destroyed, is introduced here in one clause.',
+      },
+      {
+        theme: 4,
+        idea:
+          'And as Beelzebub had fulfilled a special task indispensable to his mission, this Messenger, upon his return to the Sun Absolute, earnestly besought His Endlessness to pardon the once young and fiery but now aged Beelzebub.',
+        plain:
+          'This is the only account the book gives of how the pardon came. Beelzebub did not ask. **Ashiata Shiemash asked for him** — because Beelzebub had done something the Messenger could not have done without.',
+      },
+      {
+        theme: 4,
+        idea:
+          'In view of this request of Ashiata Shiemash, and also of the modest and conscious existence of Beelzebub himself, our Maker Creator pardoned him and gave him permission to return to the place of his arising.',
+        plain:
+          'Two grounds are given: another being’s request, and Beelzebub’s own modest and conscious existence during the exile. The second is the one that matters.',
+      },
+      {
+        theme: 5,
+        idea:
+          'His influence and authority, far from having declined during his exile, had on the contrary greatly increased.',
+        plain:
+          'Since all those around him clearly recognized that, thanks to the long years he had spent in unaccustomed conditions, his knowledge and experience had inevitably been broadened and deepened.',
+      },
+      {
+        theme: 5,
+        idea:
+          'And so, when events of great importance occurred on one of the planets of the solar system Pandetznokh, Beelzebub’s old friends decided to intrude upon him and invite him to the conference concerning these events.',
+        plain:
+          'That is the reason for the whole journey. The exile, which he experienced as a punishment, is what made him worth asking.',
+      },
+      {
+        theme: 6,
+        idea:
+          'At the time to which our tale refers, all those aboard the big space ship Karnak were occupied either with their duties, or simply with actualizing what is called “active being-mentation”.',
+        plain:
+          'Among the passengers one very handsome boy stood out; he was always near Beelzebub himself. This was **Hassein, the son of Beelzebub’s favorite son, Tooloof**.',
+      },
+      {
+        theme: 6,
+        idea:
+          'After his return home from exile, Beelzebub had seen his grandson Hassein for the first time and, appreciating his good heart — and also owing to what is called “family attraction” — had taken an instant liking to him.',
+        plain:
+          'He had never met the boy before. The first time he did, he liked him at once.',
+      },
+      {
+        theme: 6,
+        idea:
+          'And as the moment happened to coincide with the time when the Reason of young Hassein needed to be developed, Beelzebub, now having a good deal of free time, took charge of the education of his grandson himself, and from then on kept Hassein with him wherever he went.',
+        plain:
+          'For his part, Hassein so loved his grandfather that he would not stir a step without him, and eagerly absorbed everything he said or taught.',
+      },
+      {
+        theme: 6,
+        idea:
+          'As this narrative begins, Beelzebub, Hassein, and **Ahoon**, the devoted old servant who always accompanied Beelzebub everywhere, were sitting on the highest “kasnik”, or upper deck, of the Karnak.',
+        plain:
+          'They were sitting under the “kalnokranonis”, a sort of glass bell, talking among themselves while observing the boundless space.',
+      },
+      {
+        theme: 7,
+        idea:
+          'Beelzebub was speaking about the solar system where he had spent many years. He was describing the peculiarities of the nature of a planet called “Venus”.',
+        plain:
+          'The first thing the reader hears Beelzebub say is about Venus — and then the chapter stops.',
+      },
+      {
+        theme: 7,
+        idea:
+          'During the conversation, word was brought to Beelzebub that the captain of the ship wished to speak with him, and Beelzebub gave his consent.',
+        plain:
+          'Which is the hinge of the whole book: the grandfather leaves the boy, the captain takes over, and the next chapter begins with the captain explaining the cylinder.',
       },
     ],
   },
