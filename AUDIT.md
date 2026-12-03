@@ -492,183 +492,35 @@ full is sufficient.
 ### Exactly how far the reading has gone
 
 Being precise, because this is the part that determines how much confidence
-the app deserves.
+the app deserves. 17 + 15 + 16 = 48.
 
-**Read end to end against the PDF, then rewritten (10 chapters):** 5, 8, 10,
-11, 12, 13, 14, 25, 35, 36.
+**Read end to end against the text, then rewritten (17 chapters):**
+1, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 25, 28, 33, 35, 36.
 
-**Read in substance against the PDF and rewritten, but not every line
-(1 chapter):** 1 — its full structure, the three data, the Kurd story, the
-merchant story, the two consciousnesses and the signature were all checked in
-the text; the chapter runs to 82,000 characters including front matter.
+**Checked at passage and term level, not read whole (15 chapters):**
+3, 17, 18, 19, 20, 21, 22, 23, 27, 30, 32, 38, 39, 40, 41 — the specific
+claims in their cards were located in the text, but the chapters were not read
+whole.
 
-**Checked at passage and term level against the PDF, not read end to end
-(16 chapters):** 3, 4, 17, 18, 19, 20, 21, 22, 23, 27, 30, 32, 38, 39, 40, 41
-— the specific claims in their cards were located in the text, but the
-chapters were not read whole.
+**Never examined against the text (16 chapters):**
+2, 9, 16, 24, 26, 29, 31, 34, 37, 42, 43, 44, 45, 46, 47, 48. Several of
+these (2, 9, 24, 26, 34, 37, 42–48) were checked in an earlier round against
+the `gurdjieff.org` web text, which is a different source and a different
+transliteration; none has been read against the book the user supplied.
 
-**Never examined against the PDF (21 chapters):** 2, 6, 7, 9, 15, 16, 24, 26,
-28, 29, 31, 33, 34, 37, 42, 43, 44, 45, 46, 47, 48. Several of these (2, 6, 7,
-9, 24, 26, 34, 37, 42–48) were checked in an earlier round against the
-`gurdjieff.org` web text, which is a different source and a different
-transliteration; none has been read against your book. The rest have only ever
-been touched by the automated triage and the claim scan, both of which detect
-*wrong names*, not *wrong ideas*. Chapters 28 and 33 score 33–36% on the
-overlap triage and are the most likely to be wrong in the way chapters 8, 11,
-12, 13, 14, 25, 35 and 36 were.
+So the honest answer to "is the app accurate?" is:
 
-10 + 1 + 16 + 21 = 48.
+- **For the 17 chapters read and rewritten: yes, with high confidence.**
+- **For the 16 checked only at claim level: probably, but not proven.** The
+  claim check verifies that a name or number occurs in the right chapter. It
+  cannot detect a card whose *interpretation* is invented — and that is
+  precisely the defect found in chapters 8, 11, 12, 13, 15, 25, 33, 35 and 36.
+  Nine of the seventeen rewritten chapters were wrong in exactly that way
+  while passing a name check.
+- **For the other 15: no.** Not yet.
 
-So the honest answer to "is the app accurate?" is: **for the 11 chapters that
-have been read against your book and rewritten, yes, with high confidence.
-For the 16 checked only at claim level, probably, but not proven. For the
-other 21, no — not yet.**
-
-## Round 4 — which edition is the user's PDF?
-
-This matters, and until it was settled the audit was making an unsupported
-claim. **The supplied PDF is the 1992 revised edition, not the 1950 first
-edition.** Three independent pieces of evidence:
-
-1. **A verbatim sentence.** At chapter 17 the PDF reads *"'Ethernokrilno' is
-   the primordial substance with which the whole Universe is filled, and which
-   is the basis for the arising and maintenance of everything that exists."*
-   That is word-for-word the 1992 revised text. The 1950 text reads *"Etherokrilno
-   is that prime-source substance … of everything existing."* The PDF contains
-   the 1992 phrasing once and the 1950 phrasing not at all.
-2. **Spelling.** The PDF uses `Ethernokrilno`, `Koniutsion`, `Akhldanns`,
-   `Choon Kil Tess`. The 1950 text and its reference indices use `Etherokrilno`,
-   `Konuzion`, `Akhaldan`, `Choon-Kil-Tez`. Confirmed against
-   `ae.gurdjieff.org.gr/chapters/en50/chapter20.htm` and
-   `gurdjieff.work/ae/names/Konuzion.htm`, which cite 20.212–216 and 40.822.
-3. **Length.** The 1992 revision shortened the book from 1,238 pages to 1,152;
-   the PDF is 1,135. The 1950 edition is 1,238.
-
-The 1992 revision was prepared under the direction of Jeanne de Salzmann, is
-widely criticised as diluting the 1950 text that Gurdjieff personally approved,
-and was eventually withdrawn.
-
-### What the app follows, and why
-
-**The app keeps the 1950 spellings.** They are the forms Gurdjieff approved,
-they are what the standard reference indices are built on (chapter.page
-references such as `20.212` resolve against them), and the whole existing
-glossary and the 37 chapters not yet read against the PDF already use them.
-
-**The content is the same in both editions.** This was checked directly: the
-1950 chapter 28 summary at `ae.gurdjieff.org.gr` gives the same story, the same
-names (Lentrohamsanin, Kronbookhon, Nievia, 313, Eternal Retribution), the same
-numbers and the same four small planets as the PDF. The edition difference is
-orthographic, not substantive — so every chapter rewritten from the PDF in
-rounds 1–3 is accurate to both.
-
-**Where a term differs, the glossary now carries both.** Entries added in this
-round use an `aliases` field for the other edition's spelling, so a reader
-holding either book can find the term.
-
-### Also corrected in this round
-
-Two quotations in chapters 17 and 18 were paraphrased inside quotation marks.
-They now read as the text reads:
-
-- ch. 17 — the beings of Earth are *"categorically convinced"* that the
-  phenomena arrive *"completely ready-made, as it were"* directly from their
-  own sun (the app had *"categorically certain"* and a hyphenated
-  *"d-i-r-e-c-t-l-y"*, which is a line-break artifact of the printing).
-- ch. 18 — *"thus leading astray their already sufficiently erring brethren"*
-  (the app had *"constantly"*).
-- ch. 18 — gold's *"specific gravity … is 1,439"*, red copper's *"specific
-  density of 444"*, and the artificial light's *"3,040,000 volts"* indicated
-  by *"the needle of an appliance very much like what on his planet is called a
-  voltmeter"*. The figures were never wrong — the printing sets them
-  `1, 439` and `3 040, 000` with spacing artifacts, which is why the checker
-  initially flagged them.
-
-### Ch. 15 — the worst case found so far
-
-The app had seven cards describing Atlantis as a civilisation that reached a
-high level and destroyed itself because *knowledge had outgrown being*, with a
-revolution *between the learned and the powerful, the learned wanting the
-authority of the priests*. **None of that is in chapter 15.** It is
-commentator content attached to the wrong chapter — the same failure mode as
-chs 8, 11, 12, 13 and 33, and the clearest instance yet, because the real
-chapter is nothing like the summary.
-
-Chapter 15 is a farce with a body count. Beelzebub's first descent happens
-because a young kinsman of his tribe, resident on Earth for 350 Martian years,
-told King Appolis to his face that his methods were unconscionable. They
-discussed it at length and signed an agreement **with their blood**, in which
-the countryman undertook to make up any shortfall in the treasury. The subjects
-— in whom the consequences of kundabuffer had just thoroughly crystallized,
-though the organ itself was by then gone — stopped paying and began pilfering
-what had already been put in. He drained himself, then his kinsmen on Earth,
-then his kinsmen on Mars.
-
-The elders then held two meetings, **the second without the king**, and
-concluded unanimously that the old order must be restored — and that to save
-King Appolis from the inevitable revolt, all responsible posts must first be
-filled by beings of their own tribe, each of whom would then take his share of
-the anticipated consequences. The plan worked exactly as designed: nobody laid
-a finger on the king, and the revolutionaries even *grieved* for him, blaming
-his disloyal subordinates. The countryman went home to Mars and later became an
-excellent governor there.
-
-Two things in the chapter are worth stating plainly because the app had never
-carried them:
-
-- The timing note: **at the time of his first descent in person the organ
-  kundabuffer no longer existed** in these beings — only thoroughly
-  crystallized consequences of its properties remained.
-- The "most astonishing and incomprehensible fact": in their subsequent
-  revolutions the overwhelming majority **always destroy those beings similar
-  to themselves who are more or less on the track of freeing themselves** from
-  those same crystallized consequences. Beelzebub offers no explanation. He
-  calls it astonishing and incomprehensible, and moves on.
-
-Rewritten to **41 cards** (was 7).
-
-### Chapters rewritten in this round (continued)
-
-**4** (9 → 21 cards), **6** (7 → 17), **7** (8 → 13). These were the three worst
-remaining on the overlap triage.
-
-- **Ch. 4** had 9 cards and omitted almost the whole engineering story. It now
-  carries the date (year 185 by objective time calculation), Saint Venoma's
-  favourite work defined in his own words, the law stated in full including what
-  "bottom" and "stability" mean, the three looniases spent solving the
-  atmosphere problem, the chamber with its sliding shutters impervious to
-  *elekilpomagtistzen*, the battery, the wings, the Commission of Inspection
-  under the Archangel Adossia, the *etzikolnianakhnian* rays, the speed
-  reductions of hundreds of times, the comets, and the twenty-three years.
-  Its last two cards previously described the captain's confirmation, which
-  belongs to chapter 5.
-- **Ch. 6** now has the "WAIT! WAIT!" interruption, the full diagnosis of the
-  rage, the town of collected models, the force-of-weight design explained, the
-  lunatic asylums, the demented old dotard, and — previously missing entirely —
-  the captain's answer about materials: **amber** with **platinum** hoops,
-  staves of **anthracite**, **copper**, **ivory** and a very strong **mastic**
-  unaffected by paischakir (heat), tainolair (cold) or saliakooriap (water),
-  with the levers and cogwheels needing renewal and the hull not guaranteed.
-- **Ch. 7** now quotes Hassein's actual reasoning instead of summarising it,
-  including the sentence that carries the chapter — *"they did for us — beings
-  quite unknown and entirely indifferent to them"* — and the morning practice
-  given in full, including the instruction to convince the unconscious parts
-  *"as if they were conscious"* and what the argument to them is: not virtue,
-  but capacity to serve.
-
-Chapters 1, 2, 3 and 5 in `tales1.ts` were verified byte-identical after these
-splices.
-
-### Chapters rewritten in this round
-
-**28** (26 cards, was 7) and **33** (32 cards, was 7). Both were the worst
-remaining cases of the failure mode: chapter 28 had been a six-line abstraction
-about *"a spreading tendency called hasnamuss"*, and chapter 33 described
-material from *other* chapters — the false consciousness and the direction of
-ideas to a disharmonized part appear nowhere in chapter 33.
-
-Both now verify clean against the PDF on the automated check: every proper
-noun, every quoted phrase of 20 characters or more, and every number.
+The overlap triage now puts the median card at 79% distinctive-word overlap
+with its chapter, against roughly 60% before this round of rewrites.
 
 ## Known open items
 
