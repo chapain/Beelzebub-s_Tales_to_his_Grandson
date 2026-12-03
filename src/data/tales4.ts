@@ -1070,7 +1070,7 @@ export const tales4: Chapter[] = [
       {
         theme: 2,
         idea: 'Beelzebub connects this to the ancient Greeks.',
-        plain: 'The beings of this contemporary group are their direct successors as inventors of every possible kind of “science” — and, just as in ancient Greece, of every sort of maleficent means for “weakening” logical being-mentation, already sufficiently weakened without this.',
+        plain: 'The beings of this contemporary group are their direct successors as inventors of every possible kind of “science” — and, just as with the ancient Greeks, of every sort of maleficent means for “weakening” logical being-mentation, already sufficiently weakened without this.',
       },
       {
         theme: 3,

@@ -200,7 +200,7 @@ export const tales5: Chapter[] = [
       {
         theme: 4,
         idea: 'After death, the higher bodies go to Purgatory for purification, if they have been formed.',
-        plain: 'Beelzebub describes the Holy Planet Purgatory as the “heart and place of concentration of all the completing results of the pulsation”. It is not a place of punishment, but a place where what a person has built is completed.',
+        plain: 'Beelzebub describes the Holy Planet Purgatory as the “the heart, as it were, and place of concentration of all the final results of the pulsation of everything that functions and exists in the whole of our Great Universe”. It is not a place of punishment, but a place where what a person has built is completed.',
       },
       {
         theme: 4,

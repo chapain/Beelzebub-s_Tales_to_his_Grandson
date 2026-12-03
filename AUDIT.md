@@ -603,3 +603,106 @@ defect that was actually present in nine chapters.
    the historical Buddha; "Faith, Love, Hope" correspond to Saint Lama /
    Divine Jesus / Mohammed. The app's cards follow the in-book usage, which is
    correct for a guide to the book.
+
+---
+
+## Round 4 — chapter 47, a rendering regression, and the gist blind spot
+
+### Chapter 47 rewritten (6 cards → 41 cards, 10 themes)
+
+It was six vague cards about "impartial thinking". It is in fact the climax of
+the whole book. Now carries the egolionopty and the four All-Quarters
+Maintainers, the hymn in full, the restoration of the horns by decree of the
+Arch-Cherub Peshtvogner paid for by renouncing particles of one's own, the
+forks (Ternoonald at the fourth, then a fifth of a special form — Podkoolad),
+Ahoon prostrate, Hassein in the posture of Harnatoolkpararana, the crocodile
+quotation, and the closing answer about implanting an organ like kundabuffer
+whose property is constant awareness of one's own death.
+
+### A rendering regression I introduced, and removed
+
+Card text is rendered as plain JSX (`{card.idea}`), **not** markdown. I had
+been writing `**bold**` into `idea`/`plain`/`gist`/`summary` fields, so the
+reader saw literal asterisks. `git show main:` confirms **zero** such spans on
+the base commit — all 102 were introduced by this session's rewrites, in chs.
+2, 6, 15, 16, 45 and 47. All stripped. The JSDoc `/** … */` comments in
+`glossary.ts`, `life.ts` and `meetings.ts` are unrelated and were left alone.
+
+### Three accuracy defects found while verifying chapter 47
+
+1. **"All-Quarter Maintainer" → "All-Quarters Maintainer"** (4 occurrences).
+   The book writes "All-Quarters" in all nine of its occurrences; I had
+   dropped the *s*.
+2. **Removed a fabricated detail.** A cross-reference claimed kundabuffer was
+   implanted "at the root of the tail". That phrase does not occur anywhere in
+   the book. Replaced with what ch. 10 and ch. 21 actually say: the organ was
+   "devised and brought into existence by the incomparable Angel Looisos", and
+   its removal was later commanded once it had become superfluous.
+3. **Restored a clause silently dropped from a quote**: Hassein's "as well as
+   to every other cosmic unit except yourself".
+
+### The gist blind spot — and why it mattered
+
+`/tmp/chk.py` scanned **quotes and numbers only over `cards:`**, never over the
+`gist` or the theme summaries. Two chapters carried unverified assertions in
+their gist that the card-only scan could not see. Patched: quotes and numbers
+now scan the whole chapter body.
+
+What the wider scan then found, and what was fixed:
+
+- **Ch. 8 gist**: "the Earth had not even finished cooling when the Martians
+  arrived". The book's ch. 8 says *"When **we** first arrived in that solar
+  system and settled on the planet Mars, nothing existed as yet on the planet
+  Earth, which had not even had time to cool off entirely after its
+  concentration."* The substance was right; the **agent** was wrong — it is
+  Beelzebub's own tribe, not "the Martians". Rewritten as a quotation.
+- **Ch. 10 card**: "The Martians got used to this and told themselves…". The
+  book says *"**We** gradually got used to this last peculiarity of theirs,
+  telling ourselves…"* — again Beelzebub's tribe. Replaced with the verbatim
+  sentence plus a note on who is speaking.
+- **Ch. 36 card**: "just as in ancient Greece". The book says "the ancient
+  Greeks"; the app's paraphrase "ancient Greece" tripped the checker. Now
+  "just as with the ancient Greeks". The underlying claim is accurate.
+
+### Five genuine misquotes, all fixed
+
+| Ch. | App had | Book has |
+| --- | --- | --- |
+| 1 | "instructive article**s**" | "instructive article" (singular) |
+| 18 | "the whole **of the** Universe" | "the whole Universe" |
+| 23 | "people who became wild" | "people who had, as they say, 'gone wild'" |
+| 23 | "in a **way** unbecoming to three-centered beings" | "in a **manner** unbecoming…" |
+| 39 | "heart and place of concentration of all the **completing** results of the pulsation" | "the heart, **as it were**, and place of concentration of all the **final** results of the pulsation of everything that functions and exists in the whole of our Great Universe" |
+
+### A near-miss worth recording: instincto-terebelnian
+
+The 1992 PDF prints **"instincto-titillarian"**; "terebelnian" does not occur
+in it at all. The checker therefore flagged the app's **"instincto-terebelnian"
+— and I "fixed" it to the 1992 form. That was wrong.** The 1950 edition
+prints 'instincto-terebelnian', and the app's standing policy is to keep 1950
+spellings. Reverted, and the 1992 form recorded as a glossary `alias` on a new
+entry, *Instincto-terebelnian* (now 104 terms).
+
+The same check also caught that the app hyphenated **"intentional suffering"**,
+which the book always writes with a space (17 occurrences, never hyphenated).
+Unhyphenated, and ch. 21's card now carries Saint Buddha's prescription
+verbatim.
+
+### Two spelling questions settled against the 1950 edition
+
+- **Bokhara / Bukhara.** The 1992 PDF prints "Bukhara" (7×) and "Bukharian"
+  (5×). The **1950 edition prints "Bokhara"** — chapter 41 is titled "The
+  Bokharian Dervish Hadji-Asvatz-Troov", and the text has "Upper Bokhara",
+  "Lower Bokhara", "cold Bokharan 'Shila-Plav'". **The app is correct as it
+  stands. Do not "fix" it to Bukhara.**
+- **"shila pilaff" vs "Shila-Plav".** 1992 prints "shila pilaff"; 1950 prints
+  "Shila-Plav". The app follows 1992 and explicitly notes it is "a dish, not a
+  name". Left as is.
+
+### Sweep state after this round
+
+`tsc --noEmit`, `npm test`, `npm run build` all green.
+**24 of 48 chapters now verify fully clean** (no proper-noun, quote or number
+flags). The remaining 24 are flagged only for the documented causes: 1950-vs-
+1992 edition variants, PDF spacing artifacts in numerals, and ordinary English
+words at the start of a sentence in the app's own connective prose.

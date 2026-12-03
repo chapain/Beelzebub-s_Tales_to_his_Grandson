@@ -181,6 +181,11 @@ export const GLOSSARY: GlossaryEntry[] = [
     def: 'The capacity to do what one has decided, independent of moods and circumstances. It is described as something ordinary people do not yet have.',
   },
   {
+    term: 'Instincto-terebelnian',
+    aliases: ['instincto-titillarian'],
+    def: 'Beelzebub’s name for the Reason of the beings of Earth as it stands at present: “a Reason which functions only from corresponding shocks from without”. It is the diagnosis Saint Buddha set out to work against. The 1992 revised edition prints the same term as “instincto-titillarian”.',
+  },
+  {
     term: 'Conscious labour',
     def: 'Work done deliberately, with awareness of its purpose, in contrast to the automatic labour that keeps most people busy.',
   },

@@ -58,7 +58,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 0,
-        idea: 'He treats the sudden urge to write “instructive articles” as a new disease of contemporary people.',
+        idea: 'He treats the sudden urge to write “instructive article” as a new disease of contemporary people.',
         plain: 'His joke is that whole populations have come down with a compulsion to publish, and that he has caught it too — which is his excuse for being an amateur.',
       },
       {

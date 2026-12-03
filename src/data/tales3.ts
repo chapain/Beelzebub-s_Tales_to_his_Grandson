@@ -120,7 +120,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 0,
-        idea: 'Inside the Hrhaharhtzaha, Beelzebub and Harharkh were sealed off from “the whole of the Universe”.',
+        idea: 'Inside the Hrhaharhtzaha, Beelzebub and Harharkh were sealed off from “the whole Universe”.',
         plain: 'The pump emptied the chamber of every cosmic result, so that for a moment they became “nonparticipating eyewitnesses” of world-laws that ordinary beings call great inscrutable mysteries.',
       },
       {
@@ -303,7 +303,7 @@ export const tales3: Chapter[] = [
       },
       {
         title: 'The genuine teaching and the cure',
-        summary: 'Havatvernonis of Saint Buddha, an “instincto-terebelnian” Reason, and intentional-suffering.',
+        summary: 'Havatvernonis of Saint Buddha, an “instincto-terebelnian” Reason, and intentional suffering.',
       },
       {
         title: 'What became of it',
@@ -328,8 +328,8 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 1,
-        idea: 'The Reason of the beings of Earth is “instincto-terebelnian”, and the cure for it is “intentional-suffering”.',
-        plain: 'Beelzebub’s diagnosis is harsh: their Reason works by instinct, not by conscious intention. His prescription is equally harsh: suffering undertaken on purpose, instead of suffering that comes automatically.',
+        idea: 'The Reason of the beings of Earth is “instincto-terebelnian” — the book’s own gloss: “a Reason which functions only from corresponding shocks from without”.',
+        plain: 'Beelzebub’s diagnosis is harsh: their Reason works by outward shock, not by conscious intention. The means Saint Buddha gave against it is “intentional suffering” — book wording: “One of the best means of rendering ineffective the predisposition in your nature to crystallize the consequences of the properties of the organ kundabuffer is ‘intentional suffering’; and the greatest ‘intentional suffering’ can be obtained in our presences by compelling ourselves to endure the displeasing manifestations of others toward ourselves.”',
       },
       {
         theme: 2,
@@ -447,7 +447,7 @@ export const tales3: Chapter[] = [
       {
         theme: 0,
         idea: 'The first time the question arose, the center of culture was Tikliamish, and the “learned being” who began it was named Menitkel.',
-        plain: 'His erudite work “proved” that the apes had descended from “people who became wild”. All believed his “Auntie’s darling” without any essence-criticism, and a false feeling grew that the ape-beings were “sacred”.',
+        plain: 'His erudite work “proved” that the apes had descended from “people who had, as they say, ‘gone wild’”. All believed his “Auntie’s darling” without any essence-criticism, and a false feeling grew that the ape-beings were “sacred”.',
       },
       {
         theme: 0,
@@ -482,7 +482,7 @@ export const tales3: Chapter[] = [
       {
         theme: 4,
         idea: 'But the beings of Earth had begun to remove this sacred substance merely for the satisfaction of the impulse now called “pleasure”.',
-        plain: 'Beelzebub’s comment is flat: they had already begun to exist “in a way unbecoming to three-centered beings”. The chapter’s last word is on how the finest material gets spent on the cheapest impulse.',
+        plain: 'Beelzebub’s comment is flat: they had already begun to exist “in a manner unbecoming to three-centered beings”. The chapter’s last word is on how the finest material gets spent on the cheapest impulse.',
       },
     ],
   },

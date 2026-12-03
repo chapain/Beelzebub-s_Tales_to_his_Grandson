@@ -9,7 +9,7 @@ export const tales2: Chapter[] = [
     label: 'Chapter 8',
     part: 'First Book',
     title: 'The Impudent Brat Hassein, Beelzebub’s Grandson, Dares to Call Men “Slugs”',
-    gist: 'Hassein asks about the beings his grandfather once called “slugs”, and Beelzebub establishes how much he saw of them at first hand — including the fact that the Earth had not even finished cooling when the Martians arrived.',
+    gist: 'Hassein asks about the beings his grandfather once called “slugs”, and Beelzebub establishes how much he saw of them at first hand — including the fact that when they first arrived in that solar system and settled on the planet Mars, nothing existed as yet on the planet Earth, “which had not even had time to cool off entirely after its concentration.”',
     themes: [
       {
         title: 'Hassein asks his own question',
@@ -293,7 +293,7 @@ export const tales2: Chapter[] = [
       {
         theme: 4,
         idea: 'Their numbers would rapidly diminish, then noticeably increase whenever there was a lull.',
-        plain: 'The Martians got used to this and told themselves that the property must have been given to the organ kundabuffer intentionally.',
+        plain: 'Book wording: “We gradually got used to this last peculiarity of theirs, telling ourselves that obviously, for certain higher considerations, this property must have been given to the organ kundabuffer intentionally by the Most High Commission.” Note the agent: “we”, “telling ourselves”. It is Beelzebub’s own tribe who reasoned this, not beings in general.',
       },
       {
         theme: 4,
