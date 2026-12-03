@@ -3933,121 +3933,55 @@ export const tales1: Chapter[] = [
     ],
     cards: [
       {
-        theme: 0,
-        idea: '“WAIT! WAIT!” Beelzebub interrupts: what the captain has just described must surely be that ephemeral idea the beings of Earth called “perpetual motion”.',
-        plain:
-          'An idea “for the sake of which at one time great numbers of them went quite ‘mad’ or even perished.” He does not let the captain finish before naming what he is looking at.',
+        theme: 0, idea: ': “for the sake of which at one time great numbers of them went quite ‘mad’ or even perished.”', plain: '“WAIT! WAIT!” Beelzebub interrupts: what the captain has just described must surely be that ephemeral idea the beings of Earth called “perpetual motion”.',
       },
       {
-        theme: 0,
-        idea:
-          'It once happened on that ill-fated planet that somebody got the “crazy notion” into his head that he could invent a “mechanism” that would run forever without requiring any material from the outside.',
-        plain:
-          'That is the whole idea, stated in one clause: motion with no input. Everything after follows from taking it seriously.',
+        theme: 0, idea: 'It once happened on that ill-fated planet that somebody got the “crazy notion” into his head that he could invent a “mechanism” that would run forever without requiring any material from the outside.', plain: 'That is the whole idea, stated in one clause: motion with no input. Everything after follows from taking it seriously.',
       },
       {
-        theme: 0,
-        idea:
-          'This notion so took everybody’s fancy that most of the crackpots of that peculiar planet began thinking about it and trying to produce this “miracle”.',
-        plain:
-          'For one reason or another they were all quite determined to invent what they imagined would be a “simple matter”.',
+        theme: 0, idea: 'This notion so took everybody’s fancy that most of the crackpots of that peculiar planet began thinking about it and trying to produce this “miracle”.', plain: 'For one reason or another they were all quite determined to invent what they imagined would be a “simple matter”.',
       },
       {
-        theme: 0,
-        idea:
-          'Whenever external conditions permitted, many gave themselves up to the search, without any inner data for such work — some relying upon their “knowledge”, others upon “luck”, but most of them driven by an already full-blown psychopathy.',
-        plain:
-          'Beelzebub’s diagnosis is precise: to invent perpetual motion became the “rage” there, and every crank felt obliged to be interested in this question.',
+        theme: 0, idea: 'Whenever external conditions permitted, many gave themselves up to the search, without any inner data for such work — some relying upon their “knowledge”, others upon “luck”, but most of them driven by an already full-blown psychopathy.', plain: 'Beelzebub’s diagnosis is precise: to invent perpetual motion became the “rage” there, and every crank felt obliged to be interested in this question.',
       },
       {
-        theme: 1,
-        idea:
-          'He was once in a town where a large number of “models” and all kinds of “descriptions” of proposed mechanisms for this perpetual motion had been collected.',
-        plain:
-          '“What could not be found there? What ingenious and complicated machines did I not see? In any single one of these mechanisms there were more ideas and ‘wiseacrings’ than in all the laws of world-creation and world-existence.”',
+        theme: 1, idea: 'He was once in a town where a large number of: “What could not be found there? What ingenious and complicated machines did I not see? In any single one of these mechanisms there were more ideas and ‘wiseacrings’ than in all the laws of world-creation and world-existence.”', plain: 'He was once in a town where a large number of “models” and all kinds of “descriptions” of proposed mechanisms for this perpetual motion had been collected.',
       },
       {
-        theme: 1,
-        idea:
-          'In these innumerable models and plans, the idea of using what is called the “force of weight” predominated.',
-        plain:
-          'The design was this: a complicated mechanism was meant to lift a “certain weight”, which was then supposed to fall, and by its fall to set the whole mechanism in motion — and this motion would again lift the weight, and so on without end.',
+        theme: 1, idea: 'In these innumerable models and plans, the idea of using what is called the “force of weight” predominated.', plain: 'The design was this: a complicated mechanism was meant to lift a “certain weight”, which was then supposed to fall, and by its fall to set the whole mechanism in motion — and this motion would again lift the weight, and so on without end.',
       },
       {
-        theme: 2,
-        idea:
-          'The result of all this was that thousands of these unfortunates were shut up in “lunatic asylums”.',
-        plain:
-          'And thousands more, lost in this dream, completely neglected to fulfil even those being-duties that had somehow been established there in the course of many centuries — or else fulfilled them in the worst possible way.',
+        theme: 2, idea: 'The result of all this was that thousands of these unfortunates were shut up in “lunatic asylums”.', plain: 'And thousands more, lost in this dream, completely neglected to fulfil even those being-duties that had somehow been established there in the course of many centuries — or else fulfilled them in the worst possible way.',
       },
       {
-        theme: 2,
-        idea:
-          'Beelzebub asks how many of them had to pay for this ephemeral idea “with all the material and spiritual welfare that they had previously acquired at great cost”.',
-        plain:
-          'The cost was not only the years spent. It was everything they already had, spent on nothing.',
+        theme: 2, idea: 'Beelzebub asks how many of them had to pay for this ephemeral idea “with all the material and spiritual welfare that they had previously acquired at great cost”.', plain: 'The cost was not only the years spent. It was everything they already had, spent on nothing.',
       },
       {
-        theme: 3,
-        idea:
-          'The craze ended when some quite demented being with one foot already in the grave — an “old dotard”, as they say, who had somehow acquired a certain authority — proved by “calculations” known only to himself that it was absolutely impossible to invent perpetual motion.',
-        plain:
-          '“I don’t know how it would all have ended” had this not happened. Beelzebub tells it with the detail intact: the definitive proof came from a madman, by arithmetic nobody else could check.',
+        theme: 3, idea: 'The craze ended when some quite demented being with one: “I don’t know how it would all have ended”', plain: 'The craze ended when some quite demented being with one foot already in the grave — an “old dotard”, as they say, who had somehow acquired a certain authority — proved by “calculations” known only to himself that it was absolutely impossible to invent perpetual motion.',
       },
       {
-        theme: 4,
-        idea:
-          '“Now, my dear Captain, after your explanation, I can understand very well how the cylinder invented by the Archangel Hariton works. It is the very thing those unfortunates dreamed of.”',
-        plain:
-          'This is the turn of the chapter. The machine the Earthly cranks could not build exists — and it is the ship they are standing in.',
+        theme: 4, idea: '“Now, my dear Captain, after your explanation, I can understand very well how the cylinder invented by the Archangel Hariton works. It is the very thing those unfortunates dreamed of.”', plain: 'This is the turn of the chapter. The machine the Earthly cranks could not build exists — and it is the ship they are standing in.',
       },
       {
-        theme: 4,
-        idea:
-          'Indeed it can safely be said that, given atmosphere alone, this cylinder will work perpetually and without requiring any other outside materials.',
-        plain:
-          'Not “forever” in the abstract. Given atmosphere. Which is a condition the world happens to satisfy.',
+        theme: 4, idea: 'Indeed it can safely be said that, given atmosphere alone, this cylinder will work perpetually and without requiring any other outside materials.', plain: 'Not “forever” in the abstract. Given atmosphere. Which is a condition the world happens to satisfy.',
       },
       {
-        theme: 4,
-        idea:
-          'And since the world cannot exist without planets and hence without atmospheres, it follows that as long as the world does exist, and in consequence atmospheres, the cylinder-barrel invented by the Great Archangel Hariton will always work.',
-        plain:
-          'A perpetual motion machine, in the exact sense the Earthly inventors wanted — conditional on the world continuing to exist. Beelzebub does not claim more than that.',
+        theme: 4, idea: 'And since the world cannot exist without planets and hence without atmospheres, it follows that as long as the world does exist, and in consequence atmospheres, the cylinder-barrel invented by the Great Archangel Hariton will always work.', plain: 'A perpetual motion machine, in the exact sense the Earthly inventors wanted — conditional on the world continuing to exist. Beelzebub does not claim more than that.',
       },
       {
-        theme: 5,
-        idea:
-          'Then the question that matters: “Now just one question occurs to me — about the materials this cylinder-barrel is made of. Could you tell me, my dear Captain, what these materials are and how long they can last?”',
-        plain:
-          'The captain’s answer opens with a concession: “Although the cylinder-barrel does not last forever, it can certainly last a very long time.”',
+        theme: 5, idea: 'Then the question that matters: “Now just one question occurs to me — about the materials this cylinder-barrel is made of. Could you tell me, my dear Captain, what these materials are and how long they can last?”', plain: 'The captain’s answer opens with a concession: “Although the cylinder-barrel does not last forever, it can certainly last a very long time.”',
       },
       {
-        theme: 5,
-        idea:
-          'Its principal part is made of “amber” with “platinum” hoops, and the inner surfaces of the staves are composed of “anthracite”, “copper”, “ivory”, and a very strong “mastic”.',
-        plain:
-          'A mastic unaffected by “paischakir”, “tainolair”, “saliakooriap”, or even by the radiations of cosmic concentrations. The book’s own footnote glosses them: paischakir means heat, tainolair means cold, saliakooriap means water.',
+        theme: 5, idea: 'Its principal part is made of “amber” with “platinum” hoops, and the inner surfaces of the staves are composed of “anthracite”, “copper”, “ivory”, and a very strong “mastic”.', plain: 'A mastic unaffected by “paischakir”, “tainolair”, “saliakooriap”, or even by the radiations of cosmic concentrations. The book’s own footnote glosses them: paischakir means heat, tainolair means cold, saliakooriap means water.',
       },
       {
-        theme: 5,
-        idea:
-          'But the other parts — both the exterior levers and the cogwheels — must certainly be renewed from time to time, for though they are made of the strongest “metal”, long use will wear them out.',
-        plain:
-          'The working parts wear out. Only the cylinder itself is durable.',
+        theme: 5, idea: 'But the other parts — both the exterior levers and the cogwheels — must certainly be renewed from time to time, for though they are made of the strongest “metal”, long use will wear them out.', plain: 'The working parts wear out. Only the cylinder itself is durable.',
       },
       {
-        theme: 5,
-        idea: '“And as for the body of the ship, its long existence can certainly not be guaranteed.”',
-        plain:
-          'He would have said more, but at that moment a sound like the vibrations of a long minor chord from a far-off orchestra of wind instruments resounded through the ship.',
+        theme: 5, idea: '“And as for the body of the ship, its long existence can certainly not be guaranteed.”', plain: 'He would have said more, but at that moment a sound like the vibrations of a long minor chord from a far-off orchestra of wind instruments resounded through the ship.',
       },
       {
-        theme: 5,
-        idea:
-          'With an apology the captain rose, explaining that he must be needed on urgent business — since everybody knew he was with His Right Reverence, and no one would venture to trouble the ears of His Right Reverence for anything trifling.',
-        plain:
-          'A small comic observation about rank, and the reason the next chapter can begin with a boy left alone with his grandfather.',
+        theme: 5, idea: 'With an apology the captain rose, explaining that he must be needed on urgent business — since everybody knew he was with His Right Reverence, and no one would venture to trouble the ears of His Right Reverence for anything trifling.', plain: 'A small comic observation about rank, and the reason the next chapter can begin with a boy left alone with his grandfather.',
       },
     ],
   },
