@@ -458,8 +458,8 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 0,
-        idea: 'The materials inside the cylinder make any gas or ether expand.',
-        plain: 'The expansion pushes the lid open, the gas escapes, a fresh portion is drawn in, and the cycle repeats by itself.',
+        idea: 'The materials of the cylinder’s inner walls are isolated from each other by means of “amber”, and they force any cosmic substance inside to expand.',
+        plain: 'Whether it is atmosphere, air or ether, the walls make it expand until the interior is too small to hold it. The expansion pushes the hinged lid open, the substance escapes, “Nature abhors a vacuum” and a fresh portion is drawn in — and the cycle repeats by itself.',
       },
       {
         theme: 0,
@@ -473,23 +473,23 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 2,
-        idea: 'In empty space, where only the finest ether exists, the ship simply falls towards the nearest centre.',
-        plain: 'In the void the engine has almost nothing to work with, and it does not need much: the Law of Falling does the work.',
+        idea: 'In atmosphereless space, containing only “world ethernokrilno”, the ship simply falls toward the nearest stability.',
+        plain: 'There the cylinder has no work to do at all, because the Law of Falling can be employed to the full without it. That is why an empty region is the best of all for a contemporary ship.',
       },
       {
         theme: 2,
-        idea: 'This means the ship can change direction at will, which the older system could not do.',
-        plain: 'The earlier design could fall but not easily steer. Hariton’s system gives the pilot control as well as motion.',
+        idea: 'This means the ship can be given an impetus in any direction and fall wherever intended — without the complicated manipulations needed by the ships of the system of Saint Venoma.',
+        plain: 'The earlier design could fall but not easily steer. Hariton’s system gives the pilot control as well as motion, and saves him a great deal of machinery.',
       },
       {
         theme: 3,
-        idea: 'The new system is simpler, safer and more exact than anything built before it.',
-        plain: 'Progress here is not more machinery but less. The best solution is the one most in agreement with how the universe works.',
+        idea: 'The chapter ends with the captain’s comparison: in convenience and simplicity, contemporary ships are beyond comparison with the earlier ones.',
+        plain: 'The older ships were “often exceedingly complicated” and had none of the possibilities of the ships in use now. Progress here is not more machinery but less.',
       },
       {
         theme: 3,
-        idea: 'The captain’s account is cut short by a sound that signals the end of the conversation.',
-        plain: 'The story keeps interrupting itself. The ship has its own life and timetable, and the passengers are called away to eat.',
+        idea: 'He adds that the best solution is the one most in agreement with how the universe actually works.',
+        plain: 'A machine that cooperates with the Law of Falling needs almost nothing. A machine that fights it needs everything, and still loses.',
       },
     ],
   },
