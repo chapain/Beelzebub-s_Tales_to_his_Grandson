@@ -2,7 +2,6 @@
   "name": "All and Everything — a reader",
   "short_name": "All & Everything",
   "description": "A calm, one-sentence-at-a-time reader and study guide for Gurdjieff's All and Everything.",
-  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

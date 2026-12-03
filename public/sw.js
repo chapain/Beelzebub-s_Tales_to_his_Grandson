@@ -38,32 +38,38 @@ self.addEventListener('fetch', (event) => {
   // Only this site: never touch the optional AI endpoint or any other origin.
   if (url.origin !== self.location.origin) return;
 
+  // Read only from this app's own cache. Cache Storage is shared by every app
+  // on the origin, so a plain caches.match() could answer from a sibling app.
+  const openCache = () => caches.open(CACHE);
+
   // Pages: network first, so an update shows up at once; the cached shell is the fallback.
   if (request.mode === 'navigate') {
     event.respondWith(
       fetch(request)
         .then((response) => {
           const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put('./index.html', copy));
+          openCache().then((cache) => cache.put('./index.html', copy));
           return response;
         })
-        .catch(() => caches.match('./index.html').then((cached) => cached || caches.match('./'))),
+        .catch(() => openCache().then((cache) => cache.match('./index.html'))),
     );
     return;
   }
 
   // Everything else (hashed JS/CSS, fonts, icons): cache first, then network.
   event.respondWith(
-    caches.match(request).then(
-      (cached) =>
-        cached ||
-        fetch(request).then((response) => {
-          if (response.ok && response.type === 'basic') {
-            const copy = response.clone();
-            caches.open(CACHE).then((cache) => cache.put(request, copy));
-          }
-          return response;
-        }),
-    ),
+    openCache()
+      .then((cache) => cache.match(request))
+      .then(
+        (cached) =>
+          cached ||
+          fetch(request).then((response) => {
+            if (response.ok && response.type === 'basic') {
+              const copy = response.clone();
+              openCache().then((cache) => cache.put(request, copy));
+            }
+            return response;
+          }),
+      ),
   );
 });
