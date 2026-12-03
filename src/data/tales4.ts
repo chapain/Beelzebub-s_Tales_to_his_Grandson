@@ -1152,227 +1152,1356 @@ export const tales4: Chapter[] = [
     label: 'Chapter 28',
     part: 'First Book',
     title: 'The Chief Culprit in the Destruction of All the Very Saintly Labors of Ashiata Shiemash',
-    gist:
-      'The last chapter of the First Book, and the answer to the question the whole Book asks. Beelzebub names the real culprit: a learned being of Nievia called Lentrohamsanin, who inscribed on a kashireitleer of a hundred buffalo hides the idea that men should govern themselves. Having traced how that one invention destroyed everything Ashiata Shiemash built, he then defines the word “hasnamuss” at last — seven impulses, four kinds of being, and four small disharmonized planets.',
+    gist: 'The last chapter of the First Book, and the answer to the question the whole Book asks. Beelzebub names the real culprit: a learned being of Nievia called Lentrohamsanin, who inscribed on a kashireitleer of a hundred buffalo hides the idea that men should govern themselves. Having traced how that one invention destroyed everything Ashiata Shiemash built, he then defines the word hasnamuss at last — seven impulses, four kinds of being, and four small disharmonized planets.',
     themes: [
       {
-        title: 'Not the Babylonian scholars',
-        summary:
-          'Beelzebub begins by acquitting the learned beings assembled in Babylon, who are the usual suspect. They were merely like contagious bacilli. The real cause was one earlier invention.',
+        title: 'Those in Babylon were not primarily to blame',
+        summary: 'A distinction drawn before the tale begins, and the word that carries it.',
       },
       {
-        title: 'Lentrohamsanin of Nievia',
-        summary:
-          'How the future Universal Hasnamuss arose in a rich city, to elderly parents who had always had recourse to “toosy”, and what he became instead of a Being.',
+        title: 'Lentrohamsanin’s own cosmic status',
+        summary: 'A being who attained Objective Reason, and where he is now.',
       },
       {
-        title: 'The kashireitleer',
-        summary:
-          'The document itself, made of a hundred buffalo hides joined together, and its text — a text every reader will recognize.',
+        title: 'The kashireitleer, and why the story is told',
+        summary: 'An object, and the general practice a biography is made to illustrate.',
       },
       {
-        title: 'The banquet, the war, the republic',
-        summary:
-          'How a free feast turned one city, then a whole country, into a republic, and then into a battlefield.',
+        title: 'The argument of the inscription',
+        summary: 'A document that reads, two thousand years later, like a manifesto.',
       },
       {
-        title: 'The clean sweep',
-        summary:
-          'The papyrus, the Persian king, the three parties, and the Greek who left no memory even that such bliss had existed.',
+        title: 'The banquet, and the Messiah of divine consciousness',
+        summary: 'A free feast, an unprecedented object, and a proclamation from the table.',
       },
       {
-        title: 'What “hasnamuss” means',
-        summary:
-          'The promise kept at last: the word defined in its widest sense, the seven naloo-ossnian impulses, and the four kinds of hasnamuss individual.',
+        title: 'Two parties, and the first civil war',
+        summary: 'A document becomes a faction, and a faction becomes a war.',
       },
       {
-        title: 'The four small planets',
-        summary:
-          'Retribution, Remorse of Conscience, Repentance and Self-Reproach — and the one way back out.',
+        title: 'The horde, the republic, and the war on neighbours',
+        summary: 'What persuasion began is completed by force, and a state is founded on it.',
+      },
+      {
+        title: 'The great-grandson, and the question of the soul',
+        summary: 'An inherited copy, read aloud, and a subject change.',
+      },
+      {
+        title: 'Alexander, and the clean sweep',
+        summary: 'The last agent, and the completeness of what he removed.',
+      },
+      {
+        title: 'Hasnamuss defined',
+        summary: 'The promised definition, given after the example rather than before it.',
+      },
+      {
+        title: 'The four kinds of hasnamuss individual',
+        summary: 'A classification by what has been coated, and by what remains possible.',
+      },
+      {
+        title: 'The retributions, according to the kind',
+        summary: 'Four fates, and each proportioned to what the being attained.',
+      },
+      {
+        title: 'The four disharmonized planets',
+        summary: 'Places allotted deliberately, in the remotest corners of the Universe.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea:
-          'The learned beings assembled in Babylon were not primarily to blame for the destruction of Ashiata Shiemash’s work.',
-        plain:
-          'They had long since become proper to most terrestrial learned beings of new formation: like “contagious bacilli”, they were merely the unconscious disseminators of every kind of evil already existing among their own and subsequent generations.',
+        idea: 'The reminder: “You REMEMBER, my boy, I have already told you that the ’learned beings’ then assembled in the city of Babylon from almost the whole surface of the Earth were not primarily to blame for the arising of the factors that caused the final destruction of the surviving beneficent results of the conscious labors of the Very Saintly Ashiata Shiemash”',
+        plain: 'Not primarily to blame. Beelzebub begins by clearing those in Babylon of first responsibility, and the chapter’s title names a different culprit.',
       },
       {
         theme: 0,
-        idea:
-          'The basis of everything was an “invention” by a learned being named Lentrohamsanin, actualized at least two centuries before Beelzebub’s fifth sojourn first reached Babylon.',
-        plain:
-          'He too was a learned being of new formation. His invention reached the learned beings of the Babylonian epoch by means of a “kashireitleer” inscribed by Lentrohamsanin with his own hand.',
+        idea: 'And what they were: “but as had long before become proper to most of the terrestrial ’learned beings of new formation,’ they were merely, like ’contagious bacilli,’ the unconscious dissemmators of every kind of already existing evil”',
+        plain: 'Contagious bacilli, and unconscious disseminators. A bacillus spreads a disease it did not invent.',
+      },
+      {
+        theme: 0,
+        idea: 'And among whom: “among their own and subsequent generations.”',
+        plain: 'Their own and subsequent generations. The dissemination runs forwards, which is why the chapter matters.',
+      },
+      {
+        theme: 0,
+        idea: 'The basis of everything that followed: “The basis of all the great and small maleficent activities of those ’learned’ beings and of all their unconscious harmful manifestations leading to the destruction of the last remnants of the results”',
+        plain: 'The basis of all the great and small maleficent activities. Beelzebub is looking for a cause, not an excuse.',
+      },
+      {
+        theme: 0,
+        idea: 'And the results destroyed: “so beneficent for the three-brained beings there, of the very saintly conscious labors of the Essence-Loving Ashiata Shiemash”',
+        plain: 'Essence-Loving Ashiata Shiemash. The epithet is Beelzebub’s, and it sets the measure of what was lost.',
+      },
+      {
+        theme: 0,
+        idea: 'The cause named: “the ’invention’ of a learned being, well known in his day, who was also a ’learned being of new formation,’ named Lentrohamsanin.”',
+        plain: 'Lentrohamsanin, named in the first paragraph. The chapter is about one being’s invention.',
+      },
+      {
+        theme: 0,
+        idea: 'And the method of the research: “as my further detailed research on his saintly activities showed me”',
+        plain: 'Detailed research on saintly activities. Beelzebub’s evidence is investigation, and he says so.',
+      },
+      {
+        theme: 0,
+        idea: 'So the subject is fixed in the opening: not a crowd, but one invention.',
+        plain: 'One invention, and the crowd that carried it. The distinction is the chapter’s argument.',
       },
       {
         theme: 1,
-        idea:
-          'Lentrohamsanin arose on the continent of Asia in the city of Kronbookhon, the capital of Nievia.',
-        plain:
-          'His conception resulted from the blending of two heterogeneous “exioëharies” formed in two already elderly three-brained “keschapmartnian” beings, who had moved to the capital three terrestrial years before.',
+        idea: 'The reason for his attainment: “Thanks to the double ’center of gravity’ of his inner existence, the ’highest being-part’ of the presence of this terrestrial three-brained being was coated and perfected up to the required gradation of Objective Reason”',
+        plain: 'A double center of gravity, and Objective Reason attained. The attainment is real, and Beelzebub does not deny it.',
       },
       {
         theme: 1,
-        idea:
-          'He was the first-born of elderly and very rich parents who had always had recourse to “toosy” — as contemporary favorites express it, abortion.',
-        plain:
-          'So absorbed were they in acquiring riches that they did not wish to be hindered in the pursuit. By the time the father had built his fortune he had several caravans and caravanserais of his own; the mother first followed the profession of “toosidji”, then organized a “holy place” on a small mountain and spread propaganda that childless women who visited it would conceive.',
+        idea: 'And what he became: “later this highest being-part became, as I once told you, one of those 313 ’highest being- bodies’ who are called ’Eternal Hasnamuss Individuals’”',
+        plain: 'One of 313. The number is given here, and it is given again at the end of the chapter.',
       },
       {
         theme: 1,
-        idea:
-          'In their declining years they moved to Kronbookhon to exist solely for pleasure — and found that without a “result”, that is without a child, pleasure could never be complete.',
-        plain:
-          'They visited all sorts of holy places maintained for that purpose, with the exception of course of their own holy mountain, and tried every kind of “medical means”. When by chance the blending took place, there arose the long-awaited “God-sent result”, later called Lentrohamsanin.',
+        idea: 'And his place: “who have the place of their further existence in the Universe on a small planet named ’Eternal Retribution.’”',
+        plain: 'Eternal Retribution, a small planet. Beelzebub states the destination without commentary.',
       },
       {
         theme: 1,
-        idea:
-          'He was given the very best upbringing the Earth could provide, with tutors and teachers brought chiefly from the country today called Egypt — and yet in relation to all his “knowledge” he had acquired no Being whatever.',
-        plain:
-          'What had crystallized instead were the consequences of the properties of the organ kundabuffer: “vanity”, “self-love”, “swaggering”. His whole ambition was to be considered a “famous scientist”, not only in Nievia but over the whole surface of the planet.',
+        idea: 'The promise acknowledged: “Strictly speaking, as regards this terrestrial three-brained being Lentrohamsanin, I should now have to keep my promise and explain to you fully the expression ’hasnamuss’”',
+        plain: 'He should now have to keep his promise. Beelzebub acknowledges the debt to the reader and does not pay it yet.',
+      },
+      {
+        theme: 1,
+        idea: 'But the deferral: “but I prefer to do so a little later at the proper place in the flow of my tale.”',
+        plain: 'At the proper place in the flow of my tale. Beelzebub controls the order of his own argument.',
+      },
+      {
+        theme: 1,
+        idea: 'And he will pay it: the explanation of the word comes at the end of the chapter, after the consequences are known.',
+        plain: 'The definition comes last, after the example. Hassein sees the case before the term.',
+      },
+      {
+        theme: 1,
+        idea: 'Note the three names for the act: “The maleficent ’invention’ or, as contemporary terrestrial learned beings of new formation would say, the ’composition’ or even the ’creation’ of that learned being”',
+        plain: 'Invention, composition, creation. Beelzebub gives three names and keeps his own first.',
+      },
+      {
+        theme: 1,
+        idea: 'And the date: “was actualized, as I have already told you, at least two centuries before the time when during my fifth sojourn I first visited the city of Babylon”',
+        plain: 'At least two centuries before the fifth sojourn. The invention predates the assembly by generations.',
+      },
+      {
+        theme: 1,
+        idea: 'So it arrived at Babylon as an inheritance, not as a discovery.',
+        plain: 'An inheritance two centuries old. That is why those in Babylon cannot have originated it.',
       },
       {
         theme: 2,
-        idea:
-          'His plan was to invent a theory about a question nobody had ever touched upon, and inscribe it on a kashireitleer of a kind that had never existed before nor ever could.',
-        plain:
-          'Kashireitleers were then usually made from one or another part of the hide of a quadruped called “buffalo”. Lentrohamsanin made his from a hundred buffalo hides joined together. They were later replaced by what is called “parchment”.',
+        idea: 'The channel: “This maleficent ’invention’ of that learned being of a former period reached the learned beings of the Babylonian epoch by means of what is called a ’kashireitleer,’ inscribed by Lentrohamsanin with his own hand.”',
+        plain: 'Inscribed with his own hand. The transmission is by an object, and the hand that made it is named.',
       },
       {
         theme: 2,
-        idea:
-          'The kashireitleer began: “Man’s greatest happiness consists in not being dependent on any other person, whoever it may be, and in being free from the influence of anyone whatsoever!”',
-        plain:
-          'Beelzebub stops there and remarks that he will explain some other time how his favorites generally understand the word “freedom”. The rest of the inscription is a complaint against the prevailing order of collective existence: we toil as much now as under any former state organization; we labor and sweat for barley “like chained dogs”; our lords, masters and pastors harp upon some other world.',
+        idea: 'Why the details: “I find it necessary to give you a few details about the arising of this Lentrohamsanin and how, thanks to the accidental circumstances of his environment, he later became a ’great learned being’”',
+        plain: 'Accidental circumstances of his environment. Beelzebub attributes the rise to accident, not to merit.',
       },
       {
         theme: 2,
-        idea:
-          'Its challenge was: let the leaders prove their teachings by facts — “for instance, by changing a pinch of common sand into bread”, the very sand in which the barley grows; “and I will be the first to fall on my knees and kiss their feet.”',
-        plain:
-          'For eight months of the year there is no trouble obtaining daily bread, but the four summer months work us to the bone. And for eight months we are free — only from physical labours, while our consciousness, our dearest and highest part, is the slave day and night of illusory ideas dinned into us by our masters and pastors.',
+        idea: 'And to what: “and an authority for his contemporaries almost everywhere on the surface of your planet.”',
+        plain: 'An authority almost everywhere. The reach is planetary, and Beelzebub says almost.',
       },
       {
         theme: 2,
-        idea:
-          'Its conclusion was the programme: “we can obtain real freedom and happiness only if we all act as one, that is, ‘all for one and one for all’. But first we must destroy everything that is old.”',
-        plain:
-          '“Down with dependence on others!” Our lives must be governed by those we ourselves elect from our midst, and only from those who themselves toil for their daily bread — elected on the basis of equal rights without distinction of sex or age, by universal, direct, equal and open ballot.',
+        idea: 'The general lesson: “This very characteristic story can serve as an excellent example of a practice, long ago firmly established in the process of existence of these three-brained beings”',
+        plain: 'An excellent example of a practice, long ago firmly established. The story is a specimen, not an anecdote.',
+      },
+      {
+        theme: 2,
+        idea: 'And the practice: “by which some of them become so to say ’authorities,’ at first for other ’learned beings of new formation’ and then for all the unfortunate ordinary beings there.”',
+        plain: 'Authorities first to other learned beings, then to all the ordinary beings. Authority spreads in two stages.',
+      },
+      {
+        theme: 2,
+        idea: 'How the material was found: “It was by chance that I came upon the details concerning the conditions of Lentrohamsanin’s arising and subsequent formation into a responsible being”',
+        plain: 'By chance. Beelzebub’s researches turn up material accidentally, and he reports it that way.',
+      },
+      {
+        theme: 2,
+        idea: 'And what he was looking for: “while I was trying to find out which aspects of the strange psyche of your favorites had led to the gradual change, and finally to the total destruction, of all those beneficent forms”',
+        plain: 'Gradual change, and finally total destruction. The two verbs are the whole process.',
+      },
+      {
+        theme: 2,
+        idea: 'And whose forms: “introduced and fixed in the process of their being-existence by the ideally foreseeing Reason of our now Omnicosmic, Very Saintly Ashiata Shiemash”',
+        plain: 'Ideally foreseeing Reason. Ashiata Shiemash is described by what his Reason foresaw.',
+      },
+      {
+        theme: 2,
+        idea: 'And the period: “during the period of his self-preparation to be what he now is for the whole of the Universe.”',
+        plain: 'Self-preparation, and what he now is for the whole Universe. The present status is noted in passing.',
+      },
+      {
+        theme: 2,
+        idea: 'So the biography is instrumental: it exists to show how an authority is made.',
+        plain: 'The life is told to illustrate a practice, and Beelzebub says so before he begins.',
+      },
+      {
+        theme: 2,
+        idea: 'The birthplace: “It was then that I learned that this Lentrohamsanin arose or, as is said there, was ’born’ on the continent of Asia in the city of ’Kronbookhon,’ the capital of ’Nievia.’”',
+        plain: 'Kronbookhon, the capital of Nievia. Beelzebub gives the political geography as well as the place.',
+      },
+      {
+        theme: 2,
+        idea: 'And the qualification: “arose or, as is said there, was ’born’”',
+        plain: 'As is said there. Beelzebub marks the local word as local and uses his own.',
+      },
+      {
+        theme: 2,
+        idea: 'The conception: “His conception resulted from the blending of two heterogeneous ’exioëharies’ formed in two already elderly three-brained ’keschapmartnian’ beings.”',
+        plain: 'Two heterogeneous exioëharies, in already elderly beings. The age is noted before the birth.',
+      },
+      {
+        theme: 2,
+        idea: 'The parents’ move: “His ’producers’ or, as they say, his ’parents,’ having chosen the capital of Nievia as their place of permanent existence, had moved there three terrestrial years before the arising of that future Universal Hasnamuss.”',
+        plain: 'Three terrestrial years before. Beelzebub dates the move from the birth, and already calls him a Universal Hasnamuss.',
+      },
+      {
+        theme: 2,
+        idea: 'And the epithet: “that future Universal Hasnamuss.”',
+        plain: 'Future Universal Hasnamuss. Beelzebub uses the title throughout, though it is attained only later.',
+      },
+      {
+        theme: 2,
+        idea: 'The birth order and the wealth: “He was the first-born of his elderly and very rich parents”',
+        plain: 'First-born, and elderly and very rich parents. Three facts, and they explain what follows.',
+      },
+      {
+        theme: 2,
+        idea: 'The reason for the wealth: “for although the blending of their exioëharies had been actualized many times before, yet, as I found out, they were so absorbed in acquiring riches that they did not wish to be hindered in this pursuit”',
+        plain: 'So absorbed in acquiring riches that they did not wish to be hindered. The absorption is the cause.',
+      },
+      {
+        theme: 2,
+        idea: 'And the recourse: “and always had recourse, at each actualization of this sacred blending, to what is called ’toosy’ or, as your contemporary favorites express it, ’abortion.’”',
+        plain: 'Toosy, or abortion in the contemporary expression. Beelzebub gives both names.',
+      },
+      {
+        theme: 2,
+        idea: 'Note the adjective Beelzebub is forced to use: “at each actualization of this sacred blending”',
+        plain: 'This sacred blending. The irony is in his choice of word, and he does not point it out.',
+      },
+      {
+        theme: 2,
+        idea: 'The father: “By the time the source of the ’active principle of his origin,’ in other words his father, had built up his fortune, he had several ’caravans’ of his own as well as ’caravanserais’ for bartering goods in various cities of Nievia.”',
+        plain: 'Several caravans and caravanserais. The fortune is commercial, and the instruments are named.',
+      },
+      {
+        theme: 2,
+        idea: 'The mother’s first trade: “As for the source of the ’passive principle of his origin,’ that is, his mother, she at first followed the profession of what is called ’toosidji’”',
+        plain: 'Toosidji. The couple’s trades are the same trade under two names.',
+      },
+      {
+        theme: 2,
+        idea: 'And her later one: “but later she organized a ’holy place’ on a small mountain, and spread propaganda about its supposed significance”',
+        plain: 'She organized a holy place, and spread propaganda. The two professions are one business.',
+      },
+      {
+        theme: 2,
+        idea: 'What the propaganda promised: “which was that childless beings of the female sex, on visiting this place, would become able to conceive”',
+        plain: 'Childless beings would become able to conceive. The promise answers the same want as their own.',
+      },
+      {
+        theme: 2,
+        idea: 'So the pattern is set in the parents: holy places, propaganda, and a promised result.',
+        plain: 'Holy place, propaganda, promised result. The pattern appears before the son does.',
+      },
+      {
+        theme: 2,
+        idea: 'Their later life: “When this couple, in what is called their ’declining years,’ had become very rich, they moved to the city of Kronbookhon to exist there solely for their own pleasure.”',
+        plain: 'Solely for their own pleasure. The motive is stated and Beelzebub adds nothing to it.',
+      },
+      {
+        theme: 2,
+        idea: 'The discovery: “But soon they felt that without a real ’result,’ that is, ’without a child,’ pleasure could never be complete”',
+        plain: 'Without a real result, that is without a child. Pleasure was found incomplete.',
+      },
+      {
+        theme: 2,
+        idea: 'And the effort: “and from that time on, without sparing any money, they took every possible measure to obtain such a ’result.’”',
+        plain: 'Without sparing any money. The money spent later on the son is the same money.',
+      },
+      {
+        theme: 2,
+        idea: 'The means: “With this in view, they visited all sorts of holy places maintained for that purpose, with the exception, of course, of their own ’holy mountain’”',
+        plain: 'With the exception, of course, of their own holy mountain. The most revealing clause in the paragraph.',
+      },
+      {
+        theme: 2,
+        idea: 'And the other means: “and tried every kind of ’medical means’ that purported to aid the blending of heterogeneous exioëharies”',
+        plain: 'Every kind of medical means. Beelzebub keeps the word purported.',
+      },
+      {
+        theme: 2,
+        idea: 'The result: “And when by chance this blending actually took place, there finally arose that long-awaited result of theirs, later called Lentrohamsanin.”',
+        plain: 'By chance, and finally. The long-awaited result arrives by accident.',
+      },
+      {
+        theme: 2,
+        idea: 'The parents’ absorption: “From the very first, his parents were completely wrapped up in what they described as their ’God-sent result,’ or son, and spent vast sums on his pleasures and on what is called his ’education.’”',
+        plain: 'God-sent result, and vast sums on pleasures and education. The child is a gift and an expense at once.',
+      },
+      {
+        theme: 2,
+        idea: 'And their ideal: “Their ideal was to give him the very best upbringing and education the Earth could provide.”',
+        plain: 'The very best the Earth could provide. Beelzebub will show what it produced.',
+      },
+      {
+        theme: 2,
+        idea: 'The instruments: “For this purpose they engaged what are called ’tutors’ and ’teachers,’ both from their own country of Nievia and from various distant lands.”',
+        plain: 'Tutors and teachers, from home and from distant lands. The spend is on instruction, not on Being.',
+      },
+      {
+        theme: 2,
+        idea: 'And the origin of the foreigners: “The foreign ’tutors’ and ’teachers’ were brought there chiefly from the country today called ’Egypt.’”',
+        plain: 'Chiefly from the country today called Egypt. Beelzebub gives the present name alongside.',
+      },
+      {
+        theme: 2,
+        idea: 'The state at responsible age: “By the time this ’papa’s and mama’s darling’ was nearing the age of responsible being he was already, as they say there, ’very well brought up’ and ’educated’”',
+        plain: 'Papa’s and mama’s darling, very well brought up. The local praise and Beelzebub’s label share a sentence.',
+      },
+      {
+        theme: 2,
+        idea: 'What it consisted of: “that is, he had in his presence a great many data for all kinds of ’egoplastikoori’ consisting, as usual, of fantastic and dubious information”',
+        plain: 'A great many data, fantastic and dubious. The quantity is great and the quality is not.',
+      },
+      {
+        theme: 2,
+        idea: 'And the mechanism: “and later, when he reached responsible age in the abnormally established conditions of existence there, he responded automatically to all kinds of corresponding accidental shocks.”',
+        plain: 'Responded automatically to accidental shocks. Without Being there is nothing to answer but reflex.',
+      },
+      {
+        theme: 2,
+        idea: 'The verdict: “When this future great learned being reached responsible age he had indeed a great deal of information or, as it is called there, ’knowledge’, nevertheless in relation to this information or ’knowledge’ he had acquired no Being whatever.”',
+        plain: 'A great deal of information, and no Being whatever. The contrast is the diagnosis of the education.',
+      },
+      {
+        theme: 2,
+        idea: 'So the parents got exactly what they paid for.',
+        plain: 'Information, and no Being. The purchase was made in the currency the market supplied.',
+      },
+      {
+        theme: 2,
+        idea: 'The two causes: “Well, on the one hand because of the total lack of Being in his presence and on the other hand because there were already thoroughly crystallized in him those consequences of the properties of the organ kundabuffer”',
+        plain: 'Lack of Being, and crystallized consequences of kundabuffer. Two causes, and neither is his own fault.',
+      },
+      {
+        theme: 2,
+        idea: 'And the names: “called ’vanity,’ ’self-love,’ ’swaggering,’ and so forth”',
+        plain: 'Vanity, self-love, swaggering. Three names, and the list is left open.',
+      },
+      {
+        theme: 2,
+        idea: 'The ambition: “this ’mama’s and papa’s darling,’ having become a learned being of new formation, had the ambition to be considered a ’famous scientist’—not only among the beings of Nievia but also over the whole of the surface of their planet.”',
+        plain: 'A famous scientist over the whole surface of their planet. The ambition is planetary in scope.',
+      },
+      {
+        theme: 2,
+        idea: 'And the method: “So, with all his presence he dreamed and ruminated about how he could attain this.”',
+        plain: 'Dreamed and ruminated. Two words for thinking that produces a plan and nothing else.',
+      },
+      {
+        theme: 2,
+        idea: 'The plan: “He spent many days in serious thought, and finally decided first of all to invent a theory about some question nobody before him had ever touched upon”',
+        plain: 'A question nobody had ever touched upon. The obscurity of the question is part of the design.',
+      },
+      {
+        theme: 2,
+        idea: 'And the second half: “and then to inscribe this invention of his upon a ’kashireitleer,’ the likes of which had never been inscribed upon before, nor ever could be in the future.”',
+        plain: 'Never inscribed upon before, nor ever could be. The novelty is sought in the object as well as the content.',
+      },
+      {
+        theme: 2,
+        idea: 'And the execution: “And from that day on he set to work to carry out that decision of his.”',
+        plain: 'From that day on he set to work. The decision becomes labour at once.',
+      },
+      {
+        theme: 2,
+        idea: 'The labour: “With the help of his many slaves he first prepared such a ’kashireitleer’ as had never existed before.”',
+        plain: 'With the help of his many slaves. The unprecedented object is made by unprecedented labour.',
+      },
+      {
+        theme: 2,
+        idea: 'The materials: “In those days on the planet Earth, ’kashireitleers’ were usually made from one or another part of the hide of a quadruped being called ’buffalo,’ but Lentrohamsanin made his ’kashireitleer’ from a hundred buffalo hides joined together.”',
+        plain: 'A hundred buffalo hides joined together. The usual is one part of one hide.',
+      },
+      {
+        theme: 2,
+        idea: 'And the successor: “By the way, ’kashireitleers’ were later replaced by what is called ’parchment.’”',
+        plain: 'Later replaced by parchment. Beelzebub notes the succession in a parenthesis.',
+      },
+      {
+        theme: 2,
+        idea: 'And the content: “Well, when this unprecedented kashireitleer was ready, the future great Lentrohamsanin inscribed upon it his invention concerning a question that indeed had never entered anybody’s head before, nor was there any reason why it should have.”',
+        plain: 'Nor was there any reason why it should have. Beelzebub’s judgement in one clause.',
+      },
+      {
+        theme: 2,
+        idea: 'What it said of the present order: “That is to say, in these wiseacrings of his he criticized in every way the prevailing order of collective existence.”',
+        plain: 'Criticized in every way. The order criticised is the one that worked.',
+      },
+      {
+        theme: 2,
+        idea: 'And its first sentence: “’Man’s greatest happiness consists in not being dependent on any other person, whoever it may be, and in being free from the influence of anyone whatsoever!’”',
+        plain: 'Not being dependent on any other person. Happiness is defined as independence.',
+      },
+      {
+        theme: 2,
+        idea: 'And Beelzebub’s aside: “Some other time, my boy, I will explain to you how your favorites on the planet Earth generally understand ’freedom.’”',
+        plain: 'How your favorites generally understand freedom. The deferral is pointed.',
+      },
+      {
+        theme: 2,
+        idea: 'So by the middle of the chapter there is the invention, the object, and the first line of the text.',
+        plain: 'The invention, the object, and the first line. Everything after this is consequence.',
       },
       {
         theme: 3,
-        idea:
-          'To launch it he arranged an enormous and costly banquet, invited the learned beings from all over Nievia, paid all their travelling expenses, and showed his kashireitleer at the end of the feast.',
-        plain:
-          'They were at first so flabbergasted that they were “struck dumb”. Then the oldest and most renowned jumped up on the table like a boy and proclaimed that they had the privilege of being the first to behold the coming of a “Messiah of divine consciousness, sent from Above to reveal world truths”.',
+        idea: 'The first move: “’Undeniably, life under the present state organization is far better for us than it used to be, but where then is that real freedom which we need to bring us happiness?’”',
+        plain: 'Undeniably, life is better, but where is real freedom? The concession comes first, and the complaint follows it.',
       },
       {
         theme: 3,
-        idea:
-          'The reason they were so worked up was a strange conviction formed in the psyche of your favorites: that anyone who becomes a follower of a well-known and important being will appear to others to be almost as well known and important himself.',
-        plain:
-          'This, and the “pernicious reciprocal praising to the skies” it produces, destroys knowledge even after it has been attained — its possessors become shallower and shallower. From that day on, the ordinary beings of Kronbookhon and the other cities of Nievia talked among themselves of nothing but these “revelations”.',
+        idea: 'The second: “’Don’t we work and toil as much now as we did under any former state organization?’”',
+        plain: 'As much as under any former organization. The argument is that improvement has not reduced labour.',
       },
       {
         theme: 3,
-        idea:
-          'Beings divided into two opposing parties — one for the invention, one for the established forms of being-existence — and it went on for almost a whole terrestrial year, while the ranks of the contending parties increased and so did “hate”.',
-        plain:
-          'Then, one sorrowful day, “civil war” broke out in Kronbookhon. Beelzebub’s definition is exact: civil war is the same as war, the only difference being that in ordinary war beings of one community destroy beings of another community, whereas in civil war the destruction goes on among beings of one and the same community — brother annihilates brother, father his son, uncle his nephew.',
+        idea: 'And the third: “’Do we not have to labor and sweat to get enough barley to keep us alive and not starve to death-like chained dogs?’”',
+        plain: 'Like chained dogs. The image is the beings’ own, and it is the strongest in the document.',
       },
       {
         theme: 3,
-        idea:
-          'At the end of the fourth day the learned beings were victorious in Kronbookhon, and the same process began in all the large and small cities of Nievia.',
-        plain:
-          'At last a “horde” of learned beings appeared who, “feeling firm ground beneath their feet”, compelled all the surviving beings to accept Lentrohamsanin’s ideas and immediately destroyed everything. Soon afterward a special form of government was established in that community called a “republic”.',
+        idea: 'The complaint against the clergy: “’Our lords and masters and pastors are always harping upon some other world, supposedly so much better than this one, where life is wholly blissful for the souls of those men who have lived worthily here on Earth’”',
+        plain: 'Harping upon some other world. The other world is presented as a substitute for this one.',
+      },
+      {
+        theme: 3,
+        idea: 'And the challenge: “’Don’t we live here worthily now? Don’t we constantly labor and sweat for our daily bread?’”',
+        plain: 'Don’t we live worthily now? Two questions, and the second undercuts the first.',
+      },
+      {
+        theme: 3,
+        idea: 'The syllogism: “’If all that our masters and pastors tell us is true and if their own way of living here on Earth really corresponds to what is required of their souls for the other world, surely God ought to, and even must, give them more possibilities in this world than to us ordinary mortals.’”',
+        plain: 'Surely God ought to, and even must. The argument is an argument from consistency, and it is a good one.',
+      },
+      {
+        theme: 3,
+        idea: 'The demand for proof: “’If everything that our leaders and counselors tell us and try to make us believe is really true, let them prove it to us ordinary mortals by facts.’”',
+        plain: 'Let them prove it by facts. The appeal is to evidence against authority.',
+      },
+      {
+        theme: 3,
+        idea: 'And the test proposed: “’Let them prove it to us, for instance, by changing a pinch of common sand into bread—the very sand in which, thanks to the sweat of our brow, the barley grows for our daily bread.’”',
+        plain: 'Change a pinch of common sand into bread. The test is impossible on purpose, and the irony is that the sand already grows the bread.',
+      },
+      {
+        theme: 3,
+        idea: 'The offer: “’Let our present leaders and counselors do this, and I will be the first to fall on my knees and kiss their feet.’”',
+        plain: 'I will be the first to fall on my knees. The submission is offered conditionally, and the condition is absurd.',
+      },
+      {
+        theme: 3,
+        idea: 'And the conclusion drawn: “’But meanwhile, things being as they are, we ourselves must struggle and we ourselves must strive for our real happiness and real freedom, and liberate ourselves from the need to toil and sweat.’”',
+        plain: 'We ourselves must struggle. The proof fails, so the action is taken into one’s own hands.',
+      },
+      {
+        theme: 3,
+        idea: 'The labour named: “’True, for eight months of the year we have no trouble obtaining our daily bread, but how we must work ourselves to the bone during those four summer months getting the barley we need.’”',
+        plain: 'Eight months easy, four months to the bone. The figures are given, and they are the beings’ own agricultural year.',
+      },
+      {
+        theme: 3,
+        idea: 'And the exclusivity: “’Only he who sows and reaps the barley knows what hard labor it takes.’”',
+        plain: 'Only he who sows and reaps knows. Knowledge is claimed from labour, and the claim excludes everyone else.',
+      },
+      {
+        theme: 3,
+        idea: 'The sharper version: “’True, for eight months we are free, but only from physical labors, while our consciousness, namely, our dearest and highest part, is the slave, day and night, of these illusory ideas always being dinned into us by our masters and pastors.’”',
+        plain: 'Free from physical labors, and the consciousness a slave day and night. The distinction is between body and consciousness.',
+      },
+      {
+        theme: 3,
+        idea: 'And the refusal: “’No, enough.’”',
+        plain: 'No, enough. Two words, and the document turns on them.',
+      },
+      {
+        theme: 3,
+        idea: 'The programme: “’We ourselves, without our present leaders and counselors, who have become such without our consent, must strive for our real freedom and our real happiness.’”',
+        plain: 'Without our consent. The objection is to consent not given, and the phrase will recur in every later revolution.',
+      },
+      {
+        theme: 3,
+        idea: 'And the method: “’And we can obtain real freedom and happiness only if we all act as one, that is, all for one and one for all’”',
+        plain: 'All for one and one for all. The formula is stated as a condition of success.',
+      },
+      {
+        theme: 3,
+        idea: 'Then the first requirement: “’But first we must destroy everything that is old.’”',
+        plain: 'First we must destroy everything that is old. Destruction is placed before construction, and stated as a prerequisite.',
+      },
+      {
+        theme: 3,
+        idea: 'And the stated purpose: “’And we must do this to make room for the new life we ourselves shall create, which will give us real freedom and real happiness.’”',
+        plain: 'To make room for the new life. The destruction is justified as clearance, not as an end.',
+      },
+      {
+        theme: 3,
+        idea: 'The slogan: “’Down with dependence on others!’”',
+        plain: 'Down with dependence on others. The whole document reduces to this, and Beelzebub has led up to it.',
+      },
+      {
+        theme: 3,
+        idea: 'And the claim: “’We ourselves will be the masters of our own destiny and no longer those who rule our lives without our knowledge and without our consent.’”',
+        plain: 'Masters of our own destiny. The phrase is the chapter’s target, and Beelzebub lets it stand without comment.',
+      },
+      {
+        theme: 3,
+        idea: 'The proposal for government: “’Our lives must be governed and guided by those whom we ourselves shall elect from our midst, that is, only from those who themselves toil for their daily bread.’”',
+        plain: 'They are to be elected from our midst, and only from those who toil. A property qualification by labour.',
+      },
+      {
+        theme: 3,
+        idea: 'And the mechanism: “’And we must elect these governors and leaders on the basis of equal rights without distinction of sex or age, by universal, direct, equal, and open ballot.’”',
+        plain: 'Universal, direct, equal, and open ballot. Four adjectives, and the document ends on them.',
+      },
+      {
+        theme: 3,
+        idea: 'And the closing: “’Thus ended that famous kashireitleer.’”',
+        plain: 'Thus ended that famous kashireitleer. Beelzebub’s summary is flat, and the flatness is the judgement.',
+      },
+      {
+        theme: 3,
+        idea: 'So the reader has now read, in the beings’ own words, the document that destroyed Ashiata Shiemash’s work.',
+        plain: 'The document in full. Beelzebub has quoted it rather than characterising it, and the choice is deliberate.',
+      },
+      {
+        theme: 3,
+        idea: 'Note what the document does not contain: any account of Being, or of the psyche, or of the organs.',
+        plain: 'No account of Being, of the psyche, or of the organs. The absence is exactly what the chapter is about.',
       },
       {
         theme: 4,
-        idea:
-          'Nievia, having become great and powerful, began making war on neighbouring communities to impose upon them its new form of “state organization”.',
-        plain:
-          'Yet in some of the newly arisen independent communities of Asia, beings still conformed to many of Ashiata Shiemash’s wisely foreseen usages, which had become inseparably fused with the automatic process of their daily life.',
+        idea: 'The banquet: “When this future Universal Hasnamuss, Lentrohamsanin, had finished inscribing his wiseacrings on this unprecedented kashireitleer, he arranged an enormous and costly banquet to which he invited the ’learned beings’ from all over Nievia”',
+        plain: 'Enormous and costly. The invention is followed at once by a feast, and the feast is paid for by the inventor.',
       },
       {
         theme: 4,
-        idea:
-          'At the “general planetary conference” on the “question of the beyond” in Babylon, the great-grandson of Lentrohamsanin came of his own accord, carrying an exact copy on papyrus of his great-grandfather’s kashireitleer.',
-        plain:
-          'At the very height of the frenzy over the “question of the soul”, during one of the last big general meetings, he read it aloud. The discussion at once passed from the question of the “soul” to the question of what is called “politics”, and almost every learned being then in Babylon carried a copy in his pocket.',
+        idea: 'And the inducement: “taking upon himself all their traveling expenses, and at the end of the feast he showed them his kashireitleer.”',
+        plain: 'All their traveling expenses, and the document withheld to the end. The presentation is staged.',
       },
       {
         theme: 4,
-        idea:
-          'After several months of argument the learned beings of Babylon split into three sections: the Legomonists, the Neomothists and the Paleomothists.',
-        plain:
-          'Things would certainly have ended in civil war had not the Persian king, getting wind of it, “cracked them on their learned noddles”. Some were executed, others imprisoned with lice, others banished to places where, as Mullah Nasr Eddin would say, “French champagne cannot be found”.',
+        idea: 'The effect: “The ’learned beings’ gathered at that free banquet from almost the whole of Nievia were at first so flabbergasted at the sight of that unique kashireitleer that they were, as is said there, struck dumb”',
+        plain: 'Struck dumb. The object silences them before a word of the text is read.',
       },
       {
         theme: 4,
-        idea:
-          'Those who had taken no part whatever in “political questions” were given full liberty to return home, and by order of the Persian king their departure was conducted with “full honors”.',
-        plain:
-          'Scattered over almost the whole surface of the planet, the survivors continued by momentum to wiseacre on the two questions that had become the theme of the day — the “soul of man” and “internal state organization”. The destruction on the continent of Asia thus continued for about a century and a half.',
+        idea: 'And the recovery: “and it was only after some time that they began to look at each other with amazement and to exchange opinions in whispers.”',
+        plain: 'After some time, and in whispers. The amazement is shared sideways rather than spoken aloud.',
       },
       {
         theme: 4,
-        idea:
-          'The end came when the beings of the neighbouring continent then called Europe joined the Asiatic wars, and “hordes” led by the arch-vainglorious Greek called Alexander of Macedonia overran almost the whole continent of Asia.',
-        plain:
-          'They made what is called a “clean sweep” from the surface of that ill-fated planet of everything established and preserved by Ashiata Shiemash — so clean a sweep that not a trace was left even of the memory that such “bliss” had ever been intentionally created for their existence.',
+        idea: 'Their question: “Above all they asked one another how it was possible that not a single being, ordinary or learned, had known or guessed that in their own country there existed a learned being with such knowledge.”',
+        plain: 'How it was possible that not a single being had known. The question is about the country, not the document.',
+      },
+      {
+        theme: 4,
+        idea: 'And the proclamation: “Suddenly the oldest one of them, and the most renowned, jumped up on the table like a boy”',
+        plain: 'Jumped up on the table like a boy. The most renowned of them behaves like a child.',
+      },
+      {
+        theme: 4,
+        idea: 'And the intonation: “and with the intonation long since proper to the learned beings of new formation, which has also reached contemporary learned beings”',
+        plain: 'Which has also reached contemporary learned beings. Beelzebub connects the ancient manner to the present one.',
+      },
+      {
+        theme: 4,
+        idea: 'The words: “’Listen, all of you, and try to realize that we, assembled here as representatives of the beings of the Earth—we who have already, thanks to our great knowledge, attained independent individuality—now have the privilege of being the first to behold with our own eyes the coming of a Messiah of divine consciousness, sent from Above to reveal world truths to us’”',
+        plain: 'A Messiah of divine consciousness, sent from Above. The claim is religious, and it is made about a document.',
+      },
+      {
+        theme: 4,
+        idea: 'And the premise inside it: “we who have already, thanks to our great knowledge, attained independent individuality”',
+        plain: 'Attained independent individuality. The learned beings claim an attainment they have not made.',
+      },
+      {
+        theme: 4,
+        idea: 'So a text about freedom from dependence is received as a revelation by men claiming independence.',
+        plain: 'Freedom proclaimed, and independence claimed by the proclaimers. The irony is structural, not incidental.',
+      },
+      {
+        theme: 4,
+        idea: 'And the consequence: “Thereupon began that pernicious reciprocal ’praising to the skies’ which has always been practiced among the ’learned beings of new formation’”',
+        plain: 'Pernicious reciprocal praising to the skies. Beelzebub names the practice and calls it pernicious.',
+      },
+      {
+        theme: 4,
+        idea: 'What it prevents: “and which prevents any true knowledge that happens to reach them from evolving there as it does everywhere else in the Universe”',
+        plain: 'Prevents true knowledge from evolving. The obstruction is to development, not to acquisition.',
+      },
+      {
+        theme: 4,
+        idea: 'And the worse effect: “if only through the passage of time, on the contrary, owing to this maleficent practice, even the knowledge already attained is destroyed, and its possessors become shallower and shallower.”',
+        plain: 'Even the knowledge already attained is destroyed. Praising does not merely stall progress; it erases what exists.',
+      },
+      {
+        theme: 4,
+        idea: 'And its possessors: “become shallower and shallower.”',
+        plain: 'Shallower and shallower. The comparative is repeated, and it describes a process with no floor.',
+      },
+      {
+        theme: 4,
+        idea: 'The scene: “Well then, all the learned beings began shouting and pushing each other in order to get near Lentrohamsanin”',
+        plain: 'Shouting and pushing each other. The representatives of independent individuality queue for a man.',
+      },
+      {
+        theme: 4,
+        idea: 'And the hailing: “and hailing him as their ’long-awaited Messiah,’ they expressed to him by their admiring glances the extent of what is called their ’high titillation.’”',
+        plain: 'High titillation, expressed by admiring glances. Beelzebub uses the beings’ own term for their excitement.',
+      },
+      {
+        theme: 4,
+        idea: 'So the chapter has a document demanding free judgement, and an assembly that submits to one man without judging.',
+        plain: 'A document demanding free judgement, and an assembly that suspends it. The contrast is the point.',
+      },
+      {
+        theme: 4,
+        idea: 'And the reason Beelzebub finds most interesting: “The most interesting thing about all this is the reason why these learned beings were so worked up and gave vent so freely to their learned ’snivelings’”',
+        plain: 'The most interesting thing. Beelzebub signals that an explanation is coming, and it is a psychological one.',
+      },
+      {
+        theme: 4,
+        idea: 'The conviction: “which was that there had been formed in the psyche of your favorites, thanks as always to the same abnormally established conditions of ordinary existence, a certain extremely strange conviction”',
+        plain: 'Formed in the psyche, thanks to the abnormally established conditions. The cause is environmental, as always.',
+      },
+      {
+        theme: 4,
+        idea: 'And its content: “that anyone who becomes a follower of a well-known and important being will appear to others to be almost as well known and important himself.”',
+        plain: 'A follower appears as well known and important himself. The mechanism is borrowed status.',
+      },
+      {
+        theme: 4,
+        idea: 'And the application: “So, on the strength of his being very rich, and what is more now very famous, all the other learned beings of the country of Nievia immediately expressed their approval of this Lentrohamsanin.”',
+        plain: 'On the strength of his being very rich, and now very famous. Riches and fame are the credentials, and both are inherited or staged.',
+      },
+      {
+        theme: 4,
+        idea: 'So the conversion is explained without a single argument being examined.',
+        plain: 'No argument is examined. The conversion runs on status, and Beelzebub says exactly why.',
+      },
+      {
+        theme: 4,
+        idea: 'And the spread: “Well, my dear boy, no sooner had the learned scientists of Nievia returned home after this banquet than they began talking, at first to their neighbors and later here, there, and everywhere, about that extraordinary kashireitleer”',
+        plain: 'At first to their neighbours, and later here, there, and everywhere. The spread is by conversation.',
+      },
+      {
+        theme: 4,
+        idea: 'And its quality: “and, foaming at the mouth, they asserted and proved to everybody the truth of those ’revelations’ which the great Lentrohamsanin had inscribed upon this kashireitleer.”',
+        plain: 'Foaming at the mouth, and asserted and proved. Beelzebub gives the manner and the method together.',
+      },
+      {
+        theme: 4,
+        idea: 'And the result below them: “The result of it all was that the ordinary beings of the city of Kronbookhon, as well as of other cities of Nievia, talked among themselves of nothing but these ’revelations.’”',
+        plain: 'Talked of nothing but these revelations. The ordinary beings inherit the conversation whole.',
       },
       {
         theme: 5,
-        idea:
-          'Now the promise is kept. In its widest sense, “hasnamuss” designates any three-brained being — coated or not — in whose common presence, under the influence of certain “individual impulses”, a certain “something” arises which participates in the completed formation of his independent individuality.',
-        plain:
-          'That “something” blends with the crystallisations resulting from the action of the entire “spectrum” of what are called “naloo-ossnian impulses”. By the sacred Heptaparaparshinokh this spectrum consists in its original essence of seven heterogeneous layers.',
+        idea: 'The division: “And gradually, as usually happens there almost everywhere, beings became divided into two opposing parties, one of which favored the ’invention’ of the future Universal Hasnamuss, and the other the already well established forms of being-existence.”',
+        plain: 'Two opposing parties, and as usually happens there almost everywhere. Beelzebub marks the division as a pattern, not an event.',
       },
       {
         theme: 5,
-        idea:
-          'The seven naloo-ossnian impulses, as they would be defined in the language of your favorites, are: every kind of depravity, conscious and unconscious; self-satisfaction from leading others astray; the irresistible urge to destroy the existence of other breathing creatures.',
-        plain:
-          'And then: the inclination to free oneself from the necessity of making the being-efforts required by Nature; the tendency to use every artifice to conceal what in the opinion of others are one’s physical defects; serene enjoyment in the use of what is not personally deserved; and the striving to be not what one is.',
+        idea: 'And what each side held: “the other the already well established forms of being-existence.”',
+        plain: 'The already well established forms. The older side is defined by precedence, and Beelzebub does not apologise for it.',
       },
       {
         theme: 5,
-        idea:
-          'In the common presence of every three-brained being there can arise any one of four kinds of hasnamuss individual.',
-        plain:
-          'The first consists only of his planetary body and is destroyed forever such as he is. The second has his “kesdjan body” coated, and acquires the property of “toorinoorino”, that is, nondecomposition. The third has his highest being-body, or soul, coated — but may yet be cleansed. The fourth is like the third, except that the possibility of cleansing is lost forever: this is the “Eternal Hasnamuss Individual”.',
+        idea: 'The duration: “Thus it continued for almost a whole terrestrial year, during which the ranks of the contending parties increased everywhere”',
+        plain: 'Almost a whole terrestrial year. The dispute was not settled by argument in that time.',
       },
       {
         theme: 5,
-        idea:
-          'The retributive consequences differ with each kind. For the first, the sacred rascooarno — death — does not proceed by the general rule.',
-        plain:
-          'It already begins during his planetary existence and proceeds in stages: one by one his “separate spiritualized localizations” cease to function — as your favorites would say, first one brain with all its functions dies, later the second, and only then the final death of the being.',
+        idea: 'And what grew with them: “while toward each other one of their specific properties called ’hate’ also increased”',
+        plain: 'One of their specific properties called hate. It is listed as a property that increases, which is how Beelzebub means it.',
+      },
+      {
+        theme: 5,
+        idea: 'The outbreak: “The result was that one sorrowful day in the city of Kronbookhon there suddenly broke out between the followers of these two opposing currents the process of what is called ’civil war.’”',
+        plain: 'One sorrowful day, and suddenly. The war begins in the capital, where the document was written.',
+      },
+      {
+        theme: 5,
+        idea: 'And the definition: “’Civil war’ is the same as ’war’, the only difference is that in ordinary war beings of one community destroy the beings of another community”',
+        plain: 'The same as war, with a different pair of victims. Beelzebub defines the term before using it.',
+      },
+      {
+        theme: 5,
+        idea: 'And the difference: “whereas in civil war the process of reciprocal destruction goes on among beings of one and the same community”',
+        plain: 'Among beings of one and the same community. The definition is about who is destroyed, not about how.',
+      },
+      {
+        theme: 5,
+        idea: 'And the examples: “for example, brother annihilates brother, father, son, uncle, nephew, and so on.”',
+        plain: 'Brother annihilates brother, father, son, uncle, nephew. The list is of relations, and it is exhaustive enough to be bleak.',
+      },
+      {
+        theme: 5,
+        idea: 'The first four days: “During the first four days, while that horrible process was at its height in Kronbookhon, and the attention of the other beings of the whole country of Nievia was concentrated on it, everything was still relatively quiet in the other cities”',
+        plain: 'Relatively quiet in the other cities. The rest of the country watched, and was spared while it watched.',
+      },
+      {
+        theme: 5,
+        idea: 'And the exception: “except for occasional skirmishes here and there”',
+        plain: 'Occasional skirmishes. Beelzebub allows for the exceptions rather than asserting a clean picture.',
+      },
+      {
+        theme: 5,
+        idea: 'The turning point: “But at the end of the fourth day, those who were for the ’invention’ of Lentrohamsanin, that is, for the ’learned beings,’ were victorious in Kronbookhon”',
+        plain: 'At the end of the fourth day. The victory is dated to the hour, and the two sides are equated in one clause.',
+      },
+      {
+        theme: 5,
+        idea: 'And the spread: “and from then on the same process began in all the large and small cities of Nievia.”',
+        plain: 'In all the large and small cities. The capital’s decision becomes the country’s.',
+      },
+      {
+        theme: 5,
+        idea: 'And the identification: “those who were for the ’invention’ of Lentrohamsanin, that is, for the ’learned beings’”',
+        plain: 'For the invention, that is, for the learned beings. Beelzebub treats the two as the same party.',
+      },
+      {
+        theme: 5,
+        idea: 'So a year of talking produces four days of killing, and the killing decides what a year could not.',
+        plain: 'A year of argument, four days of war. The ratio is Beelzebub’s evidence about argument.',
       },
       {
         theme: 6,
-        idea:
-          'The second and third kinds cannot free themselves on their own; the third has one way out, and only one.',
-        plain:
-          'A hasnamuss of the third kind, though he must suffer unremittingly according to the degree of his “cognizance of his own individuality”, can eliminate the “something” from his presence “solely through the action of the results of intentionally actualized partkdolgduty — that is to say, of conscious labor and intentional suffering.”',
+        idea: 'The end of the argument: “This widespread and horrible process continued until a ’horde’ of learned beings appeared who, ’feeling firm ground beneath their feet,’ compelled all the surviving beings to accept Lentrohamsanin’s ideas”',
+        plain: 'Compelled all the surviving beings. The ideas are no longer argued for; they are imposed, and the beings who impose them feel firm ground.',
       },
       {
         theme: 6,
-        idea:
-          'The Higher Sacred Individuals allotted four small planets, disharmonized in their subjective functioning, from the most remote corners of the Great Universe.',
-        plain:
-          'One of them, called “Retribution”, is specially prepared for the Eternal Hasnamuss Individuals — Lentrohamsanin among them. The other three exist under the names Remorse of Conscience, Repentance and Self-Reproach, for higher being-bodies of hasnamusses who still have the possibility of ridding themselves of it.',
+        idea: 'And the immediacy: “and immediately destroyed everything”',
+        plain: 'Immediately destroyed everything. No interval is allowed between compulsion and destruction.',
       },
       {
         theme: 6,
-        idea:
-          'Of all the highest being-bodies coated and perfected in every kind of exterior form of three-brained being in the whole Universe, only 313 have gone so far.',
-        plain:
-          'This is the number Beelzebub gave earlier in the tale for the “highest being-bodies” called Eternal Hasnamuss Individuals. The chapter closes the First Book by naming the culprit, and by making clear that the destruction was not an accident but the consequence of one man’s vanity writing down what every generation would recognize as its own.',
+        idea: 'The result: “From then on, all the three-brained beings of Nievia became followers of the ’invention’ of Lentrohamsanin”',
+        plain: 'All the three-brained beings of Nievia became followers. The conversion is total, and it was compelled.',
+      },
+      {
+        theme: 6,
+        idea: 'And the institution: “and soon afterward there was established in that community a special form of government called a ’republic.’”',
+        plain: 'A republic. The document’s programme becomes a form of government, and Beelzebub names it without comment.',
+      },
+      {
+        theme: 6,
+        idea: 'Note the sequence: the invention, the banquet, the war, the compulsion, and then the republic.',
+        plain: 'Invention, feast, war, compulsion, republic. The order is the chapter’s argument about how ideas take hold.',
+      },
+      {
+        theme: 6,
+        idea: 'And the expansion: “Still later, the community of Nievia, having by then become great and powerful, began, as usually happens there, making war on neighboring communities for the purpose of imposing upon them its new form of ’state organization.’”',
+        plain: 'As usually happens there. Beelzebub marks the war of imposition as a pattern rather than an accident.',
+      },
+      {
+        theme: 6,
+        idea: 'And the purpose: “for the purpose of imposing upon them its new form of ’state organization.’”',
+        plain: 'Imposing its new form of state organization. The war is fought for a form, not for security or for goods.',
+      },
+      {
+        theme: 6,
+        idea: 'So the free election proposed in the document ends as a compulsion imposed on neighbours.',
+        plain: 'What is elected at home is imposed abroad. The document’s own logic is carried out to its end.',
+      },
+      {
+        theme: 6,
+        idea: 'And the consequence for the continent: “And so, my boy, on the largest continent of your planet, the processes of reciprocal destruction again began to take place among these strange three-brained beings”',
+        plain: 'Again began. The word again carries the whole history of the planet in one syllable.',
+      },
+      {
+        theme: 6,
+        idea: 'And what was destroyed: “and at the same time there were gradually changed and finally destroyed those various beneficent forms of ordinary existence which had been established thanks to the ideally foreseeing Reason of our now Most Saintly Ashiata Shiemash.”',
+        plain: 'Gradually changed and finally destroyed. Two verbs again, and the same pair Beelzebub used earlier.',
+      },
+      {
+        theme: 6,
+        idea: 'And the new formations: “Thereupon there again arose on the surface of your planet—only to be destroyed anew and to give place to others—numerous separate communities with every kind of ’inner state organization.’”',
+        plain: 'Only to be destroyed anew and to give place to others. The parenthesis is the history of every community on the planet.',
+      },
+      {
+        theme: 6,
+        idea: 'So the direct effect is stated plainly: “Although the direct effect of that maleficent invention of the now Universal Hasnamuss Lentrohamsanin was that the practice of existing in separate communities was revived among your favorites”',
+        plain: 'The practice of existing in separate communities was revived. The invention’s direct effect is a fragmentation.',
+      },
+      {
+        theme: 6,
+        idea: 'And the second: “and although they again resumed their periodic reciprocal destruction”',
+        plain: 'Again resumed their periodic reciprocal destruction. Periodic, as though it were a rhythm rather than a catastrophe.',
+      },
+      {
+        theme: 6,
+        idea: 'But something survived: “yet in some of these newly arisen, independent communities on the continent of Asia beings still continued to conform in their ordinary existence to many of the wisely foreseen usages of the Very Saintly Ashiata Shiemash”',
+        plain: 'Still continued to conform. Some usages survived inside ordinary daily life, unnoticed.',
+      },
+      {
+        theme: 6,
+        idea: 'And why they survived: “which had been inseparably fused with the automatic process of their daily life.”',
+        plain: 'Inseparably fused with the automatic process of their daily life. What was automatic was not destroyed, because it was not believed.',
+      },
+      {
+        theme: 6,
+        idea: 'So the destruction reached beliefs and institutions, and stopped at habit.',
+        plain: 'What was believed and instituted is destroyed; what was habitual is preserved. The distinction explains what is left.',
+      },
+      {
+        theme: 6,
+        idea: 'And therefore the blame: “And so those who were to blame for the final destruction of the usages and customs that still remained in certain communities were the aforementioned ’learned beings’ who had been assembled in the city of Babylon.”',
+        plain: 'The aforementioned learned beings. The chapter returns to its opening, and names those learned beings after all.',
+      },
+      {
+        theme: 7,
+        idea: 'The conference: “At the ’general planetary conference’ of all the learned beings on the famous ’question of the beyond,’ which was organized in Babylon”',
+        plain: 'The general planetary conference on the question of the beyond. The subject is the beyond, and it is planetary in scope.',
+      },
+      {
+        theme: 7,
+        idea: 'And who came: “it happened that among those who went there of their own accord was the great-grandson of Lentrohamsanin, who had himself become a ’learned being.’”',
+        plain: 'Of their own accord, and the great-grandson. The invention has now produced a fourth generation of learned beings.',
+      },
+      {
+        theme: 7,
+        idea: 'What he brought: “He brought with him an exact copy on papyrus of his great-grandfather’s famous kashireitleer, the original of which he had received by inheritance”',
+        plain: 'An exact copy on papyrus, and the original by inheritance. Two centuries on, the document is still being copied.',
+      },
+      {
+        theme: 7,
+        idea: 'And the moment: “And at the very height of the ’frenzy’ unleashed by the ’question of the soul,’ during one of the last big general meetings of the learned beings, he read aloud the text of that maleficent ’invention’ of his great-grandfather”',
+        plain: 'At the very height of the frenzy. The reading happens when attention is most fragile.',
+      },
+      {
+        theme: 7,
+        idea: 'And the change of subject: “whereupon it occurred, as had become proper to the strange Reason of these ’sorry scientists,’ that from one question that interested them they at once passed to quite another, namely, from the question of the ’soul’ to the question of what is called ’politics.’”',
+        plain: 'From the question of the soul to the question of politics. The substitution is attributed to the strange Reason, and to sorry scientists.',
+      },
+      {
+        theme: 7,
+        idea: 'So the metaphysical question is abandoned, and a political one takes its place.',
+        plain: 'The soul set aside for politics. Beelzebub presents the substitution as characteristic, not accidental.',
+      },
+      {
+        theme: 7,
+        idea: 'And the result: “Then, all over the city of Babylon meetings and discussions again began on the subject of various kinds of ’state organizations,’ those already existing and those which in their opinion ought to be formed.”',
+        plain: 'Again began. The same discussion that had destroyed Nievia now begins in Babylon.',
+      },
+      {
+        theme: 7,
+        idea: 'And the basis of all of it: “Of course, all their discussions were based on the ’truths’ expounded in the invention of Lentrohamsanin, as reproduced on the papyrus brought by his great-grandson”',
+        plain: 'All their discussions were based on the truths expounded in the invention. Two centuries of argument, and the source is one document.',
+      },
+      {
+        theme: 7,
+        idea: 'And its circulation: “a copy of which almost every learned being then in Babylon carried in his pocket.”',
+        plain: 'Almost every learned being carried a copy in his pocket. The document has become portable equipment.',
+      },
+      {
+        theme: 7,
+        idea: 'So the question of the soul was not answered; it was displaced by a question the document already answered.',
+        plain: 'It was displaced, not answered. The document supplied a ready position, and the position was taken.',
+      },
+      {
+        theme: 7,
+        idea: 'The parties: “For several months they discussed and argued, and they ended up by splitting into ’parties’, that is to say, all the learned beings then in the city of Babylon split into three independent sections”',
+        plain: 'Three independent sections, after several months. The same pattern as Nievia, with three parties instead of two.',
+      },
+      {
+        theme: 7,
+        idea: 'And the names: “The first the section of the ’Legomonists’, The second the section of the ’Neomothists’, The third the section of the ’Paleomothists’”',
+        plain: 'Legomonists, Neomothists, Paleomothists. Three names, and Beelzebub gives them without explaining them.',
+      },
+      {
+        theme: 7,
+        idea: 'And the consequence below: “Each of these sections soon had its adherents among the ordinary beings of Babylon”',
+        plain: 'Adherents among the ordinary beings. The parties reach below the learned beings at once.',
+      },
+      {
+        theme: 7,
+        idea: 'And how close it came: “and once again things would certainly have ended in civil war if the Persian king, getting wind of all this, had not immediately cracked them on their learned noddles.”',
+        plain: 'Cracked them on their learned noddles. Beelzebub’s humour returns at the moment of greatest danger.',
+      },
+      {
+        theme: 7,
+        idea: 'So three parties nearly produced a second civil war, and a foreign king prevented it.',
+        plain: 'A second civil war prevented by a king. The learned beings could not settle it among themselves.',
+      },
+      {
+        theme: 7,
+        idea: 'The punishments: “On his orders some of these learned scientists were executed, others were imprisoned with lice, and still others were banished to places where even now, as Mullah Nasr Eddin would say, ’French champagne cannot be found’”',
+        plain: 'Executed, imprisoned with lice, and banished. Three degrees, and Mullah Nasr Eddin is recalled for the third.',
+      },
+      {
+        theme: 7,
+        idea: 'And the excuse Beelzebub had been waiting for: “The few who were shown to have been mixed up in all this only because they were obviously mad were permitted to return to their own countries”',
+        plain: 'Obviously mad, and permitted to return. Mad is the one defence that works.',
+      },
+      {
+        theme: 7,
+        idea: 'And the reward for neutrality: “while those who had taken no part whatever in ’political questions’ were not only given full liberty to return to their native lands, but by order of the Persian king, their departure was even conducted with ’full honors.’”',
+        plain: 'Taken no part whatever, and full honours. Taking no part is the only record that is rewarded.',
+      },
+      {
+        theme: 7,
+        idea: 'So the king’s judgement is by conduct, not by argument: he does not examine what they said.',
+        plain: 'The king judges by conduct, not by argument. He reaches the conclusion the document’s own logic predicted.',
+      },
+      {
+        theme: 7,
+        idea: 'And the survivors: “And so, my boy, those Babylonian learned beings who for various reasons survived and were scattered over almost the whole surface of the planet continued by momentum to wiseacre”',
+        plain: 'By momentum. The survivors continue without believing, and Beelzebub says so.',
+      },
+      {
+        theme: 7,
+        idea: 'And the mechanism: “taking as their basis—not consciously, of course, but simply mechanically—the two leading questions that had arisen during those Babylonian events and had become the ’theme of the day’”',
+        plain: 'Not consciously, of course, but simply mechanically. The unconscious repetition is the point.',
+      },
+      {
+        theme: 7,
+        idea: 'And the two questions: “namely, the famous questions concerning the ’soul of man’ and ’internal state organization.’”',
+        plain: 'The soul of man, and internal state organization. Two themes, and the second came from the document.',
+      },
+      {
+        theme: 7,
+        idea: 'So the destruction continues without anyone intending it.',
+        plain: 'Continued without intention. The chapter’s mechanism, stated once more in one line.',
+      },
+      {
+        theme: 7,
+        idea: 'And the result: “The result of these wiseacrings of theirs was that throughout the continent of Asia civil wars broke out in various communities and the process of mass reciprocal destruction between different communities started up once more.”',
+        plain: 'Mass reciprocal destruction started up once more. Once more, for the third time in the chapter.',
+      },
+      {
+        theme: 7,
+        idea: 'And the duration: “The destruction of the last remnants of the conscious labors of the Very Saintly Ashiata Shiemash thus continued on the continent of Asia for about a century and a half”',
+        plain: 'About a century and a half. Beelzebub dates the whole process.',
+      },
+      {
+        theme: 7,
+        idea: 'And what survived: “yet in spite of this, certain customs created by Ashiata Shiemash for the good of their being-existence were still preserved in some places and continued by momentum.”',
+        plain: 'Preserved in some places, and continued by momentum. Again the survival is mechanical, not believed.',
+      },
+      {
+        theme: 8,
+        idea: 'The new actors: “But when the three-brained beings of the neighboring continent, now called ’Europe,’ began taking part in these Asiatic wars”',
+        plain: 'The beings of the neighbouring continent began taking part. The destruction is no longer internal.',
+      },
+      {
+        theme: 8,
+        idea: 'And the leader: “and when ’hordes,’ led by the arch-vainglorious Greek called Alexander of Macedonia, overran almost the whole continent of Asia”',
+        plain: 'The arch-vainglorious Greek called Alexander of Macedonia. Beelzebub’s adjective is the only judgement he allows himself.',
+      },
+      {
+        theme: 8,
+        idea: 'And the result: “they made, as is said, a ’clean sweep’ from the surface of that ill-fated planet of everything that had been established and preserved”',
+        plain: 'A clean sweep of everything established and preserved. Both categories are swept, the new and the surviving.',
+      },
+      {
+        theme: 8,
+        idea: 'And the completeness: “so clean a sweep that not a trace was left even of the memory that there once existed on their planet such ’bliss’”',
+        plain: 'Not a trace left even of the memory. The memory is destroyed along with the thing remembered.',
+      },
+      {
+        theme: 8,
+        idea: 'And who created it: “intentionally created for their existence by that Reason whose possessor is now one of our seven Most Saintly Omnicosmic Individuals”',
+        plain: 'One of our seven Most Saintly Omnicosmic Individuals. Ashiata Shiemash’s present rank is stated in one clause.',
+      },
+      {
+        theme: 8,
+        idea: 'And the limit on power: “without whose participation even our Uni-Being Common Father does not allow Himself to actualize anything.”',
+        plain: 'Does not allow Himself to actualize anything. Beelzebub states a constraint on the Common Father, and states it plainly.',
+      },
+      {
+        theme: 8,
+        idea: 'So the chapter’s historical part ends with total loss, and the loss includes the knowledge that there was anything to lose.',
+        plain: 'Total loss, including the memory of loss. That is why the next section must define the culprit precisely.',
+      },
+      {
+        theme: 8,
+        idea: 'And Beelzebub signs the transition: “And now, my boy, after my tale about this Lentrohamsanin”',
+        plain: 'After my tale about this Lentrohamsanin. The narrative closes and the exposition begins.',
+      },
+      {
+        theme: 8,
+        idea: 'And the purpose he names for it: “thanks to which you have received a concrete picture of the consequences for later generations of the activities of a typical representative of Eternal Hasnamuss Individuals”',
+        plain: 'A concrete picture of the consequences. The tale was given to make the abstract term concrete.',
+      },
+      {
+        theme: 8,
+        idea: 'And the promise kept: “it will be opportune to explain a little more in detail, as I promised you, the significance of the word ’hasnamuss.’”',
+        plain: 'As I promised you. The deferral from the beginning of the chapter is now repaid.',
+      },
+      {
+        theme: 9,
+        idea: 'The widest sense: “In its widest sense the word ’hasnamuss’ designates any three-brained being—whether he has already coated his highest being-parts or consists of his planetary body alone”',
+        plain: 'Any three-brained being, coated or not. The definition is wide, and Beelzebub says widest on purpose.',
+      },
+      {
+        theme: 9,
+        idea: 'And the criterion: “in whose common presence, under the influence of certain ’individual impulses,’ a certain ’something’ arises which participates in the ’completed formation’ of his independent individuality.”',
+        plain: 'A certain something that participates in the completed formation of his individuality. The being is not simply affected; the something takes part in making him.',
+      },
+      {
+        theme: 9,
+        idea: 'Note the vagueness Beelzebub insists on: “a certain ’something’”',
+        plain: 'A certain something. He will not name it, and the refusal is consistent throughout.',
+      },
+      {
+        theme: 9,
+        idea: 'And where it blends: “This ’something’ arises in these cosmic individuals and, during the process of the transformation of substances, blends with the crystallizations resulting from the action of the entire ’spectrum’ of what are called ’naloo-ossnian impulses.’”',
+        plain: 'Blends with crystallizations from the naloo-ossnian spectrum. The something is not alone; it combines with a spectrum.',
+      },
+      {
+        theme: 9,
+        idea: 'And the law governing the spectrum: “In accordance with the chief cosmic law, the sacred Heptaparaparshinokh, this ’naloo-ossnian spectrum of impulses’ in its original essence consists of seven heterogeneous layers”',
+        plain: 'Seven heterogeneous layers, under the sacred Heptaparaparshinokh. The number seven is given as a law, not an observation.',
+      },
+      {
+        theme: 9,
+        idea: 'And the reason for the layers: “from the point of view of their engendering as perception and resulting manifestation.”',
+        plain: 'From the point of view of engendering as perception and resulting manifestation. The layers are defined by perception and manifestation together.',
+      },
+      {
+        theme: 9,
+        idea: 'And the translation: “And if these different aspects of the entire ’spectrum of naloo-ossnian impulses’ were described according to the notions of your favorites and expressed in their language, they might be defined as follows”',
+        plain: 'According to the notions of your favorites. Beelzebub translates the spectrum into the beings’ own vocabulary, and hedges with might.',
+      },
+      {
+        theme: 9,
+        idea: 'The first: “1 Every kind of depravity, conscious as well as unconscious”',
+        plain: 'Conscious as well as unconscious. The first covers everything, and covers it whether known or not.',
+      },
+      {
+        theme: 9,
+        idea: 'The second: “2 The feeling of self-satisfaction from leading others astray”',
+        plain: 'Self-satisfaction from leading others astray. The pleasure is in the leading, not in the error.',
+      },
+      {
+        theme: 9,
+        idea: 'The third: “3 The irresistible urge to destroy the existence of other breathing creatures”',
+        plain: 'The irresistible urge to destroy. Irresistible, and aimed at other breathing creatures.',
+      },
+      {
+        theme: 9,
+        idea: 'The fourth: “4 The inclination to free oneself from the necessity of making the being-efforts required by Nature”',
+        plain: 'To free oneself from the being-efforts required by Nature. The impulse is against effort, and Nature is the source of the requirement.',
+      },
+      {
+        theme: 9,
+        idea: 'The fifth: “5 The tendency to make use of every kind of artifice to conceal what in the opinion of others are one’s physical defects”',
+        plain: 'In the opinion of others. The defects are those perceived by other people, and the artifice conceals the opinion as much as the defect.',
+      },
+      {
+        theme: 9,
+        idea: 'The sixth: “6 Serene enjoyment in the use of what is not personally deserved”',
+        plain: 'Serene enjoyment. Not guilt, and not merely enjoyment: serenity in what was not deserved.',
+      },
+      {
+        theme: 9,
+        idea: 'The seventh: “7 The striving to be not what one is”',
+        plain: 'The striving to be not what one is. The shortest, and Beelzebub places it last.',
+      },
+      {
+        theme: 9,
+        idea: 'So the seven run from depravity to the refusal of one’s own being, and the list ends on the refusal.',
+        plain: 'Depravity first, and the refusal of one’s own being last. The order is from the gross to the fundamental.',
+      },
+      {
+        theme: 9,
+        idea: 'And the double consequence: “This ’something’ which, together with these ’naloo-ossnian’ impulses, arises in the presences of specific individuals not only is the cause of ’painfully retributive consequences’ for these individuals themselves”',
+        plain: 'Painfully retributive consequences for the individuals themselves. The first consequence is private.',
+      },
+      {
+        theme: 9,
+        idea: 'And the second: “but also has the particularity that, whenever one of these ’imperious tendencies’ ceases to act in their presences, the radiation proper to one or another aspect of the manifestation of this ’something’ has a greater effect on surrounding beings”',
+        plain: 'When a tendency ceases to act, the radiation has a greater effect on surrounding beings. This is the chapter’s darkest sentence.',
+      },
+      {
+        theme: 9,
+        idea: 'And the result: “and becomes a factor for engendering the same in them.”',
+        plain: 'Becomes a factor for engendering the same in them. The hasnamuss propagates the impulse by withdrawing from it.',
+      },
+      {
+        theme: 9,
+        idea: 'So Lentrohamsanin’s influence on the learned beings of Nievia is the mechanism in operation.',
+        plain: 'The mechanism in operation. The tale was given to make this sentence intelligible.',
+      },
+      {
+        theme: 10,
+        idea: 'The scope: “In the common presence of every three-brained being, there can arise during the process of his planetary existence any one of four kinds of independent hasnamuss individual.”',
+        plain: 'Any one of four kinds. The classification is by stage of coating, and it can arise in any three-brained being.',
+      },
+      {
+        theme: 10,
+        idea: 'The first kind: “a three-brained being who, while acquiring this ’something’ in his common presence, still consists only of his planetary body”',
+        plain: 'Still consists only of his planetary body. The lowest stage, and the something is already present.',
+      },
+      {
+        theme: 10,
+        idea: 'And his end: “and who, during the process of the sacred rascooarno is subject to the consequences of the properties of this ’something’ in him and is thus destroyed forever such as he is.”',
+        plain: 'Destroyed forever such as he is. No continuation, and no chance to remove the something.',
+      },
+      {
+        theme: 10,
+        idea: 'The second kind: “a three-brained being in whose common presence the ’kesdjan body’ has already been coated with the participation of that same ’something’”',
+        plain: 'The kesdjan body already coated. The coating has begun, and the something took part in it.',
+      },
+      {
+        theme: 10,
+        idea: 'And the property acquired: “having acquired the property of ’toorinoorino,’ that is, ’nondecomposition’ in any sphere of that planet on which he arose”',
+        plain: 'Toorinoorino, nondecomposition, on the planet of his arising. The property is local to that solar system.',
+      },
+      {
+        theme: 10,
+        idea: 'And his fate: “has to exist such as he is, undergoing certain transformations, until this ’something’ has been eliminated from him.”',
+        plain: 'Until this something has been eliminated. It is possible to eliminate it, and the existence is long.',
+      },
+      {
+        theme: 10,
+        idea: 'The third kind: “a three-brained being in whose common presence the highest being-body, or ’soul,’ has been coated, again with the participation of this ’something’”',
+        plain: 'The highest being-body, or soul, coated. The coating is now cosmic rather than planetary.',
+      },
+      {
+        theme: 10,
+        idea: 'And the property: “and this highest being-body also acquires the property of toorinoorino, but this time corresponding to this highest coating, that is to say, it is not subject to decomposition, either in the spheres of that planet on which he arose, or in any other sphere of the Great Universe.”',
+        plain: 'Not subject to decomposition in any sphere of the Great Universe. The property now matches the coating.',
+      },
+      {
+        theme: 10,
+        idea: 'And the difference that matters: “but this time corresponding to this highest coating”',
+        plain: 'Corresponding to this highest coating. Beelzebub keeps the property and the stage in proportion.',
+      },
+      {
+        theme: 10,
+        idea: 'And the hope: “the hasnamuss of the third kind has the possibility of at some time becoming so to say ’cleansed’ from this ’something,’”',
+        plain: 'The possibility of becoming cleansed. The third kind is the only one with a way out.',
+      },
+      {
+        theme: 10,
+        idea: 'The fourth kind: “The fourth kind of hasnamuss individual is like the third, but with this difference, that the hasnamuss of the third kind has the possibility of at some time becoming so to say ’cleansed’ from this ’something,’ whereas for the fourth kind this possibility is lost forever”',
+        plain: 'The possibility is lost forever. The fourth kind differs from the third in one respect only, and that respect is everything.',
+      },
+      {
+        theme: 10,
+        idea: 'And the name: “That is why the fourth kind of hasnamuss is called an ’Eternal Hasnamuss Individual.’”',
+        plain: 'That is why. Beelzebub gives the reason for the name immediately after the distinction.',
+      },
+      {
+        theme: 10,
+        idea: 'And Lentrohamsanin is of this kind: “one of those 313 ’highest being- bodies’ who are called ’Eternal Hasnamuss Individuals’”',
+        plain: 'One of the 313. The number given at the beginning of the chapter is now explained.',
+      },
+      {
+        theme: 10,
+        idea: 'So the four kinds differ only in coating and in the survival of a possibility.',
+        plain: 'Coating, and the survival of a possibility. Two variables produce four fates.',
+      },
+      {
+        theme: 11,
+        idea: 'The principle: “For these four kinds of hasnamuss individuals who have this ’something’ in their presence, the ’retributive consequences’ I have mentioned do not entail the same suffering”',
+        plain: 'Do not entail the same suffering. The retribution is scaled, not uniform.',
+      },
+      {
+        theme: 11,
+        idea: 'And the scale: “but correspond to the nature of each as well as to the ’objective responsibilities’ flowing from the original foresight and hope of our Common Father for these cosmic actualizations.”',
+        plain: 'Objective responsibilities, flowing from the original foresight and hope of our Common Father. Even the hasnamuss was foreseen and hoped for.',
+      },
+      {
+        theme: 11,
+        idea: 'The first kind: “For the hasnamuss of the first kind, who acquires this ’something’ while consisting only of a planetary body, the decomposition of his planetary body does not proceed according to the general rule”',
+        plain: 'Decomposition does not proceed according to the general rule. The exception is stated before the mechanism.',
+      },
+      {
+        theme: 11,
+        idea: 'And the mechanism: “that is to say, all the various sensed impulses in his organism do not stop functioning simultaneously at the approach of the sacred rascooarno, that is, death.”',
+        plain: 'Do not stop functioning simultaneously. Rascooarno is translated as death, in the beings’ terms.',
+      },
+      {
+        theme: 11,
+        idea: 'And what happens instead: “But the process of the sacred rascooarno already begins in him during his planetary existence and proceeds in stages”',
+        plain: 'Already begins during his planetary existence. The death has started before the body dies.',
+      },
+      {
+        theme: 11,
+        idea: 'And the stages: “that is, one by one his ’separate spiritualized localizations’ gradually cease to function in his common presence”',
+        plain: 'Separate spiritualized localizations cease one by one. Beelzebub gives the technical term and the common one.',
+      },
+      {
+        theme: 11,
+        idea: 'And the plain version: “or, as your favorites would say, in such a being first one of his brains with all its functions dies, later on, the second one dies, and only then does the final death of the being occur.”',
+        plain: 'First one brain, then the second, and only then the final death. Three deaths, and the being is aware of two of them.',
+      },
+      {
+        theme: 11,
+        idea: 'And the aftermath: “In addition to this, after the final death, the disintegration of all the active elements of which the ’planetary body’ was formed proceeds much more slowly than usual”',
+        plain: 'Much more slowly than usual. The corpse also refuses to decompose.',
+      },
+      {
+        theme: 11,
+        idea: 'And the cause: “and is subject to the inextinguishable action—lessening only in proportion to the volatilization of the active elements—of the ’naloo-ossnian impulses’ sensed during his life.”',
+        plain: 'Inextinguishable, lessening only as the elements volatilize. The impulses sensed in life prolong the decay.',
+      },
+      {
+        theme: 11,
+        idea: 'So the first kind’s punishment is a drawn-out dying, and it is caused by what he did while alive.',
+        plain: 'A drawn-out dying, caused by the impulses sensed in life. The retribution is internal to the act.',
+      },
+      {
+        theme: 11,
+        idea: 'The second kind: “For the second kind of hasnamuss individual, in whose common presence the ’kesdjan body’ has already been coated, the ’retributive consequences’ are that, on the one hand, such an indeed unfortunate arising, freed from the planetary body of a three-brained being, and not having the possibility of perfecting himself independently without a planetary coating”',
+        plain: 'Freed from the planetary body, and unable to perfect himself without one. Beelzebub calls him indeed unfortunate, and means it.',
+      },
+      {
+        theme: 11,
+        idea: 'And the obstacle: “does not succeed in eliminating from his presence this maleficent ’something,’ which is not necessarily acquired by his own fault”',
+        plain: 'Not necessarily acquired by his own fault. Beelzebub allows that the something may not be his fault, and that it still condemns him.',
+      },
+      {
+        theme: 11,
+        idea: 'And why it matters universally: “and which always and in everything in the Universe is an obstacle to the correct flowing of the ’common-cosmic trogoautoegocratic process’”',
+        plain: 'An obstacle to the correct flowing of the common-cosmic trogoautoegocratic process. The obstacle is cosmic, not personal.',
+      },
+      {
+        theme: 11,
+        idea: 'And the consequence: “owing to the property of ’toorinoorino,’ that is, not being subject to decomposition in any sphere of that solar system in which he arose, he must inevitably be coated in a new planetary body”',
+        plain: 'Must inevitably be coated in a new planetary body. The nondecomposition forces a new beginning.',
+      },
+      {
+        theme: 11,
+        idea: 'And the form: “usually with the exterior form of a being of a one- or two-brained system”',
+        plain: 'Usually one- or two-brained. He returns below the three-brained level, which is the worse for it.',
+      },
+      {
+        theme: 11,
+        idea: 'And the difficulty: “and in view of the generally brief existence of such beings and of his not having time to adapt himself to any one exterior form, he must constantly begin all over again in the form of another being of that planet”',
+        plain: 'Constantly begin all over again, with no time to adapt. The punishment is repetition without accumulation.',
+      },
+      {
+        theme: 11,
+        idea: 'And the uncertainty: “with all the uncertainty as to the result of this coating.”',
+        plain: 'With all the uncertainty as to the result. He cannot even predict what he will become.',
+      },
+      {
+        theme: 11,
+        idea: 'So the second kind is condemned to repeat, and the third to suffer knowingly.',
+        plain: 'The second gets repetition, the third gets knowledge. Each punishment matches the stage reached.',
+      },
+      {
+        theme: 11,
+        idea: 'The third kind: “And as for a hasnamuss individual of the third kind, namely, a three-brained being in whom the highest being-body has been coated, but with this ’something’ participating to the extent that he has not lost forever the possibility of freeing himself from it, his fate is still more terrible”',
+        plain: 'His fate is still more terrible. Beelzebub says so plainly, and then explains why.',
+      },
+      {
+        theme: 11,
+        idea: 'And the reason: “For, as a higher cosmic arising predetermined by the foresight of the First Principle of everything existing to serve as a help in the administration of the enlarging world”',
+        plain: 'Predetermined by the foresight of the First Principle. His origin was intended as a help to the enlarging world.',
+      },
+      {
+        theme: 11,
+        idea: 'And the responsibility: “who from the moment of his completed formation, even before being perfected in Reason, was held responsible for every subjective manifestation, voluntary or involuntary”',
+        plain: 'Responsible for every subjective manifestation, voluntary or involuntary. The responsibility precedes perfection in Reason.',
+      },
+      {
+        theme: 11,
+        idea: 'And the way out: “he has the possibility of eliminating this ’something’ from his presence, but solely through the action of the results of intentionally actualized partkdolgduty, that is to say, of conscious labor and intentional suffering.”',
+        plain: 'Solely through partkdolgduty: conscious labor and intentional suffering. The way out is work and suffering, chosen on purpose.',
+      },
+      {
+        theme: 11,
+        idea: 'And the duration: “Such a higher being-body must therefore suffer unremittingly, according to the degree of ’cognizance of his own individuality,’ until this ’something’ is entirely eradicated from his common presence.”',
+        plain: 'Unremittingly, according to the degree of cognizance. The suffering is measured by how much he knows.',
+      },
+      {
+        theme: 11,
+        idea: 'So the third kind suffers most, because he alone understands what has happened to him.',
+        plain: 'He suffers most, and in proportion to his cognizance. Knowledge is the measure of the punishment.',
+      },
+      {
+        theme: 12,
+        idea: 'The allotment: “As a place for the suffering existence of the high orders of hasnamuss individuals, the Higher Sacred Individuals have intentionally allotted from all the large cosmic concentrations four small planets”',
+        plain: 'Intentionally allotted, and taken from all the large cosmic concentrations. Four small planets are carved out of great ones.',
+      },
+      {
+        theme: 12,
+        idea: 'And their condition: “disharmonized in their subjective functioning and situated in various most remote corners of our Great Universe.”',
+        plain: 'Disharmonized in their subjective functioning, in the most remote corners. Both the state and the distance are deliberate.',
+      },
+      {
+        theme: 12,
+        idea: 'The first: “One of these four disharmonized planets, called ’Retribution,’ is specially prepared for the Eternal Hasnamuss Individuals”',
+        plain: 'Specially prepared, for the Eternal Hasnamuss Individuals. The fourth kind has one place, and it is prepared for them.',
+      },
+      {
+        theme: 12,
+        idea: 'And the other three: “and the other three for the higher being-bodies of hasnamusses who still have in their presence the possibility of ridding themselves at some time or other of this maleficent ’something.’”',
+        plain: 'For those who still have the possibility. Three planets exist for the kind that can still be cleansed.',
+      },
+      {
+        theme: 12,
+        idea: 'And their names: “These three small planets exist under the names of: Remorse of Conscience Repentance Self-Reproach”',
+        plain: 'Remorse of Conscience, Repentance, Self-Reproach. The three names are states of mind, and they are places.',
+      },
+      {
+        theme: 12,
+        idea: 'So the geography of the next world is a map of states, and Beelzebub gives it without allegorising.',
+        plain: 'The places are states of mind. Beelzebub reports the names and draws no inference from them.',
+      },
+      {
+        theme: 12,
+        idea: 'And the count: “Here it is interesting to note that from all the highest being-bodies that have been coated and perfected in every kind of exterior form of three-brained being of the whole Universe, only 313 have, so far, reached the planet Retribution”',
+        plain: 'Only 313, so far. The number from the beginning of the chapter is now placed against the whole Universe.',
+      },
+      {
+        theme: 12,
+        idea: 'And the Earth’s share: “two of whom had their arising on your planet, and one of these is the highest being-body of precisely this Lentrohamsanin.”',
+        plain: 'Two arose on your planet, and one is Lentrohamsanin. The chapter closes the circle it opened.',
+      },
+      {
+        theme: 12,
+        idea: 'So of every coated and perfected being in the Universe, 313 are here, and two of those are ours.',
+        plain: '313 in the Universe, two of them ours. Beelzebub lets the proportion stand without commentary.',
+      },
+      {
+        theme: 12,
+        idea: 'And the torments: “On that planet Retribution, the Eternal Hasnamuss Individuals must constantly endure those incredible torments called ’inkiranondel’”',
+        plain: 'Inkiranondel, and constantly. The torments are named, and they are without interval.',
+      },
+      {
+        theme: 12,
+        idea: 'And the comparison: “which are like the suffering of ’remorse of conscience’ only much more intense.”',
+        plain: 'Like remorse of conscience, only much more intense. The comparison is to a state the reader will recognise.',
+      },
+      {
+        theme: 12,
+        idea: 'And the greatest anguish: “The greatest anguish of this state of the highest being-bodies is that they must always endure these terrible sufferings, fully conscious that there is no hope whatever of their coming to an end.”',
+        plain: 'Fully conscious that there is no hope whatever of their coming to an end. The anguish is not the suffering; it is the certainty.',
+      },
+      {
+        theme: 12,
+        idea: 'And so the chapter ends, where Beelzebub chose to end it: not on the invention, but on the last sentence about its author.',
+        plain: 'Not on the invention but on its author. The chapter’s final word is about hopelessness, and it is aimed at one being.',
+      },
+      {
+        theme: 12,
+        idea: 'Which is the structure of the whole: a document, a banquet, a war, a clean sweep, a definition, and then Lentrohamsanin.',
+        plain: 'A document, a banquet, a war, a sweep, a definition, and Lentrohamsanin. The order moves from the smallest cause to the largest consequence.',
       },
     ],
   },
