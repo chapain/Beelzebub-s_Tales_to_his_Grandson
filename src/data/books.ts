@@ -1,0 +1,33 @@
+import type { BookMeta } from '../types';
+
+export const BOOKS: BookMeta[] = [
+  {
+    id: 'tales',
+    series: 'First Series',
+    title: "Beelzebub's Tales to His Grandson",
+    subtitle: 'An Objectively Impartial Criticism of the Life of Man',
+    blurb:
+      'Forty-eight chapters in which Beelzebub, an exiled being from another world, tells his grandson the real history of the Earth and of its inhabitants. It is written to break the reader’s inherited certainties, and it is hard on purpose.',
+    firstPublished: 1950,
+  },
+  {
+    id: 'meetings',
+    series: 'Second Series',
+    title: 'Meetings with Remarkable Men',
+    subtitle: 'The author’s own account of his search',
+    blurb:
+      'An autobiography of Gurdjieff’s childhood and youth, built around the companions, teachers and travellers who shaped his search for a real knowledge.',
+    firstPublished: 1963,
+  },
+  {
+    id: 'life',
+    series: 'Third Series',
+    title: 'Life Is Real Only Then, When “I Am”',
+    subtitle: 'A prologue, five talks and an unfinished essay',
+    blurb:
+      'The practical side of the work: why Gurdjieff went back to America in 1930, five talks to his students there, and an unfinished essay on the outer and inner world of man.',
+    firstPublished: 1975,
+  },
+];
+
+export const BOOK_BY_ID = Object.fromEntries(BOOKS.map((b) => [b.id, b])) as Record<BookMeta['id'], BookMeta>;

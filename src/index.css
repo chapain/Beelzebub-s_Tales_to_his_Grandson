@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ */
+/* Palette: three reading themes (light, sepia, dark) driven by CSS    */
+/* custom properties so every component just uses semantic colours.    */
+/* ------------------------------------------------------------------ */
+:root,
+[data-theme='light'] {
+  --c-paper: #f7f3ec;
+  --c-surface: #fffdf9;
+  --c-ink: #1f1b16;
+  --c-muted: #6f665b;
+  --c-line: #e4dccd;
+  --c-accent: #9a3b1e;
+  --c-accent-soft: #f3e4d8;
+  --c-accent-ink: #7c2d12;
+}
+
+[data-theme='sepia'] {
+  --c-paper: #f1e7d0;
+  --c-surface: #f8efdc;
+  --c-ink: #3a2e1f;
+  --c-muted: #6e5f49;
+  --c-line: #dccdab;
+  --c-accent: #8a3a12;
+  --c-accent-soft: #e9d6b8;
+  --c-accent-ink: #6b2d0e;
+}
+
+[data-theme='dark'] {
+  --c-paper: #14110e;
+  --c-surface: #1c1814;
+  --c-ink: #efe8dc;
+  --c-muted: #a39a8c;
+  --c-line: #302a23;
+  --c-accent: #e08a5b;
+  --c-accent-soft: #2e221a;
+  --c-accent-ink: #f0a57e;
+}
+
+@theme inline {
+  --color-paper: var(--c-paper);
+  --color-surface: var(--c-surface);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-line: var(--c-line);
+  --color-accent: var(--c-accent);
+  --color-accent-soft: var(--c-accent-soft);
+  --color-accent-ink: var(--c-accent-ink);
+
+  --font-serif: 'Literata Variable', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+html {
+  background: var(--c-paper);
+  color: var(--c-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--c-paper);
+  color: var(--c-ink);
+}
+
+::selection {
+  background: var(--c-accent-soft);
+  color: var(--c-accent-ink);
+}
+
+/* Slide transitions: each new slide fades and drifts into place. */
+@keyframes slide-in-next {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes slide-in-prev {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-slide-next {
+  animation: slide-in-next 260ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.animate-slide-prev {
+  animation: slide-in-prev 260ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-slide-next,
+  .animate-slide-prev {
+    animation: none;
+  }
+}
+
+/* Terms that have a glossary entry get a quiet dotted underline. */
+.term {
+  text-decoration: underline dotted var(--c-accent);
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1.5px;
+  cursor: help;
+}
+
+/* Thin, unobtrusive scrollbars. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--c-line) transparent;
+}
