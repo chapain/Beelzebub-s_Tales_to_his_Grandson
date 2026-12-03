@@ -2424,6 +2424,46 @@ export const meetings: Chapter[] = [
         title: 'The death',
         summary: 'Four hours, a search with guns, and a man lying several hundred paces away with his neck bitten half through.',
       },
+      {
+        title: 'The wealth spent',
+        summary: 'All the wealth spent on ‘searches’ and on organizing special expeditions to places where an answer might be found.',
+      },
+      {
+        title: 'The first sight',
+        summary: 'Above middle height, very beautiful, with kind, honest eyes which sometimes became diabolically cunning.',
+      },
+      {
+        title: 'The prince’s judgement',
+        summary: 'Only circumstances and the unhappy conditions of her family life had brought her to the brink of ruin.',
+      },
+      {
+        title: 'The Volga',
+        summary: 'A cold caught on a trip on the Volga, and burial in Samara.',
+      },
+      {
+        title: 'The waterfall',
+        summary: 'Three times a day brought food, the samovar refilled almost every hour, and Tibetan words memorized.',
+      },
+      {
+        title: 'The sheikh',
+        summary: 'An aged man who looked like an icon, said by the brethren to be two hundred and seventy-five years old.',
+      },
+      {
+        title: 'Pogossian’s saddles',
+        summary: 'Wooden sticks for loading the sheep with bladders of water, and enough wood left over for the fires.',
+      },
+      {
+        title: 'The litters',
+        summary: 'The cortege spread out into a long procession of litters, like the grandiose processions of ancient kings.',
+      },
+      {
+        title: 'The experiments resumed',
+        summary: 'The absolute ‘la’ found by atmospheric pressure, and yet no identical results.',
+      },
+      {
+        title: 'The finger',
+        summary: 'All night long he could not sleep, lost his appetite, and bit his finger so hard he nearly severed it.',
+      },
     ],
     cards: [
       {
@@ -2960,6 +3000,96 @@ export const meetings: Chapter[] = [
         theme: 47,
         idea: 'The burial: “The same day, headed by Skridlov, who performed the duty of priest, we buried Soloviev with great solemnity in the heart of the desert, and immediately left that for us accursed place. Although we had already done much towards the discovery of the legendary city which we had expected to find on our journey, we nevertheless changed all our plans and decided to leave the desert as soon as possible. So we struck out more to the west and in four days arrived at the Keriyan oasis, where normal country begins”',
         plain: 'Buried with great solemnity in the heart of the desert, headed by Skridlov who performed the duty of priest, they changed all their plans and decided to leave the desert as soon as possible.',
+      },
+      {
+        theme: 48,
+        idea: 'The wealth: “The prince was a very rich man, but he spent all his wealth on ‘searches’ and on organizing special expeditions to the places where he thought he might find an answer to his questions”',
+        plain: 'A very rich man who spent all his wealth on ‘searches’ and on organizing special expeditions to the places where he thought he might find an answer to his questions.',
+      },
+      {
+        theme: 48,
+        idea: 'Rarely: “He rarely returned to Russia and then only by necessity and for a short time. The prince was a very rich man, but he spent all his wealth on ‘searches’ and on organizing special expeditions to the places where he thought he might find an answer to his questions. He lived for a long time in certain monasteries and met many persons with interests similar to his own. When I first met him, he was already middle-aged, while I was still a young man. From then on until his death we always kept in touch with each other”',
+        plain: 'Rarely returning to Russia and then only by necessity and for a short time, from the first meeting until his death they always kept in touch with each other.',
+      },
+      {
+        theme: 49,
+        idea: 'The first sight: “I first saw her several days later when we boarded the boat. She was above middle height, very beautiful, with a good figure and brown hair. She had kind, honest eyes, which sometimes became diabolically cunning. It seems to me that the Thais of history must have been of the same type”',
+        plain: 'First seen several days later when they boarded the boat: above middle height, very beautiful, with kind, honest eyes which sometimes became diabolically cunning — the Thais of history must have been of the same type.',
+      },
+      {
+        theme: 49,
+        idea: 'The refusal: “I even thought then: ‘What falls from the wagon is lost!’ Without having even set eyes on Vitvitskaia, there arose in me, for some reason or other, something like hatred for her; but I could not refuse the prince, and with a reluctant heart consented”',
+        plain: 'Something like hatred arising without even setting eyes on her, he could not refuse the prince and consented with a reluctant heart.',
+      },
+      {
+        theme: 50,
+        idea: 'The judgement: “The prince told me he believed that only circumstances and the unhappy conditions of her family life had brought her to the brink of ruin, that her nature was unspoiled and that she had many excellent qualities. He had therefore decided to interest himself in her life and put her on the right path”',
+        plain: 'The prince believed that only circumstances and the unhappy conditions of her family life had brought her to the brink of ruin, that her nature was unspoiled, and that he had decided to put her on the right path.',
+      },
+      {
+        theme: 51,
+        idea: 'The Volga: “Vitvitskaïa died in Russia from a cold she caught while on a trip on the Volga. She was buried in Samara. I was there at the time other death”',
+        plain: 'Vitvitskaia died in Russia from a cold she caught while on a trip on the Volga, and was buried in Samara, to which he had been called from Tashkent when she fell ill.',
+      },
+      {
+        theme: 51,
+        idea: 'The confession: “Recalling her now, when I have already passed the half-way mark of my life and have been in almost all countries and seen thousands of women, I must confess that I never have met and probably never will meet another such woman”',
+        plain: 'Recalling her after passing the half-way mark of his life and having been in almost all countries and seen thousands of women, he must confess that he never has met and probably never will meet another such woman.',
+      },
+      {
+        theme: 52,
+        idea: 'The waterfall: “Neither on that day nor on the following did anyone come to see us, but regularly three times a day we were brought food, consisting of milk products, dried fruit, and fish—black-spotted trout— and almost every hour our samovar was refilled”',
+        plain: 'Neither on that day nor the following did anyone come to see them, but regularly three times a day they were brought food — milk products, dried fruit and black-spotted trout — and the samovar was refilled almost every hour.',
+      },
+      {
+        theme: 53,
+        idea: 'The sheikh: “until one day we were called into the third court, to the sheikh of the monastery, who spoke to us through an interpreter. He appointed as our guide one of the oldest monks, an aged man who looked like an icon and was said by the other brethren to be two hundred and seventy-five years old”',
+        plain: 'Called into the third court to the sheikh, who spoke through an interpreter, one of the oldest monks was appointed as their guide — an aged man who looked like an icon and was said to be two hundred and seventy-five years old.',
+      },
+      {
+        theme: 53,
+        idea: 'The temple: “In the centre of the third court was a large building like a temple, where twice a day all those who lived in the second and third courts assembled to watch the sacred dances of the priestesses”',
+        plain: 'In the centre of the third court was a large building like a temple, where twice a day all those in the second and third courts assembled to watch the sacred dances of the priestesses or to hear the sacred music.',
+      },
+      {
+        theme: 53,
+        idea: 'The consecrated: “Those who are to become priestesses are mostly young girls who by the vow of their parents or for some other reason are consecrated from an early age to the service of God, or of this or that saint”',
+        plain: 'Those who are to become priestesses are mostly young girls who by the vow of their parents or for some other reason are consecrated from an early age to the service of God, or of this or that saint.',
+      },
+      {
+        theme: 54,
+        idea: 'The saddles: “I say unprecedented because, in the midst of these sands, and so deep in the interior, it is usually considered impossible to build a fire, as there is sometimes not even saksaul1 to be found for hundreds of miles. But we built fires at least twice a day to cook our meals and prepare coffee or tea, and not only ordinary tea, but also Tibetan tea, brewed in the stock from the bones of the slaughtered sheep. For this luxury we were indebted to the device of Pogossian, who had the idea of making saddles of special wooden sticks for loading the sheep with the bladders of water; so now, as we killed the sheep, there was quite enough wood left over every day for the fires”',
+        plain: 'In the midst of these sands it is usually considered impossible to build a fire, but they built fires at least twice a day, thanks to Pogossian, who had the idea of making saddles of special wooden sticks for loading the sheep with bladders of water.',
+      },
+      {
+        theme: 55,
+        idea: 'The litters: “The cortege soon spread out into a long procession of litters, like the grandiose processions of ancient kings. Long rang out our jovial songs and the shouting back and forth to each other from our improvised litters, which followed each other some distance apart”',
+        plain: 'The cortege soon spread out into a long procession of litters, like the grandiose processions of ancient kings, with jovial songs and shouting back and forth from litters following each other some distance apart.',
+      },
+      {
+        theme: 55,
+        idea: 'The astronomer: “We had been travelling mostly at night, making use of the abilities of our comrade, the experienced astronomer Dashtamirov, to orient ourselves by the stars”',
+        plain: 'Travelling mostly at night, they made use of the abilities of their comrade, the experienced astronomer Dashtamirov, to orient themselves by the stars.',
+      },
+      {
+        theme: 56,
+        idea: 'The resumed: “I found, as the brothers had advised, the absolute “la” according to the atmospheric pressure of the place where the experiment was to be carried out, and tuned the piano correspondingly, taking into consideration also the dimensions of the room. Besides this, I chose for the experiments people who already had in themselves the repeated impressions of certain chords; and I also took into consideration the character of the place and the race of each one present”',
+        plain: 'Resuming the experiments on his return to Russia, he found the absolute ‘la’ according to the atmospheric pressure, tuned the piano accordingly, and took into consideration the dimensions of the room and the race of each one present.',
+      },
+      {
+        theme: 56,
+        idea: 'The results: “It cannot be denied that when the people present corresponded absolutely to the mentioned conditions, I could call forth at will in all of them laughter, tears, malice, kindness and so on. But when they were of mixed race, or if the psyche of one of them differed just a little from the ordinary, the results varied and, try as I might, I could not succeed in evoking with one and the same music the mood I desired in all the people without exception”',
+        plain: 'When the people present corresponded absolutely to the conditions he could call forth at will in all of them laughter, tears, malice and kindness, but with mixed race the results varied.',
+      },
+      {
+        theme: 57,
+        idea: 'The finger: “All night long I could not sleep, but only thought what could be the real meaning of it all. And the whole day yesterday I continued to think, and even lost my appetite. I neither ate nor drank anything, and last night I grew so desperate that either from rage or exhaustion or for some other reason, I almost without knowing it bit my finger, and so hard that I nearly severed it from my hand. That is why my arm is now in a sling. It hurts so much that I can hardly sit on my horse”',
+        plain: 'All night long unable to sleep and losing his appetite, he grew so desperate that he bit his finger so hard he nearly severed it from his hand, which is why his arm was in a sling.',
+      },
+      {
+        theme: 57,
+        idea: 'The agreement: “The result of our conversation was that we agreed that as soon as we returned to Russia we would settle down in some town where, without being disturbed by anyone, we could really seriously carry out experiments with music”',
+        plain: 'The result of the conversation was the agreement that as soon as they returned to Russia they would settle down in some town where, undisturbed, they could really seriously carry out experiments with music.',
       },
     ],
   },
