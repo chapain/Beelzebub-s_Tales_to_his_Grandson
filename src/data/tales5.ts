@@ -332,7 +332,7 @@ export const tales5: Chapter[] = [
       },
       {
         theme: 1,
-        idea: 'Asvatz-Troov became interested in this knowledge through the laws of vibrations of sound — “and they were the cause of my devoting the whole of my life subsequently to this knowledge”.',
+        idea: 'Asvatz-Troov became seriously interested in the laws of vibrations because the sheikh of his monastery put him onto it: “To discover the cause of this has recently become my aim, and I have now called you to speak with you about it.”',
         plain: 'Before entering the brotherhood he had been a very rich man, and he used to make stringed musical instruments: sayaz, tar, kiamancha, zimbal. After initiation he devoted all his free time to the same craft, chiefly for the dervishes.',
       },
       {
@@ -342,13 +342,13 @@ export const tales5: Chapter[] = [
       },
       {
         theme: 2,
-        idea: 'He made an ordinary zimbal and, with his friend the dervish Kerbalai-Azis-Nuaran — formerly a professional watchmaker — devised a mechanism of little hammers.',
-        plain: 'Kerbalai-Azis-Nuaran was meanwhile working on his own “freakish idea”: a mechanical watch that would show the time very exactly without the aid of any spring whatsoever — because “Nothing on the Earth is absolutely still”.',
+        idea: 'He made an ordinary zimbal and, with his friend the dervish Kerbalai Azis Nooaran — who before his initiation into the dervish order had been a professional watchmaker — devised a mechanism of small hammers.',
+        plain: 'Nooaran was meanwhile greatly intrigued by a certain “bizarre idea” of his own: a mechanical watch that would show the exact time without the aid of any spring whatsoever. He explained it in one brief statement: “Nothing on Earth is absolutely still, since the Earth itself moves.”',
       },
       {
         theme: 3,
         idea: 'Asvatz-Troov told Beelzebub that the octave of sound has seven aspects of relatively independent whole manifestations, and that the vibrations of any one of them follow, in their arising as well as in their manifestation, the same conformity to law.',
-        plain: 'The same pattern repeats within every step — the Law of Seven seen in sound, which is what the preceding chapter is about.',
+        plain: 'The sheikh’s question was why the sacred canticles, played on wind instruments in the new monastery, produced no particular effect on the brother dervishes, whereas in the monastery where he had still been an ordinary dervish they always did. After long deliberations they concluded that the whole cause probably lay in the very nature of the vibrations of the sounds.',
       },
       {
         theme: 3,

@@ -522,6 +522,57 @@ So the honest answer to "is the app accurate?" is:
 The overlap triage now puts the median card at 79% distinctive-word overlap
 with its chapter, against roughly 60% before this round of rewrites.
 
+### A bug in the checker itself — and what it had been hiding
+
+The chapter line offsets are **not** a uniform function of chapter number.
+Index 28 of the offset list is the *SECOND BOOK* marker and index 40 the
+*THIRD BOOK* marker, so:
+
+```
+ch  1-28  ->  OFF[n-1] : OFF[n]
+ch 29-39  ->  OFF[n]   : OFF[n+1]
+ch 40-48  ->  OFF[n+1] : OFF[n+2]
+```
+
+The checker had been using `OFF[n] : OFF[n+1]` for every chapter from 29 on.
+For 29–39 that happens to be right; **for 41–48 it silently checked each
+chapter against the following one.** Every claim-check result previously
+reported for chapters 41–48 was therefore meaningless.
+
+Re-run with the corrected mapping, chapters 40–48 are clean apart from the
+documented edition variants (`Choon-Kill-Tez`, `Bokhara`, `Bokharan`).
+
+### What that re-run found in chapter 41
+
+Three real faults, all fixed:
+
+- **A fabricated quotation.** The app had Asvatz-Troov saying *“and they were
+  the cause of my devoting the whole of my life subsequently to this
+  knowledge.”* No such sentence exists. The book has the sheikh saying
+  *“To discover the cause of this has recently become my aim, and I have now
+  called you to speak with you about it.”*
+- **“Kerbalai-Azis-Nuaran”** → the book has **“Kerbalai Azis Nooaran”** — no
+  hyphens, and *Nooaran*, not *Nuaran*. It also confirms the friend “before
+  his initiation into the dervish order … had been a professional
+  watchmaker”, which the app had as “formerly a professional watchmaker”.
+- **“Nothing on the Earth is absolutely still”** → the book reads *“Nothing on
+  Earth is absolutely still, since the Earth itself moves.”* The clause that
+  makes the idea work was missing.
+
+Also fixed: chapter 1 quoted *“instructive articles”* where the book has the
+singular *“instructive article”*.
+
+### Full-book sweep after the fix
+
+All 48 chapters re-checked. **24 proper-noun misses remain, and every one is a
+documented edition variant** (`Etherokrilno`, `Sekronoolanzaknian`,
+`Anodnatious`, `Cathodnatious`, `Parijrahatnatioose`, `Hrhaharhtzaha`, `Khrh`,
+`Krhrrhihirhi`, `Lifechakans`, `Soloohnorahoona`, `Konuzion`, `Choon-Kill-Tez`,
+`Bokhara`, `Bokharan`, `Dynamos`). **Zero fabricated proper nouns and zero
+misquotations remain anywhere in the 48 chapters** — with the standing caveat
+that a name check cannot detect an invented *interpretation*, which is the
+defect that was actually present in nine chapters.
+
 ## Known open items
 
 1. ~~**Book division.**~~ **RESOLVED — no change needed.** The user's PDF
