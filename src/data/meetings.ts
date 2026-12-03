@@ -74,53 +74,432 @@ export const meetings: Chapter[] = [
     gist: 'The author’s father was a bard and a carpenter, a man of strict honesty and great independence, who taught his son that a person is responsible for what they are.',
     themes: [
       {
-        title: 'The father',
-        summary: 'An ashik, a bard, and a master carpenter.',
+        title: 'The ashokh',
+        summary: 'A poet and narrator known by the nickname ‘Adash’, among a class of bards whose memory is now gone.',
       },
       {
-        title: 'His teachings',
-        summary: 'Honesty, self-reliance and the duty to be able to do things for oneself.',
+        title: 'The Flood before the Flood',
+        summary: 'One night in the workshop, two old men arguing about Gilgamesh, and a child lying on the shavings until daybreak.',
       },
       {
-        title: 'The inheritance',
-        summary: 'The father’s questions became the son’s questions.',
+        title: 'Kastonsilia',
+        summary: 'A procedure the two men established between themselves, and which the author only understood much later.',
+      },
+      {
+        title: 'The aim of life',
+        summary: 'A simple, clear and definite view, resting on four commandments to be acquired before the age of eighteen.',
+      },
+      {
+        title: 'From riches to pauper',
+        summary: 'The richest cattle owner in the district, then a pauper inside a few years, through a calamity independent of man.',
+      },
+      {
+        title: 'The soul, and the experiment with Sando',
+        summary: 'A simple conception of what is called the question of the beyond, offered in answer to a stereotyped question.',
+      },
+      {
+        title: 'Persistent pursuits',
+        summary: 'Measures taken in childhood to form data for indifference instead of fastidiousness, fear and timidity.',
+      },
+      {
+        title: 'The end, and the grave',
+        summary: 'Seen last in 1916 at eighty-two, killed while protecting the property, and his written songs lost.',
+      },
+      {
+        title: 'The tendency, and the saying',
+        summary: 'An instinctive aversion to profiting from the naivety and bad luck of others, which wrecked every business.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'The author’s father was an ashik, a bard, and also a skilled carpenter.',
-        plain: 'He could sing the old songs and build a house. The combination of art and craft made a deep impression on the boy.',
+        idea: 'Who he was: “MY FATHER WAS WIDELY KNOWN, during the final decades of the last century and the beginning of this one, as an ashokh, that is, a poet and narrator, under the nickname of ‘Adash’; and although he was not a professional ashokh but only an amateur, he was in his day very popular among the inhabitants of many countries of Transcaucasia and Asia Minor”',
+        plain: 'An amateur, not a professional, and yet very popular across many countries. The nickname ‘Adash’ is what he was known by.',
       },
       {
         theme: 0,
-        idea: 'He was known for his honesty and for his independence.',
-        plain: 'He did not flatter anyone, and he did not depend on anyone. This gave him a natural authority that people respected.',
+        idea: 'What an ashokh was: “Ashokh was the name given everywhere in Asia and the Balkan peninsula to the local bards, who composed, recited or sang poems, songs, legends, folk-tales, and all sorts of stories”',
+        plain: 'Local bards who composed, recited or sang poems, songs, legends and folk-tales. The term spans a whole region.',
+      },
+      {
+        theme: 0,
+        idea: 'Their memory: “In spite of the fact that these people of the past who devoted themselves to such a career were in most cases illiterate, having not even been to an elementary school in their childhood, they possessed such a memory and such alertness of mind as would now be considered remarkable and even phenomenal. They not only knew by heart innumerable and often very lengthy narratives and poems, and sang from memory all their various melodies, but when improvising in their own, so to say, subjective way, they hit upon the appropriate rhymes and changes of rhythm for their verses with astounding rapidity”',
+        plain: 'Illiterate, never at an elementary school, and yet with a memory and alertness that would now be called phenomenal.',
+      },
+      {
+        theme: 0,
+        idea: 'What they could do: “They not only knew by heart innumerable and often very lengthy narratives and poems, and sang from memory all their various melodies, but when improvising in their own, so to say, subjective way, they hit upon the appropriate rhymes and changes of rhythm for their verses”',
+        plain: 'Lengthy narratives memorised, melodies sung from memory, and rhyme and rhythm found with astounding rapidity.',
+      },
+      {
+        theme: 0,
+        idea: 'Gone: “At the present time men with such abilities are no longer to be found anywhere. Even when I was very young, it was being said that they were becoming scarcer and scarcer”',
+        plain: 'Already going when the author was young, and gone entirely by the time he writes. The loss is stated as fact.',
+      },
+      {
+        theme: 0,
+        idea: 'The contests: “I happened to see them because my father used to take me as a child to the contests where these poet ashokhs, coming from various countries, such as Persia, Turkey, the Caucasus and even parts of Turkestan, competed before a great throng of people in improvising and singing”',
+        plain: 'Taken as a child to contests where poets from Persia, Turkey, the Caucasus and Turkestan competed before a great throng.',
+      },
+      {
+        theme: 0,
+        idea: 'How a contest worked: “One of the participants in the contest, chosen by lot, would begin, in singing an improvised melody, to put to his partner some question on a religious or philosophical theme, or on the meaning and origin of some well-known legend, tradition or belief, and the other would reply, also in song, and in his own improvised subjective melody; and these improvised subjective melodies, moreover, had always to correspond in their tonality to the previously produced consonances as well as to what is called by real musical science the ‘ansapalnianly flowing echo”',
+        plain: 'A question set in song, answered in song, and the answer had to correspond in tonality to what came before.',
+      },
+      {
+        theme: 0,
+        idea: 'The language and the prizes: “All this was sung in verse, chiefly in Turko-Tartar, which was then the accepted common language of the peoples of these localities, who spoke different dialects. These contests would last weeks and sometimes even months, and would conclude with the award of prizes and presents— provided by the audience and usually consisting of cattle, rugs and so on—to those singers who, according to the general verdict, had most distinguished themselves”',
+        plain: 'Turko-Tartar as the common language of peoples who spoke different dialects, and prizes of cattle and rugs from the audience.',
+      },
+      {
+        theme: 0,
+        idea: 'Three he saw: “I witnessed three such contests, the first of which took place in Turkey in the town of Van, the second in Azerbaijan in the town of Karabakh, and the third in the small town of Subatan in the region of Kars”',
+        plain: 'Van in Turkey, Karabakh in Azerbaijan, and Subatan near Kars. He names the towns rather than describing the feeling.',
+      },
+      {
+        theme: 0,
+        idea: 'His own evenings: “In Alexandropol and Kars, the towns where my family lived during my childhood, my father was often invited to evening gatherings to which many people who knew him came in order to hear his stories and songs. At these gatherings he would recite one of the many legends or poems he knew, according to the choice of those present, or he would render in song the dialogues between the different characters. The whole night would sometimes not be long enough for finishing a story and the audience would meet again on the following evening”',
+        plain: 'Invited to gatherings, reciting or singing dialogues between characters, and sometimes a story ran over into the next night.',
+      },
+      {
+        theme: 0,
+        idea: 'The children’s evenings: “On the evenings before Sundays and holidays, when we did not have to get up early the following morning, my father would tell stories to us children, either about ancient great peoples and wonderful men, or about God, nature and mysterious miracles, and he would invariably conclude with some tale from the ‘Thousand and One Nights’, of which he knew so many that he could indeed have told us one whole tale for each of the thousand and one nights”',
+        plain: 'Stories of ancient peoples, of God and nature and miracles, always ending with the ‘Thousand and One Nights’.',
       },
       {
         theme: 1,
-        idea: 'He taught his son that a man should be able to do everything for himself.',
-        plain: 'A person should be able to make, mend, build and earn. Dependence on others for ordinary needs was, in his eyes, a kind of failure.',
+        idea: 'The impression that formed: “Among the many strong impressions from these various stories of my father’s, which left their mark on my whole life, there was one that served for me in later years, perhaps no less than five times, as a ‘spiritualizing factor’ enabling me to comprehend the incomprehensible”',
+        plain: 'One impression served perhaps five times as a ‘spiritualizing factor’ enabling him to comprehend the incomprehensible.',
       },
       {
         theme: 1,
-        idea: 'He taught that a person should never take what is not earned.',
-        plain: 'This was not only about money. It was about not claiming to be what one is not, and not taking credit for what one has not done.',
+        idea: 'The workshop: “This took place at the period when, owing to the dictates of life circumstances, my father was compelled to become a professional carpenter. This friend of his often dropped in to see him at his workshop, and sometimes they would sit all night long pondering on the meaning of the ancient legends and sayings”',
+        plain: 'The father compelled to become a professional carpenter, and a friend dropping in to sit up all night over old legends.',
+      },
+      {
+        theme: 1,
+        idea: 'Who the friend was: “His friend was no other than Dean Borsh of Kars Military Cathedral, the man who was soon to become my first tutor, the founder and creator of my present individuality, and, so to say, the ‘third aspect of my inner God”',
+        plain: 'The friend is the future tutor, called the founder and creator of his present individuality and the ‘third aspect of my inner God’.',
+      },
+      {
+        theme: 1,
+        idea: 'Who else was there: “On the night when this discussion took place, I too was in the workshop, as well as my uncle, who had come to town that evening from a neighbouring village where he had large market-gardens and vineyards”',
+        plain: 'The boy and an uncle who had come in from market-gardens and vineyards in a neighbouring village.',
+      },
+      {
+        theme: 1,
+        idea: 'What was being sung: “My uncle and I sat together quietly on the soft shavings in the corner and listened to the singing of my father, who was chanting the legend of the Babylonian hero Gilgamesh and explaining its meaning”',
+        plain: 'Chanting the legend of the Babylonian hero Gilgamesh and explaining its meaning, while two others listened.',
+      },
+      {
+        theme: 1,
+        idea: 'How it began: “The discussion arose when my father had finished the twenty-first song of the legend, in which a certain Ut-Napishtim relates to Gilgamesh the story of the destruction by flood of the land of Shuruppak. After this song, when my father paused to fill his pipe, he said that in his opinion the legend of Gilgamesh came from the Sumer-ians, a people more ancient than the Babylonians, and that undoubtedly just this same legend was the origin of the account of the Flood in the Hebrew Bible”',
+        plain: 'The twenty-first song, in which Ut-Napishtim tells Gilgamesh of the flooding of Shuruppak. The father held the legend to be Sumerian.',
+      },
+      {
+        theme: 1,
+        idea: 'The claim: “After this song, when my father paused to fill his pipe, he said that in his opinion the legend of Gilgamesh came from the Sumer-ians, a people more ancient than the Babylonians, and that undoubtedly just this same legend was the origin of the account of the Flood in the Hebrew Bible and served as a basis of the Christian world view”',
+        plain: 'That the same legend underlies the Flood in the Hebrew Bible and served as a basis of the Christian world view, with names altered.',
+      },
+      {
+        theme: 1,
+        idea: 'The argument: “The father dean began to object, bringing forward many data to the contrary, and the argument became so heated that they even forgot about sending me off to bed as they usually did on such occasions. And my uncle and I also became so interested in their controversy that, without moving, we lay on the soft shavings until daybreak, when at last my father and his friend ended their discussion and parted”',
+        plain: 'Data brought forward against it, the argument growing so heated that nobody thought to send the children to bed. They lay until daybreak.',
+      },
+      {
+        theme: 1,
+        idea: 'Engraved for life: “This twenty-first song was repeated in the course of that night so many times that it was engraved on my memory for life”',
+        plain: 'Repeated so many times that it was engraved on memory for life. Repetition, not explanation, is what fixed it.',
+      },
+      {
+        theme: 1,
+        idea: 'The rediscovery: “One day I read in a certain magazine an article in which it was said that there had been found among the ruins of Babylon some tablets with inscriptions which scholars were certain were no less than four thousand years old. This magazine also printed the inscriptions and the deciphered text—it was the legend of the hero Gilgamesh”',
+        plain: 'Tablets found among the ruins of Babylon, four thousand years old, printed with the deciphered text of the same legend.',
+      },
+      {
+        theme: 1,
+        idea: 'The recognition: “When I realized that here was that same legend which I had so often heard as a child from my father, and particularly when I read in this text the twenty-first song of the legend in almost the same form of exposition as in the songs and tales of my father, I experienced such an inner excitement that it was as if my whole future destiny depended on all this”',
+        plain: 'Reading the twenty-first song in almost the same form of exposition as the father’s songs produced an excitement as though his whole destiny depended on it.',
+      },
+      {
+        theme: 1,
+        idea: 'The inexplicable fact: “And I was struck by the fact, at first inexplicable to me, that this legend had been handed down by ashokhs from generation to generation for thousands of years, and yet had reached our day almost unchanged”',
+        plain: 'Handed down by ashokhs for thousands of years and still almost unchanged. This is the fact he could not then explain.',
+      },
+      {
+        theme: 1,
+        idea: 'The regret: “After this occurrence, when the beneficent result of the impressions formed in my childhood from the narratives of my father finally became clear to me—a result that crystallized in me a spiritualizing factor enabling me to comprehend that which usually appears incomprehensible—I often regretted having begun too late to give the legends of antiquity the immense significance that I now understand they really have”',
+        plain: 'He regretted having begun too late to give the legends of antiquity the significance he now understands they have.',
+      },
+      {
+        theme: 1,
+        idea: 'Haninn: “In this legend it was said, also in verse, that long, long ago, as far back as seventy generations before the last deluge (and a generation was counted as a hundred years), when there was dry land where now is water and water where now is dry land, there existed on earth a great civilization, the centre of which was the former island Haninn, which was also the centre of the earth itself”',
+        plain: 'Seventy generations before the last deluge, a generation counted as a hundred years, a great civilization centred on the island Haninn.',
+      },
+      {
+        theme: 1,
+        idea: 'The pythonesses: “For this, they made use of what are called pythonesses, who served them, as it were, as receiving apparatuses. These pythonesses, in a trance, unconsciously received and recorded all that was transmitted to them from various places by the Imastuns, writing it down in four different agreed directions according to the direction from which the information reached them. That is to say, they wrote from top to bottom communications coming from localities lying to the east of the island; from right to left those from the south; from bottom to top those which came from the west (from the regions where Atlantis was and where America is now); and from left to right communications transmitted from the place now occupied by Europe”',
+        plain: 'Women in trance serving as receiving apparatuses, writing in four agreed directions according to where the information came from.',
       },
       {
         theme: 2,
-        idea: 'The father told stories and sang the old songs, which gave the boy a sense of the past.',
-        plain: 'The boy grew up inside a living tradition. The past was not something in books; it was something that was sung and told.',
+        idea: 'The obligation: “As I elucidated from other historical data, the island of Haninn was approximately where Greece is now situated. The sole survivors of the earlier deluge were certain brethren of the former Imastun1 Brotherhood, whose members had constituted a whole caste spread all over the earth, but whose centre had been on this island. These Imastun brethren were learned men and, among other things, they studied astrology. Just before the deluge, they were scattered all over the earth for the purpose of observing celestial phenomena from different places. But however great the distance between them, they maintained constant communication with one another and reported everything to the centre by means of telepathy. For this, they made use of what are called pythonesses, who served them, as it were, as receiving apparatuses. These pythonesses, in a trance, unconsciously received and recorded all that was transmitted to them from various places by the Imastuns, writing it down in four different agreed directions according to the direction from which the information reached them. That is to say, they wrote from top to bottom communications coming from localities lying to the east of the island; from right to left those from the south; from bottom to top those which came from the west (from the regions where Atlantis was and where America is now); and from left to right communications transmitted from the place now occupied by Europe. As I have happened, in the logical course of the exposition of 1 The word Imastun in ancient Armenian means ‘wise man’, and it was also the title given to all remarkable historical personages. For example, this word is still placed before the name of King Solomon. this chapter devoted to the memory of my father, to mention his friend, my first tutor, I Dean Borsh, consider it indispensable to describe a certain procedure established between these two men who had lived normally to old age, and who had taken upon themselves the obligation of preparing me, an unconscious boy, for responsible life and deserve now, by their conscientious and impartial attitude towards me, to represent for my essence ‘two aspects of the divinity of my inner God”',
+        plain: 'Two men who had lived normally to old age taking on the obligation of preparing an unconscious boy, and deserving to represent two aspects of his inner God.',
       },
       {
         theme: 2,
-        idea: 'The father was himself a seeker, and his questions became the son’s questions.',
-        plain: 'The search did not begin with the son. It was passed on, and the son took it further than the father had been able to.',
+        idea: 'What it was called: “They called it kastonsilia, a term derived, it seems to me, from the ancient Assyrian, and which my father evidently took from some legend”',
+        plain: 'A term derived, it seems, from the ancient Assyrian, and taken by the father evidently from some legend.',
       },
       {
         theme: 2,
-        idea: 'The father believed that a person is responsible for what he is.',
-        plain: 'This is the seed of the whole teaching. No one else can make you what you are, and no one else is to blame for it.',
+        idea: 'The procedure: “One of them would unexpectedly ask the other a question, apparently quite out of place, and the other, without haste, would calmly and seriously reply with logical plausibility”',
+        plain: 'An out-of-place question, answered without haste, calmly, seriously and with logical plausibility.',
+      },
+      {
+        theme: 2,
+        idea: 'Where is God: “Where is God just now?’ My father answered most seriously, ‘God is just now in Sari Kamish”',
+        plain: 'The question asked as he walked in, answered with total seriousness. Sari Kamish is a forest region on the old frontier.',
+      },
+      {
+        theme: 2,
+        idea: 'What God was doing there: “My father answered that God was making double ladders there and on the tops of them he was fastening happiness, so that individual people and whole nations might ascend and descend”',
+        plain: 'Ladders made and happiness fastened on their tops, so that individual people and whole nations might ascend and descend.',
+      },
+      {
+        theme: 2,
+        idea: 'The tone: “These questions and answers were carried on in a serious and quiet tone—as though one of them were asking the price of potatoes today and the other replying that the potato crop was very poor this year”',
+        plain: 'As though one were asking the price of potatoes and the other replying that the crop was poor. The flatness is the disguise.',
+      },
+      {
+        theme: 2,
+        idea: 'Two old men out of their senses: “They very often carried on conversations in this same spirit, so that to a stranger it would have seemed that here were two old men out of their senses, who were at large only by mistake instead of being in a mad-house”',
+        plain: 'To a stranger they would have seemed two old men out of their senses, at large only by mistake.',
+      },
+      {
+        theme: 2,
+        idea: 'Understood later: “Many of these conversations which then seemed to me meaningless grew to have a deep meaning for me later when I came across questions of the same kind, and it was only then that I understood what a tremendous significance these questions and answers had for these two old men”',
+        plain: 'Meaningless at the time, deep in meaning later, when he came across questions of the same kind himself.',
+      },
+      {
+        theme: 3,
+        idea: 'The aim: “My father had a very simple, clear and quite definite view on the aim of human life. He told me many times in my youth that the fundamental striving of every man should be to create for himself an inner freedom towards life and to prepare for himself a happy old age”',
+        plain: 'The fundamental striving of every man should be to create for himself an inner freedom towards life and to prepare a happy old age.',
+      },
+      {
+        theme: 3,
+        idea: 'How obvious: “He considered that the indispensability and imperative necessity of this aim in life was so obvious that it ought to be understandable to everyone without any wiseacring”',
+        plain: 'So obvious that it ought to be understandable to everyone without any wiseacring. The impatience with argument is notable.',
+      },
+      {
+        theme: 3,
+        idea: 'The four commandments: “First— To love one’s parents. Second— To remain chaste. Third— To be outwardly courteous to all without distinction, whether they be rich or poor, friends or enemies, power­ possessors or slaves, and to whatever religion they may belong, but inwardly to remain free and never to put much trust in anyone or anything. Fourth—To love work for work’s sake and not for its gain”',
+        plain: 'Love parents, remain chaste, be outwardly courteous to all while inwardly free, and love work for work’s sake and not for its gain.',
+      },
+      {
+        theme: 3,
+        idea: 'The third commandment: “Third— To be outwardly courteous to all without distinction, whether they be rich or poor, friends or enemies, power­ possessors or slaves, and to whatever religion they may belong, but inwardly to remain free and never to put much trust in anyone or anything”',
+        plain: 'Courteous to rich and poor, friends and enemies, power-possessors and slaves alike, but inwardly free and never trusting much.',
+      },
+      {
+        theme: 4,
+        idea: 'The Greek origin: “My father came of a Greek family whose ancestors had emigrated from Byzantium, having left their country to escape the persecution by the Turks which followed their conquest of Constantinople”',
+        plain: 'Ancestors from Byzantium, leaving to escape persecution after the conquest of Constantinople.',
+      },
+      {
+        theme: 4,
+        idea: 'The moves: “At first they settled in the heart of Turkey, but later, for certain reasons, among which was the search for more suitable climatic conditions and better pasturage for the herds of domestic cattle forming a part of the enormous riches of my ancestors, they moved to the eastern shores of the Black Sea, to the environs of the town now called Gumush Khaneh. Still later, not long before the last big Russo-Turkish war, owing to repeated persecutions by the Turks, they moved from there to Georgia. In Georgia my father separated from his brothers and moved to Armenia, settling in the town of Alexandropol, the name of which had just been changed from the Turkish name of Gumri”',
+        plain: 'Turkey, then the eastern Black Sea shore near Gumush Khaneh for pasturage, then Georgia, then Armenia and Alexandropol.',
+      },
+      {
+        theme: 4,
+        idea: 'The inheritance: “When the family possessions were divided, there fell to my father’s share what was considered, at that time, great riches, including several herds of domestic cattle”',
+        plain: 'A share considered at that time to be great riches, including several herds of domestic cattle.',
+      },
+      {
+        theme: 4,
+        idea: 'The custom: “When my father settled in Armenia with all his family, his shepherds and his herds, he was the richest cattle owner of the district and the poorer families soon gave into his charge—as was the custom—their own small number of horned and other domestic cattle, in exchange for which they were to receive from him during the season a certain quantity of butter and cheese”',
+        plain: 'Poorer families gave their cattle into his charge for a share of butter and cheese, as was the custom.',
+      },
+      {
+        theme: 4,
+        idea: 'The plague: “But just when his herd had been increased in this way by several thousand head of other people’s cattle, a cattle plague came from Asia and spread all over Transcaucasia”',
+        plain: 'A cattle plague came from Asia and spread over Transcaucasia just as the herd had been increased by several thousand head.',
+      },
+      {
+        theme: 4,
+        idea: 'The insurance: “As my father, in accepting the care of these cattle, had taken upon himself, as was then also the custom, their insurance against all kinds of accidents—even against their seizure by wolves, which happened rather frequently—he not only lost all his own cattle by this misfortune, but was forced to sell almost all his remaining possessions to pay for the cattle belonging to others”',
+        plain: 'He had taken on insurance against all accidents, even wolves, so he had to sell his own possessions to pay for other people’s cattle.',
+      },
+      {
+        theme: 4,
+        idea: 'The pauper: “And in consequence my father, from having been very well off, suddenly found himself a pauper. Our family then consisted of only six persons, namely, my father, my mother, my grandmother, who had wished to end her days with her youngest son, and three children—myself, my brother and my sister—of whom I was the eldest. I was then about seven years old”',
+        plain: 'From very well off to a pauper, with a family of six and the author about seven years old.',
+      },
+      {
+        theme: 4,
+        idea: 'The lumber-yard: “Having lost his fortune, my father had to take up some business, since the maintenance of such a family, and, what is more, a family which until then had been pampered by a life of wealth, cost a good deal. So, having collected the remnants of his former large and grandly maintained household, he began by opening a lumber-yard and with it, according to local custom, a carpenter’s shop for making all kinds of wooden articles. But from the very first year, owing to the fact that my father had never before in his life been engaged in commerce and had in consequence no business experience, the lumber-yard was a failure. He was finally compelled to liquidate it and to limit himself to the workshop, specializing in the production of small wooden articles”',
+        plain: 'A lumber-yard that failed in the first year for want of business experience, then a workshop in small wooden articles.',
+      },
+      {
+        theme: 4,
+        idea: 'Kars: “The opening up of good prospects for making money in Kars, and the added persuasions of my uncle, who already had his business there, induced my father to transfer his workshop to Kars. He first went there alone, and later took his whole family. By this time our family had already increased by three more ‘cosmic apparatuses for the transformation of food’, in the form of my three then really charming sisters”',
+        plain: 'Moved to Kars for the prospects and at his uncle’s persuasion, and the family grew by three more ‘cosmic apparatuses for the transformation of food’.',
+      },
+      {
+        theme: 4,
+        idea: 'The workshop boy: “Having settled in Kars, my father first sent me to the Greek school, but very soon transferred me to the Russian municipal school. As I was very quick at my studies, I wasted very little time on the preparation of lessons, and in all my spare time I helped my father in his workshop. Very soon I even began to have my own circle of customers, first among my comrades, for whom I made various things such as guns, pencil-boxes and so on; and later, little by little, I passed on to more serious work, doing all kinds of small repairs in people’s houses”',
+        plain: 'Quick at studies, little time spent on lessons, and spare time given to the workshop, first guns and pencil-boxes, then repairs.',
+      },
+      {
+        theme: 5,
+        idea: 'The stereotyped question: “I remember that, the last time I went to see him, I asked him one of the stereotyped questions by means of which I had carried on, during the last thirty years, a special inquiry or quest in my meetings with remarkable people who had acquired in themselves data for attracting the conscious attention of others. Namely, I asked him, of course with the preliminary preparation which had become customary to me in these cases, to tell me, very simply and without any wiseacring and philosophizing, what personal opinion he had formed during his life about whether man has a soul and whether it is immortal”',
+        plain: 'Asked very simply, without wiseacring or philosophizing, what personal opinion he had formed about whether man has a soul.',
+      },
+      {
+        theme: 5,
+        idea: 'The answer: “How shall I put it?’ he answered. ‘In that soul which a man supposedly has, as people believe, and of which they say that it exists independently after death and transmigrates, I do not believe; and yet, in the course of a man’s life “something” does form itself in him: this is for me beyond all doubt”',
+        plain: 'He does not believe in a soul existing independently after death and transmigrating, yet in the course of a man’s life ‘something’ does form.',
+      },
+      {
+        theme: 5,
+        idea: 'The mechanism: “As I explain it to myself, a man is born with a certain property and, thanks to this property, in the course of his life certain of his experiencings elaborate in him a certain substance, and from this substance there is gradually formed in him “something or other” which can acquire a life almost independent of the physical body”',
+        plain: 'A property at birth, experiences elaborating a substance, and from that substance a something which can acquire an almost independent life.',
+      },
+      {
+        theme: 5,
+        idea: 'After death: “When a man dies, this “something” does not disintegrate at the same time as the physical body, but only much later, after its separation from the physical body”',
+        plain: 'It does not disintegrate with the body but only much later, after separation.',
+      },
+      {
+        theme: 5,
+        idea: 'The finer materiality: “Although this “something” is formed from the same substance as the physical body of a man, it has a much finer materiality and, it must be assumed, a much greater sensitivity towards all kinds of perceptions”',
+        plain: 'Same substance as the body but much finer materiality, and therefore assumed to have much greater sensitivity.',
+      },
+      {
+        theme: 5,
+        idea: 'The experiment: “He had in mind an experiment I had made in his presence many years before, during a visit in Alexandropol, when I brought people of many different types into various degrees of hypnosis, for the purpose of elucidating for myself all the details of the phenomenon which learned hypnotists call the exteriorization of sensitivity or the transference of sensations of pain at a distance”',
+        plain: 'Exteriorization of sensitivity, or transference of sensations of pain at a distance, studied with people of many different types.',
+      },
+      {
+        theme: 5,
+        idea: 'The method: “I proceeded in the following way: I made from a mixture of clay, wax and very fine shot a figure roughly resembling the medium I intended to bring into the hypnotic state, that is, into that psychic state of man which, in a branch of science which has come down to our day from very ancient times, is called loss of initiative and which, according to the contemporary classification of the School of Nancy, would correspond to the third stage of hypnosis”',
+        plain: 'A figure of clay, wax and very fine shot, oil scraped from the medium applied to the figure, and loss of initiative as the psychic state.',
+      },
+      {
+        theme: 5,
+        idea: 'The result: “What greatly astonished my father at the time was that when I pricked the oiled place on the figure with a needle, the corresponding place on the medium twitched, and when I pricked more deeply a drop of blood appeared on the exactly corresponding place of the medium’s body; and he was particularly amazed by the fact that, after being brought back to the waking state and questioned, the medium remembered nothing about it and insisted that she had felt nothing at all”',
+        plain: 'The medium twitched at the matching point and a drop of blood appeared, yet afterwards she remembered nothing and insisted she felt nothing.',
+      },
+      {
+        theme: 5,
+        idea: 'The conclusion: “So, in the same way, this “something”, both before a man’s death and afterwards until its disintegration, reacts to certain surrounding actions and is not free from their influence”',
+        plain: 'That something reacts to surrounding actions both before death and afterwards, and is not free from their influence.',
+      },
+      {
+        theme: 6,
+        idea: 'The pursuit: “My father had in connection with my education certain definite, as I have called them, ‘persistent pursuits”',
+        plain: 'Definite ‘persistent pursuits’ in connection with his education, as the author calls them.',
+      },
+      {
+        theme: 6,
+        idea: 'The aim: “One of the most striking of these persistent pursuits of his, which later produced in me an indisputably beneficent result, acutely sensed by me and noticeable also to those with whom I came in contact during my wanderings in the various wilds of the earth in the search for truth, was that during my childhood, that is, at the age when there are formed in man the data for the impulses he will have during his responsible life, my father took measures on every suitable occasion so that there should be formed in me, instead of data engendering impulses such as fastidiousness, repulsion, squeamishness, fear, timidity and so on, the data for an attitude of indifference to everything that usually evokes these impulses”',
+        plain: 'At the age when the data for impulses are formed, measures taken so that indifference would form instead of fastidiousness, fear and timidity.',
+      },
+      {
+        theme: 6,
+        idea: 'The animals: “I remember very well how, with this aim in view, he would sometimes slip a frog, a worm, a mouse, or some other animal likely to evoke such impulses, into my bed, and would make me take non-poisonous snakes in my hands and even play with them, and so forth and so on”',
+        plain: 'A frog, a worm or a mouse slipped into the bed, and non-poisonous snakes taken in the hands and played with.',
+      },
+      {
+        theme: 6,
+        idea: 'The cold water: “Of all these persistent pursuits of his in relation to me, I remember that the one most worrying to the older people round me, for instance my mother, my aunt and our oldest shepherds, was that he always forced me to get up early in the morning, when a child’s sleep is particularly sweet, and go to the fountain and splash myself all over with cold spring water, and afterwards to run about naked; and if I tried to resist he would never yield, and although he was very kind and loved me, he would punish me without mercy”',
+        plain: 'Forced up early to splash with cold spring water and run about naked, and punishment without mercy if he resisted.',
+      },
+      {
+        theme: 6,
+        idea: 'The thanks: “I often remembered him for this in later years and in these moments thanked him with all my being. If it had not been for this, I would never have been able to overcome all the obstacles and difficulties that I had to encounter later during my travels”',
+        plain: 'Remembered and thanked with all his being in later years, and credited with making the later travels possible.',
+      },
+      {
+        theme: 6,
+        idea: 'His own regularity: “He himself led an almost pedantically regular life, and was merciless to himself in conforming to this regularity. For instance, he was accustomed to going to bed early so as to begin early the next morning whatever he had decided upon beforehand, and he made no exception to this even on the night of his daughter’s wedding”',
+        plain: 'Pedantically regular and merciless to himself, going to bed early even on the night of his daughter’s wedding.',
+      },
+      {
+        theme: 7,
+        idea: 'Last seen: “I saw my father for the last time in 1916. He was then eighty-two years old, still full of health and strength. The few recent grey hairs in his beard were hardly noticeable”',
+        plain: 'Seen for the last time in 1916, then eighty-two, still full of health and strength.',
+      },
+      {
+        theme: 7,
+        idea: 'The death: “His life ended a year later, but not from natural causes. This event, sorrowful and grievous for all who knew him, and especially so for me, occurred during the last great periodic human psychosis”',
+        plain: 'A year later, not from natural causes, during the last great periodic human psychosis.',
+      },
+      {
+        theme: 7,
+        idea: 'How it happened: “At the time of the Turkish attack on Alexandropol, when the family had to flee, he was unwilling to leave his homestead to the mercy of fate; and while protecting the family property he was wounded by the Turks. He died soon after, and was buried by some old men who had happened to remain there”',
+        plain: 'Unwilling to leave the homestead to the mercy of fate, he was wounded by the Turks while protecting the property, and buried by old men who remained.',
+      },
+      {
+        theme: 7,
+        idea: 'The lost texts: “The texts of the various legends and songs he had written or dictated, which, in my opinion, would have been his most fitting memorial, were lost—to the misfortune of all thinking people”',
+        plain: 'The written and dictated legends lost during the repeated sackings of the house, to the misfortune of all thinking people.',
+      },
+      {
+        theme: 7,
+        idea: 'The phonograph rolls: “yet perhaps, by some miracle, a few hundred of the songs he sang, recorded on phonograph rolls, may still be preserved among the things I left in Moscow”',
+        plain: 'A few hundred songs recorded on phonograph rolls may still survive among things left in Moscow, and their loss would be a great pity.',
+      },
+      {
+        theme: 8,
+        idea: 'The tendency: “To give a fuller picture of my father’s individuality, I must say something about a tendency of his nature rarely observed in contemporary people, and striking to all who knew him well. It was chiefly on account of this tendency that from the very beginning, when he became poor and had to go into business, his affairs went so badly that his friends and those who had business dealings with him considered him unpractical and even not clever in this domain”',
+        plain: 'A tendency rarely observed in contemporary people, and the reason his affairs went so badly when he went into business.',
+      },
+      {
+        theme: 8,
+        idea: 'The definition: “This tendency of his nature, apparently acquired by him when still a child, I would define thus: ‘an instinctive aversion to deriving personal advantage for himself from the naivete and bad luck of others”',
+        plain: 'Defined as an instinctive aversion to deriving personal advantage from the naivety and bad luck of others.',
+      },
+      {
+        theme: 8,
+        idea: 'The consequence: “In other words, being highly honourable and honest, my father could never consciously build his own welfare on the misfortune of his neighbour. But most of those round him, being typical contemporary people, took advantage of his honesty and deliberately tried to cheat him, thus unconsciously belittling the significance of that trait in his psyche which conditions the whole of Our Common Father’s commandments for man”',
+        plain: 'Never able consciously to build his welfare on a neighbour’s misfortune, while those round him took advantage of his honesty.',
+      },
+      {
+        theme: 8,
+        idea: 'The paraphrase: “Indeed, there could be ideally applied to my father the following paraphrase of a sentence from sacred writings, which is quoted at the present time by the followers of all religions everywhere, for describing the abnormalities of our daily life and for giving practical advice: Strike—and you will not be struck. But if you do not strike—they will beat you to death, like Sidor’s goat”',
+        plain: 'Strike and you will not be struck, but if you do not strike they will beat you to death, like Sidor’s goat.',
+      },
+      {
+        theme: 8,
+        idea: 'What did not move him: “In spite of the fact that he often happened to find himself in the midst of events beyond the control of man and resulting in all sorts of human calamities, and in spite of almost always encountering dirty manifestations from the people round him—manifestations recalling those of jackals—he did not lose heart, never identified himself with anything, and remained inwardly free and always himself”',
+        plain: 'Amid events beyond human control and dirty manifestations recalling jackals, he did not lose heart, never identified himself with anything.',
+      },
+      {
+        theme: 8,
+        idea: 'What he wanted: “The absence in his external life of everything that those round him regarded as advantages did not disturb him inwardly in the least; he was ready to reconcile himself to anything, provided there were only bread and quiet during his established hours for meditation”',
+        plain: 'Ready to reconcile himself to anything, provided there were bread and quiet during his established hours for meditation.',
+      },
+      {
+        theme: 8,
+        idea: 'What displeased him: “What most displeased him was to be disturbed in the evening when he would sit in the open looking at the stars”',
+        plain: 'Being disturbed in the evening while sitting in the open looking at the stars.',
+      },
+      {
+        theme: 8,
+        idea: 'The wish: “I, for my part, can only say now that with my whole being I would desire to be able to be such as I knew him to be in his old age”',
+        plain: 'With his whole being he would desire to be able to be such as he knew his father to be in his old age.',
+      },
+      {
+        theme: 8,
+        idea: 'The grave: “Owing to circumstances of my life not dependent on me, I have not personally seen the grave where the body of my dear father lies, and it is unlikely that I will ever be able, in the future, to visit his grave. I therefore, in concluding this chapter devoted to my father, bid any of my sons, whether by blood or in spirit, to seek out, when he has the possibility, this solitary grave”',
+        plain: 'Never having seen the grave, and unlikely ever to visit it, he bids any sons by blood or in spirit to seek it out.',
+      },
+      {
+        theme: 8,
+        idea: 'The inscription: “I AM THOU, THOU ART I, HE IS OURS, WE BOTH ARE HIS”',
+        plain: 'The inscription asked for at the solitary grave: I am thou, thou art I, he is ours, we both are his.',
       },
     ],
   },
