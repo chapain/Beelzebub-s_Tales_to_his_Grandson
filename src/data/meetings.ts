@@ -4002,57 +4002,1010 @@ export const meetings: Chapter[] = [
     gist: 'A blunt question about money, and a long answer: how the Institute was financed, why the teaching was never sold, and what the author thinks about business, the modern world and the people who ask such questions.',
     themes: [
       {
-        title: 'The question',
-        summary: 'How do you live, and who pays for it?',
+        title: 'The dinner in New York',
+        summary: 'The eighth of April 1924, the opening of a branch in New York, and a question that lasted until breakfast.',
       },
       {
-        title: 'The businesses',
-        summary: 'Ordinary enterprises, run on ordinary commercial principles.',
+        title: 'The legends',
+        summary: 'Money from an occult centre in India, a black magic organization, the philosophers’ stone, or the Bolsheviks.',
       },
       {
-        title: 'The hard years',
-        summary: 'Keeping the Institute alive in Paris with almost nothing.',
+        title: 'The dollar country',
+        summary: 'Poor as a church mouse, and on the scent of certain and good game in the dollar-growing country.',
       },
       {
-        title: 'The principle',
-        summary: 'Earn in the ordinary way, and never sell the teaching.',
+        title: 'Independence',
+        summary: 'Wealthy people never become seriously interested enough to support such a work, and a great deal of money is needed.',
+      },
+      {
+        title: 'The upbringing',
+        summary: 'An upbringing corresponding most nearly to the ideal formed on the subject of education, and a father who understood it his own way.',
+      },
+      {
+        title: 'The first teacher',
+        summary: 'The procedure of making him give up every craft the moment he had become familiar with it.',
+      },
+      {
+        title: 'The urge',
+        summary: 'The result of two men with original views: abilities of both a theoretical and practical nature, and an urge to change occupation.',
+      },
+      {
+        title: 'The workshop on a wager',
+        summary: 'One day, for a small wager, he opened a very original workshop.',
+      },
+      {
+        title: 'Chardzhou',
+        summary: 'The rallying-point fixed for the second of January of the year 1900, and two years of preparation.',
+      },
+      {
+        title: 'The bazaar in Baku',
+        summary: 'A weakness for walking round in Eastern bazaars, and an Edison phonograph bought from a sorrowful woman.',
+      },
+      {
+        title: 'Krasnovodsk',
+        summary: 'The first phonograph the local inhabitants had seen, at five kopeks an ear-tube, all day long.',
+      },
+      {
+        title: 'The wager',
+        summary: 'A dispute on the train with Mme Vitvitskaia, who stayed behind instead of going to Andijan.',
+      },
+      {
+        title: 'The advertisement',
+        summary: 'Thirty lines of services, from sewing-machines to plaster masks of the dead.',
+      },
+      {
+        title: 'The procession',
+        summary: 'An apparatus for plucking out grey hairs, a cherry-stoning machine, and a special iron for ironing wigs.',
+      },
+      {
+        title: 'Two towns',
+        summary: 'The old Asiatic town and the new Russian town, each living its own independent life.',
+      },
+      {
+        title: 'The matches',
+        summary: 'Machines for lighting ordinary matches, and foreign tradesmen unloading useless merchandise.',
+      },
+      {
+        title: 'The attics',
+        summary: 'Nothing once acquired was ever sold, and the attics and sheds were filled with things handed down from father to son.',
+      },
+      {
+        title: 'The sewing-machine',
+        summary: 'A machine that started going in reverse, and twelve roubles fifty kopeks for a lever that needed only shifting.',
+      },
+      {
+        title: 'The typewriters',
+        summary: 'An officer ordering a clerk to show him the typewriters, and three machines whose springs had simply run down.',
+      },
+      {
+        title: 'The pigs',
+        summary: 'Eighteen roubles a machine, and soldiers bringing the leavings of food for three suckling pigs.',
+      },
+      {
+        title: 'The electrostatic machine',
+        summary: 'An inspector who obliged a pedagogue to come back four times for a machine that needed only a shifted disc.',
+      },
+      {
+        title: 'The corsets',
+        summary: 'Sixty-five old-fashioned corsets at twenty kopeks apiece, and a mignon corset of the latest Paris fashion.',
+      },
+      {
+        title: 'The tempo of energy',
+        summary: 'Sleeping scarcely at all for weeks, while manifesting an activity far from reduced, and on the contrary more intense.',
+      },
+      {
+        title: 'The day and the night',
+        summary: 'The day for customers, the whole night for working, and Vitvitskaia almost an expert at artificial flowers.',
+      },
+      {
+        title: 'Fifty thousand roubles',
+        summary: 'Three and a half months in Ashkhabad, and fifty thousand roubles at a time when an official earned thirty-three.',
+      },
+      {
+        title: 'The condition',
+        summary: 'The wager forbade enterprises on the side: only manual skills and small commercial transactions.',
+      },
+      {
+        title: 'The barrels',
+        summary: 'Twenty barrels of herrings rejected at Astrakhan, and a calculation that everybody would gain.',
+      },
+      {
+        title: 'The watchmaker',
+        summary: 'A dozen herrings at fifteen kopeks a pair without bargaining, and eighteen barrels of the very best quality.',
+      },
+      {
+        title: 'The enterprises',
+        summary: 'Railways and roads, stores, restaurants and cinemas, oil-wells, fisheries, and above all carpets and antiques.',
+      },
+      {
+        title: 'The lectures',
+        summary: 'A series of lectures in Moscow and St. Petersburg, an estate purchased, and the war breaking out in the thick of it.',
+      },
+      {
+        title: 'Between two fires',
+        summary: 'Towns passing from hand to hand, and not knowing in the morning under which government they were.',
+      },
+      {
+        title: 'The dolmens',
+        summary: 'A question of long standing: dolmens standing singly and in little groups between the Black Sea and the Caucasus.',
+      },
+      {
+        title: 'The two parties',
+        summary: 'Twelve from Piatigorsk, twenty-one from Essentuki, officially considered quite independent of each other.',
+      },
+      {
+        title: 'The protection',
+        summary: 'Crossing the Bolshevik and White Army lines five times, and nothing taken, not even two casks of alcohol.',
+      },
+      {
+        title: 'The documents',
+        summary: 'A permit to carry a revolver signed on one side by the President of the Soldiers’ Deputies, and on the back for General Denikin.',
+      },
+      {
+        title: 'Kumichki',
+        summary: 'The last inhabited place before the wilderness, where the carts were abandoned and the everlasting mountains begun.',
+      },
+      {
+        title: 'Sochi',
+        summary: 'Two months across the wilds, and parting with those who were not equal to the situation.',
+      },
+      {
+        title: 'Two hundred people',
+        summary: 'Four years had passed, money had gone with it, and nearly two hundred people now had to be provided for.',
+      },
+      {
+        title: 'The skeletons',
+        summary: 'Twenty-eight people, among them eleven children, with only their burning eyes alive.',
+      },
+      {
+        title: 'The last ring',
+        summary: 'Without a single cent in the pocket, and a wife’s ring of one and a quarter carats sold so that everyone might eat.',
+      },
+      {
+        title: 'The carpet business',
+        summary: 'Buyers, washers, repairers, and by the third week enough money for all, with a great deal left over.',
+      },
+      {
+        title: 'The Georgian government',
+        summary: 'The mayor directed to find a building worthy of such an important establishment, and could not find anything.',
+      },
+      {
+        title: 'The Georgians',
+        summary: 'The local currency had no value outside the country, so diamonds and rugs were taken instead.',
+      },
+      {
+        title: 'Constantinople',
+        summary: 'Caviar consignments, a ship, and the only large premises he could find in Pera.',
+      },
+      {
+        title: 'Berlin and Hellerau',
+        summary: 'A large hall in Schmargendorf, and a house designed for the Dalcroze system near Dresden.',
+      },
+      {
+        title: 'London',
+        summary: 'English people offering to bear all the expenses and open the main Institute in London.',
+      },
+      {
+        title: 'France',
+        summary: 'Politically and economically more stable, and Paris considered the capital of the world.',
+      },
+      {
+        title: 'The Prieuré',
+        summary: 'One hundred thousand francs, sixty-five thousand francs a year, and six months to decide.',
+      },
+      {
+        title: 'The languages',
+        summary: 'Spoking no Western European language, and needing sound French for serious commercial negotiations.',
+      },
+      {
+        title: 'The loan',
+        summary: 'The first time in fifteen years he departed from the principle of sole responsibility and took money from outside.',
+      },
+      {
+        title: 'The balance-sheet',
+        summary: 'Half the cost of a large property, the entire outfitting, live-stock, and the Theatre.',
+      },
+      {
+        title: 'Alcoholism',
+        summary: 'Families offering very substantial sums, and an American couple who doubled the agreed fee in their joy.',
+      },
+      {
+        title: 'Montmartre',
+        summary: 'Two restaurants organized in a few weeks and sold, and nights spent with an alcoholic who did not wish to be cured.',
+      },
+      {
+        title: 'The chill',
+        summary: 'A quarter past eleven, large headlights, and then nothing remembered until a driver tapped on the window.',
+      },
+      {
+        title: 'The terrace',
+        summary: 'Sitting on the terrace of the Grand Cafe, he reflected that a tour through America would create the conditions for a complete rest.',
+      },
+      {
+        title: 'Forty-six people',
+        summary: 'Forty-six people entirely in his care, and francs changed into dollars instead of the other way about.',
+      },
+      {
+        title: 'Three hundred thousand',
+        summary: 'The three hundred thousand francs set aside for the fifteenth of February, swallowed up before departure.',
+      },
+      {
+        title: 'The packet',
+        summary: 'Please, relieve me of this thing: I am so tired of always carrying it around.',
+      },
+      {
+        title: 'The brooch',
+        summary: 'A brooch bought from a grand duchess in Essentuki, guarded as the apple of her eye and sewn up in a little bag.',
+      },
+      {
+        title: 'Mr. H',
+        summary: 'Allow me to put into your hands this cheque, which represents all that I have at my disposal at this moment.',
+      },
+      {
+        title: 'Lady L',
+        summary: 'Half of the savings deposited in a bank for a rainy day, put at his disposal without interest.',
+      },
+      {
+        title: 'Childs Restaurant',
+        summary: 'Revising the manuscript in a restaurant at the corner of Fifth Avenue and 56th Street, seven years to the day.',
+      },
+      {
+        title: 'The accident',
+        summary: 'A serious accident a few days after returning to France, which prevented going back to America six months later.',
+      },
+      {
+        title: 'The secret partner',
+        summary: 'No one, not even the people nearest to him, knows about these business relations.',
+      },
+      {
+        title: 'The crisis',
+        summary: 'Several million francs invested, and a general economic depression that made profit impossible.',
+      },
+      {
+        title: 'The elephant',
+        summary: 'Ah, it’s no great wonder that a bald daughter should be born to the oldest spinster of the village.',
+      },
+      {
+        title: 'The six years',
+        summary: 'Six years of holding himself without weakening to an extremely intense level of inner activity.',
+      },
+      {
+        title: 'The decision',
+        summary: 'While I am here among people who have not undergone the catastrophic consequences of the last great war.',
+      },
+      {
+        title: 'The tenth of January',
+        summary: 'Today is the tenth of January, and three days from now the New Year will be welcomed at midnight.',
+      },
+      {
+        title: 'The task',
+        summary: 'To concentrate all the capacities of his individuality and acquire the money before the middle of March.',
+      },
+      {
+        title: 'The bonfire',
+        summary: 'To cease writing for ever, and light a huge bonfire in the middle of the lawn.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'The chapter is an answer to a blunt question: how do you live, and who pays for it?',
-        plain: 'The question came from an American visitor who asked it rudely. The author decided to answer it fully.',
+        idea: 'The occasion: “ON THE EIGHTH OF APRIL 1924, the day of the opening in New York of a branch of the Institute for the Harmonious Development of Man, a dinner in honour of Mr. Gurdjieff was arranged at one of the Russian restaurants there by his friends and by several pupils of the French branch. After dinner most of those present went with Mr. Gurdjieff to the apartment of Mrs. R, at 49th Street. Here, over coffee served by the amiable hostess and liqueurs obtained somehow by Dr. B, conversation continued until breakfast of the following day”',
+        plain: 'On the eighth of April 1924, the day of the opening in New York of a branch of the Institute, a dinner was arranged in honour of Mr. Gurdjieff, and conversation over coffee and liqueurs continued until breakfast of the following day.',
+      },
+      {
+        theme: 0,
+        idea: 'The question: “During a brief interruption, while we were eating water-melon— which came from Buenos Aires, and was a great rarity at that time of year even in New York—Dr. B, the proprietor of a large, fashionable sanatorium, who had the reputation of being a practical man, suddenly turned to Mr. Gurdjieff with the following question: ‘Could you tell us, sir, what are the means by which your Institute exists and approximately what is its annual budget”',
+        plain: 'Dr. B, proprietor of a large fashionable sanatorium and a man of the reputation of being practical, suddenly asked what were the means by which the Institute exists and approximately what its annual budget is.',
+      },
+      {
+        theme: 0,
+        idea: 'The answer: “To our surprise, Mr. Gurdjieff’s answer to this question took the form of a long narrative. As this story revealed an unsuspected aspect of the struggle he carried on throughout his life, I have undertaken to reproduce it, in so far as possible, exactly as it was told that day”',
+        plain: 'The answer took the form of a long narrative revealing an unsuspected aspect of the struggle carried on throughout his life, reproduced in so far as possible exactly as it was told that day.',
       },
       {
         theme: 1,
-        idea: 'The author explains that the work was financed by ordinary businesses.',
-        plain: 'He had been a businessman all his life, and he used that skill deliberately, in many different trades.',
+        idea: 'The legends: “Moreover, there have already sprung up about this subject all sorts of comical legends which clearly show the all-round idiocy of their inventors, and which are ever more and more embellished with new fantastic details as they circulate everywhere among parasites and idlers —no less idiotic—of both sexes”',
+        plain: 'Legends claiming that he receives money from some occult centre in India, that the Institute is maintained by a black magic organization, or that his funds are supplied by the Bolsheviks.',
       },
       {
         theme: 1,
-        idea: 'The businesses were run on ordinary commercial principles.',
-        plain: 'There was nothing mysterious about them. They bought, sold, made and transported, as businesses do.',
+        idea: 'The waste: “I did not find it necessary to speak seriously about this question, that is, the material aspect of the existence of the Institute, because I had no illusions about the possibility of outside help and considered conversation on the subject simply a waste of time, or, as is said, a pouring from the empty into the void”',
+        plain: 'He had not found it necessary to speak seriously about the material aspect, having no illusions about outside help and considering conversation on the subject simply a waste of time.',
       },
       {
         theme: 2,
-        idea: 'The Institute in Paris had very hard years, and he kept it going by working.',
-        plain: 'There were times when there was almost nothing. The work continued because he was prepared to earn what was needed.',
+        idea: 'The scent: “My wish to reply more seriously today, is, it seems to me—and I am almost certain—due to the fact that, after having become by the will of fate (or rather through the stupidity of the power-possessors in Russia) poor as a church mouse, I have ventured to come to this “dollar-growing country”, and here, breathing this air saturated with the vibrations of people who sow and reap dollars in a masterly fashion, I, like a thorough-bred hunting-dog, am on the scent of certain and good game. And I will not let the opportunity escape me”',
+        plain: 'Having become by the will of fate poor as a church mouse and come to this dollar-growing country, breathing air saturated with the vibrations of people who sow and reap dollars, he was on the scent of certain and good game.',
       },
       {
         theme: 3,
-        idea: 'He distinguishes sharply between making money and selling the teaching.',
-        plain: 'The teaching was never sold, and the work was never made a business. Money was a means, never the purpose.',
+        idea: 'The independence: “Even long before I began putting my ideas into practice by means of my Institute, that is, when I was first thinking out the programme from every angle, I had carefully considered the material aspect, which, although secondary, was nevertheless very important. ‘As I then expected to meet many obstacles in my effort to introduce into life the psychological ideas upon which this establishment, extraordinary for the present day, would be based, I felt it necessary to be independent, at least in the material sense; the more so, since experience had already shown me that wealthy people never become seriously enough interested in these questions to support a work of this kind”',
+        plain: 'Even long before putting his ideas into practice he had carefully considered the material aspect, which, although secondary, was nevertheless very important.',
       },
       {
         theme: 3,
-        idea: 'The principle is to earn in the ordinary way and use the earnings for the work.',
-        plain: 'This is the same principle that the chapter on Ekim Bey states as a warning. Here it is shown in practice.',
+        idea: 'The necessity: “That is why, if I wished to actualize in full what I had planned, it was necessary, before thinking of carrying out the psychological tasks, first of all to resolve this aspect of the problem. Therefore, with the aim of creating sufficient capital for this purpose within a set period, I began to devote much more time than before to earning money”',
+        plain: 'Necessary, before thinking of carrying out the psychological tasks, first of all to resolve this aspect of the problem; therefore he began to devote much more time than before to earning money.',
       },
       {
-        theme: 3,
-        idea: 'The chapter is also a portrait of the modern world as the author saw it.',
-        plain: 'He comments on business, on America, and on the kind of person who asks about money before asking about anything else.',
+        theme: 4,
+        idea: 'The upbringing: “It is particularly appropriate to tell you certain details of my education, since we are gathered today to celebrate the opening of an institution which has as its fundamental aim the correct, harmonious education of man”',
+        plain: 'Particularly appropriate to tell of his education, since they were gathered to celebrate the opening of an institution whose fundamental aim is the correct, harmonious education of man.',
+      },
+      {
+        theme: 4,
+        idea: 'The carpenter: “As soon as there appeared in me the signs of a more or less correct comprehension, he began, among other things, to tell me all kinds of extraordinary tales, which always led up to a series of stories about a certain lame carpenter, named Mustapha, who knew how to do everything and one day even made a flying armchair. ‘By this means and by other “persistent procedures” my father fostered in me, along with the desire to be like this expert carpenter, the irresistible urge always to be making something new”',
+        plain: 'As soon as signs of a more or less correct comprehension appeared, his father began telling him stories about a certain lame carpenter named Mustapha who knew how to do everything and once made a flying armchair.',
+      },
+      {
+        theme: 5,
+        idea: 'The crafts: “The most characteristic educational procedure of my first teacher was that, as soon as he noticed that I was becoming familiar with any particular craft and was beginning to like it, he immediately made me give it up and pass on to another. ‘As I understood much later, his aim was not that I should learn all sorts of crafts but should develop in myself the ability to surmount the difficulties presented by any kind of new work. And indeed, from that time on, work of every kind had sense and interest for me, not in itself, but only in so far as I did not know it and did not know how to do it”',
+        plain: 'The most characteristic procedure: as soon as he noticed the boy becoming familiar with any craft and beginning to like it, he immediately made him give it up and pass on to another.',
+      },
+      {
+        theme: 6,
+        idea: 'The urge: “In short, owing to their original views on education, these two men, who consciously or even unconsciously—in the present case it does not matter—had taken upon themselves my preparation for responsible age, engendered in my nature a certain subjective property”',
+        plain: 'Owing to the original views of these two men, he acquired abilities of both a theoretical and practical nature for carrying on various manual and commercial occupations, fixed in the form of an urge frequently to change his occupation.',
+      },
+      {
+        theme: 6,
+        idea: 'The essence: “Thanks to the resourcefulness, breadth of view and, above all, common sense, developed in me by correct education, I was able to grasp, from all the information I collected intentionally or accidentally in the subsequent course of my life, the very essence of each branch of learning, instead of being left with merely an accumulation of empty rubbish, which is the inevitable result among contemporary people of the general use of their famous educational method called learning by heart”',
+        plain: 'Thanks to resourcefulness, breadth of view and above all common sense, he was able to grasp the very essence of each branch of learning, instead of an accumulation of empty rubbish.',
+      },
+      {
+        theme: 7,
+        idea: 'The episode: “As a very characteristic illustration of my capabilities in this direction I will relate an episode in my life when one day just offhand, for a small wager, I opened a very original workshop. ‘The details of this episode will perhaps somewhat lengthen my present recital; nevertheless I think that, thanks to this marvellous liqueur—marvellous, by the way, because it was not made in the usual conditions established on earth, but at sea on an old barge off the coast of America—it will not seem too long or boring to you”',
+        plain: 'As a very characteristic illustration of his capabilities in this direction, an episode in which one day just offhand, for a small wager, he opened a very original workshop.',
+      },
+      {
+        theme: 8,
+        idea: 'The rallying-point: “the members of the community decided to make their rallying-point the town of Chardzhou in the Transcaspian region. All those intending to participate in the expedition were to meet there on the second of January of the year 1900, and from there first of all to move up along the course of the river Amu Darya”',
+        plain: 'About two years before the departure of the expedition, the members decided to make their rallying-point the town of Chardzhou in the Transcaspian region, meeting there on the second of January of the year 1900.',
+      },
+      {
+        theme: 9,
+        idea: 'The weakness: “I must confess that I have always had a weakness for walking round in Eastern bazaars, and whenever I stayed in a place where there was a bazaar I would invariably go there. I very much liked to rummage about in the odds and ends, where I always hoped to come across something unusual”',
+        plain: 'A weakness always felt for walking round in Eastern bazaars, rummaging about in the odds and ends in the hope of coming across something unusual.',
+      },
+      {
+        theme: 9,
+        idea: 'The purchase: “The sad expression of the woman’s eyes aroused pity in me, and, although I had very little money, without taking time to think about it, I bought this useless machine with all its appurtenances. I carried this burden back to the caravanserai where I was living, opened the box and found that it contained numerous rolls, most of which were damaged. Among those still intact only some were recorded, the others were blank”',
+        plain: 'The sad expression of the woman’s eyes arousing pity, he bought this useless machine without taking time to think; the box contained numerous rolls, most of them damaged.',
+      },
+      {
+        theme: 10,
+        idea: 'The idea: “My resources were coming to an end and I had to think about replenishing them. One overcast morning, I was sitting in bed, not yet dressed, pondering on how this was to be done, when I happened to glance at the phonograph. The idea of making use of it came into my head and I at once drew up a plan of action”',
+        plain: 'Resources coming to an end, sitting in bed one overcast morning, he glanced at the phonograph, the idea of making use of it came into his head, and he at once drew up a plan of action.',
+      },
+      {
+        theme: 10,
+        idea: 'The recording: “As I have said, there were also some blank rolls with the phonograph. I quickly found a Tekin street musician, and got him to sing and play several of the favourite melodies of the local population, and on the remaining rolls I myself recorded a series of piquant anecdotes in Turkoman”',
+        plain: 'There being also some blank rolls, he found a Tekin street musician to sing the favourite local melodies, and on the remaining rolls recorded a series of piquant anecdotes in Turkoman.',
+      },
+      {
+        theme: 10,
+        idea: 'The booth: “I charged a price of five kopeks an ear-tube, and you will be able to imagine the result if I tell you that, during the whole time I was there, all day long, and particularly on market days, there was scarcely a moment when an ear-tube was free. At the end of each day the amount collected in five kopek pieces was probably not less than the profits of the biggest business in the town”',
+        plain: 'Charging five kopeks an ear-tube, during the whole time there was scarcely a moment when an ear-tube was free, and the amount collected each day was probably not less than the profits of the biggest business in the town.',
+      },
+      {
+        theme: 11,
+        idea: 'The dispute: “On the way we talked a great deal, and, among other things, I told her about my recent enterprises. ‘I do not remember how or for what reason a dispute arose between us, but the result was that it ended with a wager according to which, under very precise conditions and by a definite date, I was to make a certain sum of money”',
+        plain: 'On the train a dispute arose with Mme Vitvitskaia, who always wore men’s clothes, and it ended with a wager under very precise conditions and by a definite date to make a certain sum of money.',
+      },
+      {
+        theme: 11,
+        idea: 'Vitvitskaia stays: “This wager interested Vitvitskaia so seriously that she not only decided to stay with me to see how I would fulfil it, but even undertook to help me. So, instead of going on to Andijan, she got off the train with me at Ashkhabad”',
+        plain: 'The wager interested Vitvitskaia so seriously that she not only decided to stay to see how it would be fulfilled but undertook to help, and instead of going on to Andijan got off the train at Ashkhabad.',
+      },
+      {
+        theme: 12,
+        idea: 'The advertisement: “While still in the train I thought out a general plan of action, and as a first step I then and there drew up the following advertisement: ‘ “THE UNIVERSAL TRAVELLING WORKSHOP IN ITS PASSAGE WILL STOP HERE FOR A VERY SHORT TIME ‘ “Hurry, and give your orders and bring everything you have to be repaired or remodelled”',
+        plain: 'Thinking out a general plan of action while still in the train, he drew up an advertisement headed: THE UNIVERSAL TRAVELLING WORKSHOP IN ITS PASSAGE WILL STOP HERE FOR A VERY SHORT TIME.',
+      },
+      {
+        theme: 12,
+        idea: 'The sign: “Having bought the most necessary tools and hastily set up a homemade Bunsen-battery and adapted some old wash-basins as vats for galvano-plastic work, I hung over the entrance a large sign with red letters on a white cloth, which said: AMERICAN TRAVELLING WORKSHOP HERE FOR A VERY SHORT TIME MAKES, ALTERS AND REPAIRS EVERYTHING”',
+        plain: 'Buying the most necessary tools and setting up a homemade Bunsen-battery with old wash-basins as vats, he hung over the entrance a large sign with red letters on a white cloth.',
+      },
+      {
+        theme: 13,
+        idea: 'The procession: “From the very first day, a whole procession of Ashkhabadians brought their things to be repaired. ‘Lord! What on earth did they not bring! ‘Much of what they brought I not only had never seen before but had never even heard of. Indeed, there were the most unlikely things, such as an apparatus for plucking out grey hairs, a machine for stoning cherries for jam, a grinder for grinding copper sulphate to sprinkle on the sweat zones of the body, a special iron for ironing wigs, and so forth”',
+        plain: 'From the very first day a whole procession of Ashkhabadians brought things to be repaired, among them an apparatus for plucking out grey hairs, a machine for stoning cherries, and a special iron for ironing wigs.',
+      },
+      {
+        theme: 14,
+        idea: 'The two parts: “This part of the Transcaspian region and the part of Turkestan adjoining it had begun to be populated by foreigners only a few decades previously, and the new towns had grown up mostly on the outskirts of the old ones. Consequently almost all the towns of this region were composed of two parts; the old, as it was called, Asiatic town, and alongside it the new, Russian town—each living its own independent life”',
+        plain: 'Almost all the towns of this region were composed of two parts: the old, Asiatic town, and alongside it the new, Russian town, each living its own independent life.',
+      },
+      {
+        theme: 14,
+        idea: 'Playing civilized: “And so, in great material prosperity but without a single trace of even elementary culture, the inhabitants there were playing as children do at being civilized people”',
+        plain: 'In great material prosperity but without a single trace of even elementary culture, the inhabitants were playing as children do at being civilized people.',
+      },
+      {
+        theme: 15,
+        idea: 'The invention: “Knowing this weakness of theirs, all the foreign tradesmen, especially the Germans, unloaded a mass of useless merchandise on them, or goods which quickly got spoiled or worn out. The comedy went so far that you could even find among the objects advertised a special machine for lighting ordinary matches”',
+        plain: 'All the foreign tradesmen, especially the Germans, unloaded a mass of useless merchandise on them, and the comedy went so far that you could find among the objects advertised a special machine for lighting ordinary matches.',
+      },
+      {
+        theme: 16,
+        idea: 'The custom: “At that epoch in the East, and particularly in Asiatic Russia, it was the custom never to part with anything once acquired, and never to sell it, even if it were no longer needed or had fallen apart. Moreover, even if one had wished to sell, there would have been no one to buy. And besides this, the practice was firmly entrenched of keeping things in remembrance of something or of someone”',
+        plain: 'It was the custom never to part with anything once acquired and never to sell it, even if no longer needed, and besides, there was the firmly entrenched practice of keeping things in remembrance of something or someone.',
+      },
+      {
+        theme: 16,
+        idea: 'The bringing: “Consequently, when they learned that there was a workshop that repaired everything, they dragged to me devil knows what, in the hope of restoring and making use of things that had long lain useless, as, for example, grandfather’s armchair and grandmother’s spectacles, great-grandfather’s balalaika, great­ grandmother’s watch, godfather’s gift of a dressing-case, the blanket under which the bishop slept when he had stayed with them, an Order of the Star presented to father by the Shah of Persia”',
+        plain: 'When they learned that there was a workshop that repaired everything, they dragged in devil knows what — grandfather’s armchair, grandmother’s spectacles, great-grandfather’s balalaika, the blanket under which the bishop slept.',
+      },
+      {
+        theme: 17,
+        idea: 'The sewing-machine: “I remember how one day a rich, fat Armenian, puffing and bathed in perspiration, accompanied by his daughter, dragged in a sewing-machine to be repaired, which he had bought for her trousseau when he was staying in Nijni Novgorod for the fair. ‘At first this sewing-machine was, as he said, a treasure. It simply could not be praised too highly—it sewed so cleanly and so quickly; but all of a sudden for no rhyme or reason, and much to his vexation, it started going, as he expressed it, in reverse”',
+        plain: 'A rich, fat Armenian dragged in a sewing-machine bought for his daughter’s trousseau, which all of a sudden, for no rhyme or reason, started going, as he expressed it, in reverse.',
+      },
+      {
+        theme: 17,
+        idea: 'The lever: “You may know that in certain sewing-machines, alongside the lever regulating the seam there is another lever for changing the direction of the feeder, and when this lever is shifted one changes the direction in which the material moves. Obviously someone had touched this lever unawares, and instead of the material being pushed forward, it was now being pulled backwards”',
+        plain: 'In certain sewing-machines, alongside the lever regulating the seam there is another for changing the direction of the feeder, and obviously someone had touched this lever unawares.',
+      },
+      {
+        theme: 17,
+        idea: 'The price: “In short, I skinned him for twelve roubles fifty kopeks, promising to put the machine right in three days; but, of course, he had scarcely reached the door when it was already put right, numbered and placed with the finished articles”',
+        plain: 'Skinned for twelve roubles fifty kopeks with a long-winded story about pinions, while the machine was put right before he had reached the door and placed with the finished articles.',
+      },
+      {
+        theme: 18,
+        idea: 'The officer: “I remember well how, on another occasion, an officer entered the workshop and said to me in a tone of great importance: ‘ “Go to the office of the regional commandant and tell the clerk in charge that I order him”—by the way, Russian officers of that period never spoke to anyone except to give orders—”to show you the typewriters. When you have looked at them let me know what is wrong with them.” ‘And off he went as he had come”',
+        plain: 'An officer entering the workshop in a tone of great importance to order a clerk to show him the typewriters, and going off as he had come.',
+      },
+      {
+        theme: 18,
+        idea: 'The ribbon: “These machines, recently received from St. Petersburg, at first worked excellently; but soon one, then another, and then the third got out of order, all in the same way: the ribbon stopped unwinding. The adjutant, the quartermaster and others, all tried to put them in order, but, try as they might, no one succeeded, and for the last three days the office work had again to be written by hand”',
+        plain: 'Machines recently received from St. Petersburg which at first worked excellently but one by one got out of order, the ribbon stopped unwinding, and for three days the office work had again to be written by hand.',
+      },
+      {
+        theme: 19,
+        idea: 'The bargain: “Finally, after much bargaining, I agreed to work at night and to deliver one machine in two days, but in return I begged him to be good enough to order his soldiers to bring the leavings of food from the mess for my three suckling pigs, which I had just bought and was keeping in my little yard”',
+        plain: 'Agreeing to work at night and deliver one machine in two days, in return he begged the adjutant to order his soldiers to bring the leavings of food from the mess for his three suckling pigs.',
+      },
+      {
+        theme: 19,
+        idea: 'The porkers: “Besides the thanks and the eighteen roubles I received for repairing each machine, the soldiers brought food daily to my suckling pigs and took care of them themselves for the three months that I remained in Ashkhabad, during which time my suckling pigs turned into full-grown porkers”',
+        plain: 'Besides the thanks and eighteen roubles for each machine, the soldiers brought food daily to the pigs and took care of them for three months, during which they turned into full-grown porkers.',
+      },
+      {
+        theme: 20,
+        idea: 'The inspector: “One day, the inspector of the local preparatory school there—I do not remember the name of the school—came to ask me to repair an electric machine for making experiments in physics. ‘This was an ordinary electrostatic machine which, on the turning of discs, emits sparks, and which, for some reason or other, every school then—and it seems also even now—considered it its duty to possess. With this machine, in their famous so-called physics lessons, the teachers would pompously and as though performing a sacred ritual make instructive experiments, which consisted merely in turning the discs of the machine and compelling the children, one by one, to touch the little metal knobs of the Leyden jars. The grimaces of pain appearing on the faces of the children on touching these knobs always provoked uproarious laughter, which these pedagogues considered as “greatly assisting the digestion of food”, and this was the usual finale of such a physics lesson. ‘This inspector had ordered one of these machines and had received it unassembled from the German firm of Siemens & Halske in St. Petersburg. Although he and the other teachers, his colleagues, had assembled it according to the instructions, yet, try as they might, they could not obtain any sparks from it, and finally the inspector was compelled to apply to my workshop”',
+        plain: 'An inspector came to ask for repair of an electric machine for making experiments in physics, received unassembled from the German firm of Siemens & Halske, which could not be made to give sparks.',
+      },
+      {
+        theme: 20,
+        idea: 'The physics lesson: “With this machine, in their famous so-called physics lessons, the teachers would pompously and as though performing a sacred ritual make instructive experiments, which consisted merely in turning the discs of the machine and compelling the children, one by one, to touch the little metal knobs of the Leyden jars. The grimaces of pain appearing on the faces of the children on touching these knobs always provoked uproarious laughter, which these pedagogues considered as “greatly assisting the digestion of food”, and this was the usual finale of such a physics lesson”',
+        plain: 'The teachers would pompously turn the discs and compel the children one by one to touch the little metal knobs of the Leyden jars, and the grimaces of pain provoked uproarious laughter considered as greatly assisting the digestion of food.',
+      },
+      {
+        theme: 20,
+        idea: 'The four times: “I at once saw that everything was in good order except that the two discs composing the principal part of the machine were not quite correctly placed in relation to each other. It was simply necessary to loosen the nut on the axle and slightly shift one of the discs, and this I could have done in a minute. But I obliged this esteemed pedagogue, who taught others what he himself did not know, to come back to the workshop four times while I was, as it were, repairing his machine, and to pay me ten roubles seventy-five kopeks for supposedly charging the Leyden jars which needed no charging”',
+        plain: 'Seeing that only the two discs were not quite correctly placed in relation to each other, he obliged the pedagogue to come back four times and pay ten roubles seventy-five kopeks for charging Leyden jars which needed no charging.',
+      },
+      {
+        theme: 21,
+        idea: 'The corset business: “But the most original and at the same time the most profitable affair turned out to be the corset business. ‘That season, in Paris, the fashion in corsets had sharply changed; after having worn very high corsets fashionable women suddenly had begun to wear quite low ones. ‘This new caprice of fashion soon became known in this region through the fashion magazines, but the corsets themselves were not yet on sale there, owing to the remoteness of these places; consequently many women began to bring me their old corsets to see if it was possible somehow to make them into fashionable ones”',
+        plain: 'The most original and at the same time the most profitable affair turned out to be the corset business: that season in Paris the fashion had sharply changed to quite low corsets, and women brought their old ones to be made fashionable.',
+      },
+      {
+        theme: 21,
+        idea: 'The buying: “I then went directly to the proprietor. But while I was bargaining with him, another plan ripened in my mind, and I bought from him not one corset, as I had intended, but all that he had in his shop— sixty-five old-fashioned corsets, at twenty kopeks apiece, instead of the usual price of four or five roubles. After which I hurried off to buy up corsets in all the other shops of Ashkhabad, paying even lower prices because everyone was glad to get rid of their stock”',
+        plain: 'Buying from the proprietor not one corset as intended but all that he had — sixty-five old-fashioned corsets at twenty kopeks apiece instead of four or five roubles — and then buying in all the other shops.',
+      },
+      {
+        theme: 21,
+        idea: 'The making: “This was done very simply: the line where the corset had to be cut was traced in pencil, more having to be cut from the top and only a little from the lower part; then along this line the ends of the whalebone were broken off with pliers and the material cut off with scissors. Then the girls who worked with me under the direction of Vitvitskaia ripped off the tapes binding the borders, cut them and sewed them on again around the shortened corset. All that remained to be done was to thread through half of the old laces, and a mignon corset of the latest Paris fashion was ready for sale”',
+        plain: 'Tracing the line in pencil, breaking off the ends of the whalebone with pliers and cutting the material, the girls ripped off the tapes, sewed them on again, and threaded half the old laces — as many as a hundred in a day.',
+      },
+      {
+        theme: 21,
+        idea: 'The buy-back: “The most comical result was that the shop-owners, having learned of the metamorphosis of their old corsets, were obliged, in view of the great demand for them, to buy them back from me, with, as is said, gnashing of teeth, but now not for ten or twenty kopeks, but at the price of three and a half roubles a corset”',
+        plain: 'The shop-owners, having learned of the metamorphosis of their old corsets, were obliged to buy them back with gnashing of teeth at three and a half roubles a corset.',
+      },
+      {
+        theme: 21,
+        idea: 'The six thousand: “In order to give you an idea of the outcome of all this, I need only say that I bought up and sold in the towns of Krasnovodsk, Kizil-Arvat, Ashkhabad, Merv, Chardzhou, Bukhara, Samarkand and Tashkent more than six thousand corsets”',
+        plain: 'Bought and sold in Krasnovodsk, Kizil-Arvat, Ashkhabad, Merv, Chardzhou, Bukhara, Samarkand and Tashkent more than six thousand corsets.',
+      },
+      {
+        theme: 22,
+        idea: 'The change: “It is interesting to note that, during that period, a change in the functioning of my common presence took place, inexplicable from the standpoint of ordinary science and repeated more than once in the course of my life. This was a change in the regulation of the tempo of the in-coming and out-going of energy which enabled me to sleep scarcely at all for several weeks, and even for months, yet at the same time to manifest an activity which, far from being reduced, was on the contrary even more intense than usual”',
+        plain: 'A change in the regulation of the tempo of the in-coming and out-going of energy, which enabled him to sleep scarcely at all for several weeks, and even months, yet manifest an activity more intense than usual.',
+      },
+      {
+        theme: 23,
+        idea: 'The division: “All day long an almost constant stream of customers, out-doing one another in loquacity, brought me their broken things for repair or came to pick up those already repaired, so that the greater part of my day was spent in receiving and returning orders. The intervals when there happened to be no customers gave barely enough time, even when I made exceptional haste, for going to buy new parts and the many and varied materials constantly required. Thus the work itself had to be done at night. ‘During the entire period of existence of the workshop, I had to divide my time in this way—the day for customers and the whole night for working”',
+        plain: 'An almost constant stream of customers all day long, so that the work itself had to be done at night — the day for customers and the whole night for working.',
+      },
+      {
+        theme: 24,
+        idea: 'The sum: “The workshop was open in Ashkhabad three and a half months, and during that time I had made fifty thousand roubles. Do you know what such a sum then meant?”',
+        plain: 'The workshop was open in Ashkhabad three and a half months, and during that time fifty thousand roubles had been made.',
+      },
+      {
+        theme: 24,
+        idea: 'The comparison: “For comparison, one must remember that at that time the salary of the average Russian public official was thirty-three roubles thirty-three kopeks a month, and that with this sum not only a single man, but one who had a family and even a crowd of children, contrived to live. The salary of a high-ranking officer, from forty-five to fifty roubles, was considered a great deal of money, and the dream of every young man was to earn this much”',
+        plain: 'At that time the salary of the average Russian public official was thirty-three roubles thirty-three kopeks a month, and that of a high-ranking officer from forty-five to fifty, which was the dream of every young man.',
+      },
+      {
+        theme: 25,
+        idea: 'The condition: “During the existence of the workshop there were frequent opportunities for making greater profits by going into enterprises on the side. But one of the conditions of the wager was that the money was to be earned only by manual skills and by such small commercial transactions as would necessarily be connected with them, so I did not once yield to this temptation”',
+        plain: 'One of the conditions of the wager was that the money was to be earned only by manual skills and by such small commercial transactions as would necessarily be connected with them, and he never yielded to the temptation.',
+      },
+      {
+        theme: 26,
+        idea: 'The beds: “A few days before my departure, I met at the bazaar a Georgian whom I had known before near Tiflis, where he had run the buffet at one of the stations of the Transcaucasian Railway. He was now a contractor for army provisions and he offered to sell me several old iron beds, of which he had a surplus”',
+        plain: 'Meeting at the bazaar a Georgian known before near Tiflis, now a contractor for army provisions, who offered to sell him several old iron beds of which he had a surplus.',
+      },
+      {
+        theme: 26,
+        idea: 'The stench: “I went to his house that same evening and we went down into the cellar to look at the beds, but there was such an intolerable stench that it was almost impossible to stay there. Hastily examining the beds, I fled as quickly as possible, and began negotiations only after we reached the street. I learned then that the stench in the cellar came from herrings that were stored there, twenty barrels of them, which he had bought at Astrakhan for the local officers’ mess. When the first two barrels were delivered and opened, the herrings were found to have gone bad and were rejected. The Georgian, fearing to lose his reputation, did not wish to offer them anywhere else, so he took them back and placed them temporarily in his cellar”',
+        plain: 'Going down into the cellar to look at the beds, there was such an intolerable stench it was almost impossible to stay; it came from twenty barrels of herrings bought at Astrakhan which had gone bad and been rejected.',
+      },
+      {
+        theme: 26,
+        idea: 'The calculation: “I began to calculate: ‘ “He has twenty barrels of rotten herrings which must be thrown away. But the barrels themselves are worth at least a rouble apiece. If only I could get them emptied for nothing! Otherwise, carting them away would cost almost as much as they are worth . . .” ‘Then suddenly it dawned on me that surely herrings—especially rotten ones—would make good manure. And I thought that a gardener, in order to get such good manure for nothing, would surely agree in return to fetch the barrels, empty them, rinse them out, and bring them to me at the workshop. After smoking them I would be able to sell them at once, as barrels were in great demand, and in this way in half an hour I should make twenty roubles. And nobody would lose anything, but on the contrary everybody would gain by this, even the Georgian”',
+        plain: 'The calculation: the barrels themselves are worth at least a rouble apiece, and surely herrings, especially rotten ones, would make good manure, so a gardener would agree to fetch them for nothing.',
+      },
+      {
+        theme: 27,
+        idea: 'The old Jew: “When the lid was raised, the old Jew bent over to inhale the odour, and immediately his face lit up and he exclaimed: “Now that’s what I call herrings! Herrings like these I have not seen for a long time, indeed not since I got into this damned country”',
+        plain: 'When the lid was raised the old Jew bent over to inhale and his face lit up: now that is what he called herrings, such as he had not seen since getting into this damned country.',
+      },
+      {
+        theme: 27,
+        idea: 'The buyers: “Near my workshop lived many Jews, most of them tradespeople. As it was evening, most of the shops were closed. But just opposite the workshop lived a watchmaker, a certain Friedman. He was called on first and he instantly bought a whole dozen, paying, without any bargaining, fifteen kopeks a pair. ‘The next buyer was the proprietor of the pharmacy on the comer, who at once bought fifty”',
+        plain: 'A watchmaker called on first and instantly bought a whole dozen, paying without any bargaining fifteen kopeks a pair, and the proprietor of the pharmacy on the corner at once bought fifty.',
+      },
+      {
+        theme: 27,
+        idea: 'The quality: “The remaining eighteen barrels of herrings turned out to be not only good, but of the very best quality. ‘Evidently, neither the buyer for the officers’ mess nor the Georgian merchant, a native of Tiflis, where they do not eat herrings, knew any more about them than I did, that is, nothing at all; and from their peculiar smell they had considered them spoiled, and the Georgian had resigned himself to his loss. ‘In three days, with the help of the old Jew, to whom I paid half a kopek per herring—which made him extremely happy—all the herrings were sold, wholesale and retail”',
+        plain: 'The remaining eighteen barrels turned out to be not only good but of the very best quality, and in three days all the herrings were sold, wholesale and retail.',
+      },
+      {
+        theme: 27,
+        idea: 'The refusal: “At table I related how well this affair had turned out for me, and, pulling the money out of my pocket, I offered to share my profits with him. But the Georgian, holding to a commercial principle firmly established among the old inhabitants of Transcaucasia and the Transcaspian region, refused to accept the money. He said that, when he had let me have the goods, he was certain they were quite worthless, and, if it had proved otherwise, it was a stroke of good luck for me and of bad luck for him, and therefore he considered it unfair to take advantage of my kindness. Moreover, the next day, when I left for Merv, I found among my things in the carriage a goat-skin of wine from this Georgian”',
+        plain: 'Offering to share the profits at the farewell supper, the Georgian refused on a commercial principle: when he let him have the goods he was certain they were worthless.',
+      },
+      {
+        theme: 28,
+        idea: 'The enterprises: “I engaged in the most varied enterprises, sometimes very big ones. For instance: I carried out private and government contracts for the supply and construction of railways and roads; I opened a number of stores, restaurants and cinemas and sold them when I got them going well; I organized various rural enterprises and the driving of cattle into Russia from several countries, chiefly from Kashgar; I participated in oil-wells and fisheries; and sometimes I carried on several of these enterprises simultaneously. But the business I preferred above all others, which never required my specially devoting to it any definite time or needed any fixed place of residence, and which moreover was very profitable”',
+        plain: 'Engaging in the most varied enterprises: contracts for the supply and construction of railways and roads, stores, restaurants and cinemas sold when well going, cattle driving from Kashgar, oil-wells and fisheries.',
+      },
+      {
+        theme: 28,
+        idea: 'The carpets: “But the business I preferred above all others, which never required my specially devoting to it any definite time or needed any fixed place of residence, and which moreover was very profitable, was the trade in carpets and antiques of all kinds”',
+        plain: 'The business preferred above all others, which never required specially devoting any definite time or any fixed place of residence, and which was very profitable: the trade in carpets and antiques of all kinds.',
+      },
+      {
+        theme: 28,
+        idea: 'The million: “Finally, after four or five years of, so to say, feverish activity, I liquidated all my affairs; and when, near the end of the year 1913, I went to Moscow to begin to actualize in practice what I had taken upon myself as a sacred task, I had amassed the sum of a million roubles and had acquired in addition two invaluable collections, one of old and rare carpets, and the other of porcelain and what is called Chinese cloisonné”',
+        plain: 'After four or five years of feverish activity he liquidated all his affairs, and near the end of the year 1913 had amassed a million roubles and acquired two invaluable collections.',
+      },
+      {
+        theme: 29,
+        idea: 'The lectures: “It seemed then that with such a capital I would not have to think any more about financial matters, and would be free to put into practice the ideas which had already taken definite form in my consciousness and upon which my Institute would be based”',
+        plain: 'With such a capital it seemed he would not have to think about financial matters any more, and wished to create around himself conditions in which a man would be continually reminded of the sense and aim of his existence.',
+      },
+      {
+        theme: 29,
+        idea: 'The outbreak: “In the thick of this work of organization, the war broke out, and I had to suspend everything, though in the hope of resuming as soon as the political situation became more settled. ‘By this time, half the capital I had collected had already been spent on the preparatory organization”',
+        plain: 'In the thick of this work of organization the war broke out and everything had to be suspended; by this time half the capital collected had already been spent on the preparatory organization.',
+      },
+      {
+        theme: 30,
+        idea: 'The fires: “The district of the Mineral Waters, where we were living, became a centre of civil war, and we found ourselves literally between two fires. ‘Towns passed from hand to hand: one day to the Bolsheviks, the next day to the Cossacks, and the day after to the White Army”',
+        plain: 'The district of the Mineral Waters became a centre of civil war and they found themselves literally between two fires, with towns passing one day to the Bolsheviks, the next to the Cossacks.',
+      },
+      {
+        theme: 30,
+        idea: 'The morning: “Sometimes on getting up in the morning we would not know under which government we were that day and only on going out into the street would discover what politics had to be professed”',
+        plain: 'Sometimes on getting up in the morning they would not know under which government they were that day, and only on going out into the street would discover what politics had to be professed.',
+      },
+      {
+        theme: 31,
+        idea: 'The question: “I should mention here that for many years I had been interested in an archaeological question, and, in order to clarify certain details, I needed to find out as much as possible about the situation and pattern of arrangement of those monuments called dolmens, which have survived from very ancient times and can be found in our day in certain specific locations on almost every continent”',
+        plain: 'Interested for many years in an archaeological question, he needed to find out as much as possible about the situation and pattern of arrangement of those monuments called dolmens.',
+      },
+      {
+        theme: 31,
+        idea: 'The decision: “So, as I found myself cut off from the world, with my activities brought to a standstill by the situation which had arisen, I decided to use the time at my disposal for a special expedition to those regions of the Caucasus, in order to search for and examine these dolmens—and at the same time bring both myself and the people in my care into safety”',
+        plain: 'Finding himself cut off from the world with his activities brought to a standstill, he decided to use the time for a special expedition into the Caucasus to search for the dolmens — and at the same time bring himself and his people into safety.',
+      },
+      {
+        theme: 32,
+        idea: 'The parties: “The first party of this scientific expedition, which started from the town of Piatigorsk, consisted of twelve persons, and the second, from the town of Essentuki, of twenty-one—of whom I was one. ‘Officially, these two groups were considered quite independent of each other and as having nothing in common”',
+        plain: 'The first party, starting from Piatigorsk, consisted of twelve persons, and the second, from Essentuki, of twenty-one, of whom he was one; officially the two groups were considered quite independent.',
+      },
+      {
+        theme: 32,
+        idea: 'The wagons: “For the first part of the journey I managed, after great difficulties, to procure from the Bolshevik Government, which was then in power, two railway wagons, and this I did at a time when, owing to the constant movement of troops, it was almost unthinkable even for one man without luggage to travel by rail. ‘Having squeezed into these wagons all twenty-one persons, two horses, two mules and three two-wheeled carts, not to mention the great quantity of equipment”',
+        plain: 'Procuring from the Bolshevik Government two railway wagons at a time when it was almost unthinkable even for one man to travel by rail, he squeezed in twenty-one persons, two horses, two mules and three carts.',
+      },
+      {
+        theme: 32,
+        idea: 'The Greens: “We travelled this way as far as Maikop. But since almost the whole road-bed of the railway beyond this town had been destroyed the previous day by a newly formed group of rebels who called themselves by some such title as the Greens, our expedition was compelled to continue further on foot and by cart, and not in the direction of Tuapse, as I had originally intended, but towards what is known as the White River Pass”',
+        plain: 'Travelling as far as Maikop, where almost the whole road-bed of the railway had been destroyed the previous day by rebels who called themselves the Greens, the expedition had to continue on foot and by cart towards the White River Pass.',
+      },
+      {
+        theme: 33,
+        idea: 'The lines: “In order to reach uninhabited territory, we had to pass through populated districts and to cross the Bolshevik and White Army lines no fewer than five times”',
+        plain: 'To reach uninhabited territory they had to pass through populated districts and cross the Bolshevik and White Army lines no fewer than five times.',
+      },
+      {
+        theme: 33,
+        idea: 'The casks: “Surrounded by infuriated beasts of people, ready to tear one another apart for the slightest booty, I moved amid this chaos quite openly and fearlessly, without concealing anything or resorting to any subterfuge. And in spite of the fact that “requisitionary” pillaging was in full swing, nothing was taken from us, not even the two casks of alcohol which, on account of great scarcity, were the envy of all”',
+        plain: 'Moving amid the chaos quite openly and fearlessly without concealing anything, and in spite of requisitionary pillaging being in full swing, nothing was taken from them, not even the two casks of alcohol which were the envy of all.',
+      },
+      {
+        theme: 33,
+        idea: 'The instinct: “In my opinion, we got out safely because in the common presences of these people—although in the grip of a psychic state in which the last grain of reasonableness vanishes—the instinct inherent in all human beings for distinguishing good from evil in the objective sense was not completely lacking. And therefore, instinctively sensing in my activities the living germ of that sacred impulse which alone is capable of bringing genuine happiness to humanity, they furthered in whatever way they could the process of accomplishment of that which I had undertaken long before this war”',
+        plain: 'They got out safely because in the common presences of these people the instinct inherent in all human beings for distinguishing good from evil in the objective sense was not completely lacking.',
+      },
+      {
+        theme: 34,
+        idea: 'The documents: “For example, among these numerous documents, there is one paper on one side of which is written: The bearer, Citizen Gurdjieff, has the right to carry everywhere a revolver—calibre.... number.... Certified by signature and seal affixed: The President of the Soldiers’ Secretary: and Workmen’s Deputies: SHANDAROVSKY ROUKHADZE Place of issue: Essentuki Date of issue”',
+        plain: 'One paper on which is written that the bearer, Citizen Gurdjieff, has the right to carry everywhere a revolver, certified by Shandarovsky Roukhadze, issued in Essentuki.',
+      },
+      {
+        theme: 34,
+        idea: 'The back: “On the back of this paper is written: A certain Gurdjieff is authorized to carry a revolver numbered as indicated on the reverse side. Certified by signature and seal affixed: For General Denikin: GENERAL HEYMAN Chief of Staff: GENERAL DAVIDOVITCH NASCHINSKI Issued in Maikop. Date:....”',
+        plain: 'On the back: a certain Gurdjieff is authorized to carry a revolver numbered as indicated, certified for General Denikin, issued in Maikop.',
+      },
+      {
+        theme: 35,
+        idea: 'Kumichki: “After tremendous efforts, surmounting numerous unexpected obstacles, we went through devastated Cossack villages, and finally got to Kumichki, the last inhabited place before the wilderness of the Caucasus Mountains. Beyond this point there were no passable roads. ‘In Kumichki we made haste to procure whatever provisions were still obtainable, abandoned our carts to their fate, loaded most of our things on the horses and mules, and carrying the rest ourselves, began to climb up the everlasting mountains”',
+        plain: 'Getting to Kumichki, the last inhabited place before the wilderness of the Caucasus Mountains, they procured provisions, abandoned their carts, loaded most things on the horses and mules, and began to climb up the everlasting mountains.',
+      },
+      {
+        theme: 36,
+        idea: 'Sochi: “Well then, only at the end of about two months, worn out with fatigue and with our provisions almost gone, did we succeed in reaching the town of Sochi on the shores of the Black Sea. ‘Here, because certain members of the expedition, during what might be called our “Way of Golgotha”, were not equal to the situation, but manifested properties not corresponding at all to the high aim we had in view, I decided to part with them and went on with the others”',
+        plain: 'Only at the end of about two months, worn out with fatigue and with provisions almost gone, did they succeed in reaching Sochi, and here he decided to part with those who were not equal to the situation.',
+      },
+      {
+        theme: 37,
+        idea: 'The two hundred: “Four years had passed from the beginning of the organization of the Institute in Moscow up to the time of our arrival in Tiflis. Together with time had gone money, and all the more rapidly because, towards the end of this period, money had had to be spent not only for the work of the Institute itself, but on much else besides which had not been foreseen in the original calculations. ‘The trouble was that the catastrophic events in Russia, the colossal upheavals, the war and civil war, had shaken people out of their usual grooves, and everything was so mixed up and turned upside down that the wealthy and secure of yesterday found themselves the totally destitute of today. This was the situation of many of those who had left everything to follow my ideas, and who during this period, through their sincerity and corresponding manifestations, had become like next of kin to me; and so I had now to provide a means of livelihood for nearly two hundred people”',
+        plain: 'Four years had passed from the beginning of the organization of the Institute; with time had gone money, and he now had to provide a means of livelihood for nearly two hundred people.',
+      },
+      {
+        theme: 38,
+        idea: 'The conveyances: “One rainy morning, while sitting at the window looking out at the street and thinking how to obtain this, that and the other, I saw two odd-looking conveyances pull up at my door, from which a number of shadowy forms slowly emerged. ‘At first it was even difficult for me to make out what they were, but, as my agitated thoughts grew a little calmer, I gradually began to realize that these were people, or more exactly skeletons of people, with only their burning eyes alive, clad in rags and tatters, their bare feet covered with wounds and sores”',
+        plain: 'Seeing two odd-looking conveyances pull up at the door from which shadowy forms emerged, he gradually realized that these were people, or more exactly skeletons of people with only their burning eyes alive.',
+      },
+      {
+        theme: 38,
+        idea: 'The twenty-eight: “There were twenty-eight in all, among them eleven children between the ages of one and nine. ‘These people turned out to be relatives of mine, among them my own sister with her six little children”',
+        plain: 'There were twenty-eight in all, among them eleven children between the ages of one and nine, and they turned out to be relatives, among them his own sister with her six little children.',
+      },
+      {
+        theme: 38,
+        idea: 'Alexandropol: “They had been living in Alexandropol, which, among other places, had been attacked by the Turks two months before. As neither the post nor the telegraph service were working and the towns were cut off from each other, the inhabitants of Alexandropol only learned of the approaching attack when the Turks were about three miles from the city”',
+        plain: 'Having lived in Alexandropol, which had been attacked by the Turks two months before, the inhabitants learned of the approaching attack only when the Turks were about three miles from the city, since neither the post nor the telegraph was working.',
+      },
+      {
+        theme: 38,
+        idea: 'The twenty days: “After twenty long, painful days of walking over the mountains through almost impassable places, sometimes even crawling on hands and knees, hungry and cold, they finally arrived in Tiflis barely alive. ‘Having learned there that I was living in Essentuki and that communications with that town were then open, they managed with the help of friends to hire two covered carts; and, barely moving along what was called the Georgian military road”',
+        plain: 'After twenty long, painful days of walking over the mountains through almost impassable places, sometimes crawling on hands and knees, hungry and cold, they finally arrived in Tiflis barely alive.',
+      },
+      {
+        theme: 39,
+        idea: 'The ring: “By the second day after my arrival in Tiflis, matters had come to such a pass that I found myself without a single cent in my pocket. I had to beg the wife of one of my people to lend, or simply give me, her last ring, containing a small diamond of approximately one and a quarter carats, which I immediately sold so that everyone might eat that evening”',
+        plain: 'By the second day after arriving in Tiflis he found himself without a single cent in his pocket, and had to beg the wife of one of his people to lend or give her last ring, containing a diamond of approximately one and a quarter carats, which he immediately sold.',
+      },
+      {
+        theme: 40,
+        idea: 'The carpets: “I acquainted myself with all the prospects of the local business world and, having seen that, in spite of the general depression throughout Transcaucasia, the trade in both new and old Oriental carpets was still flourishing, I at once decided to occupy myself with this business. ‘I chose several qualified persons from those who had come there with me and also from those of my relatives who had lived there a long time, and, having taught them how to assist me, I very quickly organized a serious business in carpets”',
+        plain: 'Seeing that in spite of the general depression the trade in new and old Oriental carpets was still flourishing, he at once decided to occupy himself with this business.',
+      },
+      {
+        theme: 40,
+        idea: 'The third week: “By the third week this carpet business had begun to bring in such an income that there was not only sufficient money for all to live on”',
+        plain: 'By the third week the carpet business brought in such an income that there was not only sufficient money for all to live on, but a great deal left over.',
+      },
+      {
+        theme: 41,
+        idea: 'The government: “The Georgian government met me half-way, and directed the mayor of Tiflis to assist me in every way to find a building “worthy of such an important establishment of general public significance”, and to place it entirely at my disposal”',
+        plain: 'The Georgian government met him half-way and directed the mayor of Tiflis to assist in every way to find a building worthy of such an important establishment of general public significance.',
+      },
+      {
+        theme: 41,
+        idea: 'The classes: “As a consequence, within a week after the opening of my Institute, all the special classes which had been started in these temporary premises were filled up, and there were also waiting-lists of two or three times as many people for the classes I expected to start as soon as we had a larger building”',
+        plain: 'Within a week after the opening of the Institute in temporary premises all the special classes were filled up, with waiting-lists of two or three times as many more.',
+      },
+      {
+        theme: 42,
+        idea: 'Alas: “Alas, we had counted without the Georgians! Thanks to them we were not able to make use of this money which had been earned, literally, by the sweat of our brows”',
+        plain: 'Thanks to the Georgians they were not able to make use of the money earned, literally, by the sweat of their brows, because the local currency had no value outside the country and could not be exchanged anywhere.',
+      },
+      {
+        theme: 42,
+        idea: 'Batum: “Yet on leaving Batum, although we had the documents certifying that we had paid all the duties and taxes, the so-called Special Georgian Detachment, quibbling about something or other, confiscated quite illegally, supposedly only temporarily, almost all the carpets”',
+        plain: 'On leaving Batum, although they had the documents certifying that all duties and taxes had been paid, the so-called Special Georgian Detachment confiscated almost all the carpets he had distributed among his companions.',
+      },
+      {
+        theme: 42,
+        idea: 'The two saved: “Of the twenty, only two were saved, having come via the diplomatic bag entrusted by the Finnish consul to a Finnish member of the Institute”',
+        plain: 'Of the twenty rugs, only two were saved, having come via the diplomatic bag entrusted by the Finnish consul to a Finnish member of the Institute.',
+      },
+      {
+        theme: 43,
+        idea: 'The deals: “Among other things, I collaborated with an old friend and countryman of mine in the resale of large consignments of caviar; in addition, I participated in the sale of a certain ship”',
+        plain: 'Collaborating with an old friend and countryman in the resale of large consignments of caviar, and participating in the sale of a certain ship, his finances improved once more.',
+      },
+      {
+        theme: 43,
+        idea: 'The demonstrations: “And whenever I was free from my commercial affairs, I directed the class in movements which had been begun in Tiflis, arranging public demonstrations on every Saturday to accustom the pupils not to be embarrassed in the presence of strangers”',
+        plain: 'Whenever free from commercial affairs he directed the class in movements begun in Tiflis, arranging public demonstrations every Saturday to accustom the pupils not to be embarrassed in the presence of strangers.',
+      },
+      {
+        theme: 44,
+        idea: 'Hellerau: “After seeing a certain number of them, I finally chose, in Hellerau near the city of Dresden, a house which had been specially designed and equipped on a rather grand scale for a new cultural movement, recently much talked about, called the Dalcroze system”',
+        plain: 'Finally choosing, in Hellerau near Dresden, a house specially designed and equipped on a rather grand scale for a new cultural movement recently much talked about, called the Dalcroze system.',
+      },
+      {
+        theme: 45,
+        idea: 'The offer: “But while carrying on negotiations with the owner, a proposition was made to me, by a group of English people who had become interested in my ideas, to open the main Institute in London; and they offered to undertake all the expenses and problems of organization”',
+        plain: 'A proposition made by a group of English people who had become interested in his ideas, to open the main Institute in London and undertake all the expenses and problems of organization.',
+      },
+      {
+        theme: 46,
+        idea: 'The conclusion: “As a result of my observations during these journeys, I came to the definite conclusion that the best place for the foundation of the Institute would be neither Germany nor England, but France. ‘France gave me the impression of a country which was then politically and economically more stable than the others; and although less central geographically than Germany, yet its capital, Paris, was considered the capital of the world, so France seemed to be a sort of cross-roads of all the races and nationalities on earth. Consequently to my eyes it appeared to be the most suitable base for the diffusion of my ideas”',
+        plain: 'Coming to the definite conclusion that the best place would be neither Germany nor England but France, which gave the impression of being more stable and whose capital was considered the capital of the world.',
+      },
+      {
+        theme: 46,
+        idea: 'England: “England, owing to its insular situation, would not have allowed any development in this respect; an Institute founded there would have taken on the narrow character of a local institution”',
+        plain: 'England, owing to its insular situation, would not have allowed any development, and an Institute founded there would have taken on the narrow character of a local institution.',
+      },
+      {
+        theme: 47,
+        idea: 'The hundred: “There I found that, after having paid all the expenses of the journey, I had at my disposal only one hundred thousand francs”',
+        plain: 'Arriving in France in the summer of 1922, after paying all the expenses of the journey he had at his disposal only one hundred thousand francs.',
+      },
+      {
+        theme: 47,
+        idea: 'The lease: “Finally, after much beating about the bush and many stipulations, the owner consented to postpone the sale of the property for a year, and to rent it to me for this period for sixty-five thousand francs, giving me six months to decide whether I would buy; after which she would have the right to sell the property to another party and I would be obliged to vacate without delay”',
+        plain: 'After much beating about the bush the owner consented to postpone the sale for a year and to rent the property for sixty-five thousand francs, giving six months to decide whether to buy.',
+      },
+      {
+        theme: 47,
+        idea: 'The gate: “When I walked through the gates of the Château du Prieuré, it was as though, right behind the old porter, I was greeted by Mrs. Serious Problem”',
+        plain: 'Walking through the gates of the Château du Prieuré it was as though, right behind the old porter, he was greeted by Mrs. Serious Problem — the hundred thousand francs down to the last sou already scattered.',
+      },
+      {
+        theme: 48,
+        idea: 'The languages: “My situation was further complicated by the fact that when I arrived in Paris I spoke no Western European language. ‘On my departure from Batum this question of languages had begun to disturb me. But in Constantinople I had nothing to worry about, since the languages chiefly used there were Turkish, Greek and Armenian, all of which I knew well. As soon as I left Constantinople, however, and arrived in Berlin, great difficulties in this respect began to appear for me. And now here in Paris, faced with the necessity of again finding means to cover colossal expenses, I felt more than ever the need to know European languages, while at the same time I did not have a minute in which to apply myself to learning them”',
+        plain: 'The situation complicated by arriving in Paris speaking no Western European language, while feeling more than ever the need to know European languages without having a minute to apply to learning them.',
+      },
+      {
+        theme: 48,
+        idea: 'The interpreters: “To do business through interpreters was next to impossible, especially for commercial transactions, where one needs to catch the mood of the man one is dealing with and to play on his psyche. Even with a good interpreter, the long pauses necessary for the translation destroy all the effect one has made, not to mention the difficulty of rendering the intonations, always so important in such negotiations”',
+        plain: 'Doing business through interpreters next to impossible, since the long pauses destroy all the effect made, not to mention the difficulty of rendering the intonations always so important in such negotiations.',
+      },
+      {
+        theme: 49,
+        idea: 'The loan: “I succeeded in arranging this loan in London, where I borrowed from various persons interested in the Institute. This was the first time I departed from the fundamental principle I had imposed upon myself fifteen years before: namely, to take on myself sole responsibility for the accomplishment of my work, without accepting any material help from the outside”',
+        plain: 'Succeeding in arranging the loan in London, where he borrowed from various persons interested in the Institute — the first time departing from the fundamental principle imposed fifteen years before of sole responsibility.',
+      },
+      {
+        theme: 49,
+        idea: 'The cent: “I can categorically affirm that until then, in spite of the enormous expenses, and the failures and losses brought about through no fault of mine but through the political and economic circumstances of the preceding years, I did not owe a cent to anyone; everything was the result of my own labour”',
+        plain: 'Categorically affirming that until then, in spite of the enormous expenses, he did not owe a cent to anyone; everything was the result of his own labour.',
+      },
+      {
+        theme: 50,
+        idea: 'The balance: “Since for most of you Americans, particularly in modem times, the only effective stimulus for the flow of thoughts is the familiar image of a balance-sheet”',
+        plain: 'Since for most Americans the only effective stimulus for the flow of thoughts is the familiar image of a balance-sheet, he wished to enumerate the expenses he had succeeded in meeting.',
+      },
+      {
+        theme: 50,
+        idea: 'The list: “The following is approximately what was paid: Half the cost of a large property plus a substantial sum towards the purchase of a small adjacent property”',
+        plain: 'Half the cost of a large property plus a substantial sum towards the purchase of a small adjacent property, the entire cost of the initial outfitting, tools, agricultural machinery, medical instruments and live-stock.',
+      },
+      {
+        theme: 51,
+        idea: 'The alcoholism: “One of the best sources of income during these months was the psychological treatment of certain difficult cases of alcoholism and drug addiction. I was widely considered one of the best specialists in this field, and the families of these unfortunates sometimes offered me very substantial sums for giving up my time to them”',
+        plain: 'One of the best sources of income was the psychological treatment of difficult cases of alcoholism and drug addiction, for which the families sometimes offered very substantial sums.',
+      },
+      {
+        theme: 51,
+        idea: 'The American: “I remember especially a rich American couple who entrusted me with their son, judged to be incurable, and who spontaneously doubled the agreed fee in their joy at his cure”',
+        plain: 'A rich American couple entrusted him with their son, judged to be incurable, and spontaneously doubled the agreed fee in their joy at his cure.',
+      },
+      {
+        theme: 52,
+        idea: 'The restaurants: “I made two profitable business deals with a partner by opening, one after the other, two restaurants in Montmartre, which I organized in a few weeks and sold as soon as they were well launched”',
+        plain: 'Two profitable business deals with a partner by opening two restaurants in Montmartre, which he organized in a few weeks and sold as soon as they were well launched.',
+      },
+      {
+        theme: 52,
+        idea: 'The gossip: “It is worth mentioning that my external life at this period, when I was spending every night in Montmartre, provided many of those who knew me, or had seen or heard about me, with rich material for gossip. Some envied my opportunities for gay revels, others condemned me. As for me, I would not have wished such revels even for my bitterest enemy”',
+        plain: 'His external life at this period provided rich material for gossip — some envied his opportunities for gay revels, others condemned him — although he would not have wished such revels even for his bitterest enemy.',
+      },
+      {
+        theme: 53,
+        idea: 'The car: “One evening I finished my work in Paris earlier than usual, at about ten o’clock, and as I had to be at the Prieuré without fail the next morning, where an engineer was coming to discuss plans and estimates for a special steam-bath I intended to construct, I decided to go there at once, go to bed early and have a good sleep. So, without stopping anywhere, not even at my apartment in town, I started off for Fontaine-bleau. ‘The weather was damp; I closed the windows of my car; and during the trip I was feeling so well that I even began to make plans in my mind for a pottery kiln”',
+        plain: 'Finishing work in Paris earlier than usual at about ten o’clock and setting off at once for Fontainebleau, in the damp weather he felt so well that he began making plans in his mind for a pottery kiln in the ancient Persian style.',
+      },
+      {
+        theme: 53,
+        idea: 'The forgetting: “From that moment on I remembered nothing, neither how I drove, nor what happened. ‘When I came to myself I saw the following picture: I was sitting in the car, which stood right there on the roadway; around me was the forest; the sun was shining brightly; a big wagon loaded with hay had stopped in front of the car and the driver was standing at my window tapping on it with his whip”',
+        plain: 'From that moment on he remembered nothing, neither how he drove nor what happened, until a big wagon loaded with hay stopped in front and the driver tapped on the window with his whip.',
+      },
+      {
+        theme: 53,
+        idea: 'The sleep: “It seems that in the evening, after looking at my watch, I roust have gone on about a kilometre and then fallen asleep against my will, which had never happened to me in my life before”',
+        plain: 'He must have gone on about a kilometre and then fallen asleep against his will, which had never happened to him in his life before, and slept on until ten o’clock in the morning.',
+      },
+      {
+        theme: 54,
+        idea: 'The terrace: “One day, when I was sitting on the terrace of the Grand Cafe, famous among foreigners, thinking about my current affairs and how they were affected by my state of health, I reflected as follows: ‘ “As in my present condition I cannot, and at least for a certain time must not, work with the intensity which is required for such a great task, but must on the contrary allow myself a complete rest, even if only temporarily, why should I not immediately carry out the plan I have made to go to America, without waiting to complete the preparations for the trip”',
+        plain: 'Sitting on the terrace of the Grand Cafe and reflecting that in his present condition he must allow himself a complete rest, he asked why he should not immediately carry out the plan to go to America.',
+      },
+      {
+        theme: 54,
+        idea: 'The word: “I even gave myself my word not to work on anything serious whatsoever, from the moment of leaving France until returning there, but to eat well, sleep a great deal and read only books whose contents and style were in keeping with the spirit and character of the stories of Mullah Nassr Eddin”',
+        plain: 'Giving himself his word not to work on anything serious whatsoever from leaving France until returning, but to eat well, sleep a great deal and read only books in keeping with the stories of Mullah Nassr Eddin.',
+      },
+      {
+        theme: 55,
+        idea: 'The forty-six: “One of the chief dangers of carrying out this sudden decision, which I had made for the two purposes of restoring my health and adjusting the finances of my Institute—this child I had conceived and had borne with incredible difficulties and which was only just beginning to live an independent life— stemmed from the fact that in order to succeed it was necessary to take with me no less than forty-six people, who in America, as in France, would be of course entirely in my care. It was the only way to resolve the agonizing material problem, but it was impossible not to take into account that, in the event of failure, the general situation would be still worse and could even lead to complete catastrophe”',
+        plain: 'The chief danger of the sudden decision: it was necessary to take no less than forty-six people who in America, as in France, would be entirely in his care, and in the event of failure could lead to complete catastrophe.',
+      },
+      {
+        theme: 55,
+        idea: 'The francs: “What a trip to America with forty-six people meant financially, you, with your passion for making frequent trips from this continent to Europe, will easily comprehend, even without any of your discussions. And you can better weigh the gravity of this madcap step if you will take into consideration the simple fact that for your trips you change your dollars into francs, whereas I, on the contrary, had to change my francs into dollars”',
+        plain: 'For their trips you change your dollars into francs, whereas on the contrary he had to change his francs into dollars.',
+      },
+      {
+        theme: 56,
+        idea: 'The three: “At the moment of deciding to go, the only money I had in reserve was the three hundred thousand francs which I had collected and set aside for the payment due on the fifteenth of February, the day when the deed of purchase of the Château du Prieuré”',
+        plain: 'At the moment of deciding to go the only money in reserve was the three hundred thousand francs set aside for the payment due on the fifteenth of February, the day the deed of purchase was to be signed.',
+      },
+      {
+        theme: 56,
+        idea: 'Swallowed: “And indeed, the Paris demonstrations, the steamship tickets, the paying of the most urgent bills, the provision of money for those who were staying in Europe, as well as certain unforeseen expenses which made their appearance almost imperceptibly, swallowed up the whole of the three hundred thousand francs even before my departure”',
+        plain: 'The Paris demonstrations, the steamship tickets, the most urgent bills and unforeseen expenses swallowed up the whole of the three hundred thousand francs even before departure.',
+      },
+      {
+        theme: 57,
+        idea: 'The mother: “What occurred was one of those interventions that people who are capable of thinking consciously—in our times and particularly in past epochs—have always considered a sign of the just providence of the Higher Powers. As for me, I would say that it was the law-conformable result of a man’s unflinching perseverance in bringing all his manifestations into accordance with the principles he has consciously set himself in life for the attainment of a definite aim”',
+        plain: 'What occurred was one of those interventions that people capable of thinking consciously have always considered a sign of the just providence of the Higher Powers.',
+      },
+      {
+        theme: 57,
+        idea: 'The packet: “My mother came over to me and handed me a small packet, saying: ‘ “Please, relieve me of this thing: I am so tired of always carrying it around.” ‘At first I did not understand what she was talking about and automatically untied the packet. But when I saw what was in it, I almost jumped up and danced for joy”',
+        plain: 'His mother came over and handed him a small packet, saying: please, relieve me of this thing, I am so tired of always carrying it around — and when he saw what was in it he almost jumped up and danced for joy.',
+      },
+      {
+        theme: 58,
+        idea: 'The brooch: “One of the things I gave my mother was a brooch which I had bought shortly before in Essentuki from a certain grand duchess who was in great need of money, and, on giving it to my mother, I told her that she should take particular care of it as it was very valuable”',
+        plain: 'One of the things given to his mother was a brooch bought in Essentuki from a certain grand duchess in great need of money, with instructions to take particular care of it.',
+      },
+      {
+        theme: 58,
+        idea: 'The talisman: “All these years she had guarded it as the apple of her eye, had avoided showing it to any of her family, and had always carried it about with her like a talisman, sewn up in a little bag”',
+        plain: 'All these years she had guarded it as the apple of her eye, avoided showing it to any of her family, and always carried it about with her like a talisman sewn up in a little bag.',
+      },
+      {
+        theme: 58,
+        idea: 'The two thousand: “On the following day, with this brooch in my pocket, I was in a position to borrow two thousand dollars from a friend; but I took this valuable to America with me, since in Paris I was offered only one hundred and twenty-five thousand francs for it, whereas in my opinion it was worth much more—and I found I was not mistaken when I sold it here in New York”',
+        plain: 'With this brooch in his pocket the following day he was in a position to borrow two thousand dollars from a friend, but took it to America, since in Paris he was offered only one hundred and twenty-five thousand francs for it.',
+      },
+      {
+        theme: 59,
+        idea: 'Mr. H: “In the silence reigning in the room, Mr. H rose from his place, went over to Mr. Gurdjieff, and said: ‘Mr. Gurdjieff, I really do not know, after all the joking remarks you have seen fit to make about the material question, whether it is due to the particular order in which you have told your story today, or to my naïveté or suggestibility, but, beyond all doubt, at this moment I am ready with my whole being to do anything to lighten the enormous burden you have voluntarily taken upon yourself. ‘And I shall perhaps be even nearer the truth if I tell you that this impulse has arisen in me owing to the distinct impression I received throughout your narrative: that in taking upon yourself this high task, a task beyond the limits of strength of an ordinary man, you have always up till now been absolutely alone. ‘Allow me to put into your hands this cheque which represents all that I have at my disposal at this moment”',
+        plain: 'Mr. H rose from his place and said that beyond all doubt he was ready with his whole being to do anything to lighten the enormous burden, and put into his hands a cheque representing all he had at his disposal.',
+      },
+      {
+        theme: 59,
+        idea: 'The brother: “When Mr. H had finished speaking and, visibly moved, was wiping his forehead with his handkerchief, Mr. Gurdjieff stood up and, placing a hand on his shoulder, looked at him with that penetrating, kind and grateful look of his, which I personally can never forget, and said simply; ‘Thank you—my, from today, God-given brother”',
+        plain: 'Placing a hand on his shoulder and looking at him with a penetrating, kind and grateful look, he said simply: thank you — my, from today, God-given brother.',
+      },
+      {
+        theme: 60,
+        idea: 'Lady L: “But the strongest proof of the great impression produced by the narrative of Mr. Gurdjieff was the declaration of a certain Lady L, who was visiting in New York, and was present that evening as the guest of Mr. R. She suddenly said, with great sincerity: ‘Mr. Gurdjieff, it is somewhat by chance that I am present at this meeting in honour of the opening of a branch of your Institute in New York, and that I have been able to hear your story, which has intensely interested me. But before this, I have more than once had the opportunity to hear something of your activities and of the beneficent ideas to which your Institute has given life; and I have even had the good fortune to be admitted to one of the demonstrations which you organized every week in the Study House in the park of the Prieuré, and to see with my own eyes certain other striking examples of your achievements. It will not surprise you, therefore, if I tell you that I have thought of your work many times and have always felt a desire to be useful to you in some way. And now, after having heard the story of your indefatigable efforts, and felt with a woman’s intuition the truth of what you are bringing to humanity, I understand how greatly your activities are paralysed by the lack of that which has become today the motive power in the life of people—I mean money; and so I also wish to bring my contribution to your Great Work”',
+        plain: 'Lady L, who had been admitted to one of the demonstrations in the Study House, said she understood how greatly his activities were paralysed by the lack of money, and wished to bring her contribution to the Great Work.',
+      },
+      {
+        theme: 60,
+        idea: 'The savings: “I have been thinking all evening what I could do for you, and I have thought of the money which little by little I have laid aside and deposited in a bank for a rainy day. Until I can do better, I have decided to put half of this temporarily at your disposal, without interest, until such time as—God forbid—some serious occurrence might require me to make use of these savings, as one never knows what the future may hold”',
+        plain: 'Having thought all evening what she could do, she decided to put half of the money laid aside and deposited in a bank for a rainy day temporarily at his disposal, without interest.',
+      },
+      {
+        theme: 60,
+        idea: 'The eight years: “Lifting for once the veil of the future, I can tell you with special gratitude that I shall be able to return this sum to you in exactly eight years, at a time when, although in perfect health, you will have the greatest need of what constitutes today, as you have so correctly said, the motive force of the entire process of the life of man”',
+        plain: 'Lifting for once the veil of the future, he told her he would be able to return the sum in exactly eight years, at a time when, although in perfect health, she would have the greatest need of it.',
+      },
+      {
+        theme: 61,
+        idea: 'Childs: “I am now revising this manuscript from notes of my pupils, sitting in a restaurant in the city of New York, named Childs, at the comer of Fifth Avenue and 56th Street—in the same conditions in which I have always done my writing during the past six years, that is, in various public places, such as cafés, restaurants, clubs or dance-halls; since the manifestations, contrary to my nature and unworthy of man, which are usual in places of this kind, apparently have a beneficial influence on the productivity of my work”',
+        plain: 'Now revising the manuscript from notes of pupils in a restaurant in New York at the corner of Fifth Avenue and 56th Street, in the same conditions in which he had always done his writing for the past six years.',
+      },
+      {
+        theme: 61,
+        idea: 'The seven years: “And I do not find it superfluous to point out a singular fact, which you are at liberty to consider pure coincidence or even the effect of supernatural providence: namely, that without any intention on my part, but perhaps simply because in my work as a writer I always conform to an exact order, I have finished the revision of this text today in this same city, exactly seven years to the very day”',
+        plain: 'A singular fact, at liberty to consider pure coincidence: that without any intention on his part he finished the revision in this same city exactly seven years to the very day since the evening described.',
+      },
+      {
+        theme: 62,
+        idea: 'The accident: “I may boldly state that, if I had not had a serious accident a few days after my return to France which prevented me from going back to America six months later as I had intended, everything I had accomplished on this continent, with the help of those who had accompanied me, would have allowed me not only to repay all my debts, but even to ensure for the future the existence of all the branches of the Institute for the Harmonious Development of Man”',
+        plain: 'Had he not had a serious accident a few days after returning to France, everything accomplished on that continent would have allowed him not only to repay all his debts but to ensure for the future the existence of all the branches of the Institute.',
+      },
+      {
+        theme: 63,
+        idea: 'The partner: “To understand my situation at this moment, you must know that the person who came to sit at my table, and who left after receiving the requisite instructions from me, was no other than my secret partner in the wholesale trade in antiques. I say ‘secret’ because no one, not even any of the people nearest to me, knows”',
+        plain: 'The person who came to sit at his table was no other than his secret partner in the wholesale trade in antiques, so secret that no one, not even the people nearest to him, knows about these business relations.',
+      },
+      {
+        theme: 63,
+        idea: 'The agreement: “The result of our talk was that we drew up an agreement which brought about my participation in his business for four years. Before purchasing any of the antiques, he was to bring them to me for my appraisal. Or if they happened to be in places which more or less fitted in with the itinerary of the trips I had to take for many reasons during my activities as a writer, I would go myself to inspect them and communicate my opinion to him in a way agreed upon. So it continued for a certain time. He would spend the whole year travelling about Europe unearthing and buying all sorts of rare pieces”',
+        plain: 'Drawing up an agreement which brought about his participation in the partner’s business for four years: before purchasing any antiques the partner was to bring them to him for appraisal.',
+      },
+      {
+        theme: 64,
+        idea: 'The millions: “Having thus collected a sum of several million francs, I invested all of it in this business. Encouraged by the development of our enterprise and the prospect of substantial profits”',
+        plain: 'Collecting a sum of several million francs in arrangements for borrowing money, he invested all of it in the antique business.',
+      },
+      {
+        theme: 64,
+        idea: 'The depression: “Unfortunately, however, a general economic depression had meanwhile come about, particularly affecting this trade, and we could no longer count on any profit, nor even hope for the recovery of our capital”',
+        plain: 'A general economic depression had meanwhile come about, particularly affecting this trade, so that they could no longer count on any profit, nor even hope for the recovery of their capital.',
+      },
+      {
+        theme: 65,
+        idea: 'The elephant: “I cannot find a better expression than that of Mullah Nassr Eddin which I have just this moment remembered: ‘Ah, it’s no great wonder that a bald daughter should be born to the oldest spinster of the village by that rascal of a mullah! But now if an elephant’s head and a monkey’s tail should grow on a bed­ bug, that indeed would be astonishing”',
+        plain: 'No better expression than Mullah Nassr Eddin’s: it is no great wonder that a bald daughter should be born to the oldest spinster, but if an elephant’s head and a monkey’s tail should grow on a bedbug, that indeed would be astonishing.',
+      },
+      {
+        theme: 65,
+        idea: 'The galosh: “But unfortunately this unforeseen American crisis has plunged me, as Mullah Nassr Eddin would say, into such a ‘deep galosh’ that today I can scarcely see a single streak of daylight out of it”',
+        plain: 'This unforeseen American crisis has plunged him, as Mullah Nassr Eddin would say, into such a deep galosh that today he can scarcely see a single streak of daylight out of it.',
+      },
+      {
+        theme: 66,
+        idea: 'The six years: “For six years, for the purpose of preparing the material for the three series of books I intended to write, I had always and everywhere, in all conditions and circumstances, to ‘remember myself’ and to remember the task I had set myself, by the fulfilment of which I wished and still wish to justify the sense and aim of my life”',
+        plain: 'For six years, for the purpose of preparing the material for the three series of books, he had always and everywhere had to remember himself and the task set himself by the fulfilment of which he wished to justify the sense and aim of his life.',
+      },
+      {
+        theme: 66,
+        idea: 'The injustice: “But the objective injustice most painful to me in all this was that, during this inner concentration of the whole of my force for the purpose of transmitting true knowledge to people, both now and of the future, I had frequently to tear myself away from this state, and, at the cost of my last reserves of energy accumulated with much difficulty during short intervals between the hours of intensive work, to think out various complicated arrangements for postponing this or that payment or settling one or another of my debts”',
+        plain: 'The objective injustice most painful: during this inner concentration he frequently had to tear himself away, at the cost of his last reserves, to think out complicated arrangements for postponing one payment or settling another.',
+      },
+      {
+        theme: 67,
+        idea: 'The decision: “While I am here among people who have not undergone the catastrophic consequences of the last great war, and through whom I shall suffer considerable losses—of course without intention on their part— I will once again, by myself alone, without other people taking the initiative and, of course, without resorting to any means which could one day give rise in me to remorse of conscience, make use of certain capacities formed in me thanks to correct education in my childhood to acquire such a sum of money as will clear up all my debts and in addition enable me to return to the continent of Europe and live without want for two or three months”',
+        plain: 'While here among people who have not undergone the catastrophic consequences of the last great war, he will once again, by himself alone, use the capacities formed in him thanks to correct education to acquire enough to clear all his debts.',
+      },
+      {
+        theme: 67,
+        idea: 'The satisfaction: “And in doing this I shall experience again the highest satisfaction foreordained for man by Our Common Father, formulated in ancient times by the Egyptian priest who was the first teacher of Saint Moses in the words: Satisfaction-of-self arising from the resourceful attainment of one’s set aim in the cognizance of a clear conscience”',
+        plain: 'In doing this he will experience again the highest satisfaction foreordained for man, formulated by the Egyptian priest who was the first teacher of Saint Moses: satisfaction-of-self arising from the resourceful attainment of one’s set aim in the cognizance of a clear conscience.',
+      },
+      {
+        theme: 68,
+        idea: 'The tenth: “Today is the tenth of January. Three days from now, by the old style calendar, the New Year will be welcomed in at midnight, an hour which is memorable for me as the time of my coming into the world”',
+        plain: 'Today is the tenth of January, and three days from now, by the old style calendar, the New Year will be welcomed at midnight, an hour memorable as the time of his coming into the world.',
+      },
+      {
+        theme: 69,
+        idea: 'The task: “This year I will set myself the task of concentrating all the capacities present in my individuality towards being able to acquire, by my own means, before my proposed departure from America about the middle of March, the sum of money needed for clearing up all my debts”',
+        plain: 'This year the task of concentrating all the capacities present in his individuality towards acquiring, by his own means, before leaving America about the middle of March, the sum needed for clearing up all his debts.',
+      },
+      {
+        theme: 70,
+        idea: 'The bonfire: “To give for publication only the manuscripts I have just revised in final form, that is, the first series of my writings and two chapters of the second; to cease writing for ever; and, on returning home, to light in the middle of the lawn before my windows a huge bonfire and throw on it all the rest of my writings”',
+        plain: 'To give for publication only the manuscripts just revised in final form, to cease writing for ever, and on returning home to light in the middle of the lawn a huge bonfire and throw on it all the rest of his writings.',
+      },
+      {
+        theme: 70,
+        idea: 'The institute: “I picture myself organizing a new ‘Institute’ with many branches, only this time not for the Harmonious Development of Man but for instruction in hitherto undiscovered means of self-satisfaction. And there is no doubt that a business like that would run as if on greased wheels”',
+        plain: 'Picturing himself organizing a new ‘Institute’ with many branches, only this time not for the Harmonious Development of Man but for instruction in hitherto undiscovered means of self-satisfaction.',
       },
     ],
   },
