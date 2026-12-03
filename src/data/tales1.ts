@@ -3475,181 +3475,204 @@ export const tales1: Chapter[] = [
     title: 'The Law of Falling',
     gist:
       'The captain’s account of Saint Venoma, who discovered the law of falling and then spent three looniases trying to make it usable — because an atmosphere gets in the way of a fall. The chapter is a complete engineering story: the law stated in full, the vacuum chamber with its sliding shutters, the substance elekilpomagtistzen, the Commission of Inspection under the Archangel Adossia, and the twenty-three years during which this system ran every line of trans-space communication before something better was rumored.',
+
     themes: [
       {
-        title: 'Saint Venoma’s discovery',
-        summary:
-          'A saint taken from the planet Soort to Holy Planet Purgatory, whose favourite work was to find what new phenomena could come from combining laws that already existed.',
+        title: 'The year, and a saint with free time',
+        summary: 'The chapter is told by the captain, and it begins with a date.',
       },
       {
-        title: 'The law itself',
-        summary:
-          'Stated in full, in his own words — and it is a statement about every part of the Universe, not about weight.',
+        title: 'The law of falling, formulated',
+        summary: 'A cosmic law is stated, and its wording matters.',
       },
       {
-        title: 'The atmosphere in the way',
-        summary:
-          'The law works in principle, but air, gases and fog prevent anything from actually falling. That problem took three looniases.',
+        title: 'The obstacle, and the chamber that solved it',
+        summary: 'Atmosphere prevents the falling, so the atmosphere is removed.',
       },
       {
-        title: 'The chamber and the shutters',
-        summary:
-          'The construction itself, and the one secret that made it move “as lightly as a feather”.',
+        title: 'The first experiments, and the effect',
+        summary: 'Beelzebub was present, and he reports what he saw.',
       },
       {
-        title: 'Twenty-three years of use',
-        summary:
-          'Approved, blessed, commissioned — ideal in empty space, and real torture near a sun or planet.',
-      },
-      {
-        title: 'What replaced it',
-        summary:
-          'The chapter ends on a rumour, and the rumour is the point.',
+        title: 'What followed the experiments',
+        summary: 'The system wins, and then shows its costs.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'The captain dates everything: “This happened in the year 185 by objective time calculation.”',
-        plain:
-          'Not a date on our calendar. “Objective time calculation” is the tale’s own term for reckoning by cosmic process rather than by any planet’s year.',
+        idea: 'And the date: “This happened in the year 185 by objective time calculation.”',
+        plain: 'By objective time calculation. Beelzebub’s chronology is cosmic, and the human equivalent is not given here.',
       },
       {
         theme: 0,
-        idea:
-          'Saint Venoma had been taken for his merits from the planet “Soort” to the “Holy Planet Purgatory”, and there devoted all his free time to his favourite work.',
-        plain:
-          'His favourite work was “to try to discover what new phenomena could be obtained from various combinations of lawful phenomena already existing”. That is the whole method of this chapter in one sentence.',
+        idea: 'And the promotion: “Saint Venoma had been taken for his merits from the planet ‘Soort’ to the ‘Holy Planet Purgatory’”',
+        plain: 'For his merits. Saint Venoma is rewarded with a transfer, and the reward is a promotion to Purgatory.',
       },
       {
         theme: 0,
-        idea:
-          'In the course of his observations of cosmic laws he made a discovery which afterward became famous, and which he was the first to call the “law of falling”.',
-        plain:
-          'He gave it the name. Everything after this in the tale — every ship, every descent — runs on it.',
+        idea: 'And the settling: “where, after familiarizing himself with his new surroundings and new duties, he devoted all his free time to his favorite work.”',
+        plain: 'All his free time. A saint with a hobby, and the hobby is research.',
+      },
+      {
+        theme: 0,
+        idea: 'And the hobby: “This favorite work was to try to discover what new phenomena could be obtained from various combinations of lawful phenomena already existing.”',
+        plain: 'Combinations of lawful phenomena. Beelzebub’s description of experimental science, and it is exact.',
       },
       {
         theme: 1,
-        idea:
-          'He formulated it thus: “Everything existing in the world ‘falls to the bottom.’ The ‘bottom’ for any part of the Universe is its nearest ‘stability,’ and this stability is the point toward which all the lines of force from all directions converge.”',
-        plain:
-          'Note what “bottom” means here. It is not down. It is the nearest point of stability, and for any given part of the Universe that point is different.',
+        idea: 'And the discovery: “Sometime later, in the course of his observations of cosmic laws, Saint Venoma made a discovery which afterward became famous, and which he was the first to call the ‘law of falling.’”',
+        plain: 'He was the first to call it. Beelzebub credits the naming as well as the discovery, and the distinction is deliberate.',
       },
       {
         theme: 1,
-        idea:
-          '“The centers of all the suns and planets of our Universe are precisely such points of stability … Each of these points is also a center of gravity that enables suns and planets to maintain their proper places.”',
-        plain:
-          'They are the lowest points of that region of space toward which forces from all directions inexorably tend, and where they concentrate. The same point that makes a ship fall is what holds a planet in place.',
+        idea: 'And the formulation: “‘Everything existing in the world “falls to the bottom.” The “bottom” for any part of the Universe is its nearest “stability,” and this stability is the point toward which all the lines of force from all directions converge.’”',
+        plain: 'Falls to the bottom. The law is defined by what “bottom” means, and the definition is the content.',
       },
       {
         theme: 1,
-        idea:
-          'So when an object, wherever it may be, is dropped into space, it tends to fall on one or another sun or planet, depending on which this part of space belongs to.',
-        plain:
-          'That sun or planet is, for the given region, the stability — the bottom. There is no absolute down anywhere in the Universe; there is only the nearest stability.',
+        idea: 'And the centres: “The centers of all the suns and planets of our Universe are precisely such points of stability.”',
+        plain: 'Precisely such points. Suns and planets are the bottoms of the Universe, and the claim is universal.',
       },
       {
         theme: 1,
-        idea:
-          'From this Saint Venoma reasoned: “If this is so, could not this cosmic property be utilized for the locomotion we need between the spaces in the Universe?”',
-        plain:
-          'And from then on he worked along that line. A fall, deliberately chosen, becomes travel.',
+        idea: 'And the inevitability: “They are the lowest points of that region of space toward which forces from all directions of the given part of the Universe inexorably tend, and where they concentrate.”',
+        plain: 'Inexorably tend. Beelzebub’s word for the direction of force, and it admits no exception.',
+      },
+      {
+        theme: 1,
+        idea: 'And the gravity: “Each of these points is also a center of gravity that enables suns and planets to maintain their proper places.”',
+        plain: 'Maintain their proper places. Stability is not rest but holding a position, and Beelzebub means both.',
+      },
+      {
+        theme: 1,
+        idea: 'And the dropped object: “when an object, wherever it may be, is dropped into space, it tends to fall on one or another sun or planet, depending on which sun or planet this part of space belongs to”',
+        plain: 'Depending on which. The destination is decided by ownership of the region, not by the object’s aim.',
+      },
+      {
+        theme: 1,
+        idea: 'And the question: “‘If this is so, could not this cosmic property be utilized for the locomotion we need between the spaces in the Universe?’ And from then on he worked along that line.”',
+        plain: 'Could not this cosmic property be utilized. The leap from description to engineering, in one sentence.',
       },
       {
         theme: 2,
-        idea:
-          'His further labours showed that although in principle this was possible, in fact the law of falling alone could not be employed fully — for the simple reason that the atmospheres surrounding most of the cosmic concentrations would hinder the direct falling of the object dropped in space.',
-        plain:
-          'The law is perfect and useless at the same time. Air gets in the way of falling. So he turned his whole attention to finding some means of overcoming the atmospheric resistance to ships constructed on the principle of falling.',
+        idea: 'And the limitation: “although in principle this was possible, in fact the law of falling alone could not be employed fully to achieve this purpose”',
+        plain: 'In principle, in fact. Beelzebub separates the two, and the separation is the whole problem.',
       },
       {
         theme: 2,
-        idea: 'Three “looniases” later Saint Venoma did find such a means, and as soon as a suitable vessel had been completed under his direction he went to practical trials.',
-        plain:
-          'A loonias is a unit of cosmic time. Three of them is the cost of solving one problem — which is rather the point of the chapter.',
+        idea: 'And the reason: “for the simple reason that the atmospheres surrounding most of the cosmic concentrations would hinder the direct falling of the object dropped in space.”',
+        plain: 'Atmospheres hinder the falling. The medium that should block a ship is the medium that stops it falling freely.',
+      },
+      {
+        theme: 2,
+        idea: 'And the turn: “Saint Venoma turned his whole attention to finding some means of overcoming the atmospheric resistance to ships constructed on the principle of falling.”',
+        plain: 'His whole attention. The obstacle becomes the programme.',
+      },
+      {
+        theme: 2,
+        idea: 'And the interval: “And three ‘looniases’ later, Saint Venoma did find such a means and, as soon as a suitable vessel had been completed under his direction, he went on to practical trials.”',
+        plain: 'Three looniases later. Beelzebub dates the solution in a unit the reader has not been given.',
+      },
+      {
+        theme: 2,
+        idea: 'And the construction: “This construction had the appearance of a large chamber, the walls of which were made of a special material somewhat like glass”',
+        plain: 'Somewhat like glass. Beelzebub’s description of an alien material, and the comparison is domestic.',
+      },
+      {
+        theme: 2,
+        idea: 'And the shutters: “On every wall of the chamber were fitted, so to say, ‘shutters’ made of material impervious to the rays of the cosmic substance ‘elekilpomagtistzen,’ and these shutters, although set close to the walls, could slide freely in any required direction”',
+        plain: 'Impervious to the rays. The shutters block a specific substance while allowing movement, and the specificity is the design.',
+      },
+      {
+        theme: 2,
+        idea: 'And the battery: “Within the chamber was placed a special ‘battery’ which generated and supplied this substance elekilpomagtistzen.”',
+        plain: 'A special battery. The power source is named as a battery, and the anachronism is Beelzebub’s.',
       },
       {
         theme: 3,
-        idea:
-          'The construction had the appearance of a large chamber, the walls of which were made of a special material somewhat like glass.',
-        plain:
-          'On every wall were fitted, so to say, “shutters” made of material impervious to the rays of the cosmic substance “elekilpomagtistzen”, and these shutters, although set close to the walls, could slide freely in any required direction.',
+        idea: 'And the presence: “I was present myself, Your Right Reverence, at the first experiments in which Saint Venoma tested the principle he had discovered.”',
+        plain: 'I was present myself. The captain claims eyewitness status, and the claim is stated once and never repeated.',
       },
       {
         theme: 3,
-        idea: 'Within the chamber was placed a special “battery” which generated and supplied this substance elekilpomagtistzen.',
-        plain:
-          'Beelzebub adds, addressing Hassein’s father: “I was present myself, Your Right Reverence, at the first experiments in which Saint Venoma tested the principle he had discovered.”',
+        idea: 'And the secret: “The whole secret lay in this when rays of elekilpomagtistzen were made to pass through this special glass, they destroyed everything in their path that the atmosphere of planets is usually composed of”',
+        plain: 'Destroyed everything in their path. The rays do not push the atmosphere aside; they annihilate it.',
       },
       {
         theme: 3,
-        idea:
-          'The whole secret lay in this: when rays of elekilpomagtistzen were made to pass through this special glass, they destroyed everything in their path that the atmosphere of planets is usually composed of — “air”, “gases” of all kinds, “fog”, and so on.',
-        plain:
-          'This part of space became absolutely empty, without resistance to pressure, so that “if even an infant-being gave this enormous structure a push, it would move as lightly as a feather”.',
+        idea: 'And the list: “such as ‘air,’ ‘gases’ of all kinds, ‘fog,’ and so on.”',
+        plain: 'Air, gases of all kinds, fog. Beelzebub’s inventory of what counts as atmosphere.',
       },
       {
         theme: 3,
-        idea:
-          'On the outer side of this peculiar structure were appendages like wings, which were set in motion by this same substance and gave the impetus to move the immense structure in the required direction.',
-        plain:
-          'One substance does both jobs: it empties the chamber, and it drives the wings.',
+        idea: 'And the result: “This part of space became absolutely empty, without resistance to pressure, so that if even an infantbeing gave this enormous structure a push, it would move as lightly as a feather.”',
+        plain: 'If even an infantbeing gave it a push. Beelzebub’s measure of the result, and the measure is a child.',
+      },
+      {
+        theme: 3,
+        idea: 'And the wings: “On the outer side of this peculiar structure were appendages like wings, which were set in motion by this same substance elekilpomagtistzen, and gave the impetus to move this immense structure in the required direction.”',
+        plain: 'Appendages like wings. The propulsion is described as wings on an immense structure, and the image is unintentionally comic.',
       },
       {
         theme: 4,
-        idea:
-          'When the results of these experiments had been approved and blessed by the Commission of Inspection, under the presidency of the Archangel Adossia, the construction of a big ship on these principles was begun.',
-        plain:
-          'The ship was soon ready and commissioned for service, and this type of ship gradually displaced all the systems that had existed before.',
+        idea: 'And the approval: “when the results of these experiments had been approved and blessed by the Commission of Inspection, under the presidency of the Archangel Adossia, the construction of a big ship on these principles was begun.”',
+        plain: 'Approved and blessed. Adossia presides, as in chapter 5, and the same name governs both systems.',
       },
       {
         theme: 4,
-        idea:
-          'Later the inconvenience of this system became more and more apparent; nevertheless it continued to be used exclusively on all the lines of trans-space communication.',
-        plain:
-          'That is a very particular kind of institution: known to be inconvenient, and still the only thing running.',
+        idea: 'And the service: “The ship was soon ready and commissioned for service. And this type of ship gradually displaced all the systems that had existed before.”',
+        plain: 'Displaced all the systems that had existed before. The succession is gradual, and Beelzebub says gradual.',
       },
       {
         theme: 4,
-        idea:
-          'It cannot be gainsaid that the ships constructed on this principle were ideal in atmosphereless spaces, and moved there with almost the speed of the “etzikolnianakhnian” rays issuing from planets.',
-        plain:
-          'In empty space they were close to perfect. The trouble began the moment there was something to fall toward.',
+        idea: 'And the inconvenience: “Later, Your Right Reverence, the inconvenience of this system became more and more apparent; nevertheless it continued to be used exclusively on all the lines of trans-space communication.”',
+        plain: 'Nevertheless it continued. A known inconvenience persists on every route, and Beelzebub reports both facts.',
       },
       {
         theme: 4,
-        idea:
-          'Yet when they approached some sun or planet it became real torture for the beings directing them, as much complicated maneuvering was necessary because of this same law of falling.',
-        plain:
-          'As soon as a ship came into the atmospheric medium of some sun or planet that it had to pass, it immediately began to fall toward it, and great care and considerable knowledge were needed to keep the ship from falling off its course.',
+        idea: 'And the praise: “It cannot be gainsaid that the ships constructed on this principle were ideal in atmosphereless spaces, and moved there with almost the speed of the ‘etzikolnianakhnian’ rays issuing from planets”',
+        plain: 'Ideal in atmosphereless spaces. The system is excellent where there is nothing to impede it.',
       },
       {
         theme: 4,
-        idea: 'While the ships were passing near any sun or planet, their speed often had to be reduced hundreds of times below their usual rate.',
-        plain:
-          'It was particularly difficult to steer them in any sphere where there was a large aggregation of “comets”.',
+        idea: 'And the torture: “yet when they approached some sun or planet it became real torture for the beings directing them, as much complicated maneuvering was necessary because of this same law of falling.”',
+        plain: 'Real torture. Beelzebub’s word for the crew’s experience, and it is the strongest in the chapter.',
       },
       {
         theme: 4,
-        idea:
-          'Great demands were therefore made upon the beings who had to direct these ships, and they were prepared for their duties by beings of very high Reason.',
-        plain:
-          'The system worked. It worked because the beings running it were trained hard enough to compensate for a law that fights them the instant there is anything to fall toward.',
+        idea: 'And the cause: “for as soon as a ship came into the atmospheric medium of some sun or planet that it had to pass, it immediately began to fall toward that sun or planet”',
+        plain: 'Immediately began to fall. The law that propels in vacuum sabotages the ship on arrival.',
       },
       {
-        theme: 5,
-        idea:
-          'In spite of these drawbacks, the system of Saint Venoma gradually replaced all the previous ones.',
-        plain:
-          'Which is how such systems usually persist: not because they are good, but because everything else was worse.',
+        theme: 4,
+        idea: 'And the care: “great care and considerable knowledge were needed to keep the ship from falling off its course.”',
+        plain: 'Falling off its course. Beelzebub’s phrase for the difficulty, and it is a pun on the law’s name.',
       },
       {
-        theme: 5,
-        idea:
-          'The ships of this system had been in existence for twenty-three years when it was first rumored that the Great Angel Hariton had invented a new type of ship for intersystem and interplanetary communication.',
-        plain:
-          'The chapter ends on that rumour, and the next chapter is Hariton’s answer to it. The lesson the book keeps returning to: even a solution that displaced every previous system is still only the current one.',
+        theme: 4,
+        idea: 'And the speed: “While the ships were passing near any sun or planet, their speed often had to be reduced hundreds of times below their usual rate”',
+        plain: 'Hundreds of times below. The reduction is stated as a factor, and the factor is enormous.',
+      },
+      {
+        theme: 4,
+        idea: 'And the comets: “It was particularly difficult to steer them in any sphere where there was a large aggregation of ‘comets’.”',
+        plain: 'A large aggregation of comets. The hazard is named, and Beelzebub does not develop it.',
+      },
+      {
+        theme: 4,
+        idea: 'And the demands: “Great demands were therefore made upon the beings who had to direct these ships, and they were prepared for their duties by beings of very high Reason.”',
+        plain: 'Prepared by beings of very high Reason. The training is thorough, and Beelzebub does not say for how long.',
+      },
+      {
+        theme: 4,
+        idea: 'And the paradox: “But in spite of these drawbacks, the system of Saint Venoma, as I have already said, gradually replaced all the previous ones”',
+        plain: 'In spite of these drawbacks. Beelzebub states the paradox plainly: a worse system won.',
+      },
+      {
+        theme: 4,
+        idea: 'And the rumour: “The ships of this system of Saint Venoma had been in existence for twenty-three years when it was first rumored that the Great Angel Hariton had invented a new type of ship for intersystem and interplanetary communication.”',
+        plain: 'Twenty-three years. The chapter ends by handing over to chapter 5, and the interval is exact.',
       },
     ],
   },
