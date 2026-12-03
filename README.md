@@ -24,7 +24,8 @@ To read the actual text one sentence at a time, use **My copy**: paste a chapter
 - **Glossary**: terms are underlined in the reader; click one to see its meaning.
 - **Progress, bookmarks, three reading themes** (light, sepia, dark), five text sizes, focus mode.
 - **AI paraphrase for imported text** (optional): bring your own OpenAI-compatible endpoint and key. The key stays in your browser and is sent only to the endpoint you configure. Without it, you can write your own paraphrase for each sentence.
-- Works offline after loading; no account, no tracking.
+- **Phone-friendly**: bottom navigation, swipe between slides, large touch targets, text-size buttons in the reader, safe-area padding for notched screens.
+- **Installable (PWA)**: add it to your home screen and it opens full screen. A service worker caches the app and every chapter guide, so it works offline. No account, no tracking.
 
 ## Keyboard shortcuts
 
@@ -52,6 +53,8 @@ npm test         # headless smoke test (jsdom)
 
 The build uses a relative base path, so `dist/` can be hosted from any folder or sub-path (for example GitHub Pages). It must be served over HTTP; opening `index.html` straight from disk will not load the modules.
 
+After `vite build`, `scripts/inject-sw.mjs` writes the list of built files into `dist/sw.js`. The service worker is only registered in production builds, so `npm run dev` never caches anything.
+
 ## Project layout
 
 ```
@@ -61,7 +64,9 @@ src/
     meetings.ts    Meetings with Remarkable Men
     life.ts        Life Is Real Only Then, When "I Am"
   components/      Library, ChapterView, Reader, CustomPage, CustomReader, Glossary, Settings
-  lib/             sentence splitter, slide deck builder, storage, optional AI paraphrase
+  lib/             sentence splitter, slide deck builder, storage, optional AI paraphrase, install prompt
+public/            manifest.webmanifest, sw.js (service worker), icons
+scripts/           inject-sw.mjs: adds the built file list to the service worker
 tests/             smoke test that renders the app and walks the main flows
 ```
 

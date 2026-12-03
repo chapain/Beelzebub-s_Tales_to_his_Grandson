@@ -130,12 +130,13 @@ export function Reader({
 
   const size = SIZES[Math.min(Math.max(settings.fontSize, 1), SIZES.length) - 1];
   const themeLabel = slide && slide.kind !== 'sentence' ? themeTitles[slide.themeIndex] : undefined;
-  const iconButton = 'rounded-lg p-2 text-muted transition-colors hover:bg-accent-soft hover:text-accent-ink disabled:opacity-30';
+  const iconButton =
+    'inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-muted transition-colors hover:bg-accent-soft hover:text-accent-ink disabled:opacity-30';
 
   return (
-    <div className="flex min-h-dvh flex-col bg-paper">
+    <div className="flex h-dvh flex-col bg-paper">
       <header
-        className={`flex items-center gap-2 px-3 py-2.5 transition-opacity sm:px-6 ${
+        className={`flex items-center gap-2 px-3 py-2.5 pt-[max(0.625rem,env(safe-area-inset-top))] transition-opacity sm:px-6 ${
           focus ? 'opacity-0 hover:opacity-100 focus-within:opacity-100' : ''
         }`}
       >
@@ -152,7 +153,7 @@ export function Reader({
             type="button"
             onClick={() => setSettings((s) => ({ ...s, fontSize: Math.max(1, s.fontSize - 1) }))}
             disabled={settings.fontSize <= 1}
-            className={`${iconButton} hidden sm:inline-flex`}
+            className={iconButton}
             aria-label="Smaller text"
           >
             <Minus className="h-4 w-4" />
@@ -161,7 +162,7 @@ export function Reader({
             type="button"
             onClick={() => setSettings((s) => ({ ...s, fontSize: Math.min(SIZES.length, s.fontSize + 1) }))}
             disabled={settings.fontSize >= SIZES.length}
-            className={`${iconButton} hidden sm:inline-flex`}
+            className={iconButton}
             aria-label="Larger text"
           >
             <Plus className="h-4 w-4" />
@@ -193,7 +194,7 @@ export function Reader({
           >
             {focus ? <Minimize2 className="h-4 w-4" /> : <Maximize2 className="h-4 w-4" />}
           </button>
-          <button type="button" onClick={onExit} className={iconButton} aria-label="Close reader">
+          <button type="button" onClick={onExit} className={`${iconButton} hidden sm:inline-flex`} aria-label="Close reader">
             <X className="h-4 w-4" />
           </button>
         </div>
@@ -208,7 +209,7 @@ export function Reader({
 
       <div
         ref={scroller}
-        className="flex flex-1 overflow-y-auto"
+        className="flex flex-1 touch-pan-y overflow-y-auto"
         onTouchStart={(e) => {
           const t = e.touches[0];
           touch.current = { x: t.clientX, y: t.clientY };
@@ -266,12 +267,12 @@ export function Reader({
       </div>
 
       {!focus && (
-        <footer className="flex items-center justify-between gap-3 border-t border-line/70 px-3 py-3 sm:px-6">
+        <footer className="flex items-center justify-between gap-3 border-t border-line/70 px-3 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-6">
           <button
             type="button"
             onClick={() => go(-1)}
             disabled={index === 0}
-            className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-sm transition-colors hover:border-accent/40 disabled:opacity-30"
+            className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-5 py-2.5 text-sm transition-colors hover:border-accent/40 disabled:opacity-30"
           >
             <ArrowLeft className="h-4 w-4" />
             <span className="hidden sm:inline">Previous</span>
@@ -285,7 +286,7 @@ export function Reader({
           <button
             type="button"
             onClick={() => go(1)}
-            className="inline-flex items-center gap-2 rounded-full bg-accent px-4 py-2 text-sm text-white transition-transform hover:-translate-y-0.5"
+            className="inline-flex min-h-11 items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm text-white transition-transform hover:-translate-y-0.5"
           >
             <span>{atEnd ? 'Done' : 'Next'}</span>
             <ArrowRight className="h-4 w-4" />
@@ -333,7 +334,7 @@ function SlideView({
   return (
     <div className="mx-auto max-w-3xl">
       {themeLabel && <p className="text-[11px] font-medium tracking-[0.2em] text-muted uppercase">{themeLabel}</p>}
-      <p className="mt-4 font-serif leading-[1.55]" style={{ fontSize }}>
+      <p className="mt-4 font-serif leading-[1.55] break-words" style={{ fontSize }}>
         <TermText text={text} />
       </p>
 
@@ -351,7 +352,7 @@ function SlideView({
           >
             <Eye className="h-4 w-4" />
             Show the paraphrase
-            <kbd className="rounded border border-line px-1.5 py-0.5 text-[10px] text-muted">P</kbd>
+            <kbd className="hidden rounded border border-line px-1.5 py-0.5 text-[10px] text-muted sm:inline">P</kbd>
           </button>
         ))}
 

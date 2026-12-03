@@ -53,7 +53,7 @@ export function TermText({ text }: { text: string }) {
       )}
       {active && (
         <div
-          className="fixed inset-0 z-50 flex items-end justify-center bg-black/25 p-4 sm:items-center"
+          className="fixed inset-0 z-50 flex items-end justify-center bg-black/25 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:items-center sm:pb-4"
           onClick={() => setActive(null)}
         >
           <div

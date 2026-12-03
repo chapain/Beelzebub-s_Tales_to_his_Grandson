@@ -2,11 +2,12 @@ name: Deploy to GitHub Pages
 
 # Builds the Vite app and publishes dist/ to GitHub Pages.
 # Pages must be enabled once in Settings -> Pages, with "GitHub Actions" as the source.
+# Only main is deployed: the github-pages environment rejects deployments from
+# any other branch, so feature branches would otherwise show a failing check.
 on:
   push:
     branches:
       - main
-      - arena/1ae01ed8-beelzebub-s-tales-to-his-grand
   workflow_dispatch:
 
 permissions:
