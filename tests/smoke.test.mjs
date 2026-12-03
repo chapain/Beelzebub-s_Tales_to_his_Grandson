@@ -25,6 +25,9 @@ const { createServer } = await import('vite');
 
 const server = await createServer({ root: process.cwd(), server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' });
 const { default: App } = await server.ssrLoadModule('/src/App.tsx');
+const { tales1 } = await server.ssrLoadModule('/src/data/tales1.ts');
+const ch1 = tales1.find((c) => c.id === 'tales-1');
+const slideCount = ch1.themes.length + ch1.cards.length;
 
 const root = createRoot(document.getElementById('root'));
 const text = () => document.body.textContent.replace(/\s+/g, ' ');
@@ -46,19 +49,19 @@ check('library lists all three series', text().includes('Beelzebub') && text().i
 // --- Chapter view ---
 await go('#/chapter/tales/1');
 check('chapter view shows title', text().includes('The Arousing of Thought'));
-check('chapter view shows thematic breakdown', text().includes('Thematic breakdown') && text().includes('A book that is hard on purpose'));
+check('chapter view shows thematic breakdown', text().includes('Thematic breakdown') && text().includes(ch1.themes[0].title));
 
 // --- Reader ---
 await go('#/read/tales/1');
-check('reader opens on theme slide', text().includes('Theme 1 of 5') && text().includes('1 / 21'));
+check('reader opens on theme slide', text().includes(`Theme 1 of ${ch1.themes.length}`) && text().includes(`1 / ${slideCount}`));
 await key('ArrowRight');
-check('next key advances', text().includes('2 / 21') && text().includes('In plain words'));
+check('next key advances', text().includes(`2 / ${slideCount}`) && text().includes('In plain words'));
 await key('p');
 check('P hides paraphrase', !text().includes('In plain words') && text().includes('Show the paraphrase'));
 await key('p');
 await key('ArrowLeft');
-check('previous key goes back', text().includes('1 / 21'));
-for (let i = 0; i < 25; i++) await key('ArrowRight');
+check('previous key goes back', text().includes(`1 / ${slideCount}`));
+for (let i = 0; i < slideCount + 2; i++) await key('ArrowRight');
 check('end of chapter screen', text().includes('End of chapter') && text().includes('marked as read'));
 
 // --- Glossary / settings ---
