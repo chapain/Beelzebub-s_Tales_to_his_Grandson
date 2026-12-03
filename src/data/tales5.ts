@@ -155,7 +155,7 @@ export const tales5: Chapter[] = [
       {
         theme: 1,
         idea: 'The universe was created and is maintained according to two fundamental laws.',
-        plain: 'The Law of Three says that every phenomenon needs active, passive and neutralising forces. The Law of Seven says that every process moves through seven steps and needs shocks to stay on course.',
+        plain: 'The Law of Three says that every phenomenon needs active, passive and neutralizing forces. The Law of Seven says that every process moves through seven steps and needs shocks to stay on course.',
       },
       {
         theme: 1,

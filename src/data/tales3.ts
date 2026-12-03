@@ -36,7 +36,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 0,
-        idea: 'The beings of Earth are “categorically certain” that daylight, darkness, heat and cold arrive on their planet “d-i-r-e-c-t-l-y” from their own Sun.',
+        idea: 'The beings of Earth are, without exception, “categorically convinced” that these phenomena arrive on their planet “completely ready-made, as it were” directly from their own sun.',
         plain: 'What amuses Beelzebub is that no one has ever doubted this — not even for a moment. Not one of them has even “fantasied” about it.',
       },
       {
@@ -62,7 +62,7 @@ export const tales3: Chapter[] = [
       {
         theme: 2,
         idea: 'This process is actualized always and in everything on the basis of the two fundamental first-order laws: Heptaparaparshinokh and Triamazikamno.',
-        plain: 'The Law of Three says that every phenomenon needs active, passive and neutralising forces. The Law of Seven says that every process moves through seven steps.',
+        plain: 'The Law of Three says that every phenomenon needs active, passive and neutralizing forces. The Law of Seven says that every process moves through seven steps.',
       },
       {
         theme: 3,
@@ -131,17 +131,17 @@ export const tales3: Chapter[] = [
       {
         theme: 1,
         idea: 'When the third part is excluded, the clash of the other two produces what the text calls “the-cause-of-artificial-light”.',
-        plain: 'The force of the process is calculated at 3,040,000 volts, shown on a voltmeter — and the whole workshop is suddenly lit so strongly that the organs of sight temporarily cease to function.',
+        plain: 'The force of the process is calculated by Objective Science at 3,040,000 volts, and is indicated by the needle of an appliance very much like what on his planet is called a “voltmeter”. Ordinary beings call the result “the cause of artificial light”.',
       },
       {
         theme: 2,
-        idea: 'Harharkh also demonstrated the transmutation of metals: red copper of specific density 444 transformed into gold.',
-        plain: 'Gold is the metal the tale calls Prtzathalavr, of specific density 1439 — three and a fraction times less vivifying than red copper.',
+        idea: 'Harharkh also demonstrated the transmutation of metals: a fragment of “red copper”, of specific density 444 reckoning from the sacred element Theomertmalogos, transformed into gold.',
+        plain: 'Gold is the metal the tale calls “prtzathalavr”, whose specific gravity, reckoning as always from the sacred Theomertmalogos, is 1,439; that is to say, an atom of “gold” is three and a fraction times less vivifying than an atom of “red copper”.',
       },
       {
         theme: 2,
         idea: 'Beelzebub notes with amusement that this is the very metal the sorry-savants of Earth have wiseacred about for centuries.',
-        plain: 'They have been trying to transform other metals into gold, “constantly leading astray their already sufficiently erring brethren” — while a Saturnian does it with a switch.',
+        plain: 'Many sorry scientists of his planet have been wiseacring for nearly the whole of their existence in the hope of transforming other metals into it — “thus leading astray their already sufficiently erring brethren”. On Earth this metal is called “gold”.',
       },
       {
         theme: 3,
@@ -199,7 +199,7 @@ export const tales3: Chapter[] = [
       },
       {
         theme: 1,
-        idea: 'Each group developed its own religion, and all of them practised sacrificial offerings.',
+        idea: 'Each group developed its own religion, and all of them practiced sacrificial offerings.',
         plain: 'They destroyed the lives of other beings in order to please their gods and idols, in enormous numbers.',
       },
       {

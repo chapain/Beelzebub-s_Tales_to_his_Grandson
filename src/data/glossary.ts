@@ -33,7 +33,7 @@ export const GLOSSARY: GlossaryEntry[] = [
   {
     term: 'Law of Three',
     aliases: ['Triamazikamno'],
-    def: 'One of the two fundamental cosmic laws: every phenomenon results from three forces, usually called active, passive and neutralising. The third force is the one people forget.',
+    def: 'One of the two fundamental cosmic laws: every phenomenon results from three forces, usually called active, passive and neutralizing. The third force is the one people forget.',
   },
   {
     term: 'Law of Seven',
@@ -71,7 +71,7 @@ export const GLOSSARY: GlossaryEntry[] = [
   },
   {
     term: 'Ashiata Shiemash',
-    def: 'A messenger “sent from above” to help the beings of Earth. He tried to organise human life around conscience, and his work was destroyed.',
+    def: 'A messenger “sent from above” to help the beings of Earth. He tried to organize human life around conscience, and his work was destroyed.',
   },
   {
     term: 'Ors',
@@ -232,7 +232,7 @@ export const GLOSSARY: GlossaryEntry[] = [
   },
   {
     term: 'Atlantis',
-    def: 'A legendary advanced civilisation that, in the Tales, destroyed itself. The story shows that technical progress without conscience ends in catastrophe.',
+    def: 'A legendary advanced civilization that, in the Tales, destroyed itself. The story shows that technical progress without conscience ends in catastrophe.',
   },
   {
     term: 'Gornahoor Harharkh',
@@ -319,6 +319,59 @@ export const GLOSSARY: GlossaryEntry[] = [
   {
     term: 'Djoolfapal',
     def: 'The capital of a country then called Kurlandtech, in the middle of the continent of Asia, and the city where Ashiata Shiemash founded the Heeshtvori Brotherhood.',
+  },
+  {
+    term: 'Lentrohamsanin',
+    aliases: ['Lentrohamsanin'],
+    def: 'A learned being of new formation born in the city of Kronbookhon, capital of Nievia, whose “invention” inscribed on a kashireitleer of a hundred buffalo hides destroyed the remaining results of Ashiata Shiemash’s labours. He became one of the 313 Eternal Hasnamuss Individuals.',
+  },
+  {
+    term: 'Kronbookhon',
+    def: 'The capital of Nievia, and the city where Lentrohamsanin arose and where the first civil war broke out.',
+  },
+  {
+    term: 'Nievia',
+    def: 'A country on the continent of Asia, of which Kronbookhon was the capital. The first community to adopt a “republic” after Lentrohamsanin’s invention.',
+  },
+  {
+    term: 'kashireitleer',
+    aliases: ['kashireitleer'],
+    def: 'A written document. In Lentrohamsanin’s day these were usually made from the hide of a quadruped called “buffalo”; his was made of a hundred joined together. They were later replaced by what is called “parchment”.',
+  },
+  {
+    term: 'hasnamuss',
+    aliases: ['Hasnamuss'],
+    def: 'In its widest sense, any three-brained being in whose common presence a certain “something” arises which participates in the completed formation of his independent individuality. There are four kinds; the fourth, whose chance of cleansing is lost forever, is the Eternal Hasnamuss Individual.',
+  },
+  {
+    term: 'naloo-ossnian impulses',
+    aliases: ['naloo-onosnian impulses', 'naloo-ossnian spectrum'],
+    def: 'A spectrum of seven heterogeneous layers of impulse. Expressed in the language of our favorites: every kind of depravity; self-satisfaction from leading others astray; the irresistible urge to destroy other breathing creatures; the inclination to avoid the being-efforts required by Nature; every artifice to conceal one’s defects; serene enjoyment in what is not deserved; and the striving to be not what one is.',
+  },
+  {
+    term: 'toorinoorino',
+    def: '“Nondecomposition” — the property acquired by a kesdjan body, or a highest being-body, coated with the hasnamuss “something”.',
+  },
+  {
+    term: 'Eternal Retribution',
+    aliases: ['Retribution'],
+    def: 'One of four small disharmonized planets allotted for the suffering existence of high orders of hasnamuss individuals, and specially prepared for the Eternal Hasnamuss Individuals. The other three are called Remorse of Conscience, Repentance and Self-Reproach.',
+  },
+  {
+    term: 'hanbledzoin',
+    def: 'The substance a being expends in order to act upon the psyche of others. Beelzebub used his own to produce the hypnotic state until he found a way to do it without that expenditure.',
+  },
+  {
+    term: 'mummies',
+    def: 'The name contemporary beings give to the planetary bodies preserved by the beings of Egypt in a nondecaying state, by keeping the body about half a month in “castor oil” and then introducing the sacred “substance-force”.',
+  },
+  {
+    term: 'alnepoossian earthquake',
+    def: 'The planetary tremor by which the beings of Egypt named the sinking of the island Siapoora, north of Cyprus, over five terrestrial years — and the sands it raised.',
+  },
+  {
+    term: 'Siapoora',
+    def: 'An island north of the still existing island of Cyprus, which sank into the planet over a period of five terrestrial years during the tremor the beings of Egypt called the alnepoossian earthquake.',
   },
   {
     term: 'Arguenia',

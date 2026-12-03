@@ -99,7 +99,7 @@ export const tales1: Chapter[] = [
       {
         theme: 2,
         idea: 'He announces that the “tzimmes”, or salt, of this story will be one of the basic principles of the new literary form he is inventing.',
-        plain: 'The book is built so that the sting arrives after the pain. You will recognise the method by feeling it, long before you can explain it.',
+        plain: 'The book is built so that the sting arrives after the pain. You will recognize the method by feeling it, long before you can explain it.',
       },
       {
         theme: 3,
@@ -346,7 +346,7 @@ export const tales1: Chapter[] = [
       {
         theme: 4,
         idea: 'He asks the captain to explain how the modern ships work, which sets up the next chapters.',
-        plain: 'The account of the ship’s machinery is also a lesson about the universe. The laws that move a ship through space also organise the cosmos.',
+        plain: 'The account of the ship’s machinery is also a lesson about the universe. The laws that move a ship through space also organize the cosmos.',
       },
     ],
   },
@@ -394,7 +394,7 @@ export const tales1: Chapter[] = [
       },
       {
         theme: 1,
-        idea: 'Saint Venoma realised that a ship could travel simply by letting itself fall.',
+        idea: 'Saint Venoma realized that a ship could travel simply by letting itself fall.',
         plain: 'Instead of pushing against space, the ship would choose a direction and fall towards a chosen centre. The journey becomes a controlled fall.',
       },
       {

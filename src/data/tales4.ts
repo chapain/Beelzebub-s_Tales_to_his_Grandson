@@ -68,63 +68,231 @@ export const tales4: Chapter[] = [
     label: 'Chapter 28',
     part: 'First Book',
     title: 'The Chief Culprit in the Destruction of All the Very Saintly Labors of Ashiata Shiemash',
-    gist: 'How the work was destroyed: false initiates who used the name of the teaching for themselves, a spreading tendency called hasnamuss, and the periodic madness in which people destroy one another.',
+    gist:
+      'The last chapter of the First Book, and the answer to the question the whole Book asks. Beelzebub names the real culprit: a learned being of Nievia called Lentrohamsanin, who inscribed on a kashireitleer of a hundred buffalo hides the idea that men should govern themselves. Having traced how that one invention destroyed everything Ashiata Shiemash built, he then defines the word “hasnamuss” at last — seven impulses, four kinds of being, and four small disharmonized planets.',
     themes: [
       {
-        title: 'The destruction',
-        summary: 'The labours did not last, and the chapter asks why.',
+        title: 'Not the Babylonian scholars',
+        summary:
+          'Beelzebub begins by acquitting the learned beings assembled in Babylon, who are the usual suspect. They were merely like contagious bacilli. The real cause was one earlier invention.',
       },
       {
-        title: 'Two meanings of “initiate”',
-        summary: 'One who has earned real merit, and one who has merely taken the name.',
+        title: 'Lentrohamsanin of Nievia',
+        summary:
+          'How the future Universal Hasnamuss arose in a rich city, to elderly parents who had always had recourse to “toosy”, and what he became instead of a Being.',
       },
       {
-        title: 'The hasnamuss tendency',
-        summary: 'A way of living that spreads through a whole society and eats away what is good in it.',
+        title: 'The kashireitleer',
+        summary:
+          'The document itself, made of a hundred buffalo hides joined together, and its text — a text every reader will recognize.',
       },
       {
-        title: 'Why good efforts fail',
-        summary: 'A sober assessment, and the reason the work has to be renewed.',
+        title: 'The banquet, the war, the republic',
+        summary:
+          'How a free feast turned one city, then a whole country, into a republic, and then into a battlefield.',
+      },
+      {
+        title: 'The clean sweep',
+        summary:
+          'The papyrus, the Persian king, the three parties, and the Greek who left no memory even that such bliss had existed.',
+      },
+      {
+        title: 'What “hasnamuss” means',
+        summary:
+          'The promise kept at last: the word defined in its widest sense, the seven naloo-ossnian impulses, and the four kinds of hasnamuss individual.',
+      },
+      {
+        title: 'The four small planets',
+        summary:
+          'Retribution, Remorse of Conscience, Repentance and Self-Reproach — and the one way back out.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'The labours of Ashiata Shiemash did not last: they were destroyed.',
-        plain: 'The conditions he created were real, and they were lost. The chapter is an attempt to find the culprit.',
+        idea:
+          'The learned beings assembled in Babylon were not primarily to blame for the destruction of Ashiata Shiemash’s work.',
+        plain:
+          'They had long since become proper to most terrestrial learned beings of new formation: like “contagious bacilli”, they were merely the unconscious disseminators of every kind of evil already existing among their own and subsequent generations.',
+      },
+      {
+        theme: 0,
+        idea:
+          'The basis of everything was an “invention” by a learned being named Lentrohamsanin, actualized at least two centuries before Beelzebub’s fifth sojourn first reached Babylon.',
+        plain:
+          'He too was a learned being of new formation. His invention reached the learned beings of the Babylonian epoch by means of a “kashireitleer” inscribed by Lentrohamsanin with his own hand.',
       },
       {
         theme: 1,
-        idea: 'The word “initiate” came to have two different meanings.',
-        plain: 'In the true sense, an initiate is someone who has earned objective merits through conscious labour and intentional suffering, and is trusted by others without explanation.',
+        idea:
+          'Lentrohamsanin arose on the continent of Asia in the city of Kronbookhon, the capital of Nievia.',
+        plain:
+          'His conception resulted from the blending of two heterogeneous “exioëharies” formed in two already elderly three-brained “keschapmartnian” beings, who had moved to the capital three terrestrial years before.',
       },
       {
         theme: 1,
-        idea: 'In the false sense, members of criminal groups called each other initiates.',
-        plain: 'Their aim was to steal what the tale calls essence-values from the people around them. They wore the name of the teaching as a disguise.',
+        idea:
+          'He was the first-born of elderly and very rich parents who had always had recourse to “toosy” — as contemporary favorites express it, abortion.',
+        plain:
+          'So absorbed were they in acquiring riches that they did not wish to be hindered in the pursuit. By the time the father had built his fortune he had several caravans and caravanserais of his own; the mother first followed the profession of “toosidji”, then organized a “holy place” on a small mountain and spread propaganda that childless women who visited it would conceive.',
       },
       {
         theme: 1,
-        idea: 'The false initiates gained the upper hand.',
-        plain: 'Because they were clever and unscrupulous, and because people could not tell the difference between them and the real thing.',
+        idea:
+          'In their declining years they moved to Kronbookhon to exist solely for pleasure — and found that without a “result”, that is without a child, pleasure could never be complete.',
+        plain:
+          'They visited all sorts of holy places maintained for that purpose, with the exception of course of their own holy mountain, and tried every kind of “medical means”. When by chance the blending took place, there arose the long-awaited “God-sent result”, later called Lentrohamsanin.',
+      },
+      {
+        theme: 1,
+        idea:
+          'He was given the very best upbringing the Earth could provide, with tutors and teachers brought chiefly from the country today called Egypt — and yet in relation to all his “knowledge” he had acquired no Being whatever.',
+        plain:
+          'What had crystallized instead were the consequences of the properties of the organ kundabuffer: “vanity”, “self-love”, “swaggering”. His whole ambition was to be considered a “famous scientist”, not only in Nievia but over the whole surface of the planet.',
       },
       {
         theme: 2,
-        idea: 'Beelzebub attributes the defeat to catastrophes, to the periodic madness of mutual destruction, and to a spreading tendency called hasnamuss.',
-        plain: 'These three work together. Each one makes the others easier, and the result is a general decline.',
+        idea:
+          'His plan was to invent a theory about a question nobody had ever touched upon, and inscribe it on a kashireitleer of a kind that had never existed before nor ever could.',
+        plain:
+          'Kashireitleers were then usually made from one or another part of the hide of a quadruped called “buffalo”. Lentrohamsanin made his from a hundred buffalo hides joined together. They were later replaced by what is called “parchment”.',
+      },
+      {
+        theme: 2,
+        idea:
+          'The kashireitleer began: “Man’s greatest happiness consists in not being dependent on any other person, whoever it may be, and in being free from the influence of anyone whatsoever!”',
+        plain:
+          'Beelzebub stops there and remarks that he will explain some other time how his favorites generally understand the word “freedom”. The rest of the inscription is a complaint against the prevailing order of collective existence: we toil as much now as under any former state organization; we labor and sweat for barley “like chained dogs”; our lords, masters and pastors harp upon some other world.',
+      },
+      {
+        theme: 2,
+        idea:
+          'Its challenge was: let the leaders prove their teachings by facts — “for instance, by changing a pinch of common sand into bread”, the very sand in which the barley grows; “and I will be the first to fall on my knees and kiss their feet.”',
+        plain:
+          'For eight months of the year there is no trouble obtaining daily bread, but the four summer months work us to the bone. And for eight months we are free — only from physical labours, while our consciousness, our dearest and highest part, is the slave day and night of illusory ideas dinned into us by our masters and pastors.',
+      },
+      {
+        theme: 2,
+        idea:
+          'Its conclusion was the programme: “we can obtain real freedom and happiness only if we all act as one, that is, ‘all for one and one for all’. But first we must destroy everything that is old.”',
+        plain:
+          '“Down with dependence on others!” Our lives must be governed by those we ourselves elect from our midst, and only from those who themselves toil for their daily bread — elected on the basis of equal rights without distinction of sex or age, by universal, direct, equal and open ballot.',
       },
       {
         theme: 3,
-        idea: 'The chapter is a sober assessment of why good efforts fail.',
-        plain: 'It does not blame fate. It points to the state of the people who carry the work, and to the counterfeiters who imitate it.',
+        idea:
+          'To launch it he arranged an enormous and costly banquet, invited the learned beings from all over Nievia, paid all their travelling expenses, and showed his kashireitleer at the end of the feast.',
+        plain:
+          'They were at first so flabbergasted that they were “struck dumb”. Then the oldest and most renowned jumped up on the table like a boy and proclaimed that they had the privilege of being the first to behold the coming of a “Messiah of divine consciousness, sent from Above to reveal world truths”.',
       },
       {
         theme: 3,
-        idea: 'The lesson is that the work has to be renewed again and again.',
-        plain: 'No achievement is permanent. Each generation has to begin again, and to learn to distinguish the real thing from its imitation.',
+        idea:
+          'The reason they were so worked up was a strange conviction formed in the psyche of your favorites: that anyone who becomes a follower of a well-known and important being will appear to others to be almost as well known and important himself.',
+        plain:
+          'This, and the “pernicious reciprocal praising to the skies” it produces, destroys knowledge even after it has been attained — its possessors become shallower and shallower. From that day on, the ordinary beings of Kronbookhon and the other cities of Nievia talked among themselves of nothing but these “revelations”.',
+      },
+      {
+        theme: 3,
+        idea:
+          'Beings divided into two opposing parties — one for the invention, one for the established forms of being-existence — and it went on for almost a whole terrestrial year, while the ranks of the contending parties increased and so did “hate”.',
+        plain:
+          'Then, one sorrowful day, “civil war” broke out in Kronbookhon. Beelzebub’s definition is exact: civil war is the same as war, the only difference being that in ordinary war beings of one community destroy beings of another community, whereas in civil war the destruction goes on among beings of one and the same community — brother annihilates brother, father his son, uncle his nephew.',
+      },
+      {
+        theme: 3,
+        idea:
+          'At the end of the fourth day the learned beings were victorious in Kronbookhon, and the same process began in all the large and small cities of Nievia.',
+        plain:
+          'At last a “horde” of learned beings appeared who, “feeling firm ground beneath their feet”, compelled all the surviving beings to accept Lentrohamsanin’s ideas and immediately destroyed everything. Soon afterward a special form of government was established in that community called a “republic”.',
+      },
+      {
+        theme: 4,
+        idea:
+          'Nievia, having become great and powerful, began making war on neighbouring communities to impose upon them its new form of “state organization”.',
+        plain:
+          'Yet in some of the newly arisen independent communities of Asia, beings still conformed to many of Ashiata Shiemash’s wisely foreseen usages, which had become inseparably fused with the automatic process of their daily life.',
+      },
+      {
+        theme: 4,
+        idea:
+          'At the “general planetary conference” on the “question of the beyond” in Babylon, the great-grandson of Lentrohamsanin came of his own accord, carrying an exact copy on papyrus of his great-grandfather’s kashireitleer.',
+        plain:
+          'At the very height of the frenzy over the “question of the soul”, during one of the last big general meetings, he read it aloud. The discussion at once passed from the question of the “soul” to the question of what is called “politics”, and almost every learned being then in Babylon carried a copy in his pocket.',
+      },
+      {
+        theme: 4,
+        idea:
+          'After several months of argument the learned beings of Babylon split into three sections: the Legomonists, the Neomothists and the Paleomothists.',
+        plain:
+          'Things would certainly have ended in civil war had not the Persian king, getting wind of it, “cracked them on their learned noddles”. Some were executed, others imprisoned with lice, others banished to places where, as Mullah Nasr Eddin would say, “French champagne cannot be found”.',
+      },
+      {
+        theme: 4,
+        idea:
+          'Those who had taken no part whatever in “political questions” were given full liberty to return home, and by order of the Persian king their departure was conducted with “full honors”.',
+        plain:
+          'Scattered over almost the whole surface of the planet, the survivors continued by momentum to wiseacre on the two questions that had become the theme of the day — the “soul of man” and “internal state organization”. The destruction on the continent of Asia thus continued for about a century and a half.',
+      },
+      {
+        theme: 4,
+        idea:
+          'The end came when the beings of the neighbouring continent then called Europe joined the Asiatic wars, and “hordes” led by the arch-vainglorious Greek called Alexander of Macedonia overran almost the whole continent of Asia.',
+        plain:
+          'They made what is called a “clean sweep” from the surface of that ill-fated planet of everything established and preserved by Ashiata Shiemash — so clean a sweep that not a trace was left even of the memory that such “bliss” had ever been intentionally created for their existence.',
+      },
+      {
+        theme: 5,
+        idea:
+          'Now the promise is kept. In its widest sense, “hasnamuss” designates any three-brained being — coated or not — in whose common presence, under the influence of certain “individual impulses”, a certain “something” arises which participates in the completed formation of his independent individuality.',
+        plain:
+          'That “something” blends with the crystallisations resulting from the action of the entire “spectrum” of what are called “naloo-ossnian impulses”. By the sacred Heptaparaparshinokh this spectrum consists in its original essence of seven heterogeneous layers.',
+      },
+      {
+        theme: 5,
+        idea:
+          'The seven naloo-ossnian impulses, as they would be defined in the language of your favorites, are: every kind of depravity, conscious and unconscious; self-satisfaction from leading others astray; the irresistible urge to destroy the existence of other breathing creatures.',
+        plain:
+          'And then: the inclination to free oneself from the necessity of making the being-efforts required by Nature; the tendency to use every artifice to conceal what in the opinion of others are one’s physical defects; serene enjoyment in the use of what is not personally deserved; and the striving to be not what one is.',
+      },
+      {
+        theme: 5,
+        idea:
+          'In the common presence of every three-brained being there can arise any one of four kinds of hasnamuss individual.',
+        plain:
+          'The first consists only of his planetary body and is destroyed forever such as he is. The second has his “kesdjan body” coated, and acquires the property of “toorinoorino”, that is, nondecomposition. The third has his highest being-body, or soul, coated — but may yet be cleansed. The fourth is like the third, except that the possibility of cleansing is lost forever: this is the “Eternal Hasnamuss Individual”.',
+      },
+      {
+        theme: 5,
+        idea:
+          'The retributive consequences differ with each kind. For the first, the sacred rascooarno — death — does not proceed by the general rule.',
+        plain:
+          'It already begins during his planetary existence and proceeds in stages: one by one his “separate spiritualized localizations” cease to function — as your favorites would say, first one brain with all its functions dies, later the second, and only then the final death of the being.',
+      },
+      {
+        theme: 6,
+        idea:
+          'The second and third kinds cannot free themselves on their own; the third has one way out, and only one.',
+        plain:
+          'A hasnamuss of the third kind, though he must suffer unremittingly according to the degree of his “cognizance of his own individuality”, can eliminate the “something” from his presence “solely through the action of the results of intentionally actualized partkdolgduty — that is to say, of conscious labor and intentional suffering.”',
+      },
+      {
+        theme: 6,
+        idea:
+          'The Higher Sacred Individuals allotted four small planets, disharmonized in their subjective functioning, from the most remote corners of the Great Universe.',
+        plain:
+          'One of them, called “Retribution”, is specially prepared for the Eternal Hasnamuss Individuals — Lentrohamsanin among them. The other three exist under the names Remorse of Conscience, Repentance and Self-Reproach, for higher being-bodies of hasnamusses who still have the possibility of ridding themselves of it.',
+      },
+      {
+        theme: 6,
+        idea:
+          'Of all the highest being-bodies coated and perfected in every kind of exterior form of three-brained being in the whole Universe, only 313 have gone so far.',
+        plain:
+          'This is the number Beelzebub gave earlier in the tale for the “highest being-bodies” called Eternal Hasnamuss Individuals. The chapter closes the First Book by naming the culprit, and by making clear that the destruction was not an accident but the consequence of one man’s vanity writing down what every generation would recognize as its own.',
       },
     ],
   },
+
   {
     id: 'tales-29',
     book: 'tales',
@@ -388,63 +556,278 @@ export const tales4: Chapter[] = [
     label: 'Chapter 33',
     part: 'Second Book',
     title: 'Beelzebub as Professional Hypnotist',
-    gist: 'Beelzebub works as a hypnotist and tells what he learned about the human machine: how suggestions take hold, how the false consciousness rules, and how healing can happen.',
+    gist:
+      'Beelzebub worked as a physician-hypnotist in Turkestan and then in Egypt, and in the course of it he does something he has never done before in the whole tale: he tells Hassein that one of his earlier statements was wrong. The chapter explains his own invention for producing the hypnotic state without spending his own “hanbledzoin”, why gazing at a shining object fails on some people and works on animals too, and — the great set-piece — how the descendants of the Akhldanns of Atlantis managed to stop decay, how Egypt turned that into mummies, and how a grave robbed in modern times proved his error.',
     themes: [
       {
-        title: 'The practice',
-        summary: 'What he did as a physician-hypnotist, and what he saw in his patients.',
+        title: 'An invention',
+        summary:
+          'He could produce the hypnotic state by spending his own “hanbledzoin”, but that harmed his being-existence. So he found another way.',
       },
       {
-        title: 'The false consciousness',
-        summary: 'A formation in the personality that rules ordinary waking life.',
+        title: 'Why the shining object fails',
+        summary:
+          'The standard method of his day depends on something the subject has to supply himself, and some subjects cannot supply it.',
       },
       {
-        title: 'How healing happens',
-        summary: 'Suspending the false consciousness, and directing a new idea to the body.',
+        title: 'Gratitude — and the physicians’ hatred',
+        summary:
+          'Everyone loved him except the doctors, who had good reason. The “lost sheep” and the “milch cows” are worth reading slowly.',
       },
       {
-        title: 'The double edge',
-        summary: 'The same mechanism explains both healing and manipulation.',
+        title: 'Turkestan',
+        summary:
+          'Opium, hashish, vodka — three pernicious “organic habits”, and the statistics he began keeping there.',
+      },
+      {
+        title: 'The unpardonable error',
+        summary:
+          'He had told Hassein that nothing whatever reached one generation from the last. He now admits that was a mistake, and explains why he missed it.',
+      },
+      {
+        title: 'The Akhldanns and the mummies',
+        summary:
+          'How a society on Atlantis learned to stop decay, how Egypt inherited it, and how the process was actually carried out.',
+      },
+      {
+        title: 'The sacrilege',
+        summary:
+          'A hermetically sealed chamber, dug into by people with no reverence left, and the law that decides what happens next.',
+      },
+      {
+        title: 'The Pyramids and the Sphinx',
+        summary:
+          'What he walked past every morning in Cairo, and what they meant to him.',
       },
     ],
     cards: [
       {
         theme: 0,
-        idea: 'Beelzebub worked among people as a professional hypnotist.',
-        plain: 'He treated patients and observed, from the inside, how the human machine responds to suggestion.',
+        idea:
+          'Beelzebub carried out his experiments on the human psyche chiefly by means of what contemporary beings there call the “hypnotic state”.',
+        plain:
+          'At first he had recourse to the same means used by the beings of the Tikliamishian civilization for this purpose: he acted upon them with his own “hanbledzoin”.',
+      },
+      {
+        theme: 0,
+        idea:
+          'But as the being-impulse called “love of kind” frequently arose in his common presence, he had to produce the state in a great many beings not only for his personal aims but for their benefit — and that proved very harmful for his being-existence.',
+        plain:
+          'So he invented another means by which he obtained the same effect “without the expenditure of my own ‘hanbledzoin’”. He put it into practice immediately.',
+      },
+      {
+        theme: 0,
+        idea:
+          'The invention consisted in inducing a rapid change in what he calls the “extent of the filling of the blood vessels”, by a particular way of hindering the circulation in certain blood vessels.',
+        plain:
+          'By this hindering he was able, even while the mechanized tempo of the blood circulation of their “waking state” was maintained, to bring about at the same time the functioning of their real consciousness — the one they call their “subconscious”.',
       },
       {
         theme: 1,
-        idea: 'He found that ordinary waking consciousness is ruled by a false consciousness formed by accumulated suggestions.',
-        plain: 'It is built from everything a person has been told, has imitated and has accepted without question. It is not the person, but it acts as if it were.',
+        idea:
+          'The method still used on his planet — making the person they hypnotize gaze at a shining object — “does not work with all beings there. Far from it.”',
+        plain:
+          'The reason is that even though fixing their gaze on a shining object may bring about a change in the “extent of the filling of the blood vessels”, the chief factor for this change must be their own intentional or automatic concentration of thought and feeling.',
+      },
+      {
+        theme: 1,
+        idea:
+          'And that concentration can only be obtained from an intense expectation, or from “faith”, or from the emotion of “fear of something about to happen”, or finally from the passions already inherent in their presence — “hate”, “love”, “sensuality”, “curiosity”.',
+        plain:
+          'So in beings called “hysterical”, who have lost for a time if not forever the ability to concentrate their “thought” and “feeling”, it is impossible to bring about the change by this means, and hence impossible to induce the hypnotic state in them.',
+      },
+      {
+        theme: 1,
+        idea:
+          'With his own invention — a specific action upon the blood vessels themselves — he could bring into the state not only anyone you please of the three-brained beings, but even many one-brained and two-brained beings breeding there.',
+        plain:
+          'He names them: various “quadrupeds”, “fish”, “birds”, and so on. The method does not depend on anything the subject has to contribute.',
       },
       {
         theme: 2,
-        idea: 'In the hypnotic state the false consciousness is temporarily suspended.',
-        plain: 'The deeper data of genuine consciousness can then blend freely with the whole body, which is what makes the state unusual.',
+        idea:
+          'The ordinary beings of all castes began to love and respect him, regarding him almost as one sent from Above, and manifested toward him their most sincere, almost genuine being-impulse of “oskolnikoo” — as they say, “appreciation” and “gratitude”.',
+        plain:
+          'Nor was it only those he saved and their closest relatives. Almost everyone who was in contact with him, or merely heard of him, showed it — with one exception.',
       },
       {
         theme: 2,
-        idea: 'By directing a new idea to a disharmonized part, the circulation of the blood in that part can be changed.',
-        plain: 'This is the basis of the healing he describes. The body follows the idea, when the idea is held in the right way.',
+        idea:
+          'The exception was the physicians. They hated him intensely and strained every nerve to impair the good feelings ordinary beings had for him, simply because he soon became their serious rival.',
+        plain:
+          'Within a few days of his therapeutic activities beginning, hundreds of patients attended his daily consultations with hundreds more knocking at the door, while his rivals had to sit for days on end in their famous “consulting rooms”, anxiously awaiting any odd patient who might stray in “like a lost sheep”.',
+      },
+      {
+        theme: 2,
+        idea:
+          'They waited for those “lost sheep” because some of them could be transformed into what are called “milch cows”, from which they milked, as was already customary there, something they call “dough”.',
+        plain:
+          'In fairness to them, Beelzebub adds: without this “dough” it has become quite impossible to exist there in recent times, particularly for those contemporary beings who become famous physicians.',
       },
       {
         theme: 3,
-        idea: 'He also saw how easily people accept suggestions that flatter them.',
-        plain: 'A suggestion that promises comfort or importance is accepted at once. One that demands effort is resisted.',
+        idea:
+          'He began his activities as a physician-hypnotist in the center of the continent of Asia, in various towns of “Turkestan” — first in what was later called “Chinese Turkestan”.',
+        plain:
+          'That name distinguished it from the part which, after its conquest by the beings belonging to the large community of Russia, was named “Russian Turkestan”.',
       },
       {
         theme: 3,
-        idea: 'The same mechanism explains both healing and manipulation.',
-        plain: 'The power is neutral. It depends entirely on the being and the intention of the one who uses it.',
+        idea:
+          'In Chinese Turkestan two most pernicious “organic habits” had developed more intensely than usual: the “smoking of opium” and the “chewing of anasha”, as it is otherwise called, “hashish”.',
+        plain:
+          'Opium is obtained from the poppy plant; hashish is extracted from a surplanetary formation called “chakla”, or “hemp”. There was great need there of physicians of his specialty.',
       },
       {
         theme: 3,
-        idea: 'The chapter shows that the human machine can be changed from within by a right use of attention.',
-        plain: 'This is the practical seed of the whole teaching: what is held in attention, and how, changes the body and the state.',
+        idea:
+          'In Russian Turkestan the opium was almost nonexistent and the anasha even rarer — but the use of what is called Russian “vodka” was in full flower.',
+        plain:
+          'This harmful product is obtained chiefly from the surplanetary formation called the “potato”.',
+      },
+      {
+        theme: 3,
+        idea:
+          'From vodka, just as from opium and anasha, not only does the psyche of these ill-fated beings become utterly farcical, but certain important parts of their planetary body little by little degenerate completely.',
+        plain:
+          'It was just at the beginning of these activities, in order to further his investigations of their psyche, that he began keeping those “statistics” which later so greatly interested certain Very Saintly Cosmic Individuals of the highest gradations of Reason.',
+      },
+      {
+        theme: 3,
+        idea:
+          'He worked so hard, especially toward the end of his stay, that certain functions of his planetary body began to get out of order, and he started to consider giving up his activities for a while and doing nothing but rest.',
+        plain:
+          'He could of course have gone home to the planet Mars. But his own individual “being-dimtzoneero” — his being-duty toward the “essence-word” he had given himself — intervened.',
+      },
+      {
+        theme: 3,
+        idea:
+          'The “essence-word” he had given himself at the beginning of his sixth descent was to exist among your favorites until he had finally made clear to his Reason all the causes of the gradual formation of that exceptionally strange being-psyche.',
+        plain:
+          'As he had not yet fulfilled it, a return to Mars was premature. Nor could he stay in Turkestan: data for recognizing my appearance had crystallized in almost all the beings there, and each of them wished to speak with him about himself or someone close to him.',
+      },
+      {
+        theme: 3,
+        idea:
+          'So he left Turkestan — “concerning which there were fixed and will always be preserved in my common presence data for pleasant memories” — and went to Egypt.',
+        plain:
+          'The towns of Turkestan with their “chaikhanas” and their delicious fragrant teas were replaced by the cities of their “famous” Europe with their “cafés” serving a “black liquid”, made of nobody knows what. He chose Egypt because it was at that period an ideal place for resting, and settled in the city called “Cairo”.',
+      },
+      {
+        theme: 4,
+        idea:
+          'Then, mid-tale, Beelzebub stops: “it has gradually dawned on me, and my whole being has finally become aware, that I committed an unpardonable error in the course of my tales.”',
+        plain:
+          'The error was this: he had told Hassein that not one of the achievements of the beings of past generations had ever reached the beings of subsequent generations. “Well, I am now aware that I made a mistake about this.”',
+      },
+      {
+        theme: 4,
+        idea:
+          'He explains why he missed it. The emanations of joy that arose in him at the moment of his pardon by the Omnipotent All-Just Creator Endlessness, and of His gracious permission to return to the bosom of his first arising, prevented him from absorbing the impression with enough intensity.',
+        plain:
+          'Without that intensity the data could not crystallize in the corresponding parts of his common whole, and so could not be recalled in being-associations later. It was only now, speaking of contemporary Egypt, that the faint impressions he had retained “gradually became coated into a definite awareness”.',
+      },
+      {
+        theme: 5,
+        idea:
+          'The event begins with the beings of Atlantis, who founded the learned society under the name of “Akhldann”.',
+        plain:
+          'Certain members of this society, who already had some idea of the sacred Omnipresent Okidanokh, discovered by persistent labors how to obtain from their own atmosphere and also from certain surplanetary formations each of its holy parts separately, and how these sacred “force-bearing” substances, kept in concentrated form, could be useful for their scientific experiments.',
+      },
+      {
+        theme: 5,
+        idea:
+          'They also discovered that by means of the separately localized third part of the Omnipresent Okidanokh — the sacred “neutralizing force”, or “force of reconciling” — they could bring any planetary “organic” formation into such a state that its presence would conserve forever all the active elements contained in it at that moment.',
+        plain:
+          'In other words, they could suspend and even completely stop what is called its inevitable “decay”.',
+      },
+      {
+        theme: 5,
+        idea:
+          'The knowledge passed by inheritance to certain beings of Egypt — the initiated beings who were the direct descendants of the learned members of the Akhldanns.',
+        plain:
+          'Many centuries after the loss of Atlantis, beings of this Egypt succeeded, starting from that knowledge, in preserving the planetary bodies of certain of them forever in a nondecaying and nondecomposing state after the sacred “rascooarno” — as they say there, after their “death”.',
+      },
+      {
+        theme: 5,
+        idea:
+          'By the time of his sixth visit to that planet, all the beings and everything that had been in this Egypt during his former visit had entirely ceased to exist, and not even the slightest notion of any of this knowledge remained.',
+        plain:
+          'But the planetary bodies to which they had applied the means were still intact and exist there even up to the present. Contemporary beings call these surviving planetary bodies “mummies”.',
+      },
+      {
+        theme: 5,
+        idea:
+          'The transformation was accomplished very simply: they kept the body destined to this purpose for about half a month in what they call “castor oil”, and later introduced into it the sacred “substance-force”, dissolved in a corresponding way.',
+        plain:
+          'This is the whole procedure. The half month is not a detail — as the next part of the chapter shows.',
+      },
+      {
+        theme: 6,
+        idea:
+          'Just when a process of reciprocal destruction began between the beings of Egypt and those of a neighboring community, the existence of one of their “pharaohs” came to an end.',
+        plain:
+          'The beings whose business it was to preserve forever the bodies of meritorious beings were unable, owing to the approach of their enemies, to keep this pharaoh’s planetary body in castor oil as long as was necessary — that is, for half a month. Nevertheless they put the body into castor oil, placed it in a hermetically sealed chamber, and having dissolved the sacred “substance-force” in a certain way, introduced it into the chamber also.',
+      },
+      {
+        theme: 6,
+        idea:
+          'The sacred “force”, effectively accomplishing what they had expected, was preserved in the hermetically sealed chamber and, as always takes place from the action of what are called “catalysts”, remained in its integral state until quite recently.',
+        plain:
+          'It would have remained in its pristine state for untold centuries among beings who long ago ceased to have any “reverence” in their essence.',
+      },
+      {
+        theme: 6,
+        idea:
+          'But in the presences of these contemporary “unconscious desecrators” a criminal passion arose, evoking in them a need to despoil even the sanctuaries of beings of past generations. They dug down into this chamber, which ought to have been for them a profoundly revered sanctuary.',
+        plain:
+          'Thus they committed that sacrilege — the result of which caused Beelzebub to become aware with the whole of his being of his mistake. This is the proof that something did reach even contemporary favorites from the achievements of the beings of the remote past.',
+      },
+      {
+        theme: 6,
+        idea:
+          'The law that decides what happened next: the essence of the presence of the planetary body of every being, as of every “relatively independent” cosmic unit, must consist of all three sacred “substance-forces” of the holy Triamazikamno — Holy Affirming, Holy Denying and Holy Reconciling — constantly maintained in a balanced state.',
+        plain:
+          'If for any reason an excess of the vibrations of one of these three sacred forces enters into any presence, then infallibly and unconditionally the sacred “rascooarno” must occur to it — the total destruction of its ordinary existence.',
+      },
+      {
+        theme: 6,
+        idea:
+          'Because of the outrage of breaking into the chamber, the sacred “substance-force” of the Holy Reconciling, existing separately in that place, did not have sufficient time to blend with the space. It entered into the presences of these beings and manifested the property inherent in it according to law.',
+        plain:
+          'He will say nothing here about how the psyche of the beings breeding on that part of the terra firma surface degenerated, or in what form it came to be molded. “Perhaps some time later, in its proper place, I shall explain this to you also.”',
+      },
+      {
+        theme: 7,
+        idea:
+          'His program of external existence in Egypt included, among other things, taking a walk every morning in the direction of what are known as the “Pyramids” and the “Sphinx”.',
+        plain:
+          'These were the sole, pitiful remnants that chanced to survive from those majestic works of art — erected by the descendants of the most great Akhldanns and by the great ancestors of the beings of this Egypt — the building of which he had witnessed with his own eyes during his fourth sojourn on the planet.',
+      },
+      {
+        theme: 7,
+        idea:
+          'By the time of his sixth descent, scarcely anything remained of all the numerous interesting constructions of the past he had once inspected, among them that original observatory for the study of cosmic concentrations which had greatly interested him.',
+        plain:
+          'They had either been destroyed by the beings themselves during their wars and revolutions, or had been covered over by sands — a consequence partly of the great winds and partly of a planetary tremor later called by the beings of Egypt the “alnepoossian earthquake”.',
+      },
+      {
+        theme: 7,
+        idea:
+          'During that tremor an island then called “Siapoora”, situated to the north of a still existing island named “Cyprus”, gradually sank into the planet over a period of five terrestrial years.',
+        plain:
+          'While this lasted, extraordinary “low” and “high tides” were produced in the great spaces of the surrounding “saliakooriap”, as a result of which vast quantities of sand from beneath it rose to the surface of this terra firma and became mixed with the sand blown there by the winds.',
+      },
+      {
+        theme: 7,
+        idea:
+          'He failed to have a thorough rest in Egypt, since circumstances soon obliged him to leave.',
+        plain:
+          'And strictly speaking, Beelzebub says, the circumstances that led to his departure were the very reason the towns of dear Turkestan with their pleasant “chaikhanas” were replaced by the cities of their famous contemporary center of culture — the continent of Europe with its no less famous “café-restaurants”, in which, instead of fragrant teas, they serve you a black liquid consisting of nobody knows what.',
       },
     ],
   },
+
   {
     id: 'tales-34',
     book: 'tales',

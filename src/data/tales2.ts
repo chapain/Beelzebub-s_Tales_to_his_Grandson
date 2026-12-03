@@ -278,7 +278,7 @@ export const tales2: Chapter[] = [
       {
         theme: 4,
         idea: 'His first “teskooano” had by then been set up in the observatory he had constructed there.',
-        plain: 'He devoted himself entirely to organising and developing it, in order to study the remote concentrations of the Great Universe and the planets of that solar system. The Earth particularly engaged his attention.',
+        plain: 'He devoted himself entirely to organizing and developing it, in order to study the remote concentrations of the Great Universe and the planets of that solar system. The Earth particularly engaged his attention.',
       },
       {
         theme: 4,
@@ -412,7 +412,7 @@ export const tales2: Chapter[] = [
       {
         theme: 3,
         idea: 'Beelzebub’s point is not the comedy. It is the trait underneath it.',
-        plain: 'An entire people will organise ceremony, officials, votes and precedent around a grievance they cannot act on — and call the result justice.',
+        plain: 'An entire people will organize ceremony, officials, votes and precedent around a grievance they cannot act on — and call the result justice.',
       },
     ],
   },
@@ -423,7 +423,7 @@ export const tales2: Chapter[] = [
     label: 'Chapter 12',
     part: 'First Book',
     title: 'The First “Growl”',
-    gist: 'A contemporary writer decides to write his own gospel for commercial reasons, and the “power-possessing beings” anathematise him — which is precisely what makes him famous.',
+    gist: 'A contemporary writer decides to write his own gospel for commercial reasons, and the “power-possessing beings” anathematize him — which is precisely what makes him famous.',
     themes: [
       {
         title: 'A writer with nothing of his own',
@@ -509,7 +509,7 @@ export const tales2: Chapter[] = [
       },
       {
         theme: 3,
-        idea: 'In the end they decided to anathematise both him and his gospel, with public ceremony and according to all the rules.',
+        idea: 'In the end they decided to anathematize both him and his gospel, with public ceremony and according to all the rules.',
         plain: 'No doubt in the very same terms in which they would have anathematized Hassein, had they learned how he had insulted them.',
       },
       {
@@ -553,7 +553,7 @@ export const tales2: Chapter[] = [
       },
       {
         title: 'Mr. Smith and Mr. Brown',
-        summary: 'How a conviction gets crystallised without anybody ever checking it.',
+        summary: 'How a conviction gets crystallized without anybody ever checking it.',
       },
       {
         title: 'The writer, examined at close range',
@@ -587,7 +587,7 @@ export const tales2: Chapter[] = [
       },
       {
         theme: 2,
-        idea: 'A new conception crystallises in them only if Mr. Smith speaks of somebody or something in a certain way.',
+        idea: 'A new conception crystallizes in them only if Mr. Smith speaks of somebody or something in a certain way.',
         plain: 'Then if Mr. Brown says the same, the hearer is quite convinced that it is just so and could not possibly be otherwise.',
       },
       {
@@ -618,7 +618,7 @@ export const tales2: Chapter[] = [
       {
         theme: 4,
         idea: 'Beelzebub is careful about the blame: it lies neither in the organ Kundabuffer nor in its consequences.',
-        plain: 'Those were crystallised because of a mistake on the part of certain Sacred Individuals, and have been passing by heredity from generation to generation ever since.',
+        plain: 'Those were crystallized because of a mistake on the part of certain Sacred Individuals, and have been passing by heredity from generation to generation ever since.',
       },
       {
         theme: 4,

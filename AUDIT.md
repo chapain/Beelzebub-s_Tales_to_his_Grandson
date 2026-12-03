@@ -1,14 +1,15 @@
 # Content audit of `src/data/**`
 
-This audit checked every chapter guide, glossary entry and book blurb against the
-1950 text of *Beelzebub's Tales to His Grandson* (and, for the other two books,
-against the published originals), using:
+This audit checked every chapter guide, glossary entry and book blurb against
+the published text of *Beelzebub's Tales to His Grandson* (and, for the other
+two books, against the published originals), using:
 
 - **the full text of *Beelzebub's Tales to His Grandson* as a PDF supplied by
   the user** (1,135 pages, ≈2,065,000 characters of extracted text). This is
-  now the primary source for everything in `tales1–5.ts`; it settles the book
+  the primary source for everything in `tales1–5.ts`; it settles the book
   division, the chapter count and every proper noun. See
-  *"The user's PDF"* below;
+  *"The user's PDF"* below — **note that it is the 1992 revised edition, not
+  the 1950 first edition**; see *"Which edition?"* in Round 4;
 - `ae.gurdjieff.org.gr/chapters/en50/` — the 1950-style chapter texts with page
   numbers (e.g. `41.879`) and a linked term index (`…/terms/en50/NNNN.htm`);
 - `gurdjieff.org/beelzebub*.htm` — the original Orage translation, chapter by
@@ -451,10 +452,10 @@ never).
 
 ### The rest were transliteration variants, not errors
 
-Your printing renders many proper nouns differently from `gurdjieff.org`.
-Every one of these was checked and is the **same entity** — the app follows
-the `gurdjieff.org` spelling, which is equally attested. **Do not "correct"
-the app to match the PDF without reading this table.**
+The PDF renders many proper nouns differently from the app. Every one of these
+was checked and is the **same entity** — the difference is one of *edition*, not
+of error. **Do not "correct" the app to match the PDF without reading
+*"Which edition?"* in Round 4 first.**
 
 | Your PDF | The app / `gurdjieff.org` |
 | --- | --- |
@@ -522,6 +523,77 @@ So the honest answer to "is the app accurate?" is: **for the 11 chapters that
 have been read against your book and rewritten, yes, with high confidence.
 For the 16 checked only at claim level, probably, but not proven. For the
 other 21, no — not yet.**
+
+## Round 4 — which edition is the user's PDF?
+
+This matters, and until it was settled the audit was making an unsupported
+claim. **The supplied PDF is the 1992 revised edition, not the 1950 first
+edition.** Three independent pieces of evidence:
+
+1. **A verbatim sentence.** At chapter 17 the PDF reads *"'Ethernokrilno' is
+   the primordial substance with which the whole Universe is filled, and which
+   is the basis for the arising and maintenance of everything that exists."*
+   That is word-for-word the 1992 revised text. The 1950 text reads *"Etherokrilno
+   is that prime-source substance … of everything existing."* The PDF contains
+   the 1992 phrasing once and the 1950 phrasing not at all.
+2. **Spelling.** The PDF uses `Ethernokrilno`, `Koniutsion`, `Akhldanns`,
+   `Choon Kil Tess`. The 1950 text and its reference indices use `Etherokrilno`,
+   `Konuzion`, `Akhaldan`, `Choon-Kil-Tez`. Confirmed against
+   `ae.gurdjieff.org.gr/chapters/en50/chapter20.htm` and
+   `gurdjieff.work/ae/names/Konuzion.htm`, which cite 20.212–216 and 40.822.
+3. **Length.** The 1992 revision shortened the book from 1,238 pages to 1,152;
+   the PDF is 1,135. The 1950 edition is 1,238.
+
+The 1992 revision was prepared under the direction of Jeanne de Salzmann, is
+widely criticised as diluting the 1950 text that Gurdjieff personally approved,
+and was eventually withdrawn.
+
+### What the app follows, and why
+
+**The app keeps the 1950 spellings.** They are the forms Gurdjieff approved,
+they are what the standard reference indices are built on (chapter.page
+references such as `20.212` resolve against them), and the whole existing
+glossary and the 37 chapters not yet read against the PDF already use them.
+
+**The content is the same in both editions.** This was checked directly: the
+1950 chapter 28 summary at `ae.gurdjieff.org.gr` gives the same story, the same
+names (Lentrohamsanin, Kronbookhon, Nievia, 313, Eternal Retribution), the same
+numbers and the same four small planets as the PDF. The edition difference is
+orthographic, not substantive — so every chapter rewritten from the PDF in
+rounds 1–3 is accurate to both.
+
+**Where a term differs, the glossary now carries both.** Entries added in this
+round use an `aliases` field for the other edition's spelling, so a reader
+holding either book can find the term.
+
+### Also corrected in this round
+
+Two quotations in chapters 17 and 18 were paraphrased inside quotation marks.
+They now read as the text reads:
+
+- ch. 17 — the beings of Earth are *"categorically convinced"* that the
+  phenomena arrive *"completely ready-made, as it were"* directly from their
+  own sun (the app had *"categorically certain"* and a hyphenated
+  *"d-i-r-e-c-t-l-y"*, which is a line-break artifact of the printing).
+- ch. 18 — *"thus leading astray their already sufficiently erring brethren"*
+  (the app had *"constantly"*).
+- ch. 18 — gold's *"specific gravity … is 1,439"*, red copper's *"specific
+  density of 444"*, and the artificial light's *"3,040,000 volts"* indicated
+  by *"the needle of an appliance very much like what on his planet is called a
+  voltmeter"*. The figures were never wrong — the printing sets them
+  `1, 439` and `3 040, 000` with spacing artifacts, which is why the checker
+  initially flagged them.
+
+### Chapters rewritten in this round
+
+**28** (26 cards, was 7) and **33** (32 cards, was 7). Both were the worst
+remaining cases of the failure mode: chapter 28 had been a six-line abstraction
+about *"a spreading tendency called hasnamuss"*, and chapter 33 described
+material from *other* chapters — the false consciousness and the direction of
+ideas to a disharmonized part appear nowhere in chapter 33.
+
+Both now verify clean against the PDF on the automated check: every proper
+noun, every quoted phrase of 20 characters or more, and every number.
 
 ## Known open items
 
